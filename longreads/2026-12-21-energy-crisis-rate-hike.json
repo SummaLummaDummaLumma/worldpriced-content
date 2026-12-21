@@ -336,5 +336,33 @@
  "question": "Italy cannot set its own interest rates, but it can set its own energy policy. Should Rome keep waiting for Frankfurt to ease, or start paying now for the gas security that would make the next shock cheaper?",
  "method": "Researched and written by World Priced on 21 December 2026 from the sources listed, with every figure checked against them on that date. Household figures are World Priced calculations for an illustrative family and are not financial advice. World Priced uses AI to research and draft its articles.",
  "wordCount": 1794,
- "readMinutes": 8
+ "readMinutes": 8,
+ "goDeeper": [
+  {
+   "bookId": "the-new-map",
+   "why": "Explains how LNG and the Gulf became central to Europe's gas supply, the chain behind this year's shock."
+  },
+  {
+   "bookId": "the-euro",
+   "why": "Makes the case that one interest rate cannot fit Italy and Germany at once, the tension at the heart of this article."
+  },
+  {
+   "bookId": "the-price-of-time",
+   "why": "Shows how interest rates reach households and why their return after years of cheap money hurts borrowers."
+  }
+ ],
+ "deeperKeywords": [
+  "gas",
+  "LNG",
+  "Qatar",
+  "Hormuz",
+  "energy security",
+  "interest rate",
+  "central bank",
+  "ECB",
+  "euro",
+  "inflation",
+  "mortgage",
+  "storage"
+ ]
 }

@@ -1,0 +1,371 @@
+{
+ "updated": "2026-12-21T14:00:00Z",
+ "books": [
+  {
+   "id": "the-prize",
+   "title": "The Prize: The Epic Quest for Oil, Money, and Power",
+   "author": "Daniel Yergin",
+   "year": 1990,
+   "topics": [
+    "energy",
+    "global",
+    "middle-east"
+   ],
+   "level": "deep",
+   "why": "The classic history of oil and power. Explains why every Gulf crisis still reaches European wallets.",
+   "keywords": [
+    "oil",
+    "OPEC",
+    "Gulf",
+    "embargo",
+    "price shock",
+    "Hormuz",
+    "Saudi",
+    "Iran"
+   ]
+  },
+  {
+   "id": "the-new-map",
+   "title": "The New Map: Energy, Climate, and the Clash of Nations",
+   "author": "Daniel Yergin",
+   "year": 2020,
+   "topics": [
+    "energy",
+    "global",
+    "politics"
+   ],
+   "level": "intro",
+   "why": "How shale, LNG and pipelines redrew geopolitics. The best primer on why gas prices now move with wars.",
+   "keywords": [
+    "LNG",
+    "gas",
+    "pipeline",
+    "Qatar",
+    "Russia",
+    "shale",
+    "energy security"
+   ]
+  },
+  {
+   "id": "disorder",
+   "title": "Disorder: Hard Times in the 21st Century",
+   "author": "Helen Thompson",
+   "year": 2022,
+   "topics": [
+    "energy",
+    "politics",
+    "global",
+    "europe"
+   ],
+   "level": "deep",
+   "why": "Connects energy, money and democracy. Shows why Europe's politics shake every time energy does.",
+   "keywords": [
+    "energy",
+    "eurozone",
+    "central bank",
+    "geopolitics",
+    "gas",
+    "oil",
+    "debt"
+   ]
+  },
+  {
+   "id": "iran-modern-history",
+   "title": "Iran: A Modern History",
+   "author": "Abbas Amanat",
+   "year": 2017,
+   "topics": [
+    "middle-east",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "A complete history of modern Iran, for anyone who wants to understand the country behind the headlines.",
+   "keywords": [
+    "Iran",
+    "Tehran",
+    "revolution",
+    "Shah",
+    "Persian Gulf"
+   ]
+  },
+  {
+   "id": "lords-of-finance",
+   "title": "Lords of Finance: The Bankers Who Broke the World",
+   "author": "Liaquat Ahamed",
+   "year": 2009,
+   "topics": [
+    "rates",
+    "global",
+    "europe"
+   ],
+   "level": "intro",
+   "why": "Four central bankers and the 1920s crash. A gripping way into how central banks can help or hurt.",
+   "keywords": [
+    "central bank",
+    "gold standard",
+    "interest rate",
+    "Bank of England",
+    "Federal Reserve",
+    "Reichsbank"
+   ]
+  },
+  {
+   "id": "21st-century-monetary-policy",
+   "title": "21st Century Monetary Policy",
+   "author": "Ben S. Bernanke",
+   "year": 2022,
+   "topics": [
+    "rates",
+    "north-america"
+   ],
+   "level": "deep",
+   "why": "A former Fed chair explains how modern central banks fight inflation, and where their tools fall short.",
+   "keywords": [
+    "inflation",
+    "interest rate",
+    "Federal Reserve",
+    "quantitative easing",
+    "expectations"
+   ]
+  },
+  {
+   "id": "the-price-of-time",
+   "title": "The Price of Time: The Real Story of Interest",
+   "author": "Edward Chancellor",
+   "year": 2022,
+   "topics": [
+    "rates",
+    "global"
+   ],
+   "level": "intro",
+   "why": "A history of interest rates and what happens when money is cheap for too long, then suddenly is not.",
+   "keywords": [
+    "interest rate",
+    "interest",
+    "debt",
+    "bubble",
+    "central bank",
+    "mortgage"
+   ]
+  },
+  {
+   "id": "unelected-power",
+   "title": "Unelected Power: The Quest for Legitimacy in Central Banking and the Regulatory State",
+   "author": "Paul Tucker",
+   "year": 2018,
+   "topics": [
+    "rates",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "Who should decide your mortgage rate? A central banker asks how much power independent central banks should hold.",
+   "keywords": [
+    "central bank",
+    "independence",
+    "mandate",
+    "democracy",
+    "legitimacy"
+   ]
+  },
+  {
+   "id": "the-euro",
+   "title": "The Euro: How a Common Currency Threatens the Future of Europe",
+   "author": "Joseph E. Stiglitz",
+   "year": 2016,
+   "topics": [
+    "europe",
+    "rates"
+   ],
+   "level": "intro",
+   "why": "A Nobel economist's critique of one interest rate for many economies. The sharpest case for why Italy and Germany feel the same policy differently.",
+   "keywords": [
+    "euro",
+    "eurozone",
+    "ECB",
+    "one size",
+    "austerity",
+    "Italy",
+    "Germany"
+   ]
+  },
+  {
+   "id": "crashed",
+   "title": "Crashed: How a Decade of Financial Crises Changed the World",
+   "author": "Adam Tooze",
+   "year": 2018,
+   "topics": [
+    "global",
+    "europe",
+    "rates"
+   ],
+   "level": "deep",
+   "why": "The 2008 crash and the euro crisis told as one story, with the ECB at its centre.",
+   "keywords": [
+    "financial crisis",
+    "ECB",
+    "eurozone",
+    "banks",
+    "debt",
+    "bailout"
+   ]
+  },
+  {
+   "id": "trade-wars-are-class-wars",
+   "title": "Trade Wars Are Class Wars",
+   "author": "Matthew C. Klein and Michael Pettis",
+   "year": 2020,
+   "topics": [
+    "trade",
+    "global"
+   ],
+   "level": "deep",
+   "why": "Argues that trade fights begin with inequality at home. Essential for reading tariff news.",
+   "keywords": [
+    "tariff",
+    "trade",
+    "surplus",
+    "deficit",
+    "China",
+    "Germany",
+    "savings"
+   ]
+  },
+  {
+   "id": "chip-war",
+   "title": "Chip War: The Fight for the World's Most Critical Technology",
+   "author": "Chris Miller",
+   "year": 2022,
+   "topics": [
+    "tech",
+    "trade",
+    "east-asia"
+   ],
+   "level": "intro",
+   "why": "How semiconductors became the oil of this century, and why Taiwan matters to every phone and car.",
+   "keywords": [
+    "semiconductor",
+    "chip",
+    "Taiwan",
+    "TSMC",
+    "export controls",
+    "China"
+   ]
+  },
+  {
+   "id": "globalization-paradox",
+   "title": "The Globalization Paradox",
+   "author": "Dani Rodrik",
+   "year": 2011,
+   "topics": [
+    "trade",
+    "global",
+    "politics"
+   ],
+   "level": "intro",
+   "why": "Why countries cannot have full globalisation, democracy and national sovereignty all at once.",
+   "keywords": [
+    "globalisation",
+    "trade",
+    "sovereignty",
+    "democracy",
+    "WTO"
+   ]
+  },
+  {
+   "id": "economics-users-guide",
+   "title": "Economics: The User's Guide",
+   "author": "Ha-Joon Chang",
+   "year": 2014,
+   "topics": [
+    "global"
+   ],
+   "level": "intro",
+   "why": "A friendly guide to the different schools of economics, for readers who want to judge the arguments themselves.",
+   "keywords": [
+    "GDP",
+    "inflation",
+    "unemployment",
+    "growth",
+    "market"
+   ]
+  },
+  {
+   "id": "capital-21st-century",
+   "title": "Capital in the Twenty-First Century",
+   "author": "Thomas Piketty",
+   "year": 2014,
+   "topics": [
+    "global",
+    "politics",
+    "housing"
+   ],
+   "level": "deep",
+   "why": "Wealth, inheritance and inequality over three centuries. The reference for any story about who gains from rising rates or prices.",
+   "keywords": [
+    "inequality",
+    "wealth",
+    "capital",
+    "inheritance",
+    "tax"
+   ]
+  },
+  {
+   "id": "debt-first-5000",
+   "title": "Debt: The First 5,000 Years",
+   "author": "David Graeber",
+   "year": 2011,
+   "topics": [
+    "global",
+    "rates"
+   ],
+   "level": "deep",
+   "why": "An anthropologist's history of debt, from ancient credit to modern mortgages.",
+   "keywords": [
+    "debt",
+    "credit",
+    "money",
+    "interest",
+    "mortgage"
+   ]
+  },
+  {
+   "id": "climate-disaster",
+   "title": "How to Avoid a Climate Disaster",
+   "author": "Bill Gates",
+   "year": 2021,
+   "topics": [
+    "energy",
+    "global"
+   ],
+   "level": "intro",
+   "why": "A plain guide to what the energy transition costs and which technologies matter.",
+   "keywords": [
+    "renewables",
+    "emissions",
+    "electricity",
+    "storage",
+    "nuclear",
+    "carbon"
+   ]
+  },
+  {
+   "id": "force-of-destiny",
+   "title": "The Force of Destiny: A History of Italy Since 1796",
+   "author": "Christopher Duggan",
+   "year": 2007,
+   "topics": [
+    "europe",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "Italy's modern history, for understanding why its politics and economy work as they do.",
+   "keywords": [
+    "Italy",
+    "Rome",
+    "Risorgimento",
+    "Mussolini",
+    "Republic"
+   ]
+  }
+ ]
+}
