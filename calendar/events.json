@@ -1,0 +1,444 @@
+{
+  "updatedAt": "2026-12-21",
+  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
+  "events": [
+    {
+      "id": "it-budget-2027-deadline",
+      "date": "2026-12-31",
+      "time": null,
+      "tz": "Europe/Rome",
+      "kind": "budget",
+      "title": "Deadline for Italy's 2027 budget law",
+      "place": "Rome",
+      "whatToWatch": "Parliament must pass the budget by 31 December. Its headline tax change keeps the 33% IRPEF rate up to €55,000 of taxable income instead of €50,000, worth up to €500 a year to those earning €55,000 or more.",
+      "walletLink": "taxes",
+      "callIt": {
+        "question": "Will the IRPEF change pass unchanged?",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Ticonsiglio: Legge di Bilancio 2027",
+          "url": "https://www.ticonsiglio.com/legge-di-bilancio-2027/"
+        },
+        {
+          "title": "InvestireOggi: la manovra 2027 allarga il secondo scaglione a 55.000 euro",
+          "url": "https://www.investireoggi.it/taglio-irpef-la-manovra-2027-allarga-il-secondo-scaglione-a-55000-euro/"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-01-27",
+      "date": "2027-01-27",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 27 January?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-02-04",
+      "date": "2027-02-04",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 4 February?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-03-17",
+      "date": "2027-03-17",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide. This meeting also brings new economic projections.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 17 March?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-03-18",
+      "date": "2027-03-18",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 18 March?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-04-28",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 28 April?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-04-29",
+      "date": "2027-04-29",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 29 April?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-06-09",
+      "date": "2027-06-09",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide. This meeting also brings new economic projections.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 9 June?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-06-10",
+      "date": "2027-06-10",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 10 June?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-07-22",
+      "date": "2027-07-22",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 22 July?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-07-28",
+      "date": "2027-07-28",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 28 July?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-09-09",
+      "date": "2027-09-09",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 9 September?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-09-15",
+      "date": "2027-09-15",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide. This meeting also brings new economic projections.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 15 September?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-10-27",
+      "date": "2027-10-27",
+      "time": null,
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed strategy meeting",
+      "place": "Washington",
+      "whatToWatch": "A meeting on broad monetary policy strategy with no rate decision, the one exception in the 2027 calendar.",
+      "walletLink": "rates",
+      "callIt": null,
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-10-28",
+      "date": "2027-10-28",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Hosted by the Bulgarian National Bank, outside Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 28 October?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fomc-2027-11-17",
+      "date": "2027-11-17",
+      "time": "20:00",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "Fed rate decision",
+      "place": "Washington",
+      "whatToWatch": "Whether the Fed changes its target range for the federal funds rate. US rates move the dollar, oil priced in dollars and borrowing costs worldwide. This meeting also brings new economic projections.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the Fed change rates on 17 November?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "id": "ecb-2027-12-16",
+      "date": "2027-12-16",
+      "time": "14:15",
+      "tz": "Europe/Rome",
+      "kind": "central-bank",
+      "title": "ECB rate decision",
+      "place": "Frankfurt",
+      "whatToWatch": "Whether the ECB changes its deposit facility rate. ECB rates feed into Euribor, which sets the cost of variable rate mortgages across the euro area.",
+      "walletLink": "rates",
+      "callIt": {
+        "question": "Will the ECB change rates on 16 December?",
+        "options": [
+          "Raise",
+          "Hold",
+          "Cut"
+        ]
+      },
+      "outcome": null,
+      "sources": [
+        {
+          "title": "ECB: schedules for the meetings of the Governing Council",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    }
+  ]
+}

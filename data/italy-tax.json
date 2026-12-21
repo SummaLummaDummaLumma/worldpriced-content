@@ -1,0 +1,107 @@
+{
+  "updatedAt": "2026-12-21",
+  "country": "IT",
+  "irpef": {
+    "2026": {
+      "status": "law",
+      "brackets": [
+        {
+          "upTo": 28000,
+          "rate": 23
+        },
+        {
+          "upTo": 50000,
+          "rate": 33
+        },
+        {
+          "upTo": null,
+          "rate": 43
+        }
+      ],
+      "sources": [
+        {
+          "title": "Il Post: Irpef, cosa cambia con la legge di bilancio (25 December 2025)",
+          "url": "https://www.ilpost.it/2025/12/25/irpef-legge-di-bilancio-cosa-cambia-tasse-reddito-scaglioni-imposte/"
+        },
+        {
+          "title": "InvestireOggi: la manovra 2027 allarga il secondo scaglione a 55.000 euro",
+          "url": "https://www.investireoggi.it/taglio-irpef-la-manovra-2027-allarga-il-secondo-scaglione-a-55000-euro/"
+        }
+      ]
+    },
+    "2027": {
+      "status": "proposed",
+      "note": "In the 2027 budget law, approved by the government on 28 October 2026 and before Parliament, which must pass it by 31 December 2026.",
+      "brackets": [
+        {
+          "upTo": 28000,
+          "rate": 23
+        },
+        {
+          "upTo": 55000,
+          "rate": 33
+        },
+        {
+          "upTo": null,
+          "rate": 43
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ticonsiglio: Legge di Bilancio 2027",
+          "url": "https://www.ticonsiglio.com/legge-di-bilancio-2027/"
+        }
+      ]
+    }
+  },
+  "irpefNote": "Gross tax on taxable income before deductions and regional and municipal surcharges, so most employees pay less than this alone suggests.",
+  "vat": {
+    "standard": 22,
+    "reduced": [
+      10,
+      5,
+      4
+    ],
+    "byBudgetLine": {
+      "food": {
+        "rate": 10,
+        "note": "Most food is taxed at 4% or 10%; 10% is used as a middle value."
+      },
+      "energy": {
+        "rate": 10,
+        "note": "Household electricity is 10%; household gas is 10% up to 480 cubic metres a year and 22% above."
+      },
+      "fuel": {
+        "rate": 22,
+        "note": "Petrol and diesel pay the standard rate."
+      },
+      "rent": {
+        "rate": 0,
+        "note": "Residential rent is generally exempt from VAT."
+      },
+      "other": {
+        "rate": 22,
+        "note": "Most other goods and services pay the standard rate."
+      }
+    },
+    "sources": [
+      {
+        "title": "PwC Worldwide Tax Summaries: Italy, other taxes",
+        "url": "https://taxsummaries.pwc.com/italy/individual/other-taxes"
+      },
+      {
+        "title": "Avalara: Italian VAT rates",
+        "url": "https://www.avalara.com/vatlive/en/country-guides/europe/italy/italian-vat-rates.html"
+      },
+      {
+        "title": "Facile.it: IVA sul gas",
+        "url": "https://www.facile.it/energia-luce-gas/guida/come-influisce-iva-sul-gas.html"
+      },
+      {
+        "title": "Bolletta Energia: IVA agevolata sull'energia elettrica",
+        "url": "https://bolletta-energia.it/utenze/guida/detrazioni/iva-agevolata-energia-elettrica"
+      }
+    ]
+  },
+  "modelNote": "For the Budget Lab, a simplified model. It shows direction and rough size, not an official estimate."
+}

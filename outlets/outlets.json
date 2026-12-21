@@ -1,0 +1,185 @@
+{
+  "updatedAt": "2026-12-21",
+  "note": "Who runs and pays for each source in the Live feed. Facts only, each with its source.",
+  "outlets": [
+    {
+      "id": "bbc",
+      "name": "BBC News",
+      "match": [
+        "bbc.co.uk",
+        "bbc.com"
+      ],
+      "country": "United Kingdom",
+      "type": "Public service broadcaster",
+      "owner": "The BBC, a public corporation set up by Royal Charter.",
+      "funding": "Mainly the UK licence fee: £3.88bn of its £5.96bn income in 2025/26, about two thirds. Commercial arms such as BBC Studios bring in most of the rest, and the Foreign Office adds £137m for the World Service.",
+      "sources": [
+        {
+          "title": "ITV News: How much does the BBC make from licence fees (16 December 2026)",
+          "url": "https://www.itv.com/news/2026-12-16/how-much-does-the-bbc-make-from-licence-fees-and-how-is-the-money-spent"
+        }
+      ]
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "match": [
+        "aljazeera.com",
+        "aljazeera.net"
+      ],
+      "country": "Qatar",
+      "type": "State owned international broadcaster",
+      "owner": "Al Jazeera Media Network, a statutory private foundation for public benefit, owned by the state of Qatar. Headquarters in Doha.",
+      "funding": "Primarily funded by the government of Qatar.",
+      "sources": [
+        {
+          "title": "Wikipedia: Al Jazeera Media Network",
+          "url": "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network"
+        }
+      ]
+    },
+    {
+      "id": "guardian",
+      "name": "The Guardian",
+      "match": [
+        "theguardian.com"
+      ],
+      "country": "United Kingdom",
+      "type": "Trust owned newspaper",
+      "owner": "Guardian Media Group, wholly owned by the Scott Trust Limited, which exists to secure the paper's financial and editorial independence.",
+      "funding": "Reader contributions and subscriptions with no paywall, advertising, and an endowment valued at £1.24bn in 2023, up from £1.14bn in 2021.",
+      "sources": [
+        {
+          "title": "Wikipedia: Guardian Media Group",
+          "url": "https://en.wikipedia.org/wiki/Guardian_Media_Group"
+        },
+        {
+          "title": "Guardian Media Group annual report 2024/25",
+          "url": "https://uploads.guim.co.uk/2025/09/11/Guardian_Annual_Report_24_25.pdf"
+        }
+      ]
+    },
+    {
+      "id": "france24",
+      "name": "France 24",
+      "match": [
+        "france24.com"
+      ],
+      "country": "France",
+      "type": "State owned international broadcaster",
+      "owner": "France Médias Monde, a company wholly owned by the French state.",
+      "funding": "Mostly public money, now a share of VAT receipts since France abolished its licence fee in 2022: about €304m in 2026, with the base allocation unchanged from 2025. Advertising and project funding add the rest.",
+      "sources": [
+        {
+          "title": "State Media Monitor: France Médias Monde",
+          "url": "https://statemediamonitor.com/?p=1854"
+        }
+      ]
+    },
+    {
+      "id": "dw",
+      "name": "DW (Deutsche Welle)",
+      "match": [
+        "dw.com"
+      ],
+      "country": "Germany",
+      "type": "Public international broadcaster",
+      "owner": "A public broadcaster under the Deutsche Welle Act, which is meant to keep its content independent of the government. Headquarters in Bonn.",
+      "funding": "Federal grants paid from German tax revenue, unlike Germany's domestic public broadcasters, which live on the licence fee.",
+      "sources": [
+        {
+          "title": "Wikipedia: Deutsche Welle",
+          "url": "https://en.wikipedia.org/wiki/Deutsche_Welle"
+        }
+      ]
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "match": [
+        "npr.org"
+      ],
+      "country": "United States",
+      "type": "Nonprofit public radio network",
+      "owner": "National Public Radio, a nonprofit membership organisation of public radio stations.",
+      "funding": "Station fees, corporate sponsorship, philanthropy and listener support. Federal money, under 2% of its revenue, ended when Congress rescinded funding for the Corporation for Public Broadcasting in July 2025; a November 2025 settlement kept about $36m over three years for the satellite system NPR runs for stations.",
+      "sources": [
+        {
+          "title": "OPB: How public media has survived without federal funds (26 July 2026)",
+          "url": "https://www.opb.org/article/2026/07/26/public-media-survives-first-year-since-congress-and-trump-killed-funding/"
+        },
+        {
+          "title": "Axios: Congress votes to strip funding for NPR and PBS (18 July 2025)",
+          "url": "https://www.axios.com/2025/07/18/npr-pbs-funding-senate"
+        },
+        {
+          "title": "AP via Yahoo: Court settlement calls for NPR to get $36M (18 November 2025)",
+          "url": "https://www.yahoo.com/news/articles/court-settlement-calls-npr-36m-175221815.html"
+        }
+      ]
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "match": [
+        "cnbc.com"
+      ],
+      "country": "United States",
+      "type": "Commercial business news network",
+      "owner": "Versant Media Group (Nasdaq: VSNT), spun off from Comcast on 2 January 2026.",
+      "funding": "Commercial: advertising and fees from the cable and streaming services that carry it.",
+      "sources": [
+        {
+          "title": "Comcast: completion of the Versant separation (5 January 2026)",
+          "url": "https://www.nasdaq.com/press-release/comcast-announces-completion-separation-versant-media-group-inc-2026-01-05"
+        }
+      ]
+    },
+    {
+      "id": "ecb",
+      "name": "European Central Bank",
+      "match": [
+        "ecb.europa.eu"
+      ],
+      "country": "Euro area",
+      "type": "Central bank, official source",
+      "owner": "The central bank of the euro area.",
+      "funding": "Not a news outlet: this feed carries the ECB's own press releases and decisions.",
+      "sources": [
+        {
+          "title": "ECB: meeting schedules",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        }
+      ]
+    },
+    {
+      "id": "fed",
+      "name": "Federal Reserve",
+      "match": [
+        "federalreserve.gov"
+      ],
+      "country": "United States",
+      "type": "Central bank, official source",
+      "owner": "The central bank of the United States.",
+      "funding": "Not a news outlet: this feed carries the Fed's own press releases and decisions.",
+      "sources": [
+        {
+          "title": "Federal Reserve: FOMC calendars",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "id": "googlenews",
+      "name": "Google News",
+      "match": [
+        "news.google.com"
+      ],
+      "country": "United States",
+      "type": "Automated aggregator",
+      "owner": "Google, part of Alphabet.",
+      "funding": "Not a newsroom: an algorithm ranks stories from other outlets, so the outlet named on each story is the real source.",
+      "sources": []
+    }
+  ]
+}
