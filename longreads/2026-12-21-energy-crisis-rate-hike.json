@@ -141,12 +141,12 @@
     },
     {
      "text": "Headline inflation jumps, and the ECB raises rates in June, September and December",
-     "lagMonths": 3,
+     "lagMonths": 4,
      "confidence": "high"
     },
     {
      "text": "Euribor rises and variable mortgage payments climb",
-     "lagMonths": 1,
+     "lagMonths": 5,
      "confidence": "high"
     }
    ]
