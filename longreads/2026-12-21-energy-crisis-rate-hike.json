@@ -1,0 +1,340 @@
+{
+ "id": "2026-12-21-energy-crisis-rate-hike",
+ "date": "2026-12-21",
+ "title": "An energy crisis in a rate hike's clothing",
+ "dek": "Italy's inflation is almost all imported energy. Frankfurt's medicine is aimed at something else, so Italian borrowers end up paying twice.",
+ "byline": "World Priced",
+ "topic": "rates",
+ "region": "europe",
+ "hero": {
+  "symbol": "flame.fill",
+  "color": "orange"
+ },
+ "argument": "Italy's high inflation comes from imported energy, not from an overheating economy, so the ECB's rate rises add a second bill without removing the first. The lasting fix lies in Rome's energy policy, not in Frankfurt.",
+ "keyPoints": [
+  "Italian inflation was 5.6% in November on the EU measure, against 3.7% for the euro area, yet Italy's core inflation was only 1.8%, below the ECB's 2% target.",
+  "Energy explains the gap: regulated energy prices in Italy were 62.7% higher than a year earlier, against a 17.9% rise in energy prices across the euro area.",
+  "The ECB has raised its deposit rate three times this year, to 2.75% from 2.00% in January. Three month Euribor has averaged 2.83% in December, against 2.05% a year earlier.",
+  "For an illustrative family with a €150,000 variable mortgage and a €120 monthly energy bill a year ago, the two shocks together add roughly €97 a month.",
+  "Wholesale gas fell about a fifth in a month, but at around €70 per megawatt hour it is still more than double its prewar level of about €30, and EU storage sits almost 20 points below normal for the season."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "The European Central Bank raised its deposit rate on December 17th for the third time this year, to 2.75% from 2.50%, and from 2.00% in January, its highest level since February 2025 [1][2][9]. The rise takes effect on December 23rd, so it reaches Italian homes as a slightly larger mortgage payment in the new year [1]. Frankfurt's reasoning is plain enough. The energy shock that began in March \"has proved more persistent over recent months\", and the bank wants to stop it seeping into wages and everything else [1]. The trouble is that Italy's version of the shock is a different animal from the euro area's, and the medicine is the same for both."
+  },
+  {
+   "type": "h2",
+   "text": "Two inflations"
+  },
+  {
+   "type": "p",
+   "text": "On the EU's harmonised measure, Italian consumer prices rose by 5.6% in the year to November, against 3.7% for the euro area as a whole [3][2]. A gap of almost two percentage points looks like an economy running hot. Look underneath and the picture flips. Strip out energy and fresh food and Italian inflation was 1.8%, down from 2.0% in October and below the ECB's 2% target [3]. The comparable core rate for the euro area was 2.4% [2]. By that yardstick Italy is the cooler economy, not the hotter one."
+  },
+  {
+   "type": "p",
+   "text": "Energy explains nearly all of the difference. Istat, Italy's statistics office, reports that regulated energy prices were 62.7% higher in November than a year earlier, and energy sold on the free market 30.4% higher [3]. Across the euro area, energy prices rose by 17.9% over the same twelve months [2]. Food, usually the most visible sign of inflation, rose by 2.9% in Italy, a third of the free market energy rate's pace and far below the regulated one [3]. The basket Italians notice at the till is behaving. The bills that arrive by post are not."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "Inflation in November 2026, % change on a year earlier",
+    "unit": "%",
+    "source": "Istat; Eurostat via Euronews. Core excludes energy and fresh food for Italy, energy and food for the euro area.",
+    "series": [
+     {
+      "label": "Headline",
+      "points": [
+       {
+        "x": "Italy",
+        "y": 5.6
+       },
+       {
+        "x": "Euro area",
+        "y": 3.7
+       }
+      ]
+     },
+     {
+      "label": "Core",
+      "points": [
+       {
+        "x": "Italy",
+        "y": 1.8
+       },
+       {
+        "x": "Euro area",
+        "y": 2.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "How a war in the Gulf reached the kitchen"
+  },
+  {
+   "type": "p",
+   "text": "The chain begins on February 28th, when war broke out between Iran and an American and Israeli coalition [7][8]. Shipping through the Strait of Hormuz, which carries about a fifth of the world's oil supply, was severely disrupted. The International Energy Agency called it the \"largest supply disruption in the history of the global oil market\" [8]. Gas followed oil. On March 2nd QatarEnergy halted production after drone attacks, and on March 18th an Iranian strike on the Ras Laffan complex cut Qatar's liquefied natural gas capacity by 17%, damage expected to take three to five years to repair [8]."
+  },
+  {
+   "type": "p",
+   "text": "Europe's benchmark gas price, the Dutch TTF, traded at around €30 per megawatt hour before the war [7]. In mid December it was about €70, even after falling by roughly a fifth over the previous month [6]. Brent crude, at $72.48 a barrel on the eve of the war, reached about $118 at the end of March and stood near $85 in mid December, still about 17% above its prewar level [7][6]. A ceasefire announced on April 8th has not removed the risk. In mid December Iran reported five vessels damaged in the strait, and gas traders still price in the danger [8][6]."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "Energy prices, % change on a year earlier, November 2026",
+    "unit": "%",
+    "source": "Istat; Eurostat via Euronews.",
+    "series": [
+     {
+      "label": "Energy",
+      "points": [
+       {
+        "x": "Italy, regulated",
+        "y": 62.7
+       },
+       {
+        "x": "Italy, free market",
+        "y": 30.4
+       },
+       {
+        "x": "Euro area",
+        "y": 17.9
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Italy feels gas more than most because so much of its electricity comes from burning it. The energy regulator, ARERA, notes that wholesale electricity prices remain closely tied to natural gas [11]. Ember, an energy think tank, argues that Italy could cut \"its reliance on costly gas power\" by building renewables and storage [10]. Until it does, a doubling in the price of gas flows into power bills within months. Storage offers little comfort for this winter: EU gas stocks were 57.7% full on December 14th, almost 20 percentage points below the usual level for the season [6]."
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "War with Iran disrupts the Strait of Hormuz",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "Qatar's gas exports stop and European gas more than doubles",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "Italian wholesale power, tied to gas, follows it up",
+     "lagMonths": 1,
+     "confidence": "high"
+    },
+    {
+     "text": "Household tariffs reset: energy prices up 30% to 63% on a year",
+     "lagMonths": 3,
+     "confidence": "high"
+    },
+    {
+     "text": "Headline inflation jumps, and the ECB raises rates in June, September and December",
+     "lagMonths": 3,
+     "confidence": "high"
+    },
+    {
+     "text": "Euribor rises and variable mortgage payments climb",
+     "lagMonths": 1,
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The second bill"
+  },
+  {
+   "type": "p",
+   "text": "Rate rises reach households through Euribor, the benchmark to which most Italian variable mortgages are tied. Three month Euribor averaged 2.05% in December 2025. This December it has averaged 2.83%, a rise of almost 0.8 percentage points [4]. On December 17th the fixing stood at 2.93%, against 2.95% the day before [5]. Fixed rates have climbed too. The ten year swap rate that banks use to price fixed mortgages was 3.29% that day, up from 3.19% a day earlier [5]."
+  },
+  {
+   "type": "p",
+   "text": "Take an illustrative family with €150,000 left to repay over 20 years, on a variable rate of three month Euribor plus one point. Its monthly payment has gone from about €836 to about €896, an extra €60 a month, or roughly €720 a year. If the same family paid €120 a month for energy a year ago, November's price rises imply about €156 now on a free market contract, or about €195 on a regulated one [3]. Add the mortgage to a free market energy contract and the household pays roughly €97 a month more than last winter, before it has bought a single extra thing."
+  },
+  {
+   "type": "wallet",
+   "text": "What the ECB's three rate rises add to your mortgage",
+   "impact": {
+    "kind": "rate",
+    "value": 0.785,
+    "base": 2.048,
+    "note": "Three month Euribor, December 2026 average against December 2025."
+   }
+  },
+  {
+   "type": "wallet",
+   "text": "What the energy shock adds to your energy bill on a free market contract",
+   "impact": {
+    "kind": "energy",
+    "value": 30.4,
+    "note": "Istat, free market energy prices, November 2026 against a year earlier."
+   }
+  },
+  {
+   "type": "h2",
+   "text": "Who pays most"
+  },
+  {
+   "type": "p",
+   "text": "The steepest rises land on the households least able to absorb them. Regulated electricity tariffs now serve about 3 million vulnerable customers, and their price rose by 37.3% in the fourth quarter alone, compared with the third [11]. ARERA puts the typical vulnerable household's electricity spending for 2026 at €665, up 9.3% from €609 in 2025, and that annual figure still contains only one quarter at the new price [11]. Borrowers on variable rates pay twice, once to the energy company and once to the bank."
+  },
+  {
+   "type": "p",
+   "text": "There are winners, and a neutral account should name them. Savers with cash on deposit earn more as rates rise: on €10,000, an extra 0.75 points of interest is worth about €75 a year before tax, against close to nothing two years ago. Households on fixed rate mortgages are untouched until they refinance. Gas exporters, from Norway to the United States, sell into a market paying more than double prewar prices. The shock is a transfer from energy importers to energy exporters, and from borrowers to savers, and Italian borrowers sit on the losing side of both."
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Pays: vulnerable households on regulated tariffs, variable rate borrowers, energy hungry industry. Gains: savers holding cash, households with fixed rate mortgages until they refinance, gas and oil exporters."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine for a different patient"
+  },
+  {
+   "type": "p",
+   "text": "None of this means the ECB has erred by its own lights. It sets one interest rate for the whole euro area, and its job is the average, not Italy. Its staff expect euro area inflation to average 3.1% both this year and next, against the 2% target, with core inflation peaking at 2.8% in 2027 [1][2]. That is the kind of persistence a central bank exists to prevent. There is a further argument Italians should weigh. The euro traded at about $1.076 in mid December, roughly 11% below its late January peak [2]. Oil and much traded gas are priced in dollars, so a weaker euro makes every cargo dearer, and higher rates help to support the currency."
+  },
+  {
+   "type": "quote",
+   "text": "The energy shock that started in March has proved more persistent over recent months.",
+   "by": "European Central Bank, December 17th 2026"
+  },
+  {
+   "type": "p",
+   "text": "Yet for Italy the trade is lopsided. Its own underlying inflation is already below target, so the rate rises are fighting second round effects that its data do not show, while their cost lands squarely on borrowers. The ECB itself judges that risks to growth remain tilted to the downside [1]. A rate rise cannot conjure a tanker through the Strait of Hormuz or refill a storage cavern. It can only slow the rest of the economy, which is an expensive way of making room for dear energy."
+  },
+  {
+   "type": "p",
+   "text": "Relief may be near. Sylvain Broyer of S&P Global Ratings says the December rise \"may well be the last of this cycle\" [2]. The bank's next meeting is on February 4th, the last before Christine Lagarde hands over to Pablo Hernández de Cos on February 8th [2]. Markets will parse his first words closely. But an end to rate rises would freeze the second bill, not shrink it, and it would do nothing about the first."
+  },
+  {
+   "type": "h2",
+   "text": "What would actually help"
+  },
+  {
+   "type": "p",
+   "text": "The lasting remedy lies in Rome and Brussels rather than Frankfurt. The European Commission urged member states in March to fill gas storage early [8]. This winter's thin stocks, almost 20 points below normal, suggest the advice came too late to matter [6]. Three levers stand out. The first is a storage policy that buys gas in cheap months rather than dear ones. The second is a contract mix that leans less on prices which reset with the spot market, so that households stop acting as the shock absorbers for every crisis in the Gulf. The third is faster building of renewables and batteries. Ember reckons that stored solar and wind power could cost up to 49% less than gas power in Italy [10]. None of these is quick. All of them do something a rate rise cannot."
+  },
+  {
+   "type": "p",
+   "text": "Households have choices too, though none is painless. A new fixed rate mortgage now prices off a ten year swap rate of 3.29%, above the 2.93% three month Euribor that variable loans track, and fixing locks in a level that could look dear if the ECB starts cutting in 2027 [5]. A fixed price energy contract trades this winter's uncertainty for a premium. The right choice depends on how long the shock lasts, and nobody knows that."
+  },
+  {
+   "type": "callout",
+   "title": "How we priced it",
+   "text": "Illustrative household: €150,000 variable mortgage with 20 years left at three month Euribor plus one point, and a €120 monthly energy bill a year ago. Mortgage payments use the standard repayment formula with monthly averages of three month Euribor. Energy uses Istat's November price changes. The price tags in this article use your own household from your profile."
+  },
+  {
+   "type": "h2",
+   "text": "What to watch"
+  },
+  {
+   "type": "p",
+   "text": "Five dates will show whether the squeeze is easing. At the end of December, QatarEnergy's force majeure on its own LNG shipments is due to run out, a first test of whether Gulf supply is returning [7]. Around the same time ARERA sets regulated electricity prices for the first quarter of 2027, after a 37.3% rise in the fourth [11]. In early January Eurostat publishes its flash estimate of December inflation, the first reading since November's 3.7% [2]. On February 4th the ECB meets again, and on February 8th Pablo Hernández de Cos takes over from Christine Lagarde [2]. A softer tone in February, alongside a fall in gas prices, would mark the moment the second bill stops growing."
+  },
+  {
+   "type": "h2",
+   "text": "The bill, and the question"
+  },
+  {
+   "type": "p",
+   "text": "Taken together, the year's two shocks show where Italy is exposed and where it is not. Its economy is not overheating: its core inflation, at 1.8%, is lower than the euro area's 2.4% [3][2]. What it lacks is insulation from the price of gas. As long as that remains true, every rate rise designed for the euro area's average will add a second bill to Italian households already struggling with the first."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "Monetary policy decisions, 17 December 2026",
+   "publisher": "European Central Bank",
+   "date": "2026-12-17",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "n": 2,
+   "label": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+   "publisher": "Euronews, via Yahoo Finance",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-interest-rates-third-133049037.html"
+  },
+  {
+   "n": 3,
+   "label": "Prezzi al consumo, stime provvisorie, novembre 2026",
+   "publisher": "Istat",
+   "date": "2026-11-30",
+   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+  },
+  {
+   "n": 4,
+   "label": "Medie mensili Euribor 2026",
+   "publisher": "Rivaluta.it",
+   "date": "2026-12-18",
+   "url": "https://www.rivaluta.it/tassi/medie-mese-euribor.asp"
+  },
+  {
+   "n": 5,
+   "label": "Aggiornamento tassi Euribor e IRS, 17 dicembre 2026",
+   "publisher": "MutuiOnline",
+   "date": "2026-12-17",
+   "url": "https://www.mutuionline.it/news/aggiornamento-tassi/00049338-aggiornamento-tassi-giovedi-17-dicembre-2026.asp"
+  },
+  {
+   "n": 6,
+   "label": "EU gas hovers near lows amid tight stocks, LNG inflows",
+   "publisher": "Tradingpedia",
+   "date": "2026-12-15",
+   "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
+  },
+  {
+   "n": 7,
+   "label": "Iran War 2026 timeline: how each phase moved oil and gas prices",
+   "publisher": "Alupetra",
+   "date": "2026-10-30",
+   "url": "https://www.alupetra.com/insights/iran-war-2026-timeline-oil-gas-markets.html"
+  },
+  {
+   "n": 8,
+   "label": "2026 Iran war fuel crisis",
+   "publisher": "Wikipedia",
+   "date": "2026-12-07",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+  },
+  {
+   "n": 9,
+   "label": "ECB lifts rates to highest level since early 2025 as Gulf war energy shock proves stubborn",
+   "publisher": "Foreign Policy Journal",
+   "date": "2026-12-17",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/17/ecb-lifts-rates-to-highest-level-since-early-2025-as-gulf-war-energy-shock-proves-stubborn/"
+  },
+  {
+   "n": 10,
+   "label": "Italy country profile",
+   "publisher": "Ember",
+   "date": "2026-11-26",
+   "url": "https://ember-energy.org/country/italy/"
+  },
+  {
+   "n": 11,
+   "label": "Elettricità, maggior tutela: +37,3% nel IV trimestre 2026 per i clienti vulnerabili",
+   "publisher": "ARERA",
+   "date": "2026-09-29",
+   "url": "https://www.arera.it/comunicati-stampa/dettaglio/elettricit%C3%A0-maggior-tutela-373-nel-iv-trimestre-2026-per-i-clienti-vulnerabili"
+  }
+ ],
+ "question": "Italy cannot set its own interest rates, but it can set its own energy policy. Should Rome keep waiting for Frankfurt to ease, or start paying now for the gas security that would make the next shock cheaper?",
+ "method": "Researched and written by World Priced on 21 December 2026 from the sources listed, with every figure checked against them on that date. Household figures are World Priced calculations for an illustrative family and are not financial advice. World Priced uses AI to research and draft its articles.",
+ "wordCount": 1794,
+ "readMinutes": 8
+}
