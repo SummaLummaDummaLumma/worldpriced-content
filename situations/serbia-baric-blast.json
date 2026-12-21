@@ -1,0 +1,215 @@
+{
+  "id": "serbia-baric-blast",
+  "title": "The Barič blast and suspected Russian sabotage in Europe",
+  "status": "active",
+  "region": "europe",
+  "startedAt": "2026-12-12",
+  "updatedAt": "2026-12-21T19:10:03Z",
+  "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia's GRU, which Moscow denies, and investigators have not yet named a cause.",
+  "places": [
+    {
+      "name": "Barič"
+    },
+    {
+      "name": "Belgrade"
+    }
+  ],
+  "whatWeKnow": [
+    {
+      "text": "At least 16 people were killed, up from a first count of 13, and about 1,700 needed medical attention.",
+      "confirmed": true,
+      "source": {
+        "outlet": "Demócrata",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "text": "The plant makes military explosives, and ammunition made in Serbia has reached Ukraine.",
+      "confirmed": true,
+      "source": {
+        "outlet": "Atlantic Council",
+        "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
+      }
+    },
+    {
+      "text": "Serbian investigators have not named a cause and have not ruled out sabotage.",
+      "confirmed": true,
+      "source": {
+        "outlet": "RFE/RL",
+        "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+      }
+    },
+    {
+      "text": "Russia denies any involvement.",
+      "confirmed": true,
+      "source": {
+        "outlet": "Demócrata",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "text": "US intelligence has reportedly tied the blasts to Russia's GRU.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "time": "2026-12-21T17:08:05Z",
+      "text": "Al Jazeera reports that US intelligence ties the blasts to Russia's GRU.",
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts"
+      }
+    },
+    {
+      "time": "2026-12-21T14:34:22Z",
+      "text": "Russia rejects any link as EU investigators open a probe, Al Jazeera reports.",
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+      }
+    },
+    {
+      "time": "2026-12-18",
+      "text": "Russia's foreign ministry calls the suspicions vile; the death toll stands at 16.",
+      "source": {
+        "outlet": "Demócrata",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "time": "2026-12-16",
+      "text": "More than 6,000 residents are displaced; Bulgaria's past findings on Russian sabotage resurface.",
+      "source": {
+        "outlet": "RFE/RL",
+        "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+      }
+    },
+    {
+      "time": "2026-12-13",
+      "text": "AP reports at least 13 dead and more than 1,700 injured, with the cause unknown.",
+      "source": {
+        "outlet": "Associated Press via WPXI",
+        "url": "https://www.wpxi.com/news/world/deadly-blast-serbia/FH3ABZ3UEM2R7PT66WZV2URENM/"
+      }
+    },
+    {
+      "time": "2026-12-12",
+      "text": "Explosions destroy the Prva Iskra plant at Barič; a military vehicle plant also catches fire.",
+      "source": {
+        "outlet": "Atlantic Council",
+        "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
+      }
+    }
+  ],
+  "keyNumbers": [
+    {
+      "label": "Deaths",
+      "value": 16,
+      "unit": "people",
+      "asOf": "2026-12-18",
+      "before": 13,
+      "source": {
+        "title": "Demócrata: Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "label": "People who needed medical attention",
+      "value": 1700,
+      "unit": "people",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Demócrata: Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "label": "Residents displaced",
+      "value": 6000,
+      "unit": "people or more",
+      "asOf": "2026-12-16",
+      "source": {
+        "title": "RFE/RL: The Baric explosion and the Bulgarian precedent (16 December 2026)",
+        "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+      }
+    },
+    {
+      "label": "Hostile incidents in Europe linked to Russia, to November",
+      "value": 425,
+      "unit": "incidents",
+      "asOf": "2026-11-30",
+      "source": {
+        "title": "Atlantic Council: Experts react: Why officials aren't ruling out 'sabotage' after Serbia's explosion",
+        "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
+      }
+    }
+  ],
+  "whoIsWho": [
+    {
+      "name": "Prva Iskra",
+      "role": "The explosives maker at Barič"
+    },
+    {
+      "name": "Maria Zakharova",
+      "role": "Spokeswoman of Russia's foreign ministry"
+    },
+    {
+      "name": "Bratislav Gašić",
+      "role": "Serbia's acting defence minister"
+    },
+    {
+      "name": "Aleksandar Cupic",
+      "role": "Serbia's interim president"
+    },
+    {
+      "name": "Andrius Kubilius",
+      "role": "EU commissioner for defence"
+    }
+  ],
+  "sides": [
+    {
+      "name": "Russia",
+      "says": "The suspicions are vile, and claims tied to Ukraine are deliberate and unfounded speculation.",
+      "source": {
+        "outlet": "Demócrata",
+        "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+      }
+    },
+    {
+      "name": "Serbia",
+      "says": "The cause is not yet known and sabotage has not been ruled out.",
+      "source": {
+        "outlet": "RFE/RL",
+        "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+      }
+    },
+    {
+      "name": "European Union",
+      "says": "Mr Kubilius would not rule out what he would call a terrorist attack.",
+      "source": {
+        "outlet": "RFE/RL",
+        "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+      }
+    }
+  ],
+  "keywords": [
+    "serbia",
+    "baric",
+    "prva iskra",
+    "russia",
+    "gru",
+    "sabotage",
+    "ukraine",
+    "belgrade",
+    "zakharova",
+    "eu"
+  ],
+  "versions": [
+    "serbia-baric-blast-russia"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "gaza-aid-ceasefire",
+  "title": "Gaza: the ceasefire, the aid and Israel's new government",
+  "status": "active",
+  "region": "middle-east",
+  "startedAt": "2023-10-07",
+  "updatedAt": "2026-12-21T19:10:03Z",
+  "summary": "Hostilities continue despite a ceasefire, Israel still holds more than 60% of the strip, and aid enters through a single crossing. Aid groups say little has changed since Gadi Eisenkot's government took office on 10 December.",
+  "places": [
+    {
+      "name": "Gaza"
+    },
+    {
+      "name": "Kerem Shalom"
+    }
+  ],
+  "whatWeKnow": [
+    {
+      "text": "Only one crossing, Kerem Shalom in the south, is open for aid, according to aid groups.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "text": "Israel holds more than 60% of Gaza behind the Yellow Line drawn after the ceasefire.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "text": "COGAT says more than 120,000 tents have entered Gaza; Medical Aid for Palestinians says more than 150,000 are stuck at the border.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "text": "France's foreign minister entered Gaza on 21 December with a convoy of seven aid trucks.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza"
+      }
+    },
+    {
+      "text": "Israeli shelling of an UNRWA building sheltering displaced people killed at least three, including a child.",
+      "confirmed": false,
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "time": "2026-12-21T16:01:21Z",
+      "text": "Al Jazeera reports at least three killed when Israeli shelling hits an UNRWA building sheltering displaced people.",
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
+      }
+    },
+    {
+      "time": "2026-12-21T12:12:28Z",
+      "text": "France's foreign minister enters Gaza and calls on Israel to lift its blockade.",
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+      }
+    },
+    {
+      "time": "2026-12-18",
+      "text": "Six UN agencies and aid groups tell Reuters that aid curbs persist under the new government.",
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "time": "2026-12-10",
+      "text": "Gadi Eisenkot's government is sworn in.",
+      "source": {
+        "outlet": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+      }
+    }
+  ],
+  "keyNumbers": [
+    {
+      "label": "Share of Gaza held by Israel",
+      "value": 60,
+      "unit": "% or more",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "label": "Tents entered, according to COGAT",
+      "value": 120000,
+      "unit": "tents",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "label": "Tents stuck at the border, according to MAP",
+      "value": 150000,
+      "unit": "tents",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "label": "Amputees waiting for prostheses, WHO estimate",
+      "value": 6600,
+      "unit": "people",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "label": "Open crossings for aid",
+      "value": 1,
+      "unit": "crossing",
+      "asOf": "2026-12-18",
+      "source": {
+        "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    }
+  ],
+  "whoIsWho": [
+    {
+      "name": "Gadi Eisenkot",
+      "role": "Prime minister of Israel"
+    },
+    {
+      "name": "Yair Lapid",
+      "role": "Foreign minister of Israel"
+    },
+    {
+      "name": "Jean-Noël Barrot",
+      "role": "Foreign minister of France"
+    },
+    {
+      "name": "COGAT",
+      "role": "Israeli military body that coordinates aid to Gaza"
+    },
+    {
+      "name": "UNRWA",
+      "role": "UN agency for Palestinian refugees"
+    }
+  ],
+  "sides": [
+    {
+      "name": "Aid agencies",
+      "says": "Little has changed on the ground; a single crossing and dual use rules keep shelter and medical supplies waiting.",
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "name": "COGAT",
+      "says": "It has facilitated large scale aid, more than 120,000 tents have entered and it has never rejected a request for medicine or vaccines.",
+      "source": {
+        "outlet": "Reuters via Internazionale",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+      }
+    },
+    {
+      "name": "France",
+      "says": "Israel should lift its blockade and allow more aid, diplomacy and transparency.",
+      "source": {
+        "outlet": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+      }
+    }
+  ],
+  "keywords": [
+    "gaza",
+    "israel",
+    "unrwa",
+    "kerem shalom",
+    "cogat",
+    "aid",
+    "ceasefire",
+    "eisenkot",
+    "lapid",
+    "france",
+    "hamas"
+  ],
+  "versions": [
+    "gaza-barrot-aid-curbs"
+  ]
+}
