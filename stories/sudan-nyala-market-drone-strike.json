@@ -1,0 +1,435 @@
+{
+ "id": "sudan-nyala-market-drone-strike",
+ "kicker": "Sudan",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "SD"
+ ],
+ "room": null,
+ "place": {
+  "name": "Nyala, South Darfur",
+  "country": "SD",
+  "lat": 12.05,
+  "lng": 24.88,
+  "tz": "Africa/Khartoum"
+ },
+ "headline": "A drone strike in Darfur kills at least 43 at a market and a football pitch",
+ "dek": "Children were playing when it hit, says Médecins Sans Frontières. A Sudanese rights group blames the army, which has not commented.",
+ "certainty": {
+  "level": "partly",
+  "label": "Partly confirmed",
+  "confirmedBy": [
+   "Médecins Sans Frontières",
+   "Reuters",
+   "Democracy Now!"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Who launched the drone. A rights group blames the army; no side had answered when the reports were written.",
+   "The final toll. Early counts ranged from nine to 13."
+  ],
+  "settledBy": "An independent investigation, or a statement from the army or the Rapid Support Forces."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This story has no measurable effect on household prices in Europe. It is here because of what happened."
+ },
+ "gist": [
+  {
+   "t": "A drone hit a crowded market and a football pitch in Nyala, in South Darfur, on Saturday 19 December, killing at least 43 people, 10 of them children.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "More than 150 were wounded, say the medical teams at the hospital that Médecins Sans Frontières supports.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Emergency Lawyers, a Sudanese rights group, blames the army, which had not commented.",
+   "src": [
+    3,
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Children and young people were playing on the pitch when it was hit.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The market serves Dereig, a camp for displaced people, where families had already fled violence once.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The count has climbed as hospitals reported.",
+     "src": []
+    },
+    {
+     "t": "Emergency Lawyers first gave 13 dead, four of them children, while a witness and a medical source told AFP nine.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "By Monday the teams at Nyala Teaching Hospital put it at 43 or more.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The UN said it was “deeply alarmed”.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It was not the first time.",
+     "src": []
+    },
+    {
+     "t": "Nyala’s markets have been hit at least four times since mid October, and another food market was struck the day before.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "“The repeated strikes on Nyala’s markets demonstrate a clear disregard for civilian life,” Médecins Sans Frontières said.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The war behind it"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Nyala is the main military and logistics hub of the paramilitaries in Darfur, and both sides now rely on drones.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The war has displaced more than 14 million people.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "That is about twice the population of Serbia.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Drones killed more than 1,100 people in Sudan in the first half of the year, by UN estimates.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "deaths",
+   "text": "At least {v} people were killed",
+   "v": "43",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "children",
+   "text": "{v} of them were children",
+   "v": "10",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "wounded",
+   "text": "More than {v} were wounded",
+   "v": "150",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "blame",
+   "text": "A rights group blames the army, which {v}",
+   "v": "has not commented",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The war has displaced more than 14 million people since April 2023.",
+   "src": [
+    2
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "rippleStart": null,
+ "ripple": null,
+ "whoDecides": [
+  {
+   "name": "Sudan’s army",
+   "role": "",
+   "wants": "Had not commented on the strike",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Rapid Support Forces",
+   "role": "Paramilitary force that holds Nyala",
+   "wants": "No statement on this strike in the reports we read",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Reuters, via SRN News",
+   "title": "MSF condemns deadly drone attack on Sudan market, football pitch",
+   "url": "https://srnnews.com/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+   "date": "2026-12-20"
+  },
+  {
+   "outlet": "France 24",
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "date": "2026-12-20"
+  },
+  {
+   "outlet": "The New Arab",
+   "title": "Sudan army drone strike on displacement camp kills 13",
+   "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13",
+   "date": "2026-12-20"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2023-04",
+   "text": "War breaks out between the army and the Rapid Support Forces",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "text": "A drone hits the livestock market in Nyala",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "A food market in the Domaya district is struck",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "The strike on the Dereig market and the football pitch",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "Why have I not heard of this?",
+   "a": [
+    {
+     "t": "Few outlets lead with Sudan.",
+     "src": []
+    },
+    {
+     "t": "The map called Where the news looks shows how many headlines each country gets against how many people live there.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Who is fighting whom?",
+   "a": [
+    {
+     "t": "The national army against the Rapid Support Forces, a paramilitary group.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It began as a struggle for power between them in April 2023.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What can be done from here?",
+   "a": [
+    {
+     "t": "The hospital that treated the wounded is supported by Médecins Sans Frontières.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It lives mostly on private donations.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "There is a war in Sudan, in Africa.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "A flying machine dropped bombs on a market and a football pitch, and many people died, some of them children.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Doctors are asking both sides to stop hitting places where families live.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "call": null,
+ "further": {
+  "action": {
+   "title": "Read what the doctors saw",
+   "detail": "Médecins Sans Frontières, statement of 21 December",
+   "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+  },
+  "books": [],
+  "longread": null
+ },
+ "question": "When a market is hit for at least the fourth time in about two months, who is still able to make an army or a militia answer for it?",
+ "keywords": [
+  "sudan",
+  "nyala",
+  "darfur",
+  "dereig",
+  "msf",
+  "rsf",
+  "drone",
+  "khartoum"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Médecins Sans Frontières",
+   "title": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
+   "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+   "date": "2026-12-21",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "Reuters, via SRN News",
+   "title": "MSF condemns deadly drone attack on Sudan market, football pitch",
+   "url": "https://srnnews.com/msf-condemns-deadly-drone-attack-on-sudan-market-football-pitch/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Democracy Now!",
+   "title": "Drone Strike Kills at Least 43 People in Sudan",
+   "url": "https://www.democracynow.org/2026/12/21/headlines/drone_strike_kills_at_least_43_people_in_sudan",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "The New Arab, with AFP",
+   "title": "Sudan army drone strike on displacement camp kills 13",
+   "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "ANI, via The Tribune",
+   "title": "Drone strikes near Sudan's Nyala reportedly kill dozens; rights group blames army",
+   "url": "https://www.tribuneindia.com/news/world/drone-strikes-near-sudans-nyala-reportedly-kill-dozens-rights-group-blames-army/",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 1,
+ "path": "stories/sudan-nyala-market-drone-strike.json"
+}

@@ -1,0 +1,322 @@
+{
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "note": "Where the things in your home come from. Shares are yearly and official; the status is World Priced’s reading of the latest news.",
+ "goods": [
+  {
+   "id": "gas",
+   "title": "Gas for your boiler",
+   "unit": "% of supply",
+   "scope": "Italy",
+   "year": 2025,
+   "impactKind": "energy",
+   "origins": [
+    {
+     "name": "Algeria",
+     "iso2": "DZ",
+     "lat": 32.93,
+     "lng": 3.27,
+     "share": 37.9,
+     "how": "pipeline and ship",
+     "note": "31 points through the pipeline to Sicily, 7 as liquefied gas"
+    },
+    {
+     "name": "Azerbaijan",
+     "iso2": "AZ",
+     "lat": 40.41,
+     "lng": 49.87,
+     "share": 15.5,
+     "how": "pipeline"
+    },
+    {
+     "name": "United States",
+     "iso2": "US",
+     "lat": 29.75,
+     "lng": -93.6,
+     "share": 14.3,
+     "how": "by ship",
+     "note": "44.3% of the liquefied gas"
+    },
+    {
+     "name": "North Europe",
+     "iso2": "NO",
+     "lat": 60.8,
+     "lng": 4.8,
+     "share": 13.3,
+     "how": "pipeline"
+    },
+    {
+     "name": "Qatar",
+     "iso2": "QA",
+     "lat": 25.92,
+     "lng": 51.53,
+     "share": 7.9,
+     "how": "by ship",
+     "note": "24.4% of the liquefied gas"
+    },
+    {
+     "name": "Italy",
+     "iso2": "IT",
+     "lat": 40.6,
+     "lng": 16.0,
+     "share": 5.3,
+     "how": "own fields"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 5.8,
+     "note": "Libya, Russia and smaller sellers of liquefied gas"
+    }
+   ],
+   "note": "Worked out by World Priced from the volumes that reached Italy in 2025, about 65bn cubic metres from pipelines, ships and its own fields. A little was stored or sold on.",
+   "source": {
+    "title": "QualEnergia, on data from the energy ministry MASE: gas demand in 2025",
+    "url": "https://www.qualenergia.it/articoli/consumi-gas-italia-2025-un-terzo-gnl/"
+   }
+  },
+  {
+   "id": "petrol",
+   "title": "The petrol in your tank",
+   "unit": "% of crude imports",
+   "scope": "Italy",
+   "year": 2025,
+   "impactKind": "fuel",
+   "origins": [
+    {
+     "name": "Libya",
+     "iso2": "LY",
+     "lat": 30.4,
+     "lng": 19.2,
+     "share": 24.2
+    },
+    {
+     "name": "Azerbaijan",
+     "iso2": "AZ",
+     "lat": 40.41,
+     "lng": 49.87,
+     "share": 16.8
+    },
+    {
+     "name": "Kazakhstan",
+     "iso2": "KZ",
+     "lat": 46.1,
+     "lng": 51.9,
+     "share": 13.1
+    },
+    {
+     "name": "United States",
+     "iso2": "US",
+     "lat": 29.75,
+     "lng": -93.6,
+     "share": 9.0
+    },
+    {
+     "name": "Iraq",
+     "iso2": "IQ",
+     "lat": 30.5,
+     "lng": 47.8,
+     "share": 6.1
+    },
+    {
+     "name": "Saudi Arabia",
+     "iso2": "SA",
+     "lat": 26.6,
+     "lng": 50.1,
+     "share": 5.8
+    },
+    {
+     "name": "Nigeria",
+     "iso2": "NG",
+     "lat": 4.8,
+     "lng": 6.0,
+     "share": 5.5
+    },
+    {
+     "name": "Niger",
+     "iso2": "NE",
+     "lat": 17.0,
+     "lng": 12.5,
+     "share": 3.0
+    },
+    {
+     "name": "Algeria",
+     "iso2": "DZ",
+     "lat": 32.93,
+     "lng": 3.27,
+     "share": 2.9
+    },
+    {
+     "name": "Brazil",
+     "iso2": "BR",
+     "lat": -23.0,
+     "lng": -42.0,
+     "share": 2.4
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 11.2
+    }
+   ],
+   "note": "Shares of the crude oil Italy imported in 2025.",
+   "source": {
+    "title": "Sky TG24, on data from Unem (5 March 2026)",
+    "url": "https://tg24.sky.it/economia/2026/03/05/guerra-iran-petrolio-italia"
+   }
+  },
+  {
+   "id": "pasta",
+   "title": "The wheat in your pasta",
+   "unit": "% of durum imports",
+   "scope": "Italy",
+   "year": 2025,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Canada",
+     "iso2": "CA",
+     "lat": 50.4,
+     "lng": -104.6,
+     "share": 31.1
+    },
+    {
+     "name": "Greece",
+     "iso2": "GR",
+     "lat": 39.6,
+     "lng": 22.4,
+     "share": 13.0
+    },
+    {
+     "name": "Kazakhstan",
+     "iso2": "KZ",
+     "lat": 53.2,
+     "lng": 63.6,
+     "share": 11.5
+    },
+    {
+     "name": "United States",
+     "iso2": "US",
+     "lat": 47.5,
+     "lng": -100.5,
+     "share": 7.1
+    },
+    {
+     "name": "Turkey",
+     "iso2": "TR",
+     "lat": 38.7,
+     "lng": 33.0,
+     "share": 5.9
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 31.4
+    }
+   ],
+   "note": "Italy imported about 2.9m tonnes of durum wheat in 2025 and grew about 3.7m.",
+   "source": {
+    "title": "Italia a Tavola: durum wheat imports by country in 2025 (3 August 2026)",
+    "url": "https://www.italiaatavola.net/alimenti-bevande/2026/8/3/dietro-il-successo-della-pasta-italiana-c-e-anche-il-grano-straniero/120641/"
+   }
+  },
+  {
+   "id": "coffee",
+   "title": "The coffee in your cup",
+   "unit": "% of imports by weight",
+   "scope": "European Union",
+   "year": 2025,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Brazil",
+     "iso2": "BR",
+     "lat": -19.0,
+     "lng": -46.0,
+     "share": 34
+    },
+    {
+     "name": "Vietnam",
+     "iso2": "VN",
+     "lat": 12.7,
+     "lng": 108.1,
+     "share": 20
+    },
+    {
+     "name": "Uganda",
+     "iso2": "UG",
+     "lat": 0.6,
+     "lng": 32.5,
+     "share": 9
+    },
+    {
+     "name": "Colombia",
+     "iso2": "CO",
+     "lat": 5.1,
+     "lng": -75.5,
+     "share": 6
+    },
+    {
+     "name": "Honduras",
+     "iso2": "HN",
+     "lat": 14.6,
+     "lng": -87.8,
+     "share": 5
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 26
+    }
+   ],
+   "note": "Italy buys about a fifth of the coffee the EU imports.",
+   "source": {
+    "title": "Cyprus Mail, on data from Eurostat: EU coffee imports in 2025",
+    "url": "https://cyprus-mail.com/2026/10/03/eu-coffee-imports-surged-in-value-to-e18-7-billion-last-year"
+   }
+  },
+  {
+   "id": "clothes",
+   "title": "The clothes in your wardrobe",
+   "unit": "% of imports by value",
+   "scope": "European Union",
+   "year": 2025,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "China",
+     "iso2": "CN",
+     "lat": 30.0,
+     "lng": 120.2,
+     "share": 29.5
+    },
+    {
+     "name": "Bangladesh",
+     "iso2": "BD",
+     "lat": 23.8,
+     "lng": 90.4,
+     "share": 21.6
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 48.9
+    }
+   ],
+   "note": "Shares of the clothing the EU imported in 2025, by value.",
+   "source": {
+    "title": "The Daily Star, on data from Eurostat: EU clothing imports in 2025",
+    "url": "https://www.thedailystar.net/business/economy/news/bangladeshs-rmg-market-share-eu-rises-2157-4117266"
+   }
+  }
+ ]
+}

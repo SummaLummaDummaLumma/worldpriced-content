@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "id": "2026-12-21-evening",
+ "slot": "evening",
+ "date": "2026-12-21",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "next": {
+  "slot": "morning",
+  "at": "2026-12-22T05:00:00Z"
+ },
+ "stories": [
+  "eisenkot-trump-iran-hormuz",
+  "italy-budget-2027-confidence",
+  "europe-gas-falls-bills-rise",
+  "serbia-baric-blast-russia",
+  "ecb-lagarde-hernandez-de-cos",
+  "sudan-nyala-market-drone-strike",
+  "gaza-barrot-aid-curbs"
+ ],
+ "altitudes": {
+  "home": [
+   "eisenkot-trump-iran-hormuz",
+   "italy-budget-2027-confidence",
+   "europe-gas-falls-bills-rise",
+   "serbia-baric-blast-russia"
+  ],
+  "country": [
+   "italy-budget-2027-confidence",
+   "europe-gas-falls-bills-rise"
+  ],
+  "europe": [
+   "serbia-baric-blast-russia",
+   "ecb-lagarde-hernandez-de-cos",
+   "europe-gas-falls-bills-rise"
+  ],
+  "world": [
+   "sudan-nyala-market-drone-strike",
+   "serbia-baric-blast-russia",
+   "eisenkot-trump-iran-hormuz",
+   "gaza-barrot-aid-curbs"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "A heavy day. Two wars, a blast, a budget and a central bank, in seven stories."
+ },
+ "longread": "2026-12-21-energy-crisis-rate-hike",
+ "better": {
+  "text": "European gas fell by about a quarter in a month. It still costs about 140% more than a year ago.",
+  "asOf": "2026-12-21",
+  "source": {
+   "title": "Yeni Şafak: European gas prices plunge over 7% as record LNG supplies arrive",
+   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978"
+  }
+ },
+ "table": {
+  "question": "Should the state cap energy bills with borrowed money, or let prices fall on their own?",
+  "storyId": "europe-gas-falls-bills-rise"
+ },
+ "chair": "ecb-2027-02-04",
+ "game": null,
+ "lines": [
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. Cargoes stopped in March; one was expected in December and another in early January.",
+   "storyId": "europe-gas-falls-bills-rise",
+   "source": {
+    "title": "ChemAnalyst: QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover (17 December 2026)",
+    "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989"
+   }
+  }
+ ]
+}

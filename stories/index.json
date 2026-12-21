@@ -1,0 +1,356 @@
+{
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "stories": [
+  {
+   "id": "eisenkot-trump-iran-hormuz",
+   "kicker": "Iran and Hormuz",
+   "headline": "Eisenkot takes Iran to Trump, and Europe’s energy bill waits on the answer",
+   "dek": "Israel’s new prime minister meets Donald Trump in Florida on Tuesday. A deal that reopens the Strait of Hormuz would be the largest relief on offer.",
+   "altitude": "world",
+   "topic": "energy",
+   "countries": [
+    "US",
+    "IL",
+    "IR",
+    "QA"
+   ],
+   "place": {
+    "name": "Palm Beach, Florida",
+    "country": "US",
+    "lat": 26.677,
+    "lng": -80.037,
+    "tz": "America/New_York"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Confirmed by 4 outlets and Istat",
+    "unknown": [
+     "Whether the two leaders will set a date or a condition for new strikes on Iran."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "energy",
+     "value": 30.4,
+     "min": 0,
+     "max": 70,
+     "step": 1,
+     "unit": "%",
+     "note": "Istat, free market energy prices, November 2026 against a year earlier.",
+     "confidence": "high",
+     "startsInMonths": 0,
+     "durationMonths": 12
+    },
+    "on": "on your energy bill"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "eisenkot",
+    "hormuz",
+    "iran",
+    "trump",
+    "netanyahu",
+    "israel",
+    "qatar",
+    "blockade",
+    "oil",
+    "gas"
+   ],
+   "path": "stories/eisenkot-trump-iran-hormuz.json"
+  },
+  {
+   "id": "italy-budget-2027-confidence",
+   "kicker": "Italy’s budget",
+   "headline": "Rome’s budget survives its confidence vote, with ten days left to become law",
+   "dek": "The Chamber backed the government by 216 votes to 134 on Monday evening. The final vote is due on Tuesday, then the Senate has until the end of the year.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Montecitorio, Rome",
+    "country": "IT",
+    "lat": 41.901,
+    "lng": 12.479,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Confirmed by 3 outlets",
+    "unknown": [
+     "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "tax",
+     "rule": "irpef-2027",
+     "note": "Income tax under the 2027 budget against the 2026 rules, for the income in your profile.",
+     "confidence": "medium",
+     "startsInMonths": 0,
+     "durationMonths": 12
+    },
+    "on": "on your income tax"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "manovra",
+    "legge di bilancio",
+    "fiducia",
+    "camera",
+    "senato",
+    "ciriani",
+    "giorgetti",
+    "irpef",
+    "budget law"
+   ],
+   "path": "stories/italy-budget-2027-confidence.json"
+  },
+  {
+   "id": "europe-gas-falls-bills-rise",
+   "kicker": "Europe’s gas",
+   "headline": "Gas falls by a quarter in a month, and bills are still heading up",
+   "dek": "Record American cargoes have pushed wholesale prices to their lowest in about three and a half months. What households pay follows late, and only in part.",
+   "altitude": "europe",
+   "topic": "energy",
+   "countries": [
+    "NL",
+    "US",
+    "QA",
+    "IT"
+   ],
+   "place": {
+    "name": "Rotterdam, the Netherlands",
+    "country": "NL",
+    "lat": 51.95,
+    "lng": 4.14,
+    "tz": "Europe/Amsterdam"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Confirmed by market prices",
+    "unknown": [
+     "How much of the autumn rise suppliers will pass on."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "average",
+     "value": 18.4,
+     "unit": "EUR per month",
+     "note": "IEEFA estimate for an average EU household using 10,000 kWh of gas a year: €1,324 in 2027 against €1,103, or €221 more.",
+     "confidence": "medium",
+     "startsInMonths": 1,
+     "durationMonths": 12
+    },
+    "on": "on an average gas bill in 2027"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "gas prices",
+    "ttf",
+    "lng",
+    "gas",
+    "storage",
+    "energy bills",
+    "qatar",
+    "edison"
+   ],
+   "path": "stories/europe-gas-falls-bills-rise.json"
+  },
+  {
+   "id": "ecb-lagarde-hernandez-de-cos",
+   "kicker": "The central bank",
+   "headline": "Lagarde’s last rate decision comes four days before she goes",
+   "dek": "Pablo Hernández de Cos takes over the European Central Bank on 8 February. The meeting before that sets the tone for every variable mortgage.",
+   "altitude": "europe",
+   "topic": "rates",
+   "countries": [
+    "DE",
+    "ES",
+    "FR",
+    "IT"
+   ],
+   "place": {
+    "name": "Frankfurt, Germany",
+    "country": "DE",
+    "lat": 50.109,
+    "lng": 8.703,
+    "tz": "Europe/Berlin"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Confirmed by the ECB and EU leaders",
+    "unknown": [
+     "Whether the bank will raise again in February. It says it has not committed to any path."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no change before 4 February"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "ecb",
+    "lagarde",
+    "hernández de cos",
+    "hernandez de cos",
+    "euribor",
+    "interest rates",
+    "central bank",
+    "frankfurt"
+   ],
+   "path": "stories/ecb-lagarde-hernandez-de-cos.json"
+  },
+  {
+   "id": "serbia-baric-blast-russia",
+   "kicker": "Serbia",
+   "headline": "Serbia’s factory blast and the Russian question",
+   "dek": "European investigators reached Serbia on Monday. American intelligence is reported to blame Russia for the blasts that killed 16 people. Moscow denies it, and nobody has shown proof.",
+   "altitude": "europe",
+   "topic": "politics",
+   "countries": [
+    "RS",
+    "RU",
+    "UA"
+   ],
+   "place": {
+    "name": "Barič, near Belgrade",
+    "country": "RS",
+    "lat": 44.65,
+    "lng": 20.26,
+    "tz": "Europe/Belgrade"
+   },
+   "certainty": {
+    "level": "disputed",
+    "label": "Disputed: Moscow denies it",
+    "unknown": [
+     "What set off the explosives."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": "serbia-baric-blast",
+   "keywords": [
+    "serbia",
+    "baric",
+    "barič",
+    "prva iskra",
+    "eurojust",
+    "gru",
+    "sabotage",
+    "belgrade",
+    "zakharova"
+   ],
+   "path": "stories/serbia-baric-blast-russia.json"
+  },
+  {
+   "id": "sudan-nyala-market-drone-strike",
+   "kicker": "Sudan",
+   "headline": "A drone strike in Darfur kills at least 43 at a market and a football pitch",
+   "dek": "Children were playing when it hit, says Médecins Sans Frontières. A Sudanese rights group blames the army, which has not commented.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "SD"
+   ],
+   "place": {
+    "name": "Nyala, South Darfur",
+    "country": "SD",
+    "lat": 12.05,
+    "lng": 24.88,
+    "tz": "Africa/Khartoum"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "Partly confirmed",
+    "unknown": [
+     "Who launched the drone. A rights group blames the army; no side had answered when the reports were written."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "sudan",
+    "nyala",
+    "darfur",
+    "dereig",
+    "msf",
+    "rsf",
+    "drone",
+    "khartoum"
+   ],
+   "path": "stories/sudan-nyala-market-drone-strike.json"
+  },
+  {
+   "id": "gaza-barrot-aid-curbs",
+   "kicker": "Gaza",
+   "headline": "France’s foreign minister enters Gaza as aid curbs outlast a change of government",
+   "dek": "Jean Noël Barrot called on Israel to lift its blockade, while aid groups say little has changed since Gadi Eisenkot took office.",
+   "altitude": "world",
+   "topic": "politics",
+   "countries": [
+    "PS",
+    "IL",
+    "FR"
+   ],
+   "place": {
+    "name": "Gaza",
+    "country": "PS",
+    "lat": 31.5,
+    "lng": 34.46,
+    "tz": "Asia/Gaza"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "Partly confirmed",
+    "unknown": [
+     "Israel’s account of the strike on the UNRWA building."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-21T20:34:00Z",
+   "readMinutes": 1,
+   "room": "gaza-aid-ceasefire",
+   "keywords": [
+    "gaza",
+    "barrot",
+    "kerem shalom",
+    "unrwa",
+    "cogat",
+    "lapid",
+    "aid",
+    "hamas"
+   ],
+   "path": "stories/gaza-barrot-aid-curbs.json"
+  }
+ ]
+}

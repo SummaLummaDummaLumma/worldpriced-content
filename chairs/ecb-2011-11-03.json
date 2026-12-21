@@ -1,0 +1,115 @@
+{
+ "v": 1,
+ "id": "ecb-2011-11-03",
+ "institution": "European Central Bank",
+ "place": {
+  "name": "Frankfurt, Germany",
+  "country": "DE",
+  "lat": 50.109,
+  "lng": 8.673,
+  "tz": "Europe/Berlin"
+ },
+ "title": "Day three in the job, and the euro is burning",
+ "role": "You are Mario Draghi",
+ "date": "2011-11-03",
+ "decidesAt": "2011-11-03T12:45:00Z",
+ "kind": "past",
+ "brief": [
+  {
+   "t": "You took office on Tuesday, in the middle of the euro crisis.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Prices are rising by 3%, well above target, so the rule book says do not cut.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Your predecessor raised rates twice this year.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "The economy is slowing, and few expect a new president to move at a first meeting.",
+   "src": []
+  }
+ ],
+ "numbers": [
+  {
+   "value": "1.50%",
+   "label": "The main rate today",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "3%",
+   "label": "Inflation in the euro area, against a target of just under 2%",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "raise",
+   "label": "Raise to 1.75%",
+   "line": "Inflation is at 3%. You prove that an Italian can be as strict as anyone.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "hold",
+   "label": "Hold at 1.50%",
+   "line": "You wait a month and learn the building first.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "cut",
+   "label": "Cut to 1.25%",
+   "line": "You judge that a slowdown will bring inflation down by itself.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "cut",
+  "text": "He cut to 1.25%.",
+  "reasons": [
+   "He expected a mild recession by the end of the year.",
+   "He expected inflation to fall below 2% during 2012."
+  ],
+  "after": [
+   "He cut again in December, to 1.00%."
+  ],
+  "src": [
+   1,
+   2
+  ]
+ },
+ "question": "When the rule and the storm disagree, which one would you follow?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Al Jazeera",
+   "title": "ECB lowers key interest rate to 1.25 per cent",
+   "url": "https://www.aljazeera.com/economy/2011/11/3/ecb-lowers-key-interest-rate-to-1-25-per-cent",
+   "date": "2011-11-03",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions, 3 November 2011",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111103.en.html",
+   "date": "2011-11-03",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-21T20:34:00Z"
+}

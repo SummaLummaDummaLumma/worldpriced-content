@@ -1,0 +1,522 @@
+{
+ "id": "ecb-lagarde-hernandez-de-cos",
+ "kicker": "The central bank",
+ "altitude": "europe",
+ "topic": "rates",
+ "countries": [
+  "DE",
+  "ES",
+  "FR",
+  "IT"
+ ],
+ "room": null,
+ "place": {
+  "name": "Frankfurt, Germany",
+  "country": "DE",
+  "lat": 50.109,
+  "lng": 8.703,
+  "tz": "Europe/Berlin"
+ },
+ "headline": "Lagarde’s last rate decision comes four days before she goes",
+ "dek": "Pablo Hernández de Cos takes over the European Central Bank on 8 February. The meeting before that sets the tone for every variable mortgage.",
+ "certainty": {
+  "level": "clear",
+  "label": "Confirmed by the ECB and EU leaders",
+  "confirmedBy": [
+   "European Central Bank",
+   "Council of the European Union",
+   "Eunews"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the bank will raise again in February. It says it has not committed to any path."
+  ],
+  "settledBy": "The decision at 14:15 on 4 February 2027."
+ },
+ "price": {
+  "impact": null,
+  "on": "no change before 4 February",
+  "how": "Nothing new lands on your mortgage until the next decision. Take the chair to see what each choice would do to your payment."
+ },
+ "gist": [
+  {
+   "t": "The European Central Bank raised its deposit rate to 2.75% on 17 December, its third rise of 2026, with effect from 23 December.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  {
+   "t": "Its next decision, on 4 February, is the last under Christine Lagarde.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "Pablo Hernández de Cos succeeds her on 8 February, for eight years.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The handover was settled at the European Council on 16 December.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Mr Hernández de Cos takes office on 8 February for a single term of eight years.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "He inherits a rate of 2.75% and an energy shock the bank calls more persistent than it had expected.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "He is not the only change.",
+     "src": []
+    },
+    {
+     "t": "Laurence Boone replaces Isabel Schnabel on 4 January, and Markus Brunnermeier follows Philip Lane as chief economist on 1 June.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The board has six members, so half of it changes in five months.",
+     "src": [
+      5,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What the bank expects"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Its own staff see inflation at 3.1% in 2026 and again in 2027, then 2.3% in 2028 and 2.0% in 2029.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The target is 2%, so by its own numbers the bank is back on it only in 2029.",
+     "src": []
+    },
+    {
+     "t": "It raised rates to stop energy prices spreading to everything else, and says it has promised no particular path from here.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Growth is the cost.",
+     "src": []
+    },
+    {
+     "t": "The bank expects 1.1% this year and 1.4% a year after that, with risks still on the downside.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it matters at home"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Three month Euribor, the usual base for Italian variable mortgages, averaged 2.833% in December against 2.048% a year earlier.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "It moves with what markets expect the bank to do, so the tone of one meeting can reach a mortgage before any vote does.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "rate",
+   "text": "The ECB deposit rate is {v}",
+   "v": "2.75% from 23 December",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "next",
+   "text": "The next decision is on {v}",
+   "v": "4 February 2027",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "president",
+   "text": "{v} becomes president on 8 February",
+   "v": "Pablo Hernández de Cos",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "The deposit rate goes to 2.75% on 23 December, from 2.00% in January.",
+   "src": [
+    1,
+    9
+   ]
+  },
+  "country": {
+   "text": "Euribor averaged 2.833% in December against 2.048% a year earlier, and variable mortgages follow it.",
+   "src": [
+    6
+   ]
+  },
+  "city": null,
+  "home": {
+   "auto": "mortgage"
+  }
+ },
+ "rippleStart": null,
+ "ripple": null,
+ "whoDecides": [
+  {
+   "name": "Christine Lagarde",
+   "role": "President of the ECB until 7 February",
+   "wants": "Decides meeting by meeting, with no path promised",
+   "date": "2027-02-04",
+   "dateLabel": "4 Feb",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Pablo Hernández de Cos",
+   "role": "Next president of the ECB",
+   "wants": "Takes office on 8 February; his first rate decision is on 18 March",
+   "date": "2027-03-18",
+   "dateLabel": "18 Mar",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Markus Brunnermeier",
+   "role": "Next chief economist",
+   "wants": "Takes over the forecasts that every decision rests on",
+   "date": "2027-06-01",
+   "dateLabel": "1 Jun",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should the ECB raise rates again in February?",
+  "a": {
+   "title": "Raise again",
+   "text": "The bank itself expects inflation to stay above 3% through 2027.",
+   "points": [
+    "The full effects of the energy shock are still unfolding, the bank says.",
+    "If workers and shops start to expect high inflation, bringing it down later costs more."
+   ]
+  },
+  "b": {
+   "title": "Stop here",
+   "text": "This inflation is imported energy, and higher rates cannot produce gas.",
+   "points": [
+    "Without energy and food, the bank expects inflation of 2.4% this year.",
+    "Italy’s own figure without energy and fresh food was 1.8% in November, below the 2% target."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Council of the EU",
+   "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+   "date": "2026-12-16"
+  },
+  {
+   "outlet": "Foreign Policy Journal",
+   "title": "ECB lifts rates to highest level since early 2025 as Gulf war energy shock proves stubborn",
+   "url": "https://www.foreignpolicyjournal.com/2026/12/17/ecb-lifts-rates-to-highest-level-since-early-2025-as-gulf-war-energy-shock-proves-stubborn/",
+   "date": "2026-12-17"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-06",
+   "text": "The ECB raises rates for the first time in this shock",
+   "src": [
+    9
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "EU leaders appoint Mr Hernández de Cos",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "text": "The third rise takes the deposit rate to 2.75%",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "text": "The new president takes office",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "November 2011",
+  "title": "The last handover in a storm",
+  "text": [
+   {
+    "t": "Mario Draghi took over in the middle of the euro crisis, with the main rate at 1.5% and inflation at 3%.",
+    "src": [
+     7
+    ]
+   },
+   {
+    "t": "At his first meeting, on 3 November 2011, he cut it to 1.25%.",
+    "src": [
+     7,
+     8
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "He warned that a mild recession was on the way.",
+    "src": [
+     7
+    ]
+   },
+   {
+    "t": "New presidents can turn a bank faster than markets expect.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why does an ECB rate change my mortgage?",
+   "a": [
+    {
+     "t": "A variable mortgage is usually Euribor plus a fixed margin.",
+     "src": []
+    },
+    {
+     "t": "Euribor follows what banks expect the ECB to do.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "And if my mortgage is fixed?",
+   "a": [
+    {
+     "t": "Then nothing changes until you refinance or take a new loan.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Who is Pablo Hernández de Cos?",
+   "a": [
+    {
+     "t": "He succeeds Christine Lagarde as president of the ECB on 8 February 2027.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "His term lasts eight years and cannot be renewed.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The European Central Bank decides how expensive it is to borrow money.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "It has just made borrowing dearer, to stop prices rising too fast.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "It gets a new boss in February.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "call": {
+  "id": "ecb-2027-02-04",
+  "question": "Will the ECB change rates on 4 February?",
+  "options": [
+   "Raise",
+   "Hold",
+   "Cut"
+  ],
+  "closesAt": "2027-02-04T13:00:00Z",
+  "settledBy": "The ECB’s statement at 14:15.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Take the chair",
+   "detail": "Decide before the ECB does",
+   "url": "app:chair/ecb-2027-02-04"
+  },
+  "books": [
+   {
+    "bookId": "unelected-power",
+    "why": "How much power should sit with people nobody votes for? Written by a former central banker."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "When half a board changes in five months, is it the institution that keeps its word, or the people in the chairs?",
+ "keywords": [
+  "ecb",
+  "lagarde",
+  "hernández de cos",
+  "hernandez de cos",
+  "euribor",
+  "interest rates",
+  "central bank",
+  "frankfurt"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions, 17 December 2026",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "Council of the European Union",
+   "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+   "date": "2026-12-16",
+   "official": true
+  },
+  {
+   "n": 3,
+   "outlet": "European Central Bank",
+   "title": "Schedules for the meetings of the Governing Council",
+   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+   "date": "2026-12-21",
+   "official": true
+  },
+  {
+   "n": 4,
+   "outlet": "Eunews",
+   "title": "Unconditional support for Kyiv: EU leaders stand by Ukraine but make no mention of funding",
+   "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia",
+   "title": "Executive Board of the European Central Bank",
+   "url": "https://en.wikipedia.org/wiki/Executive_Board_of_the_European_Central_Bank",
+   "date": "2026-11-23",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Rivaluta.it",
+   "title": "Medie mensili Euribor 2026",
+   "url": "https://www.rivaluta.it/tassi/medie-mese-euribor.asp",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Al Jazeera",
+   "title": "ECB lowers key interest rate to 1.25 per cent",
+   "url": "https://www.aljazeera.com/economy/2011/11/3/ecb-lowers-key-interest-rate-to-1-25-per-cent",
+   "date": "2011-11-03",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions, 3 November 2011",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2011/html/pr111103.en.html",
+   "date": "2011-11-03",
+   "official": true
+  },
+  {
+   "n": 9,
+   "outlet": "Euronews, via Yahoo Finance",
+   "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-interest-rates-third-133049037.html",
+   "date": "2026-12-17",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 1,
+ "path": "stories/ecb-lagarde-hernandez-de-cos.json"
+}

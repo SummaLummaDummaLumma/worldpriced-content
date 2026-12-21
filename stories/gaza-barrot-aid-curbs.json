@@ -1,0 +1,408 @@
+{
+ "id": "gaza-barrot-aid-curbs",
+ "kicker": "Gaza",
+ "altitude": "world",
+ "topic": "politics",
+ "countries": [
+  "PS",
+  "IL",
+  "FR"
+ ],
+ "room": "gaza-aid-ceasefire",
+ "place": {
+  "name": "Gaza",
+  "country": "PS",
+  "lat": 31.5,
+  "lng": 34.46,
+  "tz": "Asia/Gaza"
+ },
+ "headline": "France’s foreign minister enters Gaza as aid curbs outlast a change of government",
+ "dek": "Jean Noël Barrot called on Israel to lift its blockade, while aid groups say little has changed since Gadi Eisenkot took office.",
+ "certainty": {
+  "level": "partly",
+  "label": "Partly confirmed",
+  "confirmedBy": [
+   "Al Jazeera",
+   "Reuters"
+  ],
+  "disputedBy": [
+   {
+    "who": "COGAT, the Israeli body that coordinates aid",
+    "says": "says it has helped large scale aid enter and has never refused medicine or vaccines"
+   }
+  ],
+  "unknown": [
+   "Israel’s account of the strike on the UNRWA building.",
+   "How many tents are really waiting at the border."
+  ],
+  "settledBy": "Independent counts at the crossing, which journalists and most monitors cannot make today."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This story has no measurable effect on household prices in Europe."
+ },
+ "gist": [
+  {
+   "t": "France’s foreign minister, Jean Noël Barrot, briefly entered Gaza on Monday with a convoy of seven aid trucks and called on Israel to lift its blockade.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The same day Israeli shelling hit an UNRWA building sheltering displaced people and killed at least three, Al Jazeera reported.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "Aid groups say little has changed since Israel’s new government took office on 10 December.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Barrot asked for more aid, more diplomacy and more transparency while hostilities continue.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The strike on the UNRWA building, used as a warehouse and a shelter, killed at least three people, a child among them.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "That account comes from one outlet in our sources, and we have not yet seen an Israeli account.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The visit lands on a grim ledger.",
+     "src": []
+    },
+    {
+     "t": "On 18 December officials from six UN agencies and aid groups told Reuters they had seen no significant change since the new government took office.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Only one crossing, Kerem Shalom in the south, is open, and Israel’s limits on what it calls dual use goods still cover fuel for bakeries and tent poles.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Medicine waits too.",
+     "src": []
+    },
+    {
+     "t": "The WHO said almost a quarter of requests for trauma and diagnostic supplies were still pending in November.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Fitting an estimated 6,600 amputees with prostheses would take almost six years at the current pace.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Two counts of the same tents"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The numbers depend on who counts.",
+     "src": []
+    },
+    {
+     "t": "Medical Aid for Palestinians says more than 150,000 tents are stuck at the border.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "COGAT, the Israeli military body that coordinates aid, says more than 120,000 have entered and that it has never refused a request for medicine or vaccines.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Both can be true at once: supplies move, but more slowly than winter arrives.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Israel’s tone has shifted more than its policy.",
+     "src": []
+    },
+    {
+     "t": "Yair Lapid, the new foreign minister, has called the suffering of Gazans a human tragedy, while Mr Eisenkot’s office did not answer Reuters’ request for comment.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Israel still holds more than 60% of the strip.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "crossings",
+   "text": "{v} is open for aid",
+   "v": "One crossing",
+   "src": [
+    4
+   ]
+  },
+  {
+   "id": "held",
+   "text": "Israel holds {v} of the strip",
+   "v": "more than 60%",
+   "src": [
+    4
+   ]
+  },
+  {
+   "id": "unrwa",
+   "text": "At least {v} people were killed in the strike on the UNRWA building",
+   "v": "three",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "A ceasefire is in place on paper, and one crossing carries all the aid.",
+   "src": [
+    4
+   ]
+  },
+  "europe": {
+   "text": "France asks Israel for more aid, more diplomacy and more transparency.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "rippleStart": null,
+ "ripple": null,
+ "whoDecides": [
+  {
+   "name": "Gadi Eisenkot",
+   "role": "Prime minister of Israel",
+   "wants": "Says his goal is to end the military and governing power of Hamas within 18 months",
+   "date": null,
+   "dateLabel": "18 months",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Will raise his 20 point plan with Mr Eisenkot",
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Al Jazeera",
+   "title": "French FM enters Gaza, calls on Israel to lift blockade",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Reuters, via Internazionale",
+   "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
+   "date": "2026-12-18"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-12-10",
+   "text": "Gadi Eisenkot’s government is sworn in",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Six agencies and aid groups say the curbs persist",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Mr Barrot enters with seven trucks",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "What are dual use goods?",
+   "a": [
+    {
+     "t": "Things Israel says could also serve a military purpose.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Today the list still covers fuel for bakeries, tent poles and other shelter materials.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What did the change of government change?",
+   "a": [
+    {
+     "t": "The tone, so far.",
+     "src": []
+    },
+    {
+     "t": "Aid officials told Reuters they had yet to see a significant change on the ground.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "A minister from France visited Gaza with trucks of food and supplies.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "He asked Israel to let more help in.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Many families there live in tents, and winter has arrived.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "call": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "question": "A new government changed the tone within days; if the trucks still queue at a single crossing by the new year, how much did the change of government really change?",
+ "keywords": [
+  "gaza",
+  "barrot",
+  "kerem shalom",
+  "unrwa",
+  "cogat",
+  "lapid",
+  "aid",
+  "hamas"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Al Jazeera",
+   "title": "French FM enters Gaza, calls on Israel to lift blockade",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Al Jazeera",
+   "title": "France's foreign minister briefly visits Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Reuters, via Internazionale",
+   "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Associated Press, via Spectrum News",
+   "title": "New Israeli leader heads to Florida to rebuild U.S. support in Trump meeting",
+   "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/21/gadi-eisenkot-israel-prime-minister-heads-to-florida-trump",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 1,
+ "path": "stories/gaza-barrot-aid-curbs.json"
+}

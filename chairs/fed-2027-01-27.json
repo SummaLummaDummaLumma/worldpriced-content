@@ -1,0 +1,127 @@
+{
+ "v": 1,
+ "id": "fed-2027-01-27",
+ "institution": "Federal Reserve",
+ "place": {
+  "name": "Washington, DC",
+  "country": "US",
+  "lat": 38.893,
+  "lng": -77.046,
+  "tz": "America/New_York"
+ },
+ "title": "The strong economy that keeps prices high",
+ "role": "You are the rate setting committee",
+ "date": "2027-01-27",
+ "decidesAt": "2027-01-27T19:00:00Z",
+ "kind": "upcoming",
+ "brief": [
+  {
+   "t": "America’s economy is growing at a strong pace, and inflation is still well above your 2% goal.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "You raised rates in September, waited in October and raised again on 9 December, by twelve votes to none.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Payrolls fell by 6,000 in November, yet unemployment edged down to 4.0%.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "You decide again on 27 January.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "value": "3.8%",
+   "label": "Prices over twelve months, against a goal of 2%",
+   "src": [
+    2
+   ]
+  },
+  {
+   "value": "4.0%",
+   "label": "Unemployment in November",
+   "src": [
+    2
+   ]
+  },
+  {
+   "value": "4.25%",
+   "label": "The top of your target range today",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "4.6%",
+   "label": "Where your colleagues expect the rate at the end of 2027",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "raise",
+   "label": "Raise to 4.50%",
+   "line": "You press on. A stronger dollar would make oil dearer in euros.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "hold",
+   "label": "Hold at 4.25%",
+   "line": "You wait for the December and January numbers.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "cut",
+   "label": "Cut to 4.00%",
+   "line": "You take the fall in payrolls as the first crack.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": null,
+ "question": "One bad month of payrolls, or years of high prices: which would you rather explain?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Federal Reserve",
+   "title": "FOMC statement, 9 December 2026",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date": "2026-12-09",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "The Latin Times",
+   "title": "Federal Reserve Chair Warsh announces a hike in interest rates",
+   "url": "https://www.latintimes.com/fed-raises-rates-signals-more-hikes-through-2027-602494",
+   "date": "2026-12-09",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Federal Reserve",
+   "title": "2027 FOMC meeting schedule",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+   "date": "2026-11-12",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-21T20:34:00Z"
+}

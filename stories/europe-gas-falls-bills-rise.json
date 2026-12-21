@@ -1,0 +1,536 @@
+{
+ "id": "europe-gas-falls-bills-rise",
+ "kicker": "Europe’s gas",
+ "altitude": "europe",
+ "topic": "energy",
+ "countries": [
+  "NL",
+  "US",
+  "QA",
+  "IT"
+ ],
+ "room": "iran-hormuz-energy",
+ "place": {
+  "name": "Rotterdam, the Netherlands",
+  "country": "NL",
+  "lat": 51.95,
+  "lng": 4.14,
+  "tz": "Europe/Amsterdam"
+ },
+ "headline": "Gas falls by a quarter in a month, and bills are still heading up",
+ "dek": "Record American cargoes have pushed wholesale prices to their lowest in about three and a half months. What households pay follows late, and only in part.",
+ "certainty": {
+  "level": "clear",
+  "label": "Confirmed by market prices",
+  "confirmedBy": [
+   "Trading Economics",
+   "Yeni Şafak",
+   "Sky TG24, citing IEEFA"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How much of the autumn rise suppliers will pass on.",
+   "Whether a cold January will empty the stores."
+  ],
+  "settledBy": "Household gas prices for the first half of 2027, which Eurostat will publish later in the year."
+ },
+ "price": {
+  "impact": {
+   "kind": "average",
+   "value": 18.4,
+   "unit": "EUR per month",
+   "note": "IEEFA estimate for an average EU household using 10,000 kWh of gas a year: €1,324 in 2027 against €1,103, or €221 more.",
+   "confidence": "medium",
+   "startsInMonths": 1,
+   "durationMonths": 12
+  },
+  "on": "on an average gas bill in 2027",
+  "how": "The think tank IEEFA assumes a household that uses 10,000 kWh a year and suppliers that pass on half of the rise in wholesale prices since the summer. That takes the average EU gas bill from €1,103 to €1,324, which is €221 a year or about €18 a month. It is an average, not your own bill."
+ },
+ "gist": [
+  {
+   "t": "European gas fell to between €67 and €69 a megawatt hour on Monday, its lowest in about three and a half months.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Record cargoes of liquefied gas, most of them American, are the reason.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Bills lag behind: the think tank IEEFA expects an average household to pay €221 more a year for gas in 2027.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Wholesale gas in Europe nearly doubled between June and November, from €44.74 to €88.93 a megawatt hour.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Since then it has turned: €80.14 in early December, and between €67 and €69 on Monday.",
+     "src": [
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "That is about a quarter less than a month ago, and still about 140% more than a year ago.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Ships explain most of it.",
+     "src": []
+    },
+    {
+     "t": "Demand in Asia is weak, so Europe has become the better customer and exporters on the American Gulf Coast have redirected their cargoes.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Shipments from the Persian Gulf are recovering as well, though attacks on vessels in the Strait of Hormuz still threaten them.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The cushion is thin.",
+     "src": []
+    },
+    {
+     "t": "European stores were less than 56% full on 20 December, well below normal for the season.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Analysts warn that Europe could leave winter with depleted stocks and have to buy heavily in spring, which would push prices up again.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why your bill does not follow"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Gas itself is only part of a gas bill.",
+     "src": []
+    },
+    {
+     "t": "Between 2022 and 2025 wholesale prices fell by 71%, yet what consumers paid rose by 24%, almost all of it because of taxes, levies and network charges, according to IEEFA.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "If suppliers pass on half of the rise since the summer, the average household’s yearly bill goes from €1,103 to €1,324.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Italy’s regulator wants to soften that for the 2.3m customers it classes as vulnerable, by cutting what suppliers may charge for commercial costs from about €52 to €39 a year from April.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "That saves €13, or about 6% of the rise.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ttf",
+   "text": "European gas trades at about {v} a megawatt hour",
+   "v": "€68",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "storage",
+   "text": "European gas stores are {v} full",
+   "v": "just under 56%",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bill",
+   "text": "An average gas bill could rise by {v} in 2027",
+   "v": "€221",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "American exporters are sending record cargoes to Europe because Asia is buying less.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "europe": {
+   "text": "Gas costs a quarter less than a month ago and about 140% more than a year ago.",
+   "src": [
+    1
+   ]
+  },
+  "country": {
+   "text": "The regulator plans to take €13 a year off the gas bills of 2.3m vulnerable customers from April.",
+   "src": [
+    3
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "An average household could pay €221 more for gas in 2027, says IEEFA.",
+   "src": [
+    3
+   ]
+  }
+ },
+ "rippleStart": "2026-12-01",
+ "ripple": [
+  {
+   "text": "Record American cargoes reach Europe",
+   "lagMonths": 0,
+   "confidence": "high"
+  },
+  {
+   "text": "Wholesale gas falls by about a quarter",
+   "lagMonths": 0,
+   "confidence": "high"
+  },
+  {
+   "text": "Contracts tied to the market index follow",
+   "lagMonths": 1,
+   "confidence": "medium"
+  },
+  {
+   "text": "Italy’s cut for vulnerable customers starts",
+   "lagMonths": 4,
+   "confidence": "medium"
+  }
+ ],
+ "whoDecides": [
+  {
+   "name": "American exporters",
+   "role": "",
+   "wants": "Send gas wherever it earns most, and today that is Europe",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "ARERA",
+   "role": "Italy’s energy regulator",
+   "wants": "Lower commercial charges for vulnerable customers",
+   "date": null,
+   "dateLabel": "April",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should the state cap energy bills with borrowed money?",
+  "a": {
+   "title": "Yes, cap them",
+   "text": "An imported shock is not the fault of the family that pays for it.",
+   "points": [
+    "A cap protects households at once, while wholesale prices take months to reach a bill.",
+    "Between 2022 and 2025 bills kept rising even as gas fell by 71%, so waiting for the market is no plan."
+   ]
+  },
+  "b": {
+   "title": "No, let prices work",
+   "text": "Borrowed money moves the bill to next year; it does not remove it.",
+   "points": [
+    "Gas has already fallen by about a quarter in a month without a cap.",
+    "IEEFA reckons a household would need to use about 17% less gas to avoid the increase, and a cap removes the reason to try."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Yeni Şafak",
+   "title": "European gas prices plunge over 7% as record LNG supplies arrive",
+   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Sky TG24",
+   "title": "Bollette gas 2027, nuovi aumenti in arrivo: Arera prepara tagli per clienti vulnerabili",
+   "url": "https://tg24.sky.it/economia/2026/12/18/bollette-gas-2027-aumenti-arera-taglio-vulnerabili",
+   "date": "2026-12-18"
+  },
+  {
+   "outlet": "Oil and Gas Journal",
+   "title": "Qatar LNG recovery, strong European imports improve gas supply outlook",
+   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook",
+   "date": "2026-12-15"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-03-02",
+   "text": "Qatar stops producing liquefied gas after attacks on Ras Laffan",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-11",
+   "text": "Wholesale gas reaches €88.93 a megawatt hour",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Qatar plans a second cargo for Italy’s Edison in January",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Prices touch a low of about three and a half months",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "August 2022",
+  "title": "The last gas shock",
+  "text": [
+   {
+    "t": "Wholesale gas peaked at €319 a megawatt hour on 26 August 2022.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "A year later it cost little more than a tenth of that.",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Household prices took two more years to peak, in the second half of 2024.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "The market forgot long before the bills did.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Should I fix my gas price now?",
+   "a": [
+    {
+     "t": "Nobody knows where the price goes next, and we don’t give personal advice.",
+     "src": []
+    },
+    {
+     "t": "What we can say: the market has fallen by about a quarter in a month, and stores are emptier than usual for December.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The regulator’s site shows every offer side by side.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Is Qatar selling to Italy again?",
+   "a": [
+    {
+     "t": "Slowly.",
+     "src": []
+    },
+    {
+     "t": "Edison expected one cargo in December and another in early January, its first since March, and about two thirds of its contract in 2027.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why do bills rise when gas falls?",
+   "a": [
+    {
+     "t": "Because most of the recent increase came from taxes, levies and network charges, not from gas.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Big ships have brought a lot of gas to Europe, so gas got cheaper in the last month.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "It still costs more than twice as much as a year ago.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Bills change slowly, so homes won’t feel it straight away.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "call": {
+  "id": "ttf-below-60-by-jan-31",
+  "question": "Will European gas close below €60 a megawatt hour by the end of January?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-01-29T17:00:00Z",
+  "settledBy": "The front month TTF price shown by Trading Economics.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Compare energy offers",
+   "detail": "Portale Offerte, the regulator’s official comparison site",
+   "url": "https://www.ilportaleofferte.it"
+  },
+  "books": [
+   {
+    "bookId": "the-new-map",
+    "why": "The clearest account of how shale and liquefied gas turned American ships into Europe’s pipeline."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "If gas gets cheaper and bills do not, is the problem the market, or everything governments have added to the bill?",
+ "keywords": [
+  "gas prices",
+  "ttf",
+  "lng",
+  "gas",
+  "storage",
+  "energy bills",
+  "qatar",
+  "edison"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Yeni Şafak",
+   "title": "European gas prices plunge over 7% as record LNG supplies arrive",
+   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Sky TG24, citing IEEFA and ARERA",
+   "title": "Bollette gas 2027, nuovi aumenti in arrivo: Arera prepara tagli per clienti vulnerabili",
+   "url": "https://tg24.sky.it/economia/2026/12/18/bollette-gas-2027-aumenti-arera-taglio-vulnerabili",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "ChemAnalyst",
+   "title": "QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover",
+   "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Argus Media",
+   "title": "A year on: The TTF returns from the stratosphere",
+   "url": "https://www.argusmedia.com/en/news-and-insights/market-opinion-and-analysis-blog/a-year-on-the-ttf-returns-from-the-stratosphere",
+   "date": "2023-08-28",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 1,
+ "path": "stories/europe-gas-falls-bills-rise.json"
+}

@@ -1,0 +1,53 @@
+{
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "chairs": [
+  {
+   "id": "fed-2027-01-27",
+   "institution": "Federal Reserve",
+   "title": "The strong economy that keeps prices high",
+   "role": "You are the rate setting committee",
+   "date": "2027-01-27",
+   "kind": "upcoming",
+   "place": {
+    "name": "Washington, DC",
+    "country": "US",
+    "lat": 38.893,
+    "lng": -77.046,
+    "tz": "America/New_York"
+   },
+   "path": "chairs/fed-2027-01-27.json"
+  },
+  {
+   "id": "ecb-2027-02-04",
+   "institution": "European Central Bank",
+   "title": "Your first decision is also her last",
+   "role": "You are the Governing Council",
+   "date": "2027-02-04",
+   "kind": "upcoming",
+   "place": {
+    "name": "Frankfurt, Germany",
+    "country": "DE",
+    "lat": 50.109,
+    "lng": 8.703,
+    "tz": "Europe/Berlin"
+   },
+   "path": "chairs/ecb-2027-02-04.json"
+  },
+  {
+   "id": "ecb-2011-11-03",
+   "institution": "European Central Bank",
+   "title": "Day three in the job, and the euro is burning",
+   "role": "You are Mario Draghi",
+   "date": "2011-11-03",
+   "kind": "past",
+   "place": {
+    "name": "Frankfurt, Germany",
+    "country": "DE",
+    "lat": 50.109,
+    "lng": 8.673,
+    "tz": "Europe/Berlin"
+   },
+   "path": "chairs/ecb-2011-11-03.json"
+  }
+ ]
+}

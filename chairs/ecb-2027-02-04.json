@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "id": "ecb-2027-02-04",
+ "institution": "European Central Bank",
+ "place": {
+  "name": "Frankfurt, Germany",
+  "country": "DE",
+  "lat": 50.109,
+  "lng": 8.703,
+  "tz": "Europe/Berlin"
+ },
+ "title": "Your first decision is also her last",
+ "role": "You are the Governing Council",
+ "date": "2027-02-04",
+ "decidesAt": "2027-02-04T13:15:00Z",
+ "kind": "upcoming",
+ "brief": [
+  {
+   "t": "Inflation in the euro area is well above target, almost all of it because gas and oil became dearer after the Strait of Hormuz shut.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "You have raised rates three times this year, most recently on 17 December.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Gas has fallen by about a quarter in a month, but stores are emptier than usual for the season.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "It is the last meeting for Christine Lagarde, who hands over on 8 February.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "value": "3.7%",
+   "label": "Inflation in November, against a target of 2%",
+   "src": [
+    2
+   ]
+  },
+  {
+   "value": "2.4%",
+   "label": "Inflation without energy and food",
+   "src": [
+    2
+   ]
+  },
+  {
+   "value": "2.75%",
+   "label": "The deposit rate from 23 December",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "1.1%",
+   "label": "Growth the bank expects for 2026",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "raise",
+   "label": "Raise to 3.00%",
+   "line": "You act before high prices spread to wages, and accept slower growth.",
+   "impact": {
+    "kind": "rate",
+    "value": 0.25,
+    "base": 2.833,
+    "unit": "points",
+    "note": "Assumes three month Euribor, 2.833% on average in December, moves by the same amount.",
+    "confidence": "medium",
+    "startsInMonths": 1,
+    "durationMonths": 12
+   },
+   "tag": null
+  },
+  {
+   "id": "hold",
+   "label": "Hold at 2.75%",
+   "line": "You wait to see what three rises have already done.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "cut",
+   "label": "Cut to 2.50%",
+   "line": "You decide that dear energy will do the slowing by itself.",
+   "impact": {
+    "kind": "rate",
+    "value": -0.25,
+    "base": 2.833,
+    "unit": "points",
+    "note": "Assumes three month Euribor, 2.833% on average in December, moves by the same amount.",
+    "confidence": "medium",
+    "startsInMonths": 1,
+    "durationMonths": 12
+   },
+   "tag": null
+  }
+ ],
+ "outcome": null,
+ "question": "What would have to be true in February for you to change your mind?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions, 17 December 2026",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "investingLive, on Eurostat data",
+   "title": "Eurozone inflation eases as wage growth picks up ahead of ECB decision",
+   "url": "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Euronews, via Yahoo Finance",
+   "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-interest-rates-third-133049037.html",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Yeni Şafak",
+   "title": "European gas prices plunge over 7% as record LNG supplies arrive",
+   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Council of the European Union",
+   "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+   "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+   "date": "2026-12-16",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-21T20:34:00Z"
+}

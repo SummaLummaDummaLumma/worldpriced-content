@@ -1,0 +1,687 @@
+{
+ "id": "eisenkot-trump-iran-hormuz",
+ "kicker": "Iran and Hormuz",
+ "altitude": "world",
+ "topic": "energy",
+ "countries": [
+  "US",
+  "IL",
+  "IR",
+  "QA"
+ ],
+ "room": "iran-hormuz-energy",
+ "place": {
+  "name": "Palm Beach, Florida",
+  "country": "US",
+  "lat": 26.677,
+  "lng": -80.037,
+  "tz": "America/New_York"
+ },
+ "headline": "Eisenkot takes Iran to Trump, and Europe’s energy bill waits on the answer",
+ "dek": "Israel’s new prime minister meets Donald Trump in Florida on Tuesday. A deal that reopens the Strait of Hormuz would be the largest relief on offer.",
+ "certainty": {
+  "level": "clear",
+  "label": "Confirmed by 4 outlets and Istat",
+  "confirmedBy": [
+   "The Times of Israel",
+   "Associated Press",
+   "Jewish Telegraphic Agency",
+   "Al Jazeera",
+   "Istat"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the two leaders will set a date or a condition for new strikes on Iran.",
+   "Whether Iran would reopen the strait without reparations."
+  ],
+  "settledBy": "What both governments say after the meeting. It is closed to the press and starts at 23:00 Rome time on Tuesday."
+ },
+ "price": {
+  "impact": {
+   "kind": "energy",
+   "value": 30.4,
+   "min": 0,
+   "max": 70,
+   "step": 1,
+   "unit": "%",
+   "note": "Istat, free market energy prices, November 2026 against a year earlier.",
+   "confidence": "high",
+   "startsInMonths": 0,
+   "durationMonths": 12
+  },
+  "on": "on your energy bill",
+  "how": "Istat says energy sold on the free market cost 30.4% more in November than a year earlier. We apply that rise to the energy bill in your profile. Customers on the regulated tariff for vulnerable households face 62.7%."
+ },
+ "gist": [
+  {
+   "t": "Gadi Eisenkot, Israel’s prime minister since 10 December, meets Donald Trump at Mar a Lago on Tuesday evening, with Iran as the main topic.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The meeting is closed to the press, and officials on both sides caution against expecting a breakthrough.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "The Strait of Hormuz has been largely shut since late February, which helps explain why Europe pays more than twice what it did a year ago for gas.",
+   "src": [
+    5,
+    6
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Gadi Eisenkot will be in Florida for only a few hours.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "He calls the meeting “very short and focused”: it starts at 17:00 local time on Tuesday, 23:00 in Rome, and he flies home the same night.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "It is his first appearance on the world stage since his government was sworn in on 10 December.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Iran comes first.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Mr Eisenkot says Israel will do everything to stop Iran getting a nuclear weapon, but has not said whether he will push for another joint operation with America.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "According to Axios he wants a joint strategy, and hopes to return to Washington in the coming weeks once his security team has finished a review.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Mr Trump has said he wants to put off any decision on another major offensive until after the new year.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Asked whether a path on Iran would be settled at the meeting, he said: “I would say yes.”",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The second question is the sea.",
+     "src": []
+    },
+    {
+     "t": "American sanctions and a naval blockade are meant to make Iran reopen the Strait of Hormuz and curb its nuclear programme.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Iranian officials say the strait stays closed until America lifts the blockade, releases frozen assets and pays reparations, terms that American officials call non starters.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Others push the other way.",
+     "src": []
+    },
+    {
+     "t": "Benjamin Netanyahu, now out of office, said on Monday that Israel must strike Iran “with or without the US”.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "Mr Eisenkot has called Iran’s stockpile of highly enriched uranium the “gravest threat”, a narrower aim than the regime change his predecessor sought.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Gaza is on the list too, with Mr Trump’s 20 point plan, stalled under the last Israeli government, and so are Israel’s buffer zones in Lebanon and Syria.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it reaches a European wallet"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The strait has been largely shut since late February, when the war disrupted about a fifth of the world’s oil supply.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "European gas fell to between €67 and €69 a megawatt hour on Monday, about a quarter less than a month ago, as record cargoes of American gas arrived.",
+     "src": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "It still costs about 140% more than a year ago.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Istat’s provisional figures show what that does to households: energy on the free market cost 30.4% more in November than a year earlier and regulated tariffs 62.7% more, while inflation without energy and fresh food was 1.8%.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "A deal that reopens the strait would be the largest relief on offer; a new round of strikes would more likely push prices the other way.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "meeting",
+   "text": "The two leaders meet on {v}",
+   "v": "Tuesday at 23:00 Rome time",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "gas",
+   "text": "European gas costs about {v} a megawatt hour",
+   "v": "€68",
+   "src": [
+    6,
+    8
+   ]
+  },
+  {
+   "id": "strait",
+   "text": "The Strait of Hormuz is {v}",
+   "v": "largely shut",
+   "src": [
+    5
+   ]
+  },
+  {
+   "id": "netanyahu",
+   "text": "Benjamin Netanyahu said Israel must strike Iran with or without the US",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The Strait of Hormuz, the route for about a fifth of the world’s oil, has been largely shut since late February.",
+   "src": [
+    5
+   ]
+  },
+  "europe": {
+   "text": "Gas costs about €68 a megawatt hour, roughly 140% more than a year ago, even after a month of falls.",
+   "src": [
+    6,
+    8
+   ]
+  },
+  "country": {
+   "text": "Regulated energy prices were 62.7% higher in November than a year earlier.",
+   "src": [
+    9
+   ]
+  },
+  "city": {
+   "auto": "petrol"
+  },
+  "home": {
+   "auto": "price"
+  }
+ },
+ "rippleStart": "2026-02-28",
+ "ripple": [
+  {
+   "text": "War with Iran disrupts the Strait of Hormuz",
+   "lagMonths": 0,
+   "confidence": "high"
+  },
+  {
+   "text": "Qatar halts gas exports and European gas climbs",
+   "lagMonths": 0,
+   "confidence": "high"
+  },
+  {
+   "text": "Italian wholesale power, tied to gas, follows it up",
+   "lagMonths": 1,
+   "confidence": "high"
+  },
+  {
+   "text": "Household tariffs reset, and energy prices rise by 30% to 63% on a year",
+   "lagMonths": 3,
+   "confidence": "high"
+  },
+  {
+   "text": "The ECB raises rates in June, September and December",
+   "lagMonths": 4,
+   "confidence": "high"
+  },
+  {
+   "text": "Euribor rises and variable mortgage payments climb",
+   "lagMonths": 5,
+   "confidence": "high"
+  }
+ ],
+ "whoDecides": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "No decision on another offensive before the new year",
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Gadi Eisenkot",
+   "role": "Prime minister of Israel",
+   "wants": "A joint strategy to keep Iran from a nuclear weapon",
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Iran’s government",
+   "role": "",
+   "wants": "Keeps the strait shut until the blockade ends and reparations are paid",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "European Central Bank",
+   "role": "Sets euro area interest rates",
+   "wants": "Its next decision sets your variable mortgage",
+   "date": "2027-02-04",
+   "dateLabel": "4 Feb",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Wait and talk, or strike now?",
+  "a": {
+   "title": "Wait and talk",
+   "text": "Mr Trump wants to put off a strike, and Mr Eisenkot’s stated aim is the uranium, not regime change.",
+   "points": [
+    "A reopened strait is worth more to European households than any strike: gas still costs about 140% more than a year ago.",
+    "A narrow aim, the uranium, is easier to agree on and to check than a change of regime.",
+    "Mr Trump says he and Mr Eisenkot are on the same wavelength, so a joint plan is possible."
+   ]
+  },
+  "b": {
+   "title": "Strike now",
+   "text": "Mr Netanyahu says Israel must act with or without American support.",
+   "points": [
+    "Iran ties the strait to reparations that America calls non starters, so waiting may change nothing.",
+    "The enriched uranium, which Mr Eisenkot himself calls the gravest threat, stays in place while talks go on."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "The Times of Israel",
+   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
+   "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
+   "date": "2026-12-20"
+  },
+  {
+   "outlet": "Associated Press",
+   "title": "New Israeli leader heads to Florida to rebuild U.S. support in Trump meeting",
+   "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/21/gadi-eisenkot-israel-prime-minister-heads-to-florida-trump",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "'Israel no longer gets a blank cheque': Eisenkot to meet Trump in Florida",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "JNS",
+   "title": "Eisenkot to meet Trump Tuesday as Katz urges Iran strike",
+   "url": "https://www.jns.org/news/israel-news/eisenkot-to-meet-trump-tuesday-as-katz-urges-iran-strike",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-03-02",
+   "text": "Qatar halts gas production at Ras Laffan after drone attacks",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-04-08",
+   "text": "Iran and the US announce a ceasefire; shipping stays far below its prewar level",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "text": "Brent reaches about $109 a barrel, from about $70 in July",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Mr Eisenkot’s government is sworn in",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "October 1973 to March 1974",
+  "title": "The oil embargo",
+  "text": [
+   {
+    "t": "Arab exporters cut off America after it backed Israel in the Yom Kippur war.",
+    "src": [
+     11
+    ]
+   },
+   {
+    "t": "Oil went from $2.90 a barrel to $11.65 by January 1974.",
+    "src": [
+     11
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The embargo was lifted after five months.",
+    "src": [
+     11
+    ]
+   },
+   {
+    "t": "The higher price stayed.",
+    "src": [
+     11
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why does a strait in the Gulf move an Italian gas bill?",
+   "a": [
+    {
+     "t": "Gas is sold on one European market, so a cargo that never leaves Qatar makes every other cargo dearer, including the ones Italy buys.",
+     "src": []
+    },
+    {
+     "t": "Italian power prices follow gas, which is why both halves of an energy bill went up.",
+     "src": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Could prices fall without a deal?",
+   "a": [
+    {
+     "t": "They already have, a little.",
+     "src": []
+    },
+    {
+     "t": "Record American cargoes and weak demand in Asia cut the price by about a quarter in a month.",
+     "src": [
+      6,
+      8
+     ]
+    },
+    {
+     "t": "But EU storage is less than 56% full, so a cold January could undo it.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What would a new strike change for me?",
+   "a": [
+    {
+     "t": "Nobody can put a number on it honestly.",
+     "src": []
+    },
+    {
+     "t": "In September, renewed attacks on shipping took Brent from about $70 in July to about $109.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Two leaders are meeting to decide what to do about Iran.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Iran has blocked a narrow stretch of sea that many oil and gas ships need.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "While it stays blocked, heating and petrol cost more here too.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "call": {
+  "id": "iran-strike-date-2026-12-22",
+  "question": "Will they announce a date for a new strike on Iran?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-22T22:00:00Z",
+  "settledBy": "Statements by either government within 24 hours of the meeting.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Compare energy offers",
+   "detail": "Portale Offerte, the regulator’s official comparison site",
+   "url": "https://www.ilportaleofferte.it"
+  },
+  "books": [
+   {
+    "bookId": "the-prize",
+    "why": "How oil and power have moved together since the first Gulf concessions, and why every closure of Hormuz ends up in a European bill."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "If Mr Trump wants to decide after the new year and Iran wants reparations first, is a long blockade the likeliest outcome, and can Europe’s energy bills bear it?",
+ "keywords": [
+  "eisenkot",
+  "hormuz",
+  "iran",
+  "trump",
+  "netanyahu",
+  "israel",
+  "qatar",
+  "blockade",
+  "oil",
+  "gas"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The Times of Israel",
+   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
+   "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Associated Press, via Spectrum News",
+   "title": "New Israeli leader heads to Florida to rebuild U.S. support in Trump meeting",
+   "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/21/gadi-eisenkot-israel-prime-minister-heads-to-florida-trump",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Jewish Telegraphic Agency",
+   "title": "Eisenkot heads to Mar-a-Lago for first meeting with Trump, with Iran topping a crowded agenda",
+   "url": "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Al-Monitor",
+   "title": "Trump says Eisenkot 'equal with Netanyahu' on Iran's nuclear threat",
+   "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat",
+   "date": "2026-12-15",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia",
+   "title": "2026 Iran war fuel crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "date": "2026-12-07",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Yeni Şafak",
+   "title": "European gas prices plunge over 7% as record LNG supplies arrive",
+   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Al Jazeera",
+   "title": "Netanyahu says Israel must strike Iran 'with or without the US'",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Istat",
+   "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
+   "date": "2026-11-30",
+   "official": true
+  },
+  {
+   "n": 10,
+   "outlet": "European Central Bank",
+   "title": "Schedules for the meetings of the Governing Council",
+   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+   "date": "2026-12-21",
+   "official": true
+  },
+  {
+   "n": 11,
+   "outlet": "Federal Reserve History",
+   "title": "Oil Shock of 1973 to 74",
+   "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
+   "date": "2013-11-22",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 2,
+ "path": "stories/eisenkot-trump-iran-hormuz.json"
+}

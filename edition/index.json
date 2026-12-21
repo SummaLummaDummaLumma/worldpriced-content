@@ -1,0 +1,14 @@
+{
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "editions": [
+  {
+   "id": "2026-12-21-evening",
+   "slot": "evening",
+   "date": "2026-12-21",
+   "publishedAt": "2026-12-21T20:34:00Z",
+   "cover": "Eisenkot takes Iran to Trump, and Europe’s energy bill waits on the answer",
+   "stories": 7,
+   "path": "edition/2026-12-21-evening.json"
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "id": "italy-budget-2027-confidence",
+ "kicker": "Italy’s budget",
+ "altitude": "country",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "place": {
+  "name": "Montecitorio, Rome",
+  "country": "IT",
+  "lat": 41.901,
+  "lng": 12.479,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Rome’s budget survives its confidence vote, with ten days left to become law",
+ "dek": "The Chamber backed the government by 216 votes to 134 on Monday evening. The final vote is due on Tuesday, then the Senate has until the end of the year.",
+ "certainty": {
+  "level": "clear",
+  "label": "Confirmed by 3 outlets",
+  "confirmedBy": [
+   "ANSA",
+   "Agimeg",
+   "Corriere Nazionale"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber."
+  ],
+  "settledBy": "The final vote in the Chamber on Tuesday evening, and the Senate vote the government wants by 30 December."
+ },
+ "price": {
+  "impact": {
+   "kind": "tax",
+   "rule": "irpef-2027",
+   "note": "Income tax under the 2027 budget against the 2026 rules, for the income in your profile.",
+   "confidence": "medium",
+   "startsInMonths": 0,
+   "durationMonths": 12
+  },
+  "on": "on your income tax",
+  "how": "The bill keeps the 33% income tax rate up to €55,000 of taxable income instead of €50,000. Between the two, each euro is taxed at 33% rather than 43%, so the most anyone saves is €500 a year. At or below €50,000 nothing changes."
+ },
+ "gist": [
+  {
+   "t": "The government won a confidence vote on its 2027 budget in the Chamber of Deputies on Monday evening, by 216 votes to 134 with 4 abstentions.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The final vote is due on Tuesday evening, and the Senate must then pass the same text by 31 December.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Its headline tax change is worth up to €500 a year, and nothing to anyone with a taxable income of €50,000 or less.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The government tied its own survival to Article 1 of the budget, a single article of 890 paragraphs, and won.",
+     "src": [
+      3,
+      1
+     ]
+    },
+    {
+     "t": "Luca Ciriani, the minister for relations with parliament, called the vote on Sunday evening after a debate of just over four hours.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The closing speeches are on live television from 19:00 on Tuesday, with the final vote in the Chamber to follow.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The road there was untidy.",
+     "src": []
+    },
+    {
+     "t": "The budget committee finished at seven on Saturday morning, and the text then went back for seven corrections, some of them because measures lacked full funding.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The opposition called it an “abnormal mess”.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it changes for a household"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The whole budget is worth about €26bn.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "On income tax, the 33% rate will apply up to €55,000 of taxable income instead of €50,000.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "That is worth €500 a year to anyone at €55,000 or above, less to those just over €50,000, and nothing to everyone below.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Working mothers of at least two children who earn up to €40,000 get a bonus of €100 a month.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Landlords who sign new rent controlled contracts pay a flat tax of 5%, or 1% when the tenant is under 36.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Energy is the quieter fight.",
+     "src": []
+    },
+    {
+     "t": "Article 78 would make owners of hydroelectric plants give up part of their power at a capped price.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Carlo Calenda, who leads the centrist Azione party, says they produce it for about €53 a megawatt hour and sell it for around €200.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Twelve deputies of the opposition Democratic Party call it a tax on hydroelectric power and say it would cut household electricity bills by only €10 a year.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What happens next"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The bill moves to the Senate, where the government wants final approval on 29 or 30 December.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Any change there would send it back to the Chamber, because both houses must approve the same text.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Miss 31 December and Italy starts the year on a provisional budget.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "votes",
+   "text": "The Chamber backed the government by {v}",
+   "v": "216 votes to 134",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "irpef",
+   "text": "The 33% income tax rate runs to {v} of taxable income",
+   "v": "€55,000",
+   "src": [
+    4
+   ]
+  },
+  {
+   "id": "senate",
+   "text": "The Senate vote is expected on {v}",
+   "v": "29 or 30 December",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "A budget of about €26bn must pass both houses in the same words by 31 December.",
+   "src": [
+    3,
+    2
+   ]
+  },
+  "city": null,
+  "home": {
+   "auto": "price"
+  }
+ },
+ "rippleStart": null,
+ "ripple": null,
+ "whoDecides": [
+  {
+   "name": "Chamber of Deputies",
+   "role": "",
+   "wants": "Votes on the whole budget",
+   "date": "2026-12-22",
+   "dateLabel": "22 Dec",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Senate",
+   "role": "",
+   "wants": "Must pass the same text, word for word",
+   "date": "2026-12-30",
+   "dateLabel": "By 30 Dec",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Northern regions",
+   "role": "",
+   "wants": "Several are weighing a challenge over hydroelectric power in the Constitutional Court",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should hydroelectric producers give up part of their power at a capped price?",
+  "a": {
+   "title": "Yes, share it",
+   "text": "Mr Calenda says it is a cap, not an expropriation, and still above the average price of the past 15 years.",
+   "points": [
+    "Producers make this power for about €53 a megawatt hour and sell it for around €200, he says.",
+    "Northern factories could get energy at a price that competes with Spain."
+   ]
+  },
+  "b": {
+   "title": "No, leave it",
+   "text": "The Democratic deputies who object call it a tax that falls on mountain areas.",
+   "points": [
+    "They say families would save only €10 a year on electricity.",
+    "They say the investment fund attached to it covers less than a tenth of what is needed."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "ANSA, via Il Nord Est",
+   "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
+   "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "AGI",
+   "title": "Manovra, la Camera approva la fiducia con 216 sì",
+   "url": "https://www.agi.it/economia/news/2026-12-21/manovra-camera-fiducia-senato-40545247/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Corriere Nazionale",
+   "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
+   "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-10-28",
+   "text": "The government approves the budget",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "The budget committee finishes at seven in the morning",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "The government calls the confidence vote",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The Chamber backs it by 216 votes to 134",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "1988",
+  "title": "The last provisional budget",
+  "text": [
+   {
+    "t": "Italy last missed the deadline under Giovanni Goria’s government in 1988.",
+    "src": [
+     7
+    ]
+   },
+   {
+    "t": "The state could spend only a twelfth of the year’s plan each month, salaries excepted.",
+    "src": [
+     7
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "It lasted about three months.",
+    "src": [
+     7
+    ]
+   },
+   {
+    "t": "Italy has run this way 33 times in all, but not once since then.",
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "What is a confidence vote?",
+   "a": [
+    {
+     "t": "The government tells parliament: pass this text as it is, or we resign.",
+     "src": []
+    },
+    {
+     "t": "It ends debate on amendments, which is why governments use it when time is short.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "What if the deadline is missed?",
+   "a": [
+    {
+     "t": "The country runs on a provisional budget: each month the state may spend a twelfth of the yearly plan, while salaries are paid as normal.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "The constitution allows it for four months at most.",
+     "src": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Do I gain anything from the tax cut?",
+   "a": [
+    {
+     "t": "Only if your taxable income is above €50,000.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The most you can save is €500 a year, or about €42 a month.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Italy’s parliament is choosing how the country will spend its money next year.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "It has to agree by the last day of December.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "If it is late, the government can spend only a little each month.",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "call": {
+  "id": "it-budget-2027-by-31-dec",
+  "question": "Will the Senate pass the budget by 31 December?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-29T08:00:00Z",
+  "settledBy": "The Senate’s final vote.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "See what it does to your pay",
+   "detail": "Budget Lab, with your own income",
+   "url": "app:budget-lab"
+  },
+  "books": [
+   {
+    "bookId": "force-of-destiny",
+    "why": "Why the Italian state has always found it hard to be believed when it asks for money, told from unification to our time."
+   }
+  ],
+  "longread": null
+ },
+ "question": "Should a law that sets a year of taxes pass on a confidence vote after four hours of debate, or is speed the fair price of a deadline?",
+ "keywords": [
+  "manovra",
+  "legge di bilancio",
+  "fiducia",
+  "camera",
+  "senato",
+  "ciriani",
+  "giorgetti",
+  "irpef",
+  "budget law"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "ANSA, via Il Nord Est",
+   "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
+   "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "The Social Post",
+   "title": "Manovra 2027, il governo pone la fiducia dopo il ritorno lampo in commissione",
+   "url": "https://www.thesocialpost.it/2026/12/20/manovra-2027-il-governo-pone-la-fiducia-dopo-il-ritorno-lampo-in-commissione/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Corriere Nazionale, with DIRE",
+   "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
+   "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "TiConsiglio",
+   "title": "Legge di Bilancio 2027",
+   "url": "https://www.ticonsiglio.com/legge-di-bilancio-2027/",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Open",
+   "title": "Manovra 2027, il governo ottiene la fiducia alla Camera",
+   "url": "https://www.open.online/2026/12/21/manovra-2027-fiducia-governo-camera-voto-finale/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Il Politico Web",
+   "title": "Manovra 2027, fiducia il 21 e voto finale il 22 dicembre",
+   "url": "https://www.ilpoliticoweb.it/manovra-2027-camera-fiducia-voto-finale-22-dicembre/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Sky TG24",
+   "title": "Manovra, cos'è l'esercizio provvisorio di bilancio, che in Italia è già stato adottato 33 volte",
+   "url": "https://tg24.sky.it/economia/2022/12/12/esercizio-provvisorio-bilancio-italia",
+   "date": "2022-12-12",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-21T20:34:00Z",
+ "readMinutes": 1,
+ "path": "stories/italy-budget-2027-confidence.json"
+}
