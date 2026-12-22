@@ -332,7 +332,6 @@
      "lat": 46.48,
      "lng": 30.72,
      "share": 46,
-     "how": "by ship and rail",
      "note": "The war has cut this line more than once"
     },
     {
@@ -340,16 +339,14 @@
      "iso2": "HU",
      "lat": 47.16,
      "lng": 19.5,
-     "share": 21,
-     "how": "overland"
+     "share": 21
     },
     {
      "name": "Bulgaria",
      "iso2": "BG",
      "lat": 43.2,
      "lng": 27.91,
-     "share": 19,
-     "how": "overland"
+     "share": 19
     },
     {
      "name": "Others",
@@ -391,7 +388,7 @@
      "note": "Ecuador and Guinea are growing fastest"
     }
    ],
-   "note": "Shares of the cocoa beans that Europe imports. The chocolate itself is mostly made in Europe.",
+   "note": "Shares of the cocoa beans that Europe imports.",
    "source": {
     "title": "CBI, on data from Eurostat and Trade Map: cocoa trade statistics",
     "url": "https://www.cbi.eu/market-information/cocoa/trade-statistics"
