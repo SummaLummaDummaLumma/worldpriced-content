@@ -547,5 +547,8 @@
   }
  ],
  "money": null,
- "path": "stories/serbia-baric-blast-russia.json"
+ "path": "stories/serbia-baric-blast-russia.json",
+ "follow": {
+  "topic": "sabotage-europe"
+ }
 }

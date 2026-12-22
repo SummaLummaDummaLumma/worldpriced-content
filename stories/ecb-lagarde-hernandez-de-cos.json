@@ -563,5 +563,8 @@
    }
   ]
  },
- "path": "stories/ecb-lagarde-hernandez-de-cos.json"
+ "path": "stories/ecb-lagarde-hernandez-de-cos.json",
+ "follow": {
+  "topic": "interest-rates"
+ }
 }

@@ -1,0 +1,4008 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-22T01:01:00Z",
+ "groups": [
+  {
+   "id": "conflicts",
+   "name": "Wars and conflicts",
+   "symbol": "shield.lefthalf.filled",
+   "topics": [
+    {
+     "id": "gaza",
+     "name": "Gaza",
+     "note": "The ceasefire, the aid and who governs next",
+     "match": [
+      "gaza",
+      "rafah",
+      "khan younis",
+      "hamas",
+      "unrwa",
+      "deir al balah"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Gaza"
+      ],
+      "es": [
+       "Gaza"
+      ],
+      "fr": [
+       "Gaza"
+      ],
+      "de": [
+       "Gaza",
+       "Gazastreifen"
+      ],
+      "pt": [
+       "Gaza"
+      ],
+      "ar": [
+       "غزة"
+      ]
+     },
+     "countries": [
+      "PS",
+      "IL"
+     ],
+     "room": "gaza-aid-ceasefire",
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "ukraine",
+     "name": "The war in Ukraine",
+     "note": "The front, the talks and the power cuts",
+     "match": [
+      "ukraine",
+      "ukrainian",
+      "kyiv",
+      "kharkiv",
+      "donetsk",
+      "zaporizhzhia",
+      "zelensky",
+      "zelenskyy",
+      "kherson"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "guerra in Ucraina",
+       "Ucraina"
+      ],
+      "es": [
+       "guerra en Ucrania",
+       "Ucrania"
+      ],
+      "fr": [
+       "guerre en Ukraine",
+       "Ukraine"
+      ],
+      "de": [
+       "Ukraine Krieg",
+       "Ukraine"
+      ],
+      "pt": [
+       "guerra na Ucrânia",
+       "Ucrânia"
+      ],
+      "ar": [
+       "أوكرانيا"
+      ]
+     },
+     "countries": [
+      "UA",
+      "RU"
+     ],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "iran-hormuz",
+     "name": "Iran and the Strait of Hormuz",
+     "note": "The strait, the talks and your energy bill",
+     "match": [
+      "iran",
+      "iranian",
+      "tehran",
+      "hormuz",
+      "irgc",
+      "khamenei"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Iran",
+       "Hormuz"
+      ],
+      "es": [
+       "Irán",
+       "Ormuz"
+      ],
+      "fr": [
+       "Iran",
+       "Ormuz"
+      ],
+      "de": [
+       "Iran",
+       "Hormus"
+      ],
+      "pt": [
+       "Irã",
+       "Ormuz"
+      ],
+      "ar": [
+       "إيران",
+       "هرمز"
+      ]
+     },
+     "countries": [
+      "IR",
+      "IL",
+      "US",
+      "QA",
+      "AE",
+      "OM"
+     ],
+     "room": "iran-hormuz-energy",
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "sudan",
+     "name": "Sudan",
+     "note": "The largest displacement in the world",
+     "match": [
+      "sudan",
+      "sudanese",
+      "darfur",
+      "khartoum",
+      "el fasher",
+      "nyala",
+      "omdurman",
+      "rapid support forces"
+     ],
+     "not": [
+      "south sudan"
+     ],
+     "words": {
+      "it": [
+       "Sudan",
+       "Darfur"
+      ],
+      "es": [
+       "Sudán",
+       "Darfur"
+      ],
+      "fr": [
+       "Soudan",
+       "Darfour"
+      ],
+      "de": [
+       "Sudan",
+       "Darfur"
+      ],
+      "pt": [
+       "Sudão",
+       "Darfur"
+      ],
+      "ar": [
+       "السودان",
+       "دارفور"
+      ]
+     },
+     "countries": [
+      "SD",
+      "TD"
+     ],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "west-bank",
+     "name": "The West Bank",
+     "note": "Settlements, raids and daily life",
+     "match": [
+      "west bank",
+      "jenin",
+      "nablus",
+      "hebron",
+      "ramallah",
+      "settlers",
+      "tulkarm"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Cisgiordania"
+      ],
+      "es": [
+       "Cisjordania"
+      ],
+      "fr": [
+       "Cisjordanie"
+      ],
+      "de": [
+       "Westjordanland"
+      ],
+      "pt": [
+       "Cisjordânia"
+      ],
+      "ar": [
+       "الضفة الغربية"
+      ]
+     },
+     "countries": [
+      "PS",
+      "IL"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "lebanon",
+     "name": "Lebanon",
+     "note": "The south, the army and the economy",
+     "match": [
+      "lebanon",
+      "lebanese",
+      "beirut",
+      "hezbollah",
+      "litani"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Libano"
+      ],
+      "es": [
+       "Líbano"
+      ],
+      "fr": [
+       "Liban"
+      ],
+      "de": [
+       "Libanon"
+      ],
+      "pt": [
+       "Líbano"
+      ],
+      "ar": [
+       "لبنان"
+      ]
+     },
+     "countries": [
+      "LB"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "syria",
+     "name": "Syria",
+     "note": "Rebuilding after the war",
+     "match": [
+      "syria",
+      "syrian",
+      "damascus",
+      "aleppo",
+      "idlib"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Siria"
+      ],
+      "es": [
+       "Siria"
+      ],
+      "fr": [
+       "Syrie"
+      ],
+      "de": [
+       "Syrien"
+      ],
+      "pt": [
+       "Síria"
+      ],
+      "ar": [
+       "سوريا"
+      ]
+     },
+     "countries": [
+      "SY"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "black-sea",
+     "name": "The Black Sea",
+     "note": "Merchant ships, grain and drones",
+     "match": [
+      "black sea",
+      "bosporus",
+      "bosphorus",
+      "odesa",
+      "odessa",
+      "novorossiysk",
+      "constanta"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Mar Nero"
+      ],
+      "es": [
+       "mar Negro"
+      ],
+      "fr": [
+       "mer Noire"
+      ],
+      "de": [
+       "Schwarzes Meer"
+      ],
+      "pt": [
+       "Mar Negro"
+      ]
+     },
+     "countries": [
+      "UA",
+      "RU",
+      "TR",
+      "RO",
+      "BG"
+     ],
+     "room": "black-sea-shipping",
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "red-sea",
+     "name": "Yemen and the Red Sea",
+     "note": "The Houthis and the way to Suez",
+     "match": [
+      "yemen",
+      "yemeni",
+      "houthi",
+      "houthis",
+      "red sea",
+      "bab el mandeb",
+      "sanaa"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Yemen",
+       "Mar Rosso"
+      ],
+      "es": [
+       "Yemen",
+       "mar Rojo"
+      ],
+      "fr": [
+       "Yémen",
+       "mer Rouge"
+      ],
+      "de": [
+       "Jemen",
+       "Rotes Meer"
+      ],
+      "pt": [
+       "Iêmen",
+       "Mar Vermelho"
+      ],
+      "ar": [
+       "اليمن"
+      ]
+     },
+     "countries": [
+      "YE"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "congo",
+     "name": "Eastern Congo",
+     "note": "M23, Rwanda and the minerals",
+     "match": [
+      "dr congo",
+      "drc",
+      "goma",
+      "m23",
+      "kivu",
+      "bukavu",
+      "kinshasa"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Congo M23"
+      ],
+      "es": [
+       "Congo M23"
+      ],
+      "fr": [
+       "RDC M23",
+       "Goma"
+      ],
+      "de": [
+       "Kongo M23"
+      ],
+      "pt": [
+       "Congo M23"
+      ]
+     },
+     "countries": [
+      "CD",
+      "RW"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "sahel",
+     "name": "The Sahel",
+     "note": "Mali, Burkina Faso and Niger",
+     "match": [
+      "sahel",
+      "mali",
+      "burkina faso",
+      "niger",
+      "jnim",
+      "bamako"
+     ],
+     "not": [
+      "nigeria"
+     ],
+     "words": {
+      "it": [
+       "Sahel",
+       "Mali"
+      ],
+      "es": [
+       "Sahel",
+       "Malí"
+      ],
+      "fr": [
+       "Sahel",
+       "Mali",
+       "Burkina Faso"
+      ],
+      "de": [
+       "Sahel",
+       "Mali"
+      ],
+      "pt": [
+       "Sahel",
+       "Mali"
+      ]
+     },
+     "countries": [
+      "ML",
+      "BF",
+      "NE"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "myanmar",
+     "name": "Myanmar",
+     "note": "The civil war and the Rohingya",
+     "match": [
+      "myanmar",
+      "rohingya",
+      "rakhine",
+      "naypyidaw",
+      "mandalay"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Myanmar"
+      ],
+      "es": [
+       "Myanmar"
+      ],
+      "fr": [
+       "Birmanie"
+      ],
+      "de": [
+       "Myanmar"
+      ],
+      "pt": [
+       "Mianmar"
+      ]
+     },
+     "countries": [
+      "MM",
+      "BD"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "taiwan",
+     "name": "Taiwan and China",
+     "note": "Drills, chips and diplomacy",
+     "match": [
+      "taiwan",
+      "taiwanese",
+      "taipei",
+      "taiwan strait"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Taiwan"
+      ],
+      "es": [
+       "Taiwán"
+      ],
+      "fr": [
+       "Taïwan"
+      ],
+      "de": [
+       "Taiwan"
+      ],
+      "pt": [
+       "Taiwan"
+      ]
+     },
+     "countries": [
+      "TW",
+      "CN"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "koreas",
+     "name": "The two Koreas",
+     "note": "Missiles, soldiers and talks",
+     "match": [
+      "north korea",
+      "pyongyang",
+      "kim jong un",
+      "korean peninsula"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Corea del Nord"
+      ],
+      "es": [
+       "Corea del Norte"
+      ],
+      "fr": [
+       "Corée du Nord"
+      ],
+      "de": [
+       "Nordkorea"
+      ],
+      "pt": [
+       "Coreia do Norte"
+      ]
+     },
+     "countries": [
+      "KP",
+      "KR"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "haiti",
+     "name": "Haiti",
+     "note": "Gangs, aid and a missing state",
+     "match": [
+      "haiti",
+      "haitian",
+      "port au prince",
+      "port-au-prince"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Haiti"
+      ],
+      "es": [
+       "Haití"
+      ],
+      "fr": [
+       "Haïti"
+      ],
+      "de": [
+       "Haiti"
+      ],
+      "pt": [
+       "Haiti"
+      ]
+     },
+     "countries": [
+      "HT"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "horn-of-africa",
+     "name": "The Horn of Africa",
+     "note": "Ethiopia, Eritrea and Somalia",
+     "match": [
+      "ethiopia",
+      "eritrea",
+      "somalia",
+      "tigray",
+      "mogadishu",
+      "al shabaab",
+      "somaliland"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Etiopia",
+       "Somalia"
+      ],
+      "es": [
+       "Etiopía",
+       "Somalia"
+      ],
+      "fr": [
+       "Éthiopie",
+       "Somalie"
+      ],
+      "de": [
+       "Äthiopien",
+       "Somalia"
+      ],
+      "pt": [
+       "Etiópia",
+       "Somália"
+      ]
+     },
+     "countries": [
+      "ET",
+      "ER",
+      "SO"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "sabotage-europe",
+     "name": "Sabotage in Europe",
+     "note": "Fires, cables and who is behind them",
+     "match": [
+      "sabotage",
+      "undersea cable",
+      "hybrid attack",
+      "barič",
+      "baric"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "sabotaggio"
+      ],
+      "es": [
+       "sabotaje"
+      ],
+      "fr": [
+       "sabotage"
+      ],
+      "de": [
+       "Sabotage"
+      ],
+      "pt": [
+       "sabotagem"
+      ]
+     },
+     "countries": [
+      "RS",
+      "PL",
+      "DE",
+      "FI",
+      "EE"
+     ],
+     "room": "serbia-baric-blast",
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "nato",
+     "name": "NATO and Europe’s defence",
+     "note": "Spending, soldiers and the American guarantee",
+     "match": [
+      "nato",
+      "rearmament",
+      "defence spending",
+      "defense spending",
+      "conscription"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Nato"
+      ],
+      "es": [
+       "OTAN"
+      ],
+      "fr": [
+       "Otan"
+      ],
+      "de": [
+       "Nato"
+      ],
+      "pt": [
+       "Otan"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "nuclear-weapons",
+     "name": "Nuclear weapons",
+     "note": "Tests, treaties and enrichment",
+     "match": [
+      "iaea",
+      "uranium enrichment",
+      "nuclear warhead",
+      "nuclear test",
+      "nuclear weapons"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "armi nucleari"
+      ],
+      "es": [
+       "armas nucleares"
+      ],
+      "fr": [
+       "armes nucléaires"
+      ],
+      "de": [
+       "Atomwaffen"
+      ],
+      "pt": [
+       "armas nucleares"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "disasters",
+   "name": "Natural disasters",
+   "symbol": "tornado",
+   "topics": [
+    {
+     "id": "natural-disasters",
+     "name": "All natural disasters",
+     "note": "Every serious one, on one map",
+     "match": [
+      "earthquake",
+      "flood",
+      "floods",
+      "flooding",
+      "hurricane",
+      "typhoon",
+      "cyclone",
+      "volcano",
+      "eruption",
+      "wildfire",
+      "wildfires",
+      "tsunami",
+      "landslide",
+      "avalanche"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "terremoto",
+       "alluvione",
+       "eruzione"
+      ],
+      "es": [
+       "terremoto",
+       "inundaciones",
+       "erupción"
+      ],
+      "fr": [
+       "séisme",
+       "inondations",
+       "éruption"
+      ],
+      "de": [
+       "Erdbeben",
+       "Hochwasser",
+       "Vulkanausbruch"
+      ],
+      "pt": [
+       "terremoto",
+       "enchentes",
+       "erupção"
+      ],
+      "ar": [
+       "زلزال",
+       "فيضانات"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "gdacs"
+      },
+      {
+       "type": "usgs"
+      },
+      {
+       "type": "eonet"
+      },
+      {
+       "type": "ingv"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "earthquakes",
+     "name": "Earthquakes",
+     "note": "Size, depth and who felt it",
+     "match": [
+      "earthquake",
+      "quake",
+      "magnitude",
+      "aftershock",
+      "aftershocks",
+      "seismic"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "terremoto"
+      ],
+      "es": [
+       "terremoto"
+      ],
+      "fr": [
+       "séisme"
+      ],
+      "de": [
+       "Erdbeben"
+      ],
+      "pt": [
+       "terremoto"
+      ],
+      "ar": [
+       "زلزال"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "usgs"
+      },
+      {
+       "type": "ingv"
+      },
+      {
+       "type": "gdacs"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "storms",
+     "name": "Hurricanes, typhoons and cyclones",
+     "note": "Where they are heading",
+     "match": [
+      "hurricane",
+      "typhoon",
+      "cyclone",
+      "tropical storm",
+      "medicane"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "uragano",
+       "tifone",
+       "ciclone"
+      ],
+      "es": [
+       "huracán",
+       "tifón",
+       "ciclón"
+      ],
+      "fr": [
+       "ouragan",
+       "typhon",
+       "cyclone"
+      ],
+      "de": [
+       "Hurrikan",
+       "Taifun",
+       "Zyklon"
+      ],
+      "pt": [
+       "furacão",
+       "tufão",
+       "ciclone"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "gdacs"
+      },
+      {
+       "type": "eonet"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "floods",
+     "name": "Floods",
+     "note": "Rivers, rain and the damage",
+     "match": [
+      "flood",
+      "floods",
+      "flooding",
+      "flash flood",
+      "dam burst"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "alluvione",
+       "esondazione"
+      ],
+      "es": [
+       "inundaciones"
+      ],
+      "fr": [
+       "inondations",
+       "crue"
+      ],
+      "de": [
+       "Hochwasser",
+       "Überschwemmung"
+      ],
+      "pt": [
+       "enchentes",
+       "inundações"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "gdacs"
+      },
+      {
+       "type": "eonet"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "volcanoes",
+     "name": "Volcanoes",
+     "note": "Eruptions and alerts",
+     "match": [
+      "volcano",
+      "volcanic",
+      "eruption",
+      "lava",
+      "ash cloud"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "vulcano",
+       "eruzione"
+      ],
+      "es": [
+       "volcán",
+       "erupción"
+      ],
+      "fr": [
+       "volcan",
+       "éruption"
+      ],
+      "de": [
+       "Vulkan",
+       "Vulkanausbruch"
+      ],
+      "pt": [
+       "vulcão",
+       "erupção"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "eonet"
+      },
+      {
+       "type": "gdacs"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "campi-flegrei",
+     "name": "Campi Flegrei and Vesuvius",
+     "note": "The restless ground under Naples",
+     "match": [
+      "campi flegrei",
+      "phlegraean",
+      "vesuvius",
+      "pozzuoli"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Campi Flegrei",
+       "Vesuvio"
+      ],
+      "es": [
+       "Campi Flegrei"
+      ],
+      "fr": [
+       "champs Phlégréens"
+      ],
+      "de": [
+       "Phlegräische Felder"
+      ],
+      "pt": [
+       "Campi Flegrei"
+      ]
+     },
+     "countries": [
+      "IT"
+     ],
+     "room": null,
+     "feeds": [
+      {
+       "type": "ingv"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "wildfires",
+     "name": "Wildfires",
+     "note": "Where it is burning now",
+     "match": [
+      "wildfire",
+      "wildfires",
+      "bushfire",
+      "forest fire",
+      "forest fires"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "incendi boschivi"
+      ],
+      "es": [
+       "incendios forestales"
+      ],
+      "fr": [
+       "feux de forêt",
+       "incendies"
+      ],
+      "de": [
+       "Waldbrand"
+      ],
+      "pt": [
+       "incêndios florestais"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "gdacs"
+      },
+      {
+       "type": "eonet"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "heat-drought",
+     "name": "Heat and drought",
+     "note": "Records, rivers and harvests",
+     "match": [
+      "heatwave",
+      "heat wave",
+      "drought",
+      "record temperature",
+      "record heat"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "siccità",
+       "ondata di caldo"
+      ],
+      "es": [
+       "sequía",
+       "ola de calor"
+      ],
+      "fr": [
+       "sécheresse",
+       "canicule"
+      ],
+      "de": [
+       "Dürre",
+       "Hitzewelle"
+      ],
+      "pt": [
+       "seca",
+       "onda de calor"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "gdacs"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "landslides",
+     "name": "Landslides and avalanches",
+     "note": "Mountains on the move",
+     "match": [
+      "landslide",
+      "mudslide",
+      "avalanche",
+      "rockfall"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "frana",
+       "valanga"
+      ],
+      "es": [
+       "deslizamiento",
+       "avalancha"
+      ],
+      "fr": [
+       "glissement de terrain",
+       "avalanche"
+      ],
+      "de": [
+       "Erdrutsch",
+       "Lawine"
+      ],
+      "pt": [
+       "deslizamento",
+       "avalanche"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "name": "Money and prices",
+   "symbol": "banknote",
+   "topics": [
+    {
+     "id": "interest-rates",
+     "name": "Interest rates",
+     "note": "The ECB, the Fed and your mortgage",
+     "match": [
+      "ecb",
+      "european central bank",
+      "federal reserve",
+      "bank of england",
+      "interest rate",
+      "interest rates",
+      "rate cut",
+      "rate hike",
+      "lagarde"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "tassi di interesse",
+       "Bce"
+      ],
+      "es": [
+       "tipos de interés",
+       "BCE"
+      ],
+      "fr": [
+       "taux d’intérêt",
+       "BCE"
+      ],
+      "de": [
+       "Leitzins",
+       "EZB"
+      ],
+      "pt": [
+       "taxa de juros",
+       "BCE"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "inflation",
+     "name": "Inflation",
+     "note": "What prices did, and why",
+     "match": [
+      "inflation",
+      "consumer prices",
+      "cost of living",
+      "price rises"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "inflazione"
+      ],
+      "es": [
+       "inflación"
+      ],
+      "fr": [
+       "inflation"
+      ],
+      "de": [
+       "Inflation"
+      ],
+      "pt": [
+       "inflação"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "energy-bills",
+     "name": "Energy bills",
+     "note": "Gas, power and what you pay",
+     "match": [
+      "energy bills",
+      "gas prices",
+      "electricity prices",
+      "power prices",
+      "lng",
+      "gas storage"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "bollette",
+       "prezzo del gas"
+      ],
+      "es": [
+       "precio de la luz",
+       "gas"
+      ],
+      "fr": [
+       "facture d’énergie",
+       "prix du gaz"
+      ],
+      "de": [
+       "Strompreis",
+       "Gaspreis"
+      ],
+      "pt": [
+       "conta de luz",
+       "preço do gás"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "oil",
+     "name": "Oil",
+     "note": "Barrels, OPEC and the pump",
+     "match": [
+      "oil price",
+      "oil prices",
+      "brent",
+      "opec",
+      "crude"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "petrolio",
+       "Opec"
+      ],
+      "es": [
+       "petróleo",
+       "OPEP"
+      ],
+      "fr": [
+       "pétrole",
+       "Opep"
+      ],
+      "de": [
+       "Ölpreis",
+       "Opec"
+      ],
+      "pt": [
+       "petróleo",
+       "Opep"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "food-prices",
+     "name": "Food prices",
+     "note": "From the field to the till",
+     "match": [
+      "food prices",
+      "grocery prices",
+      "wheat price",
+      "olive oil",
+      "coffee price",
+      "cocoa price"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "prezzi alimentari",
+       "carrello della spesa"
+      ],
+      "es": [
+       "precio de los alimentos"
+      ],
+      "fr": [
+       "prix alimentaires"
+      ],
+      "de": [
+       "Lebensmittelpreise"
+      ],
+      "pt": [
+       "preço dos alimentos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "housing",
+     "name": "Rents and homes",
+     "note": "Prices, mortgages and who can buy",
+     "match": [
+      "housing crisis",
+      "house prices",
+      "rents",
+      "mortgage rates",
+      "home sales"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "affitti",
+       "prezzi delle case",
+       "mutui"
+      ],
+      "es": [
+       "alquiler",
+       "vivienda"
+      ],
+      "fr": [
+       "loyers",
+       "logement",
+       "immobilier"
+      ],
+      "de": [
+       "Mieten",
+       "Immobilienpreise"
+      ],
+      "pt": [
+       "aluguel",
+       "habitação"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "jobs-pay",
+     "name": "Jobs and pay",
+     "note": "Who hires, who cuts, what it pays",
+     "match": [
+      "unemployment",
+      "layoffs",
+      "job cuts",
+      "wages",
+      "minimum wage",
+      "jobs report"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "occupazione",
+       "salari",
+       "licenziamenti"
+      ],
+      "es": [
+       "empleo",
+       "salarios",
+       "despidos"
+      ],
+      "fr": [
+       "chômage",
+       "salaires",
+       "licenciements"
+      ],
+      "de": [
+       "Arbeitsmarkt",
+       "Löhne",
+       "Stellenabbau"
+      ],
+      "pt": [
+       "emprego",
+       "salários",
+       "demissões"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "trade",
+     "name": "Trade and tariffs",
+     "note": "Who taxes whose goods",
+     "match": [
+      "tariff",
+      "tariffs",
+      "trade war",
+      "trade deal",
+      "wto",
+      "customs duties"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "dazi"
+      ],
+      "es": [
+       "aranceles"
+      ],
+      "fr": [
+       "droits de douane"
+      ],
+      "de": [
+       "Zölle"
+      ],
+      "pt": [
+       "tarifas"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "taxes-budgets",
+     "name": "Taxes and budgets",
+     "note": "What governments take and spend",
+     "match": [
+      "budget",
+      "tax cut",
+      "tax rise",
+      "deficit",
+      "public debt",
+      "bond yields"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "manovra",
+       "legge di bilancio",
+       "tasse"
+      ],
+      "es": [
+       "presupuestos",
+       "impuestos"
+      ],
+      "fr": [
+       "budget",
+       "impôts"
+      ],
+      "de": [
+       "Haushalt",
+       "Steuern"
+      ],
+      "pt": [
+       "orçamento",
+       "impostos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "markets",
+     "name": "Stock markets",
+     "note": "The big moves and the reasons",
+     "match": [
+      "stocks",
+      "stock market",
+      "wall street",
+      "s&p 500",
+      "nasdaq",
+      "ftse",
+      "shares fall",
+      "shares rise"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Borsa",
+       "Piazza Affari"
+      ],
+      "es": [
+       "Bolsa",
+       "Ibex"
+      ],
+      "fr": [
+       "Bourse",
+       "CAC 40"
+      ],
+      "de": [
+       "Börse",
+       "Dax"
+      ],
+      "pt": [
+       "Bolsa",
+       "Ibovespa"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "crypto",
+     "name": "Bitcoin and crypto",
+     "note": "Prices, rules and collapses",
+     "match": [
+      "bitcoin",
+      "crypto",
+      "cryptocurrency",
+      "ethereum",
+      "stablecoin"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "bitcoin",
+       "criptovalute"
+      ],
+      "es": [
+       "bitcoin",
+       "criptomonedas"
+      ],
+      "fr": [
+       "bitcoin",
+       "cryptomonnaies"
+      ],
+      "de": [
+       "Bitcoin",
+       "Kryptowährung"
+      ],
+      "pt": [
+       "bitcoin",
+       "criptomoedas"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "gold",
+     "name": "Gold",
+     "note": "The oldest shelter",
+     "match": [
+      "gold price",
+      "gold prices",
+      "bullion"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "prezzo dell’oro"
+      ],
+      "es": [
+       "precio del oro"
+      ],
+      "fr": [
+       "cours de l’or"
+      ],
+      "de": [
+       "Goldpreis"
+      ],
+      "pt": [
+       "preço do ouro"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "pensions",
+     "name": "Pensions",
+     "note": "When you can stop, and on how much",
+     "match": [
+      "pension",
+      "pensions",
+      "retirement age"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "pensioni"
+      ],
+      "es": [
+       "pensiones"
+      ],
+      "fr": [
+       "retraites"
+      ],
+      "de": [
+       "Rente"
+      ],
+      "pt": [
+       "aposentadoria",
+       "pensões"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "shipping",
+     "name": "Shipping and supply chains",
+     "note": "The routes your things take",
+     "match": [
+      "shipping",
+      "container ships",
+      "suez",
+      "panama canal",
+      "supply chain",
+      "freight rates"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Suez",
+       "trasporto marittimo"
+      ],
+      "es": [
+       "canal de Suez",
+       "transporte marítimo"
+      ],
+      "fr": [
+       "canal de Suez",
+       "transport maritime"
+      ],
+      "de": [
+       "Suezkanal",
+       "Seefracht"
+      ],
+      "pt": [
+       "canal de Suez",
+       "transporte marítimo"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "name": "Politics and elections",
+   "symbol": "building.columns",
+   "topics": [
+    {
+     "id": "italian-politics",
+     "name": "Italian politics",
+     "note": "The road to the vote in 2027",
+     "match": [
+      "meloni",
+      "schlein",
+      "italian government",
+      "palazzo chigi",
+      "italian parliament",
+      "salvini",
+      "tajani"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "governo Meloni",
+       "Schlein",
+       "Parlamento"
+      ]
+     },
+     "countries": [
+      "IT"
+     ],
+     "room": "italy-votes-2027",
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "european-union",
+     "name": "The European Union",
+     "note": "What Brussels decides for you",
+     "match": [
+      "european commission",
+      "european parliament",
+      "eu leaders",
+      "brussels",
+      "von der leyen",
+      "european council"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Commissione europea",
+       "Unione europea"
+      ],
+      "es": [
+       "Comisión Europea",
+       "Unión Europea"
+      ],
+      "fr": [
+       "Commission européenne",
+       "Union européenne"
+      ],
+      "de": [
+       "EU Kommission",
+       "Europäische Union"
+      ],
+      "pt": [
+       "Comissão Europeia",
+       "União Europeia"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "us-politics",
+     "name": "American politics",
+     "note": "The White House, Congress and the courts",
+     "match": [
+      "white house",
+      "congress",
+      "senate",
+      "supreme court",
+      "trump",
+      "republicans",
+      "democrats"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Casa Bianca",
+       "Trump"
+      ],
+      "es": [
+       "Casa Blanca",
+       "Trump"
+      ],
+      "fr": [
+       "Maison Blanche",
+       "Trump"
+      ],
+      "de": [
+       "Weißes Haus",
+       "Trump"
+      ],
+      "pt": [
+       "Casa Branca",
+       "Trump"
+      ]
+     },
+     "countries": [
+      "US"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "uk-politics",
+     "name": "British politics",
+     "note": "Westminster in plain words",
+     "match": [
+      "downing street",
+      "westminster",
+      "labour party",
+      "house of commons",
+      "reform uk",
+      "chancellor"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "governo britannico"
+      ],
+      "es": [
+       "gobierno británico"
+      ],
+      "fr": [
+       "gouvernement britannique"
+      ],
+      "de": [
+       "britische Regierung"
+      ],
+      "pt": [
+       "governo britânico"
+      ]
+     },
+     "countries": [
+      "GB"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "french-politics",
+     "name": "French politics",
+     "note": "The race for the Élysée",
+     "match": [
+      "élysée",
+      "elysee",
+      "macron",
+      "national rally",
+      "french parliament",
+      "french president"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "presidenziali Francia",
+       "Macron"
+      ],
+      "es": [
+       "elecciones Francia",
+       "Macron"
+      ],
+      "fr": [
+       "présidentielle",
+       "Assemblée nationale"
+      ],
+      "de": [
+       "Frankreich Wahl",
+       "Macron"
+      ],
+      "pt": [
+       "eleições França",
+       "Macron"
+      ]
+     },
+     "countries": [
+      "FR"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "german-politics",
+     "name": "German politics",
+     "note": "Berlin and its coalition",
+     "match": [
+      "bundestag",
+      "merz",
+      "afd",
+      "german government",
+      "german chancellor"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "governo tedesco",
+       "Merz"
+      ],
+      "es": [
+       "gobierno alemán",
+       "Merz"
+      ],
+      "fr": [
+       "gouvernement allemand",
+       "Merz"
+      ],
+      "de": [
+       "Bundesregierung",
+       "Bundestag"
+      ],
+      "pt": [
+       "governo alemão",
+       "Merz"
+      ]
+     },
+     "countries": [
+      "DE"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "spanish-politics",
+     "name": "Spanish politics",
+     "note": "Madrid, Catalonia and the rest",
+     "match": [
+      "spanish government",
+      "sanchez",
+      "sánchez",
+      "catalonia",
+      "pp leader",
+      "vox"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "governo spagnolo",
+       "Sánchez"
+      ],
+      "es": [
+       "Gobierno",
+       "Congreso",
+       "Sánchez"
+      ],
+      "fr": [
+       "gouvernement espagnol"
+      ],
+      "de": [
+       "spanische Regierung"
+      ],
+      "pt": [
+       "governo espanhol"
+      ]
+     },
+     "countries": [
+      "ES"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "russia",
+     "name": "Russia",
+     "note": "The Kremlin, the economy and dissent",
+     "match": [
+      "russia",
+      "kremlin",
+      "putin",
+      "moscow"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Russia",
+       "Cremlino"
+      ],
+      "es": [
+       "Rusia",
+       "Kremlin"
+      ],
+      "fr": [
+       "Russie",
+       "Kremlin"
+      ],
+      "de": [
+       "Russland",
+       "Kreml"
+      ],
+      "pt": [
+       "Rússia",
+       "Kremlin"
+      ]
+     },
+     "countries": [
+      "RU"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "china",
+     "name": "China",
+     "note": "Power, trade and the slowdown",
+     "match": [
+      "china",
+      "beijing",
+      "xi jinping",
+      "chinese economy"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Cina",
+       "Pechino"
+      ],
+      "es": [
+       "China",
+       "Pekín"
+      ],
+      "fr": [
+       "Chine",
+       "Pékin"
+      ],
+      "de": [
+       "China",
+       "Peking"
+      ],
+      "pt": [
+       "China",
+       "Pequim"
+      ]
+     },
+     "countries": [
+      "CN"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "india",
+     "name": "India",
+     "note": "The largest democracy at work",
+     "match": [
+      "india",
+      "modi",
+      "new delhi",
+      "indian economy"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "India",
+       "Modi"
+      ],
+      "es": [
+       "India",
+       "Modi"
+      ],
+      "fr": [
+       "Inde",
+       "Modi"
+      ],
+      "de": [
+       "Indien",
+       "Modi"
+      ],
+      "pt": [
+       "Índia",
+       "Modi"
+      ]
+     },
+     "countries": [
+      "IN"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "turkey",
+     "name": "Turkey",
+     "note": "Ankara, the lira and the courts",
+     "match": [
+      "turkey",
+      "türkiye",
+      "erdogan",
+      "erdoğan",
+      "ankara",
+      "imamoglu",
+      "imamoğlu"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Turchia",
+       "Erdogan"
+      ],
+      "es": [
+       "Turquía",
+       "Erdogan"
+      ],
+      "fr": [
+       "Turquie",
+       "Erdogan"
+      ],
+      "de": [
+       "Türkei",
+       "Erdogan"
+      ],
+      "pt": [
+       "Turquia",
+       "Erdogan"
+      ]
+     },
+     "countries": [
+      "TR"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "venezuela",
+     "name": "Venezuela",
+     "note": "Caracas, oil and who rules",
+     "match": [
+      "venezuela",
+      "venezuelan",
+      "caracas",
+      "maduro"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Venezuela"
+      ],
+      "es": [
+       "Venezuela"
+      ],
+      "fr": [
+       "Venezuela"
+      ],
+      "de": [
+       "Venezuela"
+      ],
+      "pt": [
+       "Venezuela"
+      ]
+     },
+     "countries": [
+      "VE"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "elections",
+     "name": "Elections everywhere",
+     "note": "Who votes next, and who won",
+     "match": [
+      "election",
+      "elections",
+      "ballot",
+      "exit poll",
+      "runoff",
+      "turnout"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "elezioni"
+      ],
+      "es": [
+       "elecciones"
+      ],
+      "fr": [
+       "élections"
+      ],
+      "de": [
+       "Wahlen"
+      ],
+      "pt": [
+       "eleições"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "united-nations",
+     "name": "The United Nations",
+     "note": "Votes, vetoes and missions",
+     "match": [
+      "united nations",
+      "security council",
+      "un general assembly",
+      "guterres",
+      "secretary general"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Nazioni Unite",
+       "Consiglio di sicurezza"
+      ],
+      "es": [
+       "Naciones Unidas",
+       "Consejo de Seguridad"
+      ],
+      "fr": [
+       "Nations unies",
+       "Conseil de sécurité"
+      ],
+      "de": [
+       "Vereinte Nationen",
+       "Sicherheitsrat"
+      ],
+      "pt": [
+       "Nações Unidas",
+       "Conselho de Segurança"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "corruption",
+     "name": "Corruption and the courts",
+     "note": "Trials of the powerful",
+     "match": [
+      "corruption",
+      "bribery",
+      "embezzlement",
+      "fraud trial",
+      "money laundering"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "corruzione",
+       "tangenti"
+      ],
+      "es": [
+       "corrupción",
+       "soborno"
+      ],
+      "fr": [
+       "corruption",
+       "pots de vin"
+      ],
+      "de": [
+       "Korruption",
+       "Bestechung"
+      ],
+      "pt": [
+       "corrupção",
+       "suborno"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "people-rights",
+   "name": "People and rights",
+   "symbol": "figure.2.arms.open",
+   "topics": [
+    {
+     "id": "migration",
+     "name": "Migration",
+     "note": "Routes, rules and the people on them",
+     "match": [
+      "migrants",
+      "migration",
+      "asylum",
+      "refugees",
+      "small boats",
+      "deportation",
+      "border"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "migranti",
+       "sbarchi",
+       "asilo"
+      ],
+      "es": [
+       "migrantes",
+       "asilo"
+      ],
+      "fr": [
+       "migrants",
+       "asile"
+      ],
+      "de": [
+       "Migration",
+       "Asyl"
+      ],
+      "pt": [
+       "migrantes",
+       "asilo"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/migrants-and-refugees/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "hunger-aid",
+     "name": "Hunger and aid",
+     "note": "Where food runs out, and who helps",
+     "match": [
+      "famine",
+      "hunger",
+      "malnutrition",
+      "world food programme",
+      "humanitarian aid"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "fame",
+       "carestia",
+       "aiuti umanitari"
+      ],
+      "es": [
+       "hambruna",
+       "ayuda humanitaria"
+      ],
+      "fr": [
+       "famine",
+       "aide humanitaire"
+      ],
+      "de": [
+       "Hungersnot",
+       "humanitäre Hilfe"
+      ],
+      "pt": [
+       "fome",
+       "ajuda humanitária"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "human-rights",
+     "name": "Human rights",
+     "note": "Laws, abuses and courts",
+     "match": [
+      "human rights",
+      "war crimes",
+      "international criminal court",
+      "amnesty international",
+      "torture"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "diritti umani"
+      ],
+      "es": [
+       "derechos humanos"
+      ],
+      "fr": [
+       "droits humains"
+      ],
+      "de": [
+       "Menschenrechte"
+      ],
+      "pt": [
+       "direitos humanos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/human-rights/feed/rss.xml"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "women",
+     "name": "Women’s rights",
+     "note": "Pay, safety and power",
+     "match": [
+      "women’s rights",
+      "gender pay gap",
+      "abortion",
+      "femicide",
+      "domestic violence"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "femminicidio",
+       "diritti delle donne"
+      ],
+      "es": [
+       "derechos de las mujeres",
+       "feminicidio"
+      ],
+      "fr": [
+       "droits des femmes",
+       "féminicide"
+      ],
+      "de": [
+       "Frauenrechte",
+       "Femizid"
+      ],
+      "pt": [
+       "direitos das mulheres",
+       "feminicídio"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/women/feed/rss.xml"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "press-freedom",
+     "name": "Press freedom",
+     "note": "Reporters, censors and courts",
+     "match": [
+      "press freedom",
+      "journalist killed",
+      "journalist jailed",
+      "reporters without borders",
+      "censorship"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "libertà di stampa"
+      ],
+      "es": [
+       "libertad de prensa"
+      ],
+      "fr": [
+       "liberté de la presse"
+      ],
+      "de": [
+       "Pressefreiheit"
+      ],
+      "pt": [
+       "liberdade de imprensa"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "education",
+     "name": "Schools and universities",
+     "note": "Who learns, and who pays",
+     "match": [
+      "school",
+      "schools",
+      "university",
+      "universities",
+      "students",
+      "tuition fees",
+      "teachers"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "scuola",
+       "università"
+      ],
+      "es": [
+       "educación",
+       "universidad"
+      ],
+      "fr": [
+       "école",
+       "université"
+      ],
+      "de": [
+       "Schule",
+       "Universität"
+      ],
+      "pt": [
+       "educação",
+       "universidade"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "strikes",
+     "name": "Strikes and protests",
+     "note": "Who stops work, and why",
+     "match": [
+      "strike",
+      "strikes",
+      "walkout",
+      "protest",
+      "protests",
+      "demonstration"
+     ],
+     "not": [
+      "air strike",
+      "airstrike",
+      "drone strike",
+      "missile strike"
+     ],
+     "words": {
+      "it": [
+       "sciopero",
+       "proteste"
+      ],
+      "es": [
+       "huelga",
+       "protestas"
+      ],
+      "fr": [
+       "grève",
+       "manifestation"
+      ],
+      "de": [
+       "Streik",
+       "Protest"
+      ],
+      "pt": [
+       "greve",
+       "protestos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "vatican",
+     "name": "The Pope and the Vatican",
+     "note": "The Church and its billion",
+     "match": [
+      "pope",
+      "vatican",
+      "holy see",
+      "cardinal",
+      "conclave"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "Papa",
+       "Vaticano"
+      ],
+      "es": [
+       "papa",
+       "Vaticano"
+      ],
+      "fr": [
+       "pape",
+       "Vatican"
+      ],
+      "de": [
+       "Papst",
+       "Vatikan"
+      ],
+      "pt": [
+       "papa",
+       "Vaticano"
+      ]
+     },
+     "countries": [
+      "VA"
+     ],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "planet",
+   "name": "Climate and nature",
+   "symbol": "leaf",
+   "topics": [
+    {
+     "id": "climate",
+     "name": "Climate change",
+     "note": "The heat, the promises and the bill",
+     "match": [
+      "climate change",
+      "global warming",
+      "emissions",
+      "net zero",
+      "paris agreement",
+      "cop31",
+      "cop32"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "cambiamento climatico"
+      ],
+      "es": [
+       "cambio climático"
+      ],
+      "fr": [
+       "changement climatique"
+      ],
+      "de": [
+       "Klimawandel"
+      ],
+      "pt": [
+       "mudança climática"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml"
+      }
+     ],
+     "suggest": true
+    },
+    {
+     "id": "clean-energy",
+     "name": "Clean energy",
+     "note": "Sun, wind, batteries and grids",
+     "match": [
+      "solar power",
+      "wind power",
+      "renewables",
+      "renewable energy",
+      "battery storage",
+      "heat pump"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "rinnovabili",
+       "fotovoltaico"
+      ],
+      "es": [
+       "energías renovables"
+      ],
+      "fr": [
+       "énergies renouvelables"
+      ],
+      "de": [
+       "erneuerbare Energien"
+      ],
+      "pt": [
+       "energias renováveis"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "nuclear-energy",
+     "name": "Nuclear energy",
+     "note": "New reactors and old ones",
+     "match": [
+      "nuclear power",
+      "reactor",
+      "small modular reactor",
+      "nuclear plant",
+      "fusion energy"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "nucleare",
+       "reattori"
+      ],
+      "es": [
+       "energía nuclear"
+      ],
+      "fr": [
+       "nucléaire",
+       "réacteur"
+      ],
+      "de": [
+       "Atomkraft"
+      ],
+      "pt": [
+       "energia nuclear"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "oceans",
+     "name": "Oceans and ice",
+     "note": "Seas, reefs and glaciers",
+     "match": [
+      "ocean",
+      "coral reef",
+      "sea level",
+      "glacier",
+      "arctic",
+      "antarctic",
+      "sea ice"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "oceani",
+       "ghiacciai"
+      ],
+      "es": [
+       "océanos",
+       "glaciares"
+      ],
+      "fr": [
+       "océans",
+       "glaciers"
+      ],
+      "de": [
+       "Ozeane",
+       "Gletscher"
+      ],
+      "pt": [
+       "oceanos",
+       "geleiras"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "animals",
+     "name": "Animals and wild places",
+     "note": "What is lost, what is coming back",
+     "match": [
+      "wildlife",
+      "endangered species",
+      "extinction",
+      "biodiversity",
+      "rewilding",
+      "rainforest",
+      "amazon rainforest"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "biodiversità",
+       "specie a rischio"
+      ],
+      "es": [
+       "biodiversidad",
+       "especies en peligro"
+      ],
+      "fr": [
+       "biodiversité",
+       "espèces menacées"
+      ],
+      "de": [
+       "Artenschutz",
+       "Biodiversität"
+      ],
+      "pt": [
+       "biodiversidade",
+       "espécies ameaçadas"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "water-air",
+     "name": "Water and clean air",
+     "note": "What you drink and breathe",
+     "match": [
+      "air pollution",
+      "air quality",
+      "smog",
+      "water shortage",
+      "drinking water",
+      "pfas",
+      "microplastics"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "smog",
+       "inquinamento",
+       "Pfas"
+      ],
+      "es": [
+       "contaminación",
+       "agua potable"
+      ],
+      "fr": [
+       "pollution",
+       "eau potable",
+       "Pfas"
+      ],
+      "de": [
+       "Luftverschmutzung",
+       "Trinkwasser",
+       "PFAS"
+      ],
+      "pt": [
+       "poluição",
+       "água potável"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "farming",
+     "name": "Farming and food",
+     "note": "Harvests, farmers and what we eat",
+     "match": [
+      "farmers",
+      "harvest",
+      "crop",
+      "agriculture",
+      "fertiliser",
+      "fertilizer",
+      "livestock"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "agricoltori",
+       "raccolto"
+      ],
+      "es": [
+       "agricultores",
+       "cosecha"
+      ],
+      "fr": [
+       "agriculteurs",
+       "récolte"
+      ],
+      "de": [
+       "Landwirte",
+       "Ernte"
+      ],
+      "pt": [
+       "agricultores",
+       "colheita"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Science and space",
+   "symbol": "sparkles",
+   "topics": [
+    {
+     "id": "space",
+     "name": "Space",
+     "note": "Launches, moons and telescopes",
+     "match": [
+      "nasa",
+      "spacex",
+      "esa",
+      "rocket launch",
+      "astronaut",
+      "astronauts",
+      "moon mission",
+      "artemis",
+      "space station",
+      "webb telescope"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "spazio",
+       "Nasa",
+       "astronauti"
+      ],
+      "es": [
+       "espacio",
+       "NASA",
+       "astronautas"
+      ],
+      "fr": [
+       "espace",
+       "Nasa",
+       "astronautes"
+      ],
+      "de": [
+       "Raumfahrt",
+       "Nasa",
+       "Astronauten"
+      ],
+      "pt": [
+       "espaço",
+       "Nasa",
+       "astronautas"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "discoveries",
+     "name": "Discoveries",
+     "note": "New results that hold up",
+     "match": [
+      "scientists",
+      "study finds",
+      "researchers",
+      "discovery",
+      "physicists"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "scoperta scientifica",
+       "ricercatori"
+      ],
+      "es": [
+       "descubrimiento",
+       "científicos"
+      ],
+      "fr": [
+       "découverte scientifique",
+       "chercheurs"
+      ],
+      "de": [
+       "Forscher",
+       "Entdeckung"
+      ],
+      "pt": [
+       "descoberta",
+       "cientistas"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "archaeology",
+     "name": "Archaeology and history",
+     "note": "What the ground gives back",
+     "match": [
+      "archaeologists",
+      "archaeology",
+      "ancient",
+      "excavation",
+      "fossil",
+      "pompeii",
+      "mummy"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "archeologia",
+       "Pompei"
+      ],
+      "es": [
+       "arqueología"
+      ],
+      "fr": [
+       "archéologie"
+      ],
+      "de": [
+       "Archäologie"
+      ],
+      "pt": [
+       "arqueologia"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "genetics",
+     "name": "Genes and medicine of tomorrow",
+     "note": "Editing, cloning and cures",
+     "match": [
+      "gene therapy",
+      "crispr",
+      "genome",
+      "stem cells",
+      "gene editing"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "terapia genica",
+       "genoma"
+      ],
+      "es": [
+       "terapia génica",
+       "genoma"
+      ],
+      "fr": [
+       "thérapie génique",
+       "génome"
+      ],
+      "de": [
+       "Gentherapie",
+       "Genom"
+      ],
+      "pt": [
+       "terapia genética",
+       "genoma"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "symbol": "heart",
+   "topics": [
+    {
+     "id": "outbreaks",
+     "name": "Outbreaks",
+     "note": "New infections, checked with the WHO",
+     "match": [
+      "outbreak",
+      "epidemic",
+      "pandemic",
+      "ebola",
+      "mpox",
+      "bird flu",
+      "h5n1",
+      "measles",
+      "cholera"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "epidemia",
+       "focolaio"
+      ],
+      "es": [
+       "brote",
+       "epidemia"
+      ],
+      "fr": [
+       "épidémie"
+      ],
+      "de": [
+       "Ausbruch",
+       "Epidemie"
+      ],
+      "pt": [
+       "surto",
+       "epidemia"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [
+      {
+       "type": "rss",
+       "url": "https://news.un.org/feed/subscribe/en/news/topic/health/feed/rss.xml"
+      }
+     ],
+     "suggest": false
+    },
+    {
+     "id": "medicine",
+     "name": "Treatments and cures",
+     "note": "What works, and who can afford it",
+     "match": [
+      "cancer",
+      "alzheimer",
+      "vaccine",
+      "clinical trial",
+      "new drug",
+      "weight loss drug"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "cura",
+       "tumore",
+       "vaccino"
+      ],
+      "es": [
+       "cáncer",
+       "tratamiento",
+       "vacuna"
+      ],
+      "fr": [
+       "cancer",
+       "traitement",
+       "vaccin"
+      ],
+      "de": [
+       "Krebs",
+       "Therapie",
+       "Impfstoff"
+      ],
+      "pt": [
+       "câncer",
+       "tratamento",
+       "vacina"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "mental-health",
+     "name": "Mental health",
+     "note": "Minds, screens and help",
+     "match": [
+      "mental health",
+      "depression",
+      "anxiety",
+      "loneliness",
+      "burnout"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "salute mentale"
+      ],
+      "es": [
+       "salud mental"
+      ],
+      "fr": [
+       "santé mentale"
+      ],
+      "de": [
+       "psychische Gesundheit"
+      ],
+      "pt": [
+       "saúde mental"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "healthcare",
+     "name": "Hospitals and care",
+     "note": "Waiting lists, staff and costs",
+     "match": [
+      "hospital",
+      "hospitals",
+      "nhs",
+      "waiting lists",
+      "health service",
+      "doctors",
+      "nurses"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "sanità",
+       "liste d’attesa",
+       "ospedali"
+      ],
+      "es": [
+       "sanidad",
+       "hospitales"
+      ],
+      "fr": [
+       "hôpital",
+       "santé publique"
+      ],
+      "de": [
+       "Krankenhaus",
+       "Gesundheitswesen"
+      ],
+      "pt": [
+       "saúde pública",
+       "hospitais"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "food-sleep",
+     "name": "Food, sleep and living longer",
+     "note": "Advice with evidence behind it",
+     "match": [
+      "longevity",
+      "ultra processed food",
+      "diet study",
+      "sleep study",
+      "exercise study",
+      "life expectancy"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "longevità",
+       "alimentazione"
+      ],
+      "es": [
+       "longevidad",
+       "alimentación"
+      ],
+      "fr": [
+       "longévité",
+       "alimentation"
+      ],
+      "de": [
+       "Langlebigkeit",
+       "Ernährung"
+      ],
+      "pt": [
+       "longevidade",
+       "alimentação"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "technology",
+   "name": "Technology",
+   "symbol": "cpu",
+   "topics": [
+    {
+     "id": "ai",
+     "name": "Artificial intelligence",
+     "note": "Models, rules and jobs",
+     "match": [
+      "artificial intelligence",
+      "openai",
+      "chatgpt",
+      "anthropic",
+      "ai act",
+      "ai model",
+      "chatbot",
+      "generative ai"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "intelligenza artificiale"
+      ],
+      "es": [
+       "inteligencia artificial"
+      ],
+      "fr": [
+       "intelligence artificielle"
+      ],
+      "de": [
+       "künstliche Intelligenz"
+      ],
+      "pt": [
+       "inteligência artificial"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": true
+    },
+    {
+     "id": "chips",
+     "name": "Chips",
+     "note": "The factories behind everything",
+     "match": [
+      "semiconductor",
+      "semiconductors",
+      "chipmaker",
+      "tsmc",
+      "nvidia",
+      "asml"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "semiconduttori",
+       "chip"
+      ],
+      "es": [
+       "semiconductores",
+       "chips"
+      ],
+      "fr": [
+       "semi conducteurs",
+       "puces"
+      ],
+      "de": [
+       "Halbleiter",
+       "Chips"
+      ],
+      "pt": [
+       "semicondutores",
+       "chips"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "social-media",
+     "name": "Social media",
+     "note": "Apps, teenagers and the law",
+     "match": [
+      "tiktok",
+      "instagram",
+      "facebook",
+      "social media ban",
+      "social media",
+      "snapchat"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "social network",
+       "TikTok"
+      ],
+      "es": [
+       "redes sociales",
+       "TikTok"
+      ],
+      "fr": [
+       "réseaux sociaux",
+       "TikTok"
+      ],
+      "de": [
+       "soziale Medien",
+       "TikTok"
+      ],
+      "pt": [
+       "redes sociais",
+       "TikTok"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "cyber",
+     "name": "Hacks and privacy",
+     "note": "Leaks, scams and who is watching",
+     "match": [
+      "cyberattack",
+      "cyber attack",
+      "ransomware",
+      "data breach",
+      "hackers",
+      "spyware"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "attacco hacker",
+       "ransomware"
+      ],
+      "es": [
+       "ciberataque",
+       "hackers"
+      ],
+      "fr": [
+       "cyberattaque",
+       "piratage"
+      ],
+      "de": [
+       "Cyberangriff",
+       "Hacker"
+      ],
+      "pt": [
+       "ataque cibernético",
+       "hackers"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "gadgets",
+     "name": "Phones and gadgets",
+     "note": "What is new and whether it matters",
+     "match": [
+      "iphone",
+      "samsung galaxy",
+      "smartphone",
+      "apple event",
+      "smart glasses",
+      "vision pro"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "iPhone",
+       "smartphone"
+      ],
+      "es": [
+       "iPhone",
+       "móvil"
+      ],
+      "fr": [
+       "iPhone",
+       "smartphone"
+      ],
+      "de": [
+       "iPhone",
+       "Smartphone"
+      ],
+      "pt": [
+       "iPhone",
+       "smartphone"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "electric-cars",
+     "name": "Electric cars",
+     "note": "Prices, batteries and China",
+     "match": [
+      "electric car",
+      "electric cars",
+      "electric vehicle",
+      "ev sales",
+      "byd",
+      "tesla"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "auto elettriche"
+      ],
+      "es": [
+       "coches eléctricos"
+      ],
+      "fr": [
+       "voitures électriques"
+      ],
+      "de": [
+       "Elektroautos"
+      ],
+      "pt": [
+       "carros elétricos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "robots",
+     "name": "Robots",
+     "note": "From warehouses to living rooms",
+     "match": [
+      "robot",
+      "robots",
+      "humanoid",
+      "robotaxi",
+      "self driving",
+      "waymo"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "robot",
+       "guida autonoma"
+      ],
+      "es": [
+       "robots",
+       "conducción autónoma"
+      ],
+      "fr": [
+       "robots",
+       "voiture autonome"
+      ],
+      "de": [
+       "Roboter",
+       "autonomes Fahren"
+      ],
+      "pt": [
+       "robôs",
+       "direção autônoma"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "name": "Culture",
+   "symbol": "theatermasks",
+   "topics": [
+    {
+     "id": "film-tv",
+     "name": "Film and television",
+     "note": "Openings, awards and series",
+     "match": [
+      "box office",
+      "oscars",
+      "film festival",
+      "netflix",
+      "new series",
+      "cannes",
+      "venice film festival"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "cinema",
+       "serie tv"
+      ],
+      "es": [
+       "cine",
+       "series"
+      ],
+      "fr": [
+       "cinéma",
+       "séries"
+      ],
+      "de": [
+       "Kino",
+       "Serien"
+      ],
+      "pt": [
+       "cinema",
+       "séries"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "music",
+     "name": "Music",
+     "note": "Albums, tours and Sanremo",
+     "match": [
+      "album",
+      "concert tour",
+      "grammy",
+      "eurovision",
+      "sanremo",
+      "singer"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "musica",
+       "Sanremo"
+      ],
+      "es": [
+       "música",
+       "concierto"
+      ],
+      "fr": [
+       "musique",
+       "concert"
+      ],
+      "de": [
+       "Musik",
+       "Konzert"
+      ],
+      "pt": [
+       "música",
+       "show"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "books-ideas",
+     "name": "Books and ideas",
+     "note": "What people are reading",
+     "match": [
+      "booker prize",
+      "nobel prize in literature",
+      "novelist",
+      "bestseller",
+      "publisher"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "libri",
+       "premio Strega"
+      ],
+      "es": [
+       "libros",
+       "premio Planeta"
+      ],
+      "fr": [
+       "livres",
+       "prix Goncourt"
+      ],
+      "de": [
+       "Bücher",
+       "Buchpreis"
+      ],
+      "pt": [
+       "livros",
+       "prêmio Jabuti"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "art-museums",
+     "name": "Art and museums",
+     "note": "Shows, thefts and auctions",
+     "match": [
+      "museum",
+      "exhibition",
+      "painting",
+      "auction",
+      "sotheby",
+      "christie’s",
+      "louvre"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "mostra",
+       "museo"
+      ],
+      "es": [
+       "museo",
+       "exposición"
+      ],
+      "fr": [
+       "musée",
+       "exposition"
+      ],
+      "de": [
+       "Museum",
+       "Ausstellung"
+      ],
+      "pt": [
+       "museu",
+       "exposição"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "food-tables",
+     "name": "Restaurants and taste",
+     "note": "Stars, chefs and Parma ham",
+     "match": [
+      "michelin",
+      "chef",
+      "restaurant",
+      "wine",
+      "parmesan",
+      "prosciutto"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "ristorante",
+       "Michelin",
+       "chef"
+      ],
+      "es": [
+       "restaurante",
+       "Michelin"
+      ],
+      "fr": [
+       "restaurant",
+       "Michelin"
+      ],
+      "de": [
+       "Restaurant",
+       "Michelin"
+      ],
+      "pt": [
+       "restaurante",
+       "Michelin"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "travel",
+     "name": "Travel",
+     "note": "Borders, fares and crowds",
+     "match": [
+      "tourism",
+      "airline",
+      "airlines",
+      "air fares",
+      "overtourism",
+      "visa",
+      "airport"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "turismo",
+       "voli"
+      ],
+      "es": [
+       "turismo",
+       "vuelos"
+      ],
+      "fr": [
+       "tourisme",
+       "vols"
+      ],
+      "de": [
+       "Tourismus",
+       "Flüge"
+      ],
+      "pt": [
+       "turismo",
+       "voos"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "fashion",
+     "name": "Fashion",
+     "note": "Houses, shows and who makes the clothes",
+     "match": [
+      "fashion week",
+      "lvmh",
+      "gucci",
+      "prada",
+      "luxury goods",
+      "shein"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "moda",
+       "sfilata"
+      ],
+      "es": [
+       "moda",
+       "desfile"
+      ],
+      "fr": [
+       "mode",
+       "défilé"
+      ],
+      "de": [
+       "Mode",
+       "Fashion Week"
+      ],
+      "pt": [
+       "moda",
+       "desfile"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    },
+    {
+     "id": "games",
+     "name": "Video games",
+     "note": "Launches, studios and players",
+     "match": [
+      "video game",
+      "video games",
+      "playstation",
+      "xbox",
+      "nintendo",
+      "gta"
+     ],
+     "not": [],
+     "words": {
+      "it": [
+       "videogiochi"
+      ],
+      "es": [
+       "videojuegos"
+      ],
+      "fr": [
+       "jeux vidéo"
+      ],
+      "de": [
+       "Videospiele"
+      ],
+      "pt": [
+       "videogames"
+      ]
+     },
+     "countries": [],
+     "room": null,
+     "feeds": [],
+     "suggest": false
+    }
+   ]
+  }
+ ]
+}

@@ -566,5 +566,8 @@
    }
   ]
  },
- "path": "stories/europe-gas-falls-bills-rise.json"
+ "path": "stories/europe-gas-falls-bills-rise.json",
+ "follow": {
+  "topic": "energy-bills"
+ }
 }

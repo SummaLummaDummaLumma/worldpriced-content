@@ -406,5 +406,8 @@
  "readMinutes": 1,
  "scale": null,
  "money": null,
- "path": "stories/gaza-barrot-aid-curbs.json"
+ "path": "stories/gaza-barrot-aid-curbs.json",
+ "follow": {
+  "topic": "gaza"
+ }
 }

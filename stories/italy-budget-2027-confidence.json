@@ -604,5 +604,8 @@
    }
   ]
  },
- "path": "stories/italy-budget-2027-confidence.json"
+ "path": "stories/italy-budget-2027-confidence.json",
+ "follow": {
+  "topic": "italian-politics"
+ }
 }

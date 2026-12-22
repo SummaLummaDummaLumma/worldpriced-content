@@ -454,5 +454,8 @@
   }
  ],
  "money": null,
- "path": "stories/sudan-nyala-market-drone-strike.json"
+ "path": "stories/sudan-nyala-market-drone-strike.json",
+ "follow": {
+  "topic": "sudan"
+ }
 }

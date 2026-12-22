@@ -733,5 +733,8 @@
    }
   ]
  },
- "path": "stories/eisenkot-trump-iran-hormuz.json"
+ "path": "stories/eisenkot-trump-iran-hormuz.json",
+ "follow": {
+  "topic": "iran-hormuz"
+ }
 }

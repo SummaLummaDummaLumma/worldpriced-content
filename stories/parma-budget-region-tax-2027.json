@@ -479,5 +479,10 @@
  "publishedAt": "2026-12-22T00:47:00Z",
  "updatedAt": "2026-12-22T00:47:00Z",
  "readMinutes": 1,
- "path": "stories/parma-budget-region-tax-2027.json"
+ "path": "stories/parma-budget-region-tax-2027.json",
+ "follow": {
+  "topic": null,
+  "place": "Parma",
+  "country": "IT"
+ }
 }
