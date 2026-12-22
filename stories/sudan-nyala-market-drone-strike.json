@@ -218,7 +218,7 @@
  "ripple": null,
  "whoDecides": [
   {
-   "name": "Sudan’s army",
+   "name": "Sudan's army",
    "role": "",
    "wants": "Had not commented on the strike",
    "date": null,
@@ -424,6 +424,14 @@
    "url": "https://www.tribuneindia.com/news/world/drone-strikes-near-sudans-nyala-reportedly-kill-dozens-rights-group-blames-army/",
    "date": "2026-12-21",
    "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia, on Istat data",
+   "title": "Regions of Italy, population on 1 January 2026",
+   "url": "https://en.wikipedia.org/wiki/Regions_of_Italy",
+   "date": "2026-10-19",
+   "official": false
   }
  ],
  "v": 2,
@@ -431,5 +439,20 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 1,
+ "scale": [
+  {
+   "t": "More than 14 million people have been displaced by this war.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "It is as if everyone in Lombardy and Emilia Romagna had to leave home.",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "money": null,
  "path": "stories/sudan-nyala-market-drone-strike.json"
 }

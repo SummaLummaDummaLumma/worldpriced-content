@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "kind": "past",
+ "id": "it-1992-07-10",
+ "institution": "Italy’s government",
+ "place": {
+  "name": "Palazzo Chigi, Rome",
+  "country": "IT",
+  "lat": 41.901,
+  "lng": 12.48,
+  "tz": "Europe/Rome"
+ },
+ "title": "The night of the bank accounts",
+ "role": "You are Giuliano Amato",
+ "date": "1992-07-10",
+ "decidesAt": "1992-07-11T02:00:00Z",
+ "brief": [
+  {
+   "t": "The state has to find 30,000 billion lire at once, and at four in the morning the last 8,000 are still missing.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The lira hangs by a thread against the German mark.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Whatever you choose, the banks open in a few hours.",
+   "src": []
+  }
+ ],
+ "numbers": [
+  {
+   "value": "30,000bn",
+   "label": "Lire to find with this package",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "8,000bn",
+   "label": "Lire still missing tonight",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "levy",
+   "label": "Take 0.6% of every bank deposit",
+   "line": "It works at once, and nobody will ever forget it.",
+   "impact": null,
+   "tag": "6,000 lire on every million"
+  },
+  {
+   "id": "borrow",
+   "label": "Borrow the rest",
+   "line": "Interest rates are already very high, and tomorrow they will be higher.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "wait",
+   "label": "Raise other taxes and wait",
+   "line": "The money arrives in months. The markets open on Monday.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "levy",
+  "text": "He took six lire in every thousand from all deposits, as they stood on 9 July.",
+  "reasons": [
+   "The idea came from the finance minister, Giovanni Goria, at four in the morning.",
+   "Years later he called it a necessary evil."
+  ],
+  "after": [
+   "In September the lira lost about 7% against the mark, and Italy left the European exchange rate mechanism days later.",
+   "In 1996 the Constitutional Court ruled that the levy was lawful."
+  ],
+  "src": [
+   1,
+   3
+  ]
+ },
+ "question": "Would you have told people the evening before?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Money.it",
+   "title": "34 anni fa, la notte in cui il Governo Amato mise le mani sui conti correnti degli italiani",
+   "url": "https://www.money.it/34-anni-fa-la-notte-in-cui-il-governo-amato-mise-le-mani-sui-conti-correnti-degli-italiani",
+   "date": "2026-07-10",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Linkiesta",
+   "title": "Prelievo sui conti correnti, ecco la volta dell'Italia",
+   "url": "https://www.linkiesta.it/2011/11/prelievo-sui-conti-correnti-ecco-la-volta-dellitalia/",
+   "date": "2011-11-05",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Corte costituzionale",
+   "title": "Sentenza 73/1996",
+   "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1996/73",
+   "date": "1996-03-12",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-22T00:05:00Z"
+}

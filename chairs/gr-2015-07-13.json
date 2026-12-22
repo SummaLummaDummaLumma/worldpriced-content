@@ -1,0 +1,133 @@
+{
+ "v": 1,
+ "kind": "past",
+ "id": "gr-2015-07-13",
+ "institution": "Greece’s government",
+ "place": {
+  "name": "Brussels, Belgium",
+  "country": "BE",
+  "lat": 50.843,
+  "lng": 4.382,
+  "tz": "Europe/Brussels"
+ },
+ "title": "Seventeen hours in Brussels",
+ "role": "You are Alexis Tsipras",
+ "date": "2015-07-13",
+ "decidesAt": "2015-07-13T07:00:00Z",
+ "brief": [
+  {
+   "t": "Eight days ago 61.3% of voters rejected the creditors’ terms, as you had asked them to.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The banks are shut and people may take out €60 a day.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Tonight the euro area offers a harsher deal.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The other door leads out of the euro.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "value": "61.3%",
+   "label": "Voted no to an easier deal than this one",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "€60",
+   "label": "What each person may withdraw in a day",
+   "src": [
+    2
+   ]
+  },
+  {
+   "value": "€50bn",
+   "label": "Deposits that left the banks in six months",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "sign",
+   "label": "Sign, and stay in the euro",
+   "line": "You break the vote you called, and the banks can open again.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "leave",
+   "label": "Leave the euro",
+   "line": "You keep your word. Savings turn into a new currency overnight.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "resign",
+   "label": "Resign and call an election",
+   "line": "Somebody else decides, in a country without cash.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "sign",
+  "text": "After seventeen hours he signed.",
+  "reasons": [
+   "He judged that keeping the country in the euro came first."
+  ],
+  "after": [
+   "His party split, and early elections followed on 20 September.",
+   "Greece drew €61.9bn of the €86bn on offer, and left the programme on 20 August 2018."
+  ],
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "question": "When a vote and a cash machine say different things, which one binds you?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Greek Reporter",
+   "title": "Tsipras and the political drama of July 2015",
+   "url": "https://greekreporter.com/2025/11/24/tsipras-political-drama-july-2015/",
+   "date": "2025-11-24",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Proto Thema",
+   "title": "101 unknown stories and testimonies about the 17 days that shook Greece",
+   "url": "https://en.protothema.gr/2025/07/05/2015-2025-101-unknown-stories-and-testimonies-about-the-17-days-that-shook-greece/",
+   "date": "2025-07-05",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "European Stability Mechanism",
+   "title": "Explainer on ESM and EFSF financial assistance for Greece",
+   "url": "https://www.esm.europa.eu/assistance/greece/explainer-esm-and-efsf-financial-assistance-greece",
+   "date": "2018-08-20",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-22T00:05:00Z"
+}

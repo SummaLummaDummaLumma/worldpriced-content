@@ -1,0 +1,101 @@
+{
+ "v": 1,
+ "kind": "past",
+ "id": "fed-1979-10-06",
+ "institution": "Federal Reserve",
+ "place": {
+  "name": "Washington, DC",
+  "country": "US",
+  "lat": 38.893,
+  "lng": -77.046,
+  "tz": "America/New_York"
+ },
+ "title": "The Saturday that broke inflation",
+ "role": "You are Paul Volcker",
+ "date": "1979-10-06",
+ "decidesAt": "1979-10-06T22:00:00Z",
+ "brief": [
+  {
+   "t": "Prices are rising at about 9% a year.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Unemployment is about 6%, and an official at the Treasury has said the Fed will give in when it reaches 7%.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Every small step so far has come too late.",
+   "src": []
+  }
+ ],
+ "numbers": [
+  {
+   "value": "9%",
+   "label": "The pace of inflation in the summer",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "6%",
+   "label": "Unemployment",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "squeeze",
+   "label": "Limit the money and let rates run",
+   "line": "Nobody knows how high they will go, and that includes you.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "step",
+   "label": "Another small rise",
+   "line": "It is what everyone expects, and what has not worked.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "jobs",
+   "label": "Wait, and protect jobs",
+   "line": "You leave the fight to somebody else.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "squeeze",
+  "text": "On a Saturday evening he announced that the Fed would control the quantity of money and let interest rates go where they had to.",
+  "reasons": [
+   "Only a shock could convince people that this time was different."
+  ],
+  "after": [
+   "The Fed’s rate reached a record 20% in late 1980.",
+   "Unemployment peaked at 10.8% in late 1982.",
+   "Inflation fell from 11.6% in March 1980 to 3.7% in 1983."
+  ],
+  "src": [
+   1
+  ]
+ },
+ "question": "Ten in every hundred without work, to end an inflation of nine. Would you pay it?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Federal Reserve History",
+   "title": "Volcker's Announcement of Anti Inflation Measures",
+   "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures",
+   "date": "2013-11-22",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-22T00:05:00Z"
+}

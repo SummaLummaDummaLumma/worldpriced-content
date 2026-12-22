@@ -1,0 +1,121 @@
+{
+ "v": 1,
+ "kind": "past",
+ "id": "ecb-2008-07-03",
+ "institution": "European Central Bank",
+ "place": {
+  "name": "Frankfurt, Germany",
+  "country": "DE",
+  "lat": 50.109,
+  "lng": 8.673,
+  "tz": "Europe/Berlin"
+ },
+ "title": "The oil shock before the storm",
+ "role": "You are Jean Claude Trichet",
+ "date": "2008-07-03",
+ "decidesAt": "2008-07-03T11:45:00Z",
+ "brief": [
+  {
+   "t": "Dear oil and food have pushed inflation to 4.0%, twice your target.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Growth was strong in the first months of the year and looks weak now.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "You fear that wages will start to chase prices.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "value": "4.0%",
+   "label": "Inflation in June",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "4.00%",
+   "label": "The main rate before the meeting",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "raise",
+   "label": "Raise to 4.25%",
+   "line": "You act on the prices you can see.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "hold",
+   "label": "Hold at 4.00%",
+   "line": "You wait to see whether the slowdown does the work.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "cut",
+   "label": "Cut to 3.75%",
+   "line": "You act on a crisis that most people do not see yet.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "raise",
+  "text": "He raised to 4.25%.",
+  "reasons": [
+   "To stop dear oil and food from spreading to wages and other prices."
+  ],
+  "after": [
+   "Three months later he cut to 3.75%, on the same day as five other central banks.",
+   "By May 2009 the rate was 1.00%."
+  ],
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "question": "The ECB faces an energy shock again. What would you want it to remember?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "European Central Bank",
+   "title": "Introductory statement, 3 July 2008",
+   "url": "https://www.ecb.europa.eu/press/pressconf/2008/html/is080703.en.html",
+   "date": "2008-07-03",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "European Central Bank",
+   "title": "Key ECB interest rates",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+   "date": "2026-12-21",
+   "official": true
+  },
+  {
+   "n": 3,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions, 8 October 2008",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2008/html/pr081008.en.html",
+   "date": "2008-10-08",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-22T00:05:00Z"
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-22T00:05:00Z",
  "chairs": [
   {
    "id": "fed-2027-01-27",
@@ -48,6 +48,86 @@
     "tz": "Europe/Berlin"
    },
    "path": "chairs/ecb-2011-11-03.json"
+  },
+  {
+   "id": "it-1992-07-10",
+   "institution": "Italy’s government",
+   "title": "The night of the bank accounts",
+   "role": "You are Giuliano Amato",
+   "date": "1992-07-10",
+   "kind": "past",
+   "place": {
+    "name": "Palazzo Chigi, Rome",
+    "country": "IT",
+    "lat": 41.901,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "path": "chairs/it-1992-07-10.json"
+  },
+  {
+   "id": "uk-1992-09-16",
+   "institution": "HM Treasury",
+   "title": "Black Wednesday",
+   "role": "You are Norman Lamont",
+   "date": "1992-09-16",
+   "kind": "past",
+   "place": {
+    "name": "Whitehall, London",
+    "country": "GB",
+    "lat": 51.504,
+    "lng": -0.127,
+    "tz": "Europe/London"
+   },
+   "path": "chairs/uk-1992-09-16.json"
+  },
+  {
+   "id": "gr-2015-07-13",
+   "institution": "Greece’s government",
+   "title": "Seventeen hours in Brussels",
+   "role": "You are Alexis Tsipras",
+   "date": "2015-07-13",
+   "kind": "past",
+   "place": {
+    "name": "Brussels, Belgium",
+    "country": "BE",
+    "lat": 50.843,
+    "lng": 4.382,
+    "tz": "Europe/Brussels"
+   },
+   "path": "chairs/gr-2015-07-13.json"
+  },
+  {
+   "id": "ecb-2008-07-03",
+   "institution": "European Central Bank",
+   "title": "The oil shock before the storm",
+   "role": "You are Jean Claude Trichet",
+   "date": "2008-07-03",
+   "kind": "past",
+   "place": {
+    "name": "Frankfurt, Germany",
+    "country": "DE",
+    "lat": 50.109,
+    "lng": 8.673,
+    "tz": "Europe/Berlin"
+   },
+   "path": "chairs/ecb-2008-07-03.json"
+  },
+  {
+   "id": "fed-1979-10-06",
+   "institution": "Federal Reserve",
+   "title": "The Saturday that broke inflation",
+   "role": "You are Paul Volcker",
+   "date": "1979-10-06",
+   "kind": "past",
+   "place": {
+    "name": "Washington, DC",
+    "country": "US",
+    "lat": 38.893,
+    "lng": -77.046,
+    "tz": "America/New_York"
+   },
+   "path": "chairs/fed-1979-10-06.json"
   }
  ]
 }

@@ -1,0 +1,530 @@
+{
+ "updatedAt": "2026-12-22T00:05:00Z",
+ "note": "Built from official averages and published prices, not one family.",
+ "kitchens": [
+  {
+   "id": "kyiv",
+   "city": "Kyiv",
+   "country": "Ukraine",
+   "iso2": "UA",
+   "lat": 50.45,
+   "lng": 30.52,
+   "tz": "Europe/Kyiv",
+   "currency": {
+    "code": "UAH",
+    "name": "hryvnia"
+   },
+   "intro": [
+    {
+     "t": "Tonight the light in this kitchen depends on a timetable.",
+     "src": []
+    },
+    {
+     "t": "Homes in Kyiv were without power for between ten and a half and fourteen and a half hours on 21 December, about twelve on average.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Hours without power on 21 December",
+     "value": "10.5 to 14.5",
+     "note": "The longest stretch lasted up to seven hours.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "label": "Electricity",
+     "value": "4.32 hryvnia per kWh",
+     "note": "The state holds this price until 30 April 2027.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "label": "Average pay in the city",
+     "value": "50,229 hryvnia a month",
+     "note": "October 2026. The national average is 33,502.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "label": "Prices over a year",
+     "value": "+12%",
+     "note": "November 2026. Vegetables rose by 14.4%.",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "tonight": [
+    {
+     "t": "Electricity here is cheap and often absent.",
+     "src": []
+    },
+    {
+     "t": "The grid operator blames damage from Russian missiles and drones.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "compare": [
+    {
+     "t": "In Italy the power bill went up and the light stayed on.",
+     "src": []
+    },
+    {
+     "t": "In Kyiv the bill stands still and the light goes out.",
+     "src": []
+    }
+   ],
+   "basket": [
+    {
+     "id": "power",
+     "label": "150 kWh of electricity",
+     "price": 648,
+     "wage": 50229,
+     "share": 1.3
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NBN, citing Ukrenergo",
+     "title": "Hourly power cuts in Kyiv and the region on 21 December",
+     "url": "https://nbnews.com.ua/kulturaua/2026/12/21/grafik-pogodynnyh-vidklyuchen-elektroenergiyi-u-kyyevi-ta-oblasti-na-21-grudnya/",
+     "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Fakty",
+     "title": "Electricity tariff for households from 1 December 2026",
+     "url": "https://fakty.com.ua/ua/ukraine/ekonomika/20261201-taryf-na-svitlo-z-1-grudnya-2026-roku-shho-zminytsya-dlya-pobutovyh-spozhyvachiv/",
+     "date": "2026-12-01",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "Minfin",
+     "title": "Average wage in Ukraine, 2026",
+     "url": "https://index.minfin.com.ua/ua/labour/salary/average/2026/",
+     "date": "2026-12-01",
+     "official": false
+    },
+    {
+     "n": 4,
+     "outlet": "Yahoo Finance",
+     "title": "Prices on Ukraine's consumer market rose by 12% in one year",
+     "url": "https://finance.yahoo.com/economy/articles/prices-ukraines-consumer-market-rose-151600545.html",
+     "date": "2026-12-09",
+     "official": false
+    }
+   ],
+   "asOf": "2026-12-22"
+  },
+  {
+   "id": "cairo",
+   "city": "Cairo",
+   "country": "Egypt",
+   "iso2": "EG",
+   "lat": 30.04,
+   "lng": 31.24,
+   "tz": "Africa/Cairo",
+   "currency": {
+    "code": "EGP",
+    "name": "Egyptian pounds"
+   },
+   "intro": [
+    {
+     "t": "Dinner here cooks on a steel bottle of gas.",
+     "src": []
+    },
+    {
+     "t": "It went up to 300 pounds on 10 December, from 275 the day before.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "label": "A bottle of cooking gas",
+     "value": "300 pounds",
+     "note": "12.5 kilos. It was 275 until 9 December.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "label": "Bread with a ration card",
+     "value": "0.20 pounds a loaf",
+     "note": "Five loaves a day for each person. Outside the ration a loaf of 80 grams may cost up to 2 pounds.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "label": "State minimum wage",
+     "value": "8,000 pounds a month",
+     "note": "Since July 2026, from 7,000.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "label": "Prices over a year",
+     "value": "+14.3%",
+     "note": "Cities, November 2026. It was 12.7% in October.",
+     "src": [
+      3
+     ]
+    }
+   ],
+   "tonight": [
+    {
+     "t": "The state budget assumed oil at $75 a barrel; it averaged about $110 in October and November.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "So fuel went up by about 10%, for the second time this year.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "compare": [
+    {
+     "t": "Filling a tank of 40 litres takes about 12% of a month on the state minimum wage.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The strait that closed is much nearer to this kitchen than to yours, and so is its price.",
+     "src": []
+    }
+   ],
+   "basket": [
+    {
+     "id": "tank",
+     "label": "40 litres of petrol",
+     "price": 980,
+     "wage": 8000,
+     "share": 12.3
+    },
+    {
+     "id": "gas",
+     "label": "A bottle of cooking gas",
+     "price": 300,
+     "wage": 8000,
+     "share": 3.8
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ahram Online",
+     "title": "Egypt raises fuel prices by up to 19% in second hike of 2026",
+     "url": "https://english.ahram.org.eg/NewsContent/3/12/585556/Business/Economy/Egypt-raises-fuel-prices-by-up-to--in-second-hike-.aspx",
+     "date": "2026-12-10",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Zawia3",
+     "title": "Fewer Meals, More Bread: How Rising Prices Changed Egyptians' Diets in 2026",
+     "url": "https://zawia3.com/en/food-affordability/",
+     "date": "2026-11-25",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "Egypt Today",
+     "title": "Egypt's annual urban inflation accelerates to 14.3% in November",
+     "url": "https://www.egypttoday.com/Article/3/151063/Egypt%E2%80%99s-annual-urban-inflation-accelerates-to-14-3-in-November",
+     "date": "2026-12-10",
+     "official": false
+    }
+   ],
+   "asOf": "2026-12-22"
+  },
+  {
+   "id": "dhaka",
+   "city": "Dhaka",
+   "country": "Bangladesh",
+   "iso2": "BD",
+   "lat": 23.81,
+   "lng": 90.41,
+   "tz": "Asia/Dhaka",
+   "currency": {
+    "code": "BDT",
+    "name": "taka"
+   },
+   "intro": [
+    {
+     "t": "The shirt you are wearing may have been sewn by someone who cooks here.",
+     "src": []
+    },
+    {
+     "t": "After weeks of protests the garment wage board raised the minimum to 17,000 taka a month on 25 November, from 12,500.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Minimum wage in garment factories",
+     "value": "17,000 taka a month",
+     "note": "Workers had asked for 30,000.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "label": "A bottle of cooking gas",
+     "value": "2,135 taka",
+     "note": "12 kilos, December 2026. It was 2,060 in November.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "label": "Prices over a year",
+     "value": "+7.97%",
+     "note": "November 2026. Food rose by 6.44%.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "label": "Share of Europe’s clothes made here",
+     "value": "21.6%",
+     "note": "EU imports in 2025, by value.",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "tonight": [
+    {
+     "t": "The gas in the bottle follows a price set in Saudi Arabia, so it rises when the Gulf is in trouble.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It went up again in December, by 75 taka.",
+     "src": [
+      2
+     ]
+    }
+   ],
+   "compare": [
+    {
+     "t": "One bottle of gas takes about 13% of the new minimum wage.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The rise in pay is worth about two bottles a month.",
+     "src": []
+    }
+   ],
+   "basket": [
+    {
+     "id": "gas",
+     "label": "A bottle of cooking gas",
+     "price": 2135,
+     "wage": 17000,
+     "share": 12.6
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Wikipedia",
+     "title": "2026 Bangladesh garment workers protests",
+     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests",
+     "date": "2026-12-07",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "The Business Standard",
+     "title": "12kg LPG cylinder price rises by Tk75 to Tk2,135 for December",
+     "url": "https://www.tbsnews.net/economy/energy/12kg-lpg-cylinder-price-rises-tk75-tk2135-december-1622161",
+     "date": "2026-12-03",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "Xinhua",
+     "title": "Bangladesh inflation rate falls to 7.97 pct in November",
+     "url": "https://english.news.cn/20261210/ad9f5e2311c7457880d74917e1d1dbe5/c.html",
+     "date": "2026-12-10",
+     "official": false
+    },
+    {
+     "n": 4,
+     "outlet": "The Daily Star, on Eurostat data",
+     "title": "Bangladesh's garment market share in the EU rises",
+     "url": "https://www.thedailystar.net/business/economy/news/bangladeshs-rmg-market-share-eu-rises-2157-4117266",
+     "date": null,
+     "official": false
+    }
+   ],
+   "asOf": "2026-12-22"
+  },
+  {
+   "id": "ohio",
+   "city": "Columbus, Ohio",
+   "country": "United States",
+   "iso2": "US",
+   "lat": 39.96,
+   "lng": -83.0,
+   "tz": "America/New_York",
+   "currency": {
+    "code": "USD",
+    "name": "dollars"
+   },
+   "intro": [
+    {
+     "t": "The price on this pump is almost back where it was a year ago.",
+     "src": []
+    },
+    {
+     "t": "Regular petrol costs $2.62 a gallon in Ohio, after $3.13 a month ago.",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "label": "Petrol",
+     "value": "$2.62 a gallon",
+     "note": "21 December 2026. A year ago it was $2.59.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "label": "Diesel",
+     "value": "$4.84 a gallon",
+     "note": "A year ago it was $3.58.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "label": "Heating with gas this winter",
+     "value": "about $615",
+     "note": "Forecast for the Midwest, November to March: 10% less than last winter.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "label": "Minimum wage",
+     "value": "$11.00 an hour",
+     "note": "It rises to $11.40 on 1 January.",
+     "src": [
+      3
+     ]
+    }
+   ],
+   "tonight": [
+    {
+     "t": "America makes its own gas, and this winter its households are forecast to pay less for it.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The same gas, shipped across the Atlantic, is what now keeps Europe warm.",
+     "src": [
+      4
+     ]
+    }
+   ],
+   "compare": [
+    {
+     "t": "Italian energy on the free market cost 30.4% more in November than a year earlier.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Here a whole winter of gas heating is worth about 56 hours at the minimum wage.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ],
+   "basket": [
+    {
+     "id": "winter",
+     "label": "A winter of gas heating",
+     "price": 615,
+     "wage": 11.0,
+     "hours": 56
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "AAA",
+     "title": "Ohio average gas prices",
+     "url": "https://gasprices.aaa.com/?state=OH",
+     "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Energy News Beat, on the EIA Winter Fuels Outlook",
+     "title": "US Gas Heat Bills Are Forecast at $640 This Winter, Down 9%",
+     "url": "https://energynewsbeat.co/natural-gas/us-gas-heat-bills-are-forecast-at-640-this-winter-down-9-europes-benchmark-hit-e96/",
+     "date": "2026-11-24",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "WKRC Cincinnati",
+     "title": "Ohio minimum wage to rise in 2027",
+     "url": "https://local12.com/news/local/ohio-minimum-wage-increase-2027-11-dollars-40-cents-hour-employment-job-cincinnati",
+     "date": "2026-09-30",
+     "official": false
+    },
+    {
+     "n": 4,
+     "outlet": "Yeni Şafak",
+     "title": "European gas prices plunge over 7% as record LNG supplies arrive",
+     "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
+     "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 5,
+     "outlet": "Istat",
+     "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
+     "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
+     "date": "2026-11-30",
+     "official": true
+    }
+   ],
+   "asOf": "2026-12-22"
+  }
+ ]
+}

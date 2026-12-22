@@ -1,0 +1,165 @@
+{
+ "updatedAt": "2026-12-22T00:05:00Z",
+ "papers": [
+  {
+   "id": "lemonde",
+   "name": "Le Monde",
+   "iso2": "FR",
+   "country": "France",
+   "language": "fr",
+   "feed": "https://www.lemonde.fr/rss/une.xml",
+   "owner": "Le Monde Group",
+   "state": false
+  },
+  {
+   "id": "spiegel",
+   "name": "Der Spiegel",
+   "iso2": "DE",
+   "country": "Germany",
+   "language": "de",
+   "feed": "https://www.spiegel.de/schlagzeilen/index.rss",
+   "owner": "Spiegel Verlag",
+   "state": false
+  },
+  {
+   "id": "elpais",
+   "name": "El País",
+   "iso2": "ES",
+   "country": "Spain",
+   "language": "es",
+   "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+   "owner": "PRISA",
+   "state": false
+  },
+  {
+   "id": "ansa",
+   "name": "ANSA",
+   "iso2": "IT",
+   "country": "Italy",
+   "language": "it",
+   "feed": "https://www.ansa.it/sito/ansait_rss.xml",
+   "owner": "A cooperative of Italian newspapers",
+   "state": false
+  },
+  {
+   "id": "folha",
+   "name": "Folha de S.Paulo",
+   "iso2": "BR",
+   "country": "Brazil",
+   "language": "pt",
+   "feed": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+   "owner": "Grupo Folha",
+   "state": false
+  },
+  {
+   "id": "nhk",
+   "name": "NHK",
+   "iso2": "JP",
+   "country": "Japan",
+   "language": "ja",
+   "feed": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+   "owner": "Public broadcaster",
+   "state": false
+  },
+  {
+   "id": "yonhap",
+   "name": "Yonhap",
+   "iso2": "KR",
+   "country": "South Korea",
+   "language": "en",
+   "feed": "https://en.yna.co.kr/RSS/news.xml",
+   "owner": "News agency with public funding",
+   "state": false
+  },
+  {
+   "id": "toi",
+   "name": "The Times of India",
+   "iso2": "IN",
+   "country": "India",
+   "language": "en",
+   "feed": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+   "owner": "The Times Group",
+   "state": false
+  },
+  {
+   "id": "dawn",
+   "name": "Dawn",
+   "iso2": "PK",
+   "country": "Pakistan",
+   "language": "en",
+   "feed": "https://www.dawn.com/feeds/home",
+   "owner": "Pakistan Herald Publications",
+   "state": false
+  },
+  {
+   "id": "chinadaily",
+   "name": "China Daily",
+   "iso2": "CN",
+   "country": "China",
+   "language": "en",
+   "feed": "https://www.chinadaily.com.cn/rss/world_rss.xml",
+   "owner": "The Communist Party of China",
+   "state": true
+  },
+  {
+   "id": "tass",
+   "name": "TASS",
+   "iso2": "RU",
+   "country": "Russia",
+   "language": "en",
+   "feed": "https://tass.com/rss/v2.xml",
+   "owner": "The Russian state",
+   "state": true
+  },
+  {
+   "id": "kyiv",
+   "name": "The Kyiv Independent",
+   "iso2": "UA",
+   "country": "Ukraine",
+   "language": "en",
+   "feed": "https://kyivindependent.com/news-archive/rss/",
+   "owner": "Its founders and readers",
+   "state": false
+  },
+  {
+   "id": "nation",
+   "name": "Nation",
+   "iso2": "KE",
+   "country": "Kenya",
+   "language": "en",
+   "feed": "https://nation.africa/service/rss/kenya/1950946/feed.rss",
+   "owner": "Nation Media Group",
+   "state": false
+  },
+  {
+   "id": "premium",
+   "name": "Premium Times",
+   "iso2": "NG",
+   "country": "Nigeria",
+   "language": "en",
+   "feed": "https://www.premiumtimesng.com/feed",
+   "owner": "Premium Times Services",
+   "state": false
+  },
+  {
+   "id": "abc",
+   "name": "ABC News",
+   "iso2": "AU",
+   "country": "Australia",
+   "language": "en",
+   "feed": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "owner": "Public broadcaster",
+   "state": false
+  },
+  {
+   "id": "clarin",
+   "name": "Clarín",
+   "iso2": "AR",
+   "country": "Argentina",
+   "language": "es",
+   "feed": "https://www.clarin.com/rss/lo-ultimo/",
+   "owner": "Grupo Clarín",
+   "state": false
+  }
+ ]
+}

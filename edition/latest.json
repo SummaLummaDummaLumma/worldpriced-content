@@ -4,7 +4,7 @@
  "slot": "evening",
  "date": "2026-12-21",
  "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-22T00:05:00Z",
  "next": {
   "slot": "morning",
   "at": "2026-12-22T05:00:00Z"
@@ -45,6 +45,32 @@
   "level": "heavy",
   "text": "A heavy day. Two wars, a blast, a budget and a central bank, in seven stories."
  },
+ "ahead": [
+  {
+   "at": "2026-12-22T05:00:00Z",
+   "label": "06:00",
+   "text": "The morning edition is ready.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-22T18:00:00Z",
+   "label": "19:00",
+   "text": "Closing speeches on Italy’s budget, live on television. The Chamber’s final vote follows.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-22T22:00:00Z",
+   "label": "23:00",
+   "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, behind closed doors.",
+   "storyId": "eisenkot-trump-iran-hormuz"
+  },
+  {
+   "at": null,
+   "label": "Wednesday",
+   "text": "The ECB’s deposit rate goes to 2.75%.",
+   "storyId": "ecb-lagarde-hernandez-de-cos"
+  }
+ ],
  "longread": "2026-12-21-energy-crisis-rate-hike",
  "better": {
   "text": "European gas fell by about a quarter in a month. It still costs about 140% more than a year ago.",

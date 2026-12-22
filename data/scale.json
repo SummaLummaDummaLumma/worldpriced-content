@@ -1,0 +1,142 @@
+{
+ "updatedAt": "2026-12-22T00:05:00Z",
+ "note": "Used to turn large numbers of people into a place you know.",
+ "people": [
+  {
+   "name": "Lombardy",
+   "population": 10065694,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Lazio",
+   "population": 5709444,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Campania",
+   "population": 5568703,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Veneto",
+   "population": 4857460,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Sicily",
+   "population": 4775194,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Emilia Romagna",
+   "population": 4477009,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Piedmont",
+   "population": 4255006,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Apulia",
+   "population": 3865277,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Tuscany",
+   "population": 3659222,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Calabria",
+   "population": 1827571,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Sardinia",
+   "population": 1554490,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Liguria",
+   "population": 1511988,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Marche",
+   "population": 1479832,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Abruzzo",
+   "population": 1267222,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Friuli Venezia Giulia",
+   "population": 1193496,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Trentino South Tyrol",
+   "population": 1090818,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Umbria",
+   "population": 850627,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Basilicata",
+   "population": 525281,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Molise",
+   "population": 285940,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "the Aosta Valley",
+   "population": 122554,
+   "kind": "region",
+   "year": 2026
+  },
+  {
+   "name": "Italy",
+   "population": 58915656,
+   "kind": "country",
+   "year": 2025
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia, on Istat data: regions of Italy on 1 January 2026",
+   "url": "https://en.wikipedia.org/wiki/Regions_of_Italy"
+  },
+  {
+   "title": "World Bank, via datasets/population",
+   "url": "https://github.com/datasets/population"
+  }
+ ]
+}

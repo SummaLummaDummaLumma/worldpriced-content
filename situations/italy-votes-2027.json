@@ -1,0 +1,216 @@
+{
+ "id": "italy-votes-2027",
+ "title": "Italy votes in 2027",
+ "status": "active",
+ "region": "europe",
+ "startedAt": "2026-10-08",
+ "updatedAt": "2026-12-22T00:05:00Z",
+ "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
+ "places": [
+  {
+   "name": "Rome",
+   "lat": 41.9,
+   "lng": 12.48
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "Parliament was elected in 2022 and its five years end in October 2027. A new vote must follow within 70 days.",
+   "confirmed": true,
+   "source": {
+    "outlet": "El Itagnol",
+    "url": "https://www.itagnol.com/2026/12/quando-si-vota-in-italia-nel-2027-le-ipotesi-sulla-data-e-gli-ultimi-sondaggi/"
+   }
+  },
+  {
+   "text": "The new electoral law has been in force since 24 October 2026. It is proportional, with a bonus for a coalition that wins more than 42% in both houses.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://en.ilsole24ore.com/art/in-vigore-nuova-legge-elettorale-premio-maggioranza-preferenze-e-candidato-premier-quello-che-c-e-sapere-AJPzLztB"
+   }
+  },
+  {
+   "text": "The bonus is 70 seats in the Chamber and 35 in the Senate, with a ceiling of 220 and 113.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/factbox-key-points-in-italy-s-new-electoral-law"
+   }
+  },
+  {
+   "text": "Parties need 3% to enter parliament and coalitions 10%.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/factbox-key-points-in-italy-s-new-electoral-law"
+   }
+  },
+  {
+   "text": "Every coalition must name its candidate for prime minister, but the president still makes the appointment.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/factbox-key-points-in-italy-s-new-electoral-law"
+   }
+  },
+  {
+   "text": "The centre left has not agreed on a leader. Elly Schlein says the largest party should lead; Giuseppe Conte wants primaries.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/new-italy-election-law-puts-fragile-opposition-unity-to-the-test"
+   }
+  },
+  {
+   "text": "A vote as early as spring, together with the local elections in May, has been suggested. No date has been set.",
+   "confirmed": false,
+   "source": {
+    "outlet": "El Itagnol",
+    "url": "https://www.itagnol.com/2026/12/quando-si-vota-in-italia-nel-2027-le-ipotesi-sulla-data-e-gli-ultimi-sondaggi/"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-17T12:00:00Z",
+   "text": "The last polling average of the year puts the centre left at 44.6% and the centre right at 42.5%.",
+   "source": {
+    "outlet": "AGI and Youtrend",
+    "url": "https://www.agi.it/politica/news/2026-12-17/supermedia-agi-youtrend-sondaggi-40457644/"
+   }
+  },
+  {
+   "time": "2026-12-10T22:30:00Z",
+   "text": "A Ghisleri poll finds 43.2% of voters undecided or planning to stay at home.",
+   "source": {
+    "outlet": "Adnkronos",
+    "url": "https://www.adnkronos.com/politica/elezioni-sondaggio-campo-largo-centrodestra_17y5v6tdLmGY13LAxndNuk"
+   }
+  },
+  {
+   "time": "2026-10-24T00:00:00Z",
+   "text": "The new electoral law comes into force.",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://en.ilsole24ore.com/art/in-vigore-nuova-legge-elettorale-premio-maggioranza-preferenze-e-candidato-premier-quello-che-c-e-sapere-AJPzLztB"
+   }
+  },
+  {
+   "time": "2026-10-09T12:00:00Z",
+   "text": "President Sergio Mattarella signs it.",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://en.ilsole24ore.com/art/in-vigore-nuova-legge-elettorale-premio-maggioranza-preferenze-e-candidato-premier-quello-che-c-e-sapere-AJPzLztB"
+   }
+  },
+  {
+   "time": "2026-10-08T12:00:00Z",
+   "text": "The Chamber gives the electoral law its final approval.",
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/factbox-key-points-in-italy-s-new-electoral-law"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Centre left",
+   "value": 44.6,
+   "unit": "%",
+   "asOf": "2026-12-17",
+   "before": 45.0,
+   "source": {
+    "title": "AGI and Youtrend: polling average",
+    "url": "https://www.agi.it/politica/news/2026-12-17/supermedia-agi-youtrend-sondaggi-40457644/"
+   }
+  },
+  {
+   "label": "Centre right",
+   "value": 42.5,
+   "unit": "%",
+   "asOf": "2026-12-17",
+   "before": 41.9,
+   "source": {
+    "title": "AGI and Youtrend: polling average",
+    "url": "https://www.agi.it/politica/news/2026-12-17/supermedia-agi-youtrend-sondaggi-40457644/"
+   }
+  },
+  {
+   "label": "Needed for the bonus",
+   "value": 42,
+   "unit": "%",
+   "asOf": "2026-10-24",
+   "before": null,
+   "source": {
+    "title": "Il Sole 24 Ore: the new electoral law",
+    "url": "https://en.ilsole24ore.com/art/in-vigore-nuova-legge-elettorale-premio-maggioranza-preferenze-e-candidato-premier-quello-che-c-e-sapere-AJPzLztB"
+   }
+  },
+  {
+   "label": "Undecided or staying at home",
+   "value": 43.2,
+   "unit": "%",
+   "asOf": "2026-12-10",
+   "before": 40.7,
+   "source": {
+    "title": "Adnkronos: Ghisleri poll",
+    "url": "https://www.adnkronos.com/politica/elezioni-sondaggio-campo-largo-centrodestra_17y5v6tdLmGY13LAxndNuk"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Giorgia Meloni",
+   "role": "Prime minister, leader of Brothers of Italy, at 27.5% in the average"
+  },
+  {
+   "name": "Elly Schlein",
+   "role": "Leader of the Democratic Party, at 20.2%"
+  },
+  {
+   "name": "Giuseppe Conte",
+   "role": "Leader of the Five Star Movement, at 12.9%, and a former prime minister"
+  },
+  {
+   "name": "Roberto Vannacci",
+   "role": "Leader of National Future, a new party to the right of the government"
+  },
+  {
+   "name": "Sergio Mattarella",
+   "role": "President, who calls the election and appoints the prime minister"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Elly Schlein",
+   "says": "The largest opposition party should lead the alliance, and primaries should settle it if others disagree.",
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/new-italy-election-law-puts-fragile-opposition-unity-to-the-test"
+   }
+  },
+  {
+   "name": "Giuseppe Conte",
+   "says": "Voters, not party leaders, should choose the candidate in primaries.",
+   "source": {
+    "outlet": "Reuters, via Internazionale",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/new-italy-election-law-puts-fragile-opposition-unity-to-the-test"
+   }
+  }
+ ],
+ "keywords": [
+  "elezioni politiche",
+  "elezioni 2027",
+  "legge elettorale",
+  "stabilicum",
+  "campo largo",
+  "centrodestra",
+  "schlein",
+  "meloni",
+  "conte",
+  "vannacci",
+  "sondaggi"
+ ],
+ "versions": []
+}

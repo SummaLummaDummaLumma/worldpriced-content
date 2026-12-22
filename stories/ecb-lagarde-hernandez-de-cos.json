@@ -511,6 +511,14 @@
    "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-interest-rates-third-133049037.html",
    "date": "2026-12-17",
    "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "European Central Bank",
+   "title": "Key ECB interest rates",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+   "date": "2026-12-21",
+   "official": true
   }
  ],
  "v": 2,
@@ -518,5 +526,42 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 1,
+ "scale": [
+  {
+   "t": "At 2.75% the deposit rate is back where it stood in February 2025.",
+   "src": [
+    10
+   ]
+  },
+  {
+   "t": "It is still well below the 4% of early 2024.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Savers",
+    "how": "New deposits and government bonds tend to pay a little more.",
+    "src": []
+   }
+  ],
+  "pays": [
+   {
+    "who": "Households with a variable mortgage",
+    "how": "Euribor averaged 2.833% in December against 2.048% a year earlier.",
+    "src": [
+     6
+    ]
+   },
+   {
+    "who": "Anyone about to borrow",
+    "how": "New loans follow the same rates up.",
+    "src": []
+   }
+  ]
+ },
  "path": "stories/ecb-lagarde-hernandez-de-cos.json"
 }

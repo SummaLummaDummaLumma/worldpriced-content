@@ -532,5 +532,39 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 1,
+ "scale": [
+  {
+   "t": "Today’s price is about a fifth of the peak of €319 in August 2022.",
+   "src": [
+    5
+   ]
+  },
+  {
+   "t": "It is also well over twice what it was a year ago.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "American exporters",
+    "how": "Europe pays more than Asia, so record cargoes come here.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "European households",
+    "how": "The average gas bill could rise by €221 in 2027, says IEEFA.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
  "path": "stories/europe-gas-falls-bills-rise.json"
 }

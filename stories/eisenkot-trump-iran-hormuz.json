@@ -348,7 +348,7 @@
    ]
   },
   {
-   "name": "Iran’s government",
+   "name": "Iran's government",
    "role": "",
    "wants": "Keeps the strait shut until the blockade ends and reparations are paid",
    "date": null,
@@ -676,6 +676,14 @@
    "url": "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74",
    "date": "2013-11-22",
    "official": true
+  },
+  {
+   "n": 12,
+   "outlet": "DataHub, on IMF PortWatch data",
+   "title": "Daily ship transits through 28 maritime chokepoints since 2019",
+   "url": "https://datahub.io/core/shipping-chokepoints",
+   "date": "2026-12-18",
+   "official": false
   }
  ],
  "v": 2,
@@ -683,5 +691,47 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 2,
+ "scale": [
+  {
+   "t": "Between 85 and 92 ships a day crossed the strait in each of the three years before the war.",
+   "src": [
+    12
+   ]
+  },
+  {
+   "t": "Since March the monthly average has been between three and 13.",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "American gas exporters",
+    "how": "Record cargoes go to Europe, where gas earns more than in Asia.",
+    "src": [
+     6
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "European households",
+    "how": "Energy on the free market cost Italians 30.4% more in November than a year earlier.",
+    "src": [
+     9
+    ]
+   },
+   {
+    "who": "Qatar",
+    "how": "Its gas plants stopped in March, and exports are only now recovering.",
+    "src": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
  "path": "stories/eisenkot-trump-iran-hormuz.json"
 }

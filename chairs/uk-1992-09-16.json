@@ -1,0 +1,122 @@
+{
+ "v": 1,
+ "kind": "past",
+ "id": "uk-1992-09-16",
+ "institution": "HM Treasury",
+ "place": {
+  "name": "Whitehall, London",
+  "country": "GB",
+  "lat": 51.504,
+  "lng": -0.127,
+  "tz": "Europe/London"
+ },
+ "title": "Black Wednesday",
+ "role": "You are Norman Lamont",
+ "date": "1992-09-16",
+ "decidesAt": "1992-09-16T18:00:00Z",
+ "brief": [
+  {
+   "t": "When Britain joined Europe’s exchange rate mechanism in 1990 it promised to keep the pound above 2.773 marks.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Since this morning the market has been selling pounds faster than the Bank of England can buy them.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Interest rates are at 10%, and the country is in recession.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "value": "2.773",
+   "label": "German marks to the pound, the floor you promised to keep",
+   "src": [
+    1
+   ]
+  },
+  {
+   "value": "10%",
+   "label": "The base rate this morning",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "options": [
+  {
+   "id": "defend",
+   "label": "Raise rates to 15% and fight on",
+   "line": "You keep the promise. Every mortgage in the country pays for it.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "leave",
+   "label": "Leave the mechanism tonight",
+   "line": "The pound falls, and so does your word.",
+   "impact": null,
+   "tag": null
+  },
+  {
+   "id": "realign",
+   "label": "Ask Europe for a lower rate",
+   "line": "You need the other governments to agree before the markets open.",
+   "impact": null,
+   "tag": null
+  }
+ ],
+ "outcome": {
+  "optionId": "leave",
+  "text": "He raised rates to 12% in the morning and promised 15%. By the evening Britain was out.",
+  "reasons": [
+   "Not even the promise of 15% stopped the selling."
+  ],
+  "after": [
+   "Rates were back at 10% the next day, and at 6% by the end of January.",
+   "The Treasury later put the cost at £3.3bn.",
+   "Growth returned while unemployment and inflation fell."
+  ],
+  "src": [
+   1,
+   2,
+   3
+  ]
+ },
+ "question": "Was it a defeat, or the start of a recovery?",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Wikipedia",
+   "title": "Black Wednesday",
+   "url": "https://en.wikipedia.org/wiki/Black_Wednesday",
+   "date": "2026-11-09",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "MoneyWeek",
+   "title": "16 September 1992: Black Wednesday sees sterling crash out of the ERM",
+   "url": "https://moneyweek.com/408262/16-september-1992-sterling-crashes-out-of-the-erm-on-black-wednesday",
+   "date": "2020-09-16",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "UK Parliament, Hansard",
+   "title": "Clearing banks, written answers, 2 February 1993",
+   "url": "https://api.parliament.uk/historic-hansard/written-answers/1993/feb/02/clearing-banks",
+   "date": "1993-02-02",
+   "official": true
+  }
+ ],
+ "updatedAt": "2026-12-22T00:05:00Z"
+}

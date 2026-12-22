@@ -541,6 +541,14 @@
    "url": "https://tg24.sky.it/economia/2022/12/12/esercizio-provvisorio-bilancio-italia",
    "date": "2022-12-12",
    "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Be Sicily Mag",
+   "title": "Ponte sullo Stretto, il calendario slitta al 2027",
+   "url": "https://www.besicilymag.it/2026/12/societa/ponte-stretto-cipess-dicembre-corte-conti-2027/",
+   "date": "2026-12-07",
+   "official": false
   }
  ],
  "v": 2,
@@ -548,5 +556,53 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 1,
+ "scale": [
+  {
+   "t": "The whole budget is worth about €26bn.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "The planned bridge over the Strait of Messina alone is costed at €13.5bn.",
+   "src": [
+    8
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Taxpayers above €50,000",
+    "how": "Up to €500 a year from the wider 33% band.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "who": "Working mothers of two or more",
+    "how": "A bonus of €100 a month with earnings of up to €40,000.",
+    "src": [
+     4
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Owners of hydroelectric plants",
+    "how": "They would give up part of their power at a capped price.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "who": "Everyone below €50,000",
+    "how": "The headline tax cut brings them nothing.",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
  "path": "stories/italy-budget-2027-confidence.json"
 }

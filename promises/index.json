@@ -1,0 +1,486 @@
+{
+ "updatedAt": "2026-12-22T00:05:00Z",
+ "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
+ "promises": [
+  {
+   "id": "it-budget-by-30-dec",
+   "who": "Italy’s government",
+   "role": "",
+   "what": "Get the 2027 budget through the Senate",
+   "by": "2026-12-30",
+   "byLabel": "By 30 December",
+   "status": "open",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-12-21",
+    "text": "The government wants final approval on 29 or 30 December.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "The Senate’s final vote, on the same text the Chamber passed.",
+   "progress": null,
+   "latest": {
+    "date": "2026-12-21",
+    "text": "The Chamber backed it in a confidence vote by 216 to 134.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": "italy-budget-2027-confidence",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Corriere Nazionale",
+     "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
+     "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
+     "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "ANSA, via Il Nord Est",
+     "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
+     "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
+     "date": "2026-12-21",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "me-close-chapters-2026",
+   "who": "Milojko Spajić",
+   "role": "Prime minister of Montenegro",
+   "what": "Close every chapter of the talks to join the EU",
+   "by": "2026-12-31",
+   "byLabel": "By the end of 2026",
+   "status": "open",
+   "altitude": "europe",
+   "countries": [
+    "ME"
+   ],
+   "made": {
+    "date": "2025-11-18",
+    "text": "“All negotiation chapters will be closed by the end of next year.”",
+    "src": [
+     1
+    ]
+   },
+   "judge": "The number of chapters closed, out of 33.",
+   "progress": {
+    "value": 27,
+    "target": 33,
+    "unit": "chapters closed",
+    "asOf": "2026-12-15"
+   },
+   "latest": {
+    "date": "2026-12-15",
+    "text": "Two more were closed, which leaves six for the last two weeks of the year.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Government of Montenegro",
+     "title": "Spajić in Brussels: All chapters to be closed by end of next year",
+     "url": "https://www.gov.me/en/article/spajic-in-brussels-all-chapters-to-be-closed-by-end-of-next-year-speed-will-not-compromise-quality",
+     "date": "2025-11-18",
+     "official": true
+    },
+    {
+     "n": 2,
+     "outlet": "The Brussels Times",
+     "title": "EU edges closer to Montenegro accession as 27 chapters provisionally closed",
+     "url": "https://www.brusselstimes.com/2451677/eu-edges-closer-to-montenegro-accession-as-27-chapters-provisionally-closed",
+     "date": "2026-12-15",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "it-messina-bridge-start",
+   "who": "Matteo Salvini",
+   "role": "Italy’s infrastructure minister",
+   "what": "Open the building sites of the bridge to Sicily",
+   "by": "2026-12-31",
+   "byLabel": "By the end of 2026",
+   "status": "late",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-08-11",
+    "text": "He said the works would open by the end of the year.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "Works begin after the court of auditors has registered the project.",
+   "progress": null,
+   "latest": {
+    "date": "2026-11-24",
+    "text": "The start moved again, to early 2027. Earlier dates were summer 2024, the end of 2024, early 2025 and autumn 2025.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Be Sicily Mag",
+     "title": "Ponte sullo Stretto, il calendario slitta al 2027",
+     "url": "https://www.besicilymag.it/2026/12/societa/ponte-stretto-cipess-dicembre-corte-conti-2027/",
+     "date": "2026-12-07",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Il Post",
+     "title": "Salvini ha imparato la lezione sui tempi del ponte sullo Stretto",
+     "url": "https://www.ilpost.it/2026/03/11/salvini-promesse-tempi-ponte-stretto/",
+     "date": "2026-03-11",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "it-recovery-plan-572",
+   "who": "Italy’s government",
+   "role": "",
+   "what": "Meet all 572 targets of the recovery plan",
+   "by": "2026-12-31",
+   "byLabel": "By the end of 2026",
+   "status": "kept",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2021-07-13",
+    "text": "The plan was agreed with the EU, with money tied to targets.",
+    "src": []
+   },
+   "judge": "The European Commission’s verdict on each request for payment.",
+   "progress": {
+    "value": 572,
+    "target": 572,
+    "unit": "targets met",
+    "asOf": "2026-12-01"
+   },
+   "latest": {
+    "date": "2026-12-01",
+    "text": "The Commission cleared the last instalment, €28.4bn out of €194.4bn. Much of the building itself is still to be finished.",
+    "src": [
+     1
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "In Terris",
+     "title": "PNRR, l'ultima rata chiude l'iter europeo di un Piano da 194,4 miliardi",
+     "url": "https://www.interris.it/editoriale/pnrr-lultima-rata-chiude-liter-europeo-di-un-piano-da-1944-miliardi/",
+     "date": "2026-12-02",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "eu-no-russian-lng-2027",
+   "who": "European Union",
+   "role": "",
+   "what": "No more Russian liquefied gas, long contracts included",
+   "by": "2027-01-01",
+   "byLabel": "From 1 January 2027",
+   "status": "open",
+   "altitude": "europe",
+   "countries": [
+    "RU"
+   ],
+   "made": {
+    "date": "2026-01-26",
+    "text": "The 27 governments adopted the ban as law.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "Whether a Russian cargo is unloaded for use in the EU after 1 January.",
+   "progress": null,
+   "latest": {
+    "date": "2026-12-18",
+    "text": "The ban stands, although stores were about 57% full in mid December, the lowest for the date since 2011.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": "europe-gas-falls-bills-rise",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "EU External Action Service",
+     "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en",
+     "date": "2026-01-26",
+     "official": true
+    },
+    {
+     "n": 2,
+     "outlet": "Financial Markets",
+     "title": "Europe loses Russian LNG under long term contracts on Jan. 1, with storage at a record low for December",
+     "url": "https://www.financialmarkets.com/article/europe-loses-russian-lng-under-long-term-contracts-on-jan-1-with-storage-at-a-re",
+     "date": "2026-12-20",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "arera-vulnerable-cut",
+   "who": "ARERA",
+   "role": "Italy’s energy regulator",
+   "what": "Cut the fixed charge on the gas bills of vulnerable customers",
+   "by": "2027-04-01",
+   "byLabel": "From April 2027",
+   "status": "open",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-12-18",
+    "text": "The plan takes the charge from about €52 to €39 a year.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "The tariff that the regulator publishes for April.",
+   "progress": null,
+   "latest": {
+    "date": "2026-12-18",
+    "text": "2.3m customers would save €13 a year each.",
+    "src": [
+     1
+    ]
+   },
+   "storyId": "europe-gas-falls-bills-rise",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Sky TG24",
+     "title": "Bollette gas 2027, nuovi aumenti in arrivo: Arera prepara tagli per clienti vulnerabili",
+     "url": "https://tg24.sky.it/economia/2026/12/18/bollette-gas-2027-aumenti-arera-taglio-vulnerabili",
+     "date": "2026-12-18",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "it-deficit-below-3",
+   "who": "Giancarlo Giorgetti",
+   "role": "Italy’s economy minister",
+   "what": "Bring the deficit below 3% of GDP in 2026",
+   "by": "2027-04-30",
+   "byLabel": "Verdict in spring 2027",
+   "status": "open",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-09-23",
+    "text": "The government stuck to its goal for 2026.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "Eurostat’s final figure for 2026, due in spring.",
+   "progress": {
+    "value": 2.9,
+    "target": 3.0,
+    "unit": "% of GDP, forecast",
+    "asOf": "2026-11-17",
+    "lowerIsBetter": true
+   },
+   "latest": {
+    "date": "2026-11-17",
+    "text": "The Commission forecasts 2.9% for 2026, then 3.5% for 2027.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Reuters, via KELO",
+     "title": "Italy sticks with commitment to keep 2026 deficit below EU 3% of GDP ceiling",
+     "url": "https://kelo.com/2026/09/23/italy-sticks-with-commitment-to-keep-2026-deficit-below-eu-3-of-gdp-ceiling/",
+     "date": "2026-09-23",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Reuters, via Yahoo Finance",
+     "title": "EU says Italy could be freed from deficit disciplinary steps in 2027",
+     "url": "https://finance.yahoo.com/news/eu-says-italy-could-freed-140629320.html",
+     "date": "2026-11-17",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "eisenkot-hamas-18-months",
+   "who": "Gadi Eisenkot",
+   "role": "Prime minister of Israel",
+   "what": "End the military and governing power of Hamas",
+   "by": "2028-06-30",
+   "byLabel": "Within 18 months",
+   "status": "open",
+   "altitude": "world",
+   "countries": [
+    "IL",
+    "PS"
+   ],
+   "made": {
+    "date": "2026-12-10",
+    "text": "He set the goal as his government took office.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "Who governs Gaza, and who is armed there, in June 2028.",
+   "progress": null,
+   "latest": {
+    "date": "2026-12-18",
+    "text": "Aid groups say little has changed on the ground so far.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": "gaza-barrot-aid-curbs",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Associated Press, via Spectrum News",
+     "title": "New Israeli leader heads to Florida to rebuild U.S. support in Trump meeting",
+     "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/21/gadi-eisenkot-israel-prime-minister-heads-to-florida-trump",
+     "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "Reuters, via Internazionale",
+     "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government",
+     "date": "2026-12-18",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "nato-5-percent-2035",
+   "who": "NATO members",
+   "role": "",
+   "what": "Spend 5% of GDP on defence and security",
+   "by": "2035-12-31",
+   "byLabel": "By 2035",
+   "status": "open",
+   "altitude": "world",
+   "countries": [
+    "IT",
+    "US",
+    "DE",
+    "FR"
+   ],
+   "made": {
+    "date": "2025-06-25",
+    "text": "At least 3.5% for core defence and up to 1.5% for related security.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "NATO’s own yearly figures, with a review in 2029.",
+   "progress": {
+    "value": 2.1,
+    "target": 3.5,
+    "unit": "% of GDP on core defence, Italy",
+    "asOf": "2026-07-07"
+   },
+   "latest": {
+    "date": "2026-07-07",
+    "text": "Five members were expected to pass 3.5% this year. Italy was put at 2.1%.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "NATO",
+     "title": "The Hague Summit Declaration",
+     "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+     "date": "2025-06-25",
+     "official": true
+    },
+    {
+     "n": 2,
+     "outlet": "Reuters, via Internazionale",
+     "title": "Five NATO members seen to spend over 3.5% of GDP on core defence this year, alliance estimates show",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/07/five-nato-members-seen-to-spend-over-3-5-of-gdp-on-core-defence-this-year-alliance-estimates-show",
+     "date": "2026-07-07",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "it-homes-100000",
+   "who": "Giorgia Meloni",
+   "role": "Prime minister of Italy",
+   "what": "Provide 100,000 homes at moderate prices",
+   "by": "2036-07-02",
+   "byLabel": "Within ten years",
+   "status": "open",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-07-02",
+    "text": "The Senate gave the housing plan its final approval, by 106 votes to 62.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "Homes handed over, not homes announced.",
+   "progress": null,
+   "latest": {
+    "date": "2026-07-02",
+    "text": "It starts with the repair of about 60,000 public homes that stand empty. Up to about €1bn is available from 2027.",
+    "src": [
+     1
+    ]
+   },
+   "storyId": null,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "il Giornale",
+     "title": "Ok definitivo al Piano Casa. Obiettivo 100mila alloggi",
+     "url": "https://www.ilgiornale.it/news/politica/ok-definitivo-piano-casa-obiettivo-100mila-alloggi-2687418.html",
+     "date": "2026-07-02",
+     "official": false
+    }
+   ]
+  }
+ ]
+}

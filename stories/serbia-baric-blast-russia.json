@@ -257,7 +257,7 @@
  "ripple": null,
  "whoDecides": [
   {
-   "name": "Serbia’s organised crime prosecutors",
+   "name": "Serbia's organised crime prosecutors",
    "role": "",
    "wants": "Lead the investigation and have asked for foreign help",
    "date": null,
@@ -519,6 +519,14 @@
    "url": "https://en.wikipedia.org/wiki/2014_Vrb%C4%9Btice_ammunition_warehouse_explosions",
    "date": "2026-12-21",
    "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "World Bank, via datasets/population",
+   "title": "Population, total",
+   "url": "https://github.com/datasets/population",
+   "date": "2025-12-31",
+   "official": true
   }
  ],
  "v": 2,
@@ -526,5 +534,18 @@
  "publishedAt": "2026-12-21T20:34:00Z",
  "updatedAt": "2026-12-21T20:34:00Z",
  "readMinutes": 1,
+ "scale": [
+  {
+   "t": "Serbia has 6.5m people, a ninth of Italy’s population.",
+   "src": [
+    7
+   ]
+  },
+  {
+   "t": "In proportion, it is as if one night had injured about 15,000 Italians and emptied a town of 54,000.",
+   "src": []
+  }
+ ],
+ "money": null,
  "path": "stories/serbia-baric-blast-russia.json"
 }
