@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T01:01:00Z",
+ "updatedAt": "2026-12-22T05:55:00Z",
  "groups": [
   {
    "id": "conflicts",
@@ -52,7 +52,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": "Gaza war"
     },
     {
      "id": "ukraine",
@@ -106,7 +107,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/region/europe/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": "Russo-Ukrainian war (2022–present)"
     },
     {
      "id": "iran-hormuz",
@@ -162,7 +164,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/region/middle-east/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": "2026 Iran war"
     },
     {
      "id": "sudan",
@@ -218,7 +221,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": "Sudanese civil war (2023–present)"
     },
     {
      "id": "west-bank",
@@ -260,7 +264,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "West Bank"
     },
     {
      "id": "lebanon",
@@ -299,7 +304,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Lebanon"
     },
     {
      "id": "syria",
@@ -338,7 +344,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Syria"
     },
     {
      "id": "black-sea",
@@ -380,7 +387,8 @@
      ],
      "room": "black-sea-shipping",
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Black Sea"
     },
     {
      "id": "red-sea",
@@ -426,7 +434,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Houthis"
     },
     {
      "id": "congo",
@@ -466,7 +475,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "March 23 Movement"
     },
     {
      "id": "sahel",
@@ -513,7 +523,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Sahel"
     },
     {
      "id": "myanmar",
@@ -550,7 +561,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Myanmar civil war (2021–present)"
     },
     {
      "id": "taiwan",
@@ -586,7 +598,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Taiwan"
     },
     {
      "id": "koreas",
@@ -622,7 +635,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "North Korea"
     },
     {
      "id": "haiti",
@@ -657,7 +671,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Haiti"
     },
     {
      "id": "horn-of-africa",
@@ -702,7 +717,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Horn of Africa"
     },
     {
      "id": "sabotage-europe",
@@ -742,7 +758,8 @@
      ],
      "room": "serbia-baric-blast",
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "nato",
@@ -776,7 +793,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "NATO"
     },
     {
      "id": "nuclear-weapons",
@@ -810,7 +828,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Nuclear weapon"
     }
    ]
   },
@@ -887,7 +906,8 @@
        "type": "ingv"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "earthquakes",
@@ -935,7 +955,8 @@
        "type": "gdacs"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "storms",
@@ -986,7 +1007,8 @@
        "type": "eonet"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "floods",
@@ -1031,7 +1053,8 @@
        "type": "eonet"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "volcanoes",
@@ -1077,7 +1100,8 @@
        "type": "gdacs"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "campi-flegrei",
@@ -1117,7 +1141,8 @@
        "type": "ingv"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Phlegraean Fields"
     },
     {
      "id": "wildfires",
@@ -1159,7 +1184,8 @@
        "type": "eonet"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "heat-drought",
@@ -1202,7 +1228,8 @@
        "type": "gdacs"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "landslides",
@@ -1240,7 +1267,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -1290,7 +1318,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "inflation",
@@ -1323,7 +1352,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "energy-bills",
@@ -1363,7 +1393,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "oil",
@@ -1402,7 +1433,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Price of oil"
     },
     {
      "id": "food-prices",
@@ -1438,7 +1470,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "housing",
@@ -1479,7 +1512,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "jobs-pay",
@@ -1524,7 +1558,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "trade",
@@ -1559,7 +1594,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "taxes-budgets",
@@ -1600,7 +1636,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "markets",
@@ -1642,7 +1679,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "crypto",
@@ -1681,7 +1719,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Bitcoin"
     },
     {
      "id": "gold",
@@ -1713,7 +1752,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Gold as an investment"
     },
     {
      "id": "pensions",
@@ -1746,7 +1786,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "shipping",
@@ -1786,7 +1827,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -1821,7 +1863,8 @@
      ],
      "room": "italy-votes-2027",
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "european-union",
@@ -1861,7 +1904,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": "European Union"
     },
     {
      "id": "us-politics",
@@ -1904,7 +1948,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "uk-politics",
@@ -1941,7 +1986,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "french-politics",
@@ -1983,7 +2029,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "german-politics",
@@ -2024,7 +2071,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "spanish-politics",
@@ -2064,7 +2112,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "russia",
@@ -2104,7 +2153,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Russia"
     },
     {
      "id": "china",
@@ -2144,7 +2194,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "China"
     },
     {
      "id": "india",
@@ -2184,7 +2235,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "India"
     },
     {
      "id": "turkey",
@@ -2227,7 +2279,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Turkey"
     },
     {
      "id": "venezuela",
@@ -2262,7 +2315,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Venezuela"
     },
     {
      "id": "elections",
@@ -2297,7 +2351,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "united-nations",
@@ -2341,7 +2396,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": "United Nations"
     },
     {
      "id": "corruption",
@@ -2380,7 +2436,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -2434,7 +2491,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/migrants-and-refugees/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "hunger-aid",
@@ -2479,7 +2537,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "human-rights",
@@ -2518,7 +2577,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/human-rights/feed/rss.xml"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "women",
@@ -2562,7 +2622,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/women/feed/rss.xml"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "press-freedom",
@@ -2596,7 +2657,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "education",
@@ -2637,7 +2699,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "strikes",
@@ -2682,7 +2745,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "vatican",
@@ -2723,7 +2787,8 @@
      ],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": "Pope Leo XIV"
     }
    ]
   },
@@ -2771,7 +2836,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml"
       }
      ],
-     "suggest": true
+     "suggest": true,
+     "wiki": "Climate change"
     },
     {
      "id": "clean-energy",
@@ -2807,7 +2873,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "nuclear-energy",
@@ -2843,7 +2910,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "oceans",
@@ -2884,7 +2952,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "animals",
@@ -2925,7 +2994,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "water-air",
@@ -2969,7 +3039,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "farming",
@@ -3010,7 +3081,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -3066,7 +3138,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": null
     },
     {
      "id": "discoveries",
@@ -3105,7 +3178,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "archaeology",
@@ -3142,7 +3216,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "genetics",
@@ -3181,7 +3256,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -3235,7 +3311,8 @@
        "url": "https://news.un.org/feed/subscribe/en/news/topic/health/feed/rss.xml"
       }
      ],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "medicine",
@@ -3280,7 +3357,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "mental-health",
@@ -3314,7 +3392,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "healthcare",
@@ -3356,7 +3435,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "food-sleep",
@@ -3396,7 +3476,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -3440,7 +3521,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": true
+     "suggest": true,
+     "wiki": "Artificial intelligence"
     },
     {
      "id": "chips",
@@ -3480,7 +3562,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "social-media",
@@ -3520,7 +3603,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "cyber",
@@ -3560,7 +3644,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "gadgets",
@@ -3600,7 +3685,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "electric-cars",
@@ -3635,7 +3721,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "robots",
@@ -3675,7 +3762,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   },
@@ -3723,7 +3811,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "music",
@@ -3763,7 +3852,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "books-ideas",
@@ -3802,7 +3892,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "art-museums",
@@ -3843,7 +3934,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "food-tables",
@@ -3884,7 +3976,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "travel",
@@ -3925,7 +4018,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "fashion",
@@ -3965,7 +4059,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     },
     {
      "id": "games",
@@ -4000,7 +4095,8 @@
      "countries": [],
      "room": null,
      "feeds": [],
-     "suggest": false
+     "suggest": false,
+     "wiki": null
     }
    ]
   }
