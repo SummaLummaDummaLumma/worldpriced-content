@@ -21,6 +21,7 @@
   ],
   "world": [
    "eisenkot-trump-iran-hormuz",
+   "un-caretaker-pollard-2027",
    "us-chip-export-law-nvidia",
    "beirut-port-blast-indictment",
    "ukraine-christmas-truce-crimea-bridge"
@@ -113,15 +114,13 @@
   }
  ],
  "date": "2026-12-22",
- "id": "2026-12-22-morning",
- "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-22T05:18:00Z",
  "stories": [
   "eisenkot-trump-iran-hormuz",
   "eu-russian-lng-ban-2027",
   "milleproroghe-2027-fines-id-cards",
   "parma-budget-region-tax-2027",
   "ukraine-christmas-truce-crimea-bridge",
+  "un-caretaker-pollard-2027",
   "us-chip-export-law-nvidia",
   "beirut-port-blast-indictment"
  ],
@@ -129,5 +128,8 @@
   "slot": "evening",
   "at": "2026-12-22T17:30:00Z"
  },
- "game": "games/2026-12-22.json"
+ "game": "games/2026-12-22.json",
+ "id": "2026-12-22-morning",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T11:37:00Z"
 }

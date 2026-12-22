@@ -1,0 +1,632 @@
+{
+ "id": "un-caretaker-pollard-2027",
+ "kicker": "United Nations",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "GY",
+  "US",
+  "RU",
+  "GB",
+  "CR",
+  "AE"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "united-nations"
+ },
+ "place": {
+  "name": "United Nations headquarters, New York",
+  "country": "US",
+  "lat": 40.749,
+  "lng": -73.968,
+  "tz": "America/New_York"
+ },
+ "headline": "Eleven votes and no winner: the UN will start 2027 with a caretaker",
+ "dek": "The Security Council could not agree on a successor to António Guterres. Catherine Pollard of Guyana takes over on 1 January, for two months at first and with little power.",
+ "certainty": {
+  "level": "clear",
+  "label": "The deadlock and the caretaker, confirmed by 3 outlets",
+  "confirmedBy": [
+   "Associated Press",
+   "Khaleej Times",
+   "Al Jazeera"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Who will lead the UN for the next five years.",
+   "Whether the caretaker’s two months will be extended."
+  ],
+  "settledBy": "A vote in the Security Council with nine in favour and no veto."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No household pays more because of this. The cost is time: a caretaker keeps the offices running but is not expected to start a peace mission."
+ },
+ "gist": [
+  {
+   "t": "The Security Council has failed eleven times since July to agree on the next secretary general of the United Nations.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Catherine Pollard, the Guyanese official who runs the UN’s management, takes over from António Guterres on 1 January.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "She is expected to stay for two months, which can be extended, and to make no appointments and no diplomatic moves of her own.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The most visible job in diplomacy will have no owner on New Year’s Day.",
+     "src": []
+    },
+    {
+     "t": "António Guterres leaves on 31 December after ten years, and the fifteen members of the Security Council have found nobody to follow him.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "They have tried eleven times since July.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "It has not happened since 1961.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The arithmetic explains it.",
+     "src": []
+    },
+    {
+     "t": "A candidate needs nine votes out of fifteen and no objection from America, Britain, China, France or Russia.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "In the last round, on 16 December, Rebeca Grynspan of Costa Rica had ten votes in favour, but two of those five were against her.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Lana Nusseibeh of the United Arab Emirates had eight, with one of the five against.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Rafael Grossi, the Argentine who runs the UN’s nuclear agency, had eight and three.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The ballot is secret, but diplomats talk.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "America and Russia are said to oppose Ms Grynspan.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "Britain is said to stand alone against Ms Nusseibeh, over the part the Emirates are accused of playing in Sudan’s war.",
+     "src": [
+      3,
+      7
+     ]
+    },
+    {
+     "t": "Abu Dhabi denies that it supported the Rapid Support Forces, one side in that war; UN experts have called the claims credible.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A chair, and little else"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "So the council turned to one of the UN’s own.",
+     "src": []
+    },
+    {
+     "t": "Catherine Pollard is 66, joined in 1989 and has run the organisation’s management since 2019.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On Monday the council recommended her, and she takes charge on 1 January.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "No woman has led the UN in its 81 years; she will be the first, if only as a stopgap.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "She is expected to keep the offices running, not to name officials or to open talks between enemies.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The UN’s Charter says nothing about what to do when the chair is empty.",
+     "src": [
+      5,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The timing is poor.",
+     "src": []
+    },
+    {
+     "t": "The organisation is short of cash: America is withholding billions of dollars in contributions, and China pays very late.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "Panama’s ambassador, whose country sits on the council, says the process “did not work” and can only weaken the UN’s image.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "January may loosen the knot.",
+     "src": []
+    },
+    {
+     "t": "Five of the fifteen seats change hands, with Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe coming in.",
+     "src": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "The five that hold a veto stay.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "votes",
+   "text": "The Security Council failed {v} times in 2026 to choose a new UN secretary general",
+   "src": [
+    1,
+    2
+   ],
+   "v": "11"
+  },
+  {
+   "id": "start",
+   "text": "Catherine Pollard of Guyana leads the UN as caretaker from {v}",
+   "src": [
+    1,
+    4
+   ],
+   "v": "1 January 2027"
+  },
+  {
+   "id": "term",
+   "text": "The UN’s caretaker is expected to serve {v} at first",
+   "src": [
+    1
+   ],
+   "v": "two months"
+  },
+  {
+   "id": "grynspan",
+   "text": "Rebeca Grynspan won {v} of 15 votes in the UN’s last round of 2026, and still lost",
+   "src": [
+    2,
+    3
+   ],
+   "v": "10"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The UN has a caretaker while wars go on in Ukraine, Sudan and the Gulf.",
+   "src": []
+  },
+  "europe": {
+   "text": "Britain is said to block one of the favourites, and two EU countries, Austria and Portugal, join the council in January.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "The five permanent members",
+   "role": "America, Britain, China, France and Russia, each with a veto",
+   "wants": "No name suits all five yet",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "The General Assembly",
+   "role": "The 193 countries that give the final approval",
+   "wants": "Has followed the council for decades",
+   "date": null,
+   "dateLabel": "After the council",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "Catherine Pollard",
+   "role": "Caretaker of the UN",
+   "wants": "Is expected to keep the offices running",
+   "date": "2027-01-01",
+   "dateLabel": "1 Jan",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should five countries be able to block the choice of the UN’s secretary general?",
+  "a": {
+   "title": "Yes, keep the veto",
+   "text": "A UN chief whom a great power rejects cannot do the job.",
+   "points": [
+    "The secretary general has no army and no taxes. Only the consent of the strongest makes the office worth something.",
+    "When America, China or Russia stop listening, mediation stops too, whoever has the title.",
+    "A veto forces a name that rivals can live with, which is what a mediator needs."
+   ]
+  },
+  "b": {
+   "title": "No, let a majority decide",
+   "text": "The UN belongs to its 193 members, not to five of them.",
+   "points": [
+    "Rebeca Grynspan had ten votes out of fifteen in December 2026 and still lost.",
+    "The ballot is secret, so a country can block a candidate and never has to say why.",
+    "An empty chair serves those who want a weak UN."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Associated Press, via The Star",
+   "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
+   "date": "2026-12-19"
+  },
+  {
+   "outlet": "Khaleej Times",
+   "title": "UN to pick caretaker chief after no deal on secretary-general: Senior diplomat",
+   "url": "https://www.khaleejtimes.com/world/un-chief-caretaker-no-consensus-lana-nusseibeh-rebeca-grynspan",
+   "date": "2026-12-19"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-12-16",
+   "text": "The eleventh round of voting fails",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "The council agrees on a caretaker",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "It recommends Catherine Pollard",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "1961",
+  "title": "U Thant steps in",
+  "text": [
+   {
+    "t": "Dag Hammarskjöld died in a plane crash on a peace mission to Congo, and the council could not agree on who should follow him.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "t": "The Soviet Union wanted three leaders in place of one.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The General Assembly made U Thant of Burma acting chief for the rest of the term.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "t": "He then got the job in full.",
+    "src": [
+     1,
+     5
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why can five countries block the rest?",
+   "a": [
+    {
+     "t": "America, Britain, China, France and Russia can each veto the council’s choice.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The General Assembly has the last word, but in recent decades that has been a formality.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What can a caretaker not do?",
+   "a": [
+    {
+     "t": "Ms Pollard is not expected to make appointments or to take diplomatic initiatives.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "When will there be a real secretary general?",
+   "a": [
+    {
+     "t": "No date is set.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A new call for candidates is possible, because Panama’s ambassador does not see how the present ones can break the deadlock.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The United Nations needs a new boss, and fifteen countries have to choose one.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They voted eleven times, but five of them can each say no, so nobody won.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Catherine Pollard will look after the office until they agree.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "call": {
+  "id": "un-secretary-general-by-2027-02-28",
+  "question": "Will the UN Security Council agree on a new secretary general by the end of February 2027?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-02-21T17:00:00Z",
+  "settledBy": "A recommendation by the UN Security Council to the General Assembly.",
+  "outcome": null
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "disorder",
+    "why": "On why the powers that built the world’s institutions now agree on so little."
+   }
+  ],
+  "longread": null
+ },
+ "question": "If five countries can leave the chair empty, who is the United Nations for: its 193 members, or the five?",
+ "scale": [
+  {
+   "t": "Ten votes out of fifteen is two thirds of the council, and it was not enough.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": [
+   {
+    "who": "The United Nations",
+    "how": "Starts the year short of cash: America withholds billions of dollars and China pays very late.",
+    "src": [
+     6
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "catherine pollard",
+  "secretary general",
+  "secretary-general",
+  "rebeca grynspan",
+  "lana nusseibeh",
+  "guterres",
+  "security council",
+  "rafael grossi",
+  "united nations",
+  "onu"
+ ],
+ "wiki": "Catherine_Pollard",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Associated Press, via The Star",
+   "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Euronews",
+   "title": "UN Security Council fails to agree on successor to António Guterres after 11th straw poll",
+   "url": "https://euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Al Monitor",
+   "title": "UN leadership vacuum looms as Nusseibeh, Grynspan fail to break deadlock",
+   "url": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock",
+   "date": "2026-12-16",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Al Jazeera",
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Al Jazeera",
+   "title": "UN set for caretaker leader: Here’s what we know",
+   "url": "https://aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Human Rights Watch",
+   "title": "UN takes key step to ease financial crisis fueled by US, China",
+   "url": "https://www.hrw.org/news/2026/07/07/un-takes-key-step-to-ease-financial-crisis-fueled-by-us-china",
+   "date": "2026-07-07",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Outlook India",
+   "title": "UN Appoints Catherine Pollard As Interim Chief Amid Deadlock Over Guterres’ Successor",
+   "url": "https://www.outlookindia.com/international/un-catherine-pollard-interim-chief-guterres-successor-deadlock",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Khaleej Times",
+   "title": "UN to pick caretaker chief after no deal on secretary-general: Senior diplomat",
+   "url": "https://www.khaleejtimes.com/world/un-chief-caretaker-no-consensus-lana-nusseibeh-rebeca-grynspan",
+   "date": "2026-12-19",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T11:37:00Z",
+ "updatedAt": "2026-12-22T11:37:00Z",
+ "readMinutes": 2,
+ "path": "stories/un-caretaker-pollard-2027.json"
+}

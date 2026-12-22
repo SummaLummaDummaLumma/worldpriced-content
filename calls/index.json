@@ -136,7 +136,22 @@
    "headline": "Lagarde’s last rate decision comes four days before she goes",
    "topic": "rates",
    "askedAt": "2026-12-21T20:34:00Z"
+  },
+  {
+   "id": "un-secretary-general-by-2027-02-28",
+   "question": "Will the UN Security Council agree on a new secretary general by the end of February 2027?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-02-21T17:00:00Z",
+   "settledBy": "A recommendation by the UN Security Council to the General Assembly.",
+   "outcome": null,
+   "storyId": "un-caretaker-pollard-2027",
+   "headline": "Eleven votes and no winner: the UN will start 2027 with a caretaker",
+   "topic": "global",
+   "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-22T06:53:00Z"
+ "updatedAt": "2026-12-22T11:37:00Z"
 }

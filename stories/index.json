@@ -1,6 +1,57 @@
 {
- "updatedAt": "2026-12-22T06:53:00Z",
+ "updatedAt": "2026-12-22T11:37:00Z",
  "stories": [
+  {
+   "id": "un-caretaker-pollard-2027",
+   "kicker": "United Nations",
+   "headline": "Eleven votes and no winner: the UN will start 2027 with a caretaker",
+   "dek": "The Security Council could not agree on a successor to António Guterres. Catherine Pollard of Guyana takes over on 1 January, for two months at first and with little power.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "GY",
+    "US",
+    "RU",
+    "GB",
+    "CR",
+    "AE"
+   ],
+   "place": {
+    "name": "United Nations headquarters, New York",
+    "country": "US",
+    "lat": 40.749,
+    "lng": -73.968,
+    "tz": "America/New_York"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The deadlock and the caretaker, confirmed by 3 outlets",
+    "unknown": [
+     "Who will lead the UN for the next five years."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T11:37:00Z",
+   "updatedAt": "2026-12-22T11:37:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "catherine pollard",
+    "secretary general",
+    "secretary-general",
+    "rebeca grynspan",
+    "lana nusseibeh",
+    "guterres",
+    "security council",
+    "rafael grossi",
+    "united nations",
+    "onu"
+   ],
+   "path": "stories/un-caretaker-pollard-2027.json"
+  },
   {
    "id": "milleproroghe-2027-fines-id-cards",
    "kicker": "Italy, the small print",
