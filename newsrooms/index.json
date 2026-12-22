@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T10:06:00Z",
+ "updatedAt": "2026-12-22T10:18:00Z",
  "note": "Headlines and links only. Papers marked via Google News have no open feed of their own, so their headlines come through a Google News search. State owned or state funded outlets say so. Owners are as known in December 2026, and two papers with the same owner count as one voice.",
  "countries": [
   {
@@ -1695,6 +1695,60 @@
     "ceid": "LB:ar"
    },
    "papers": [
+    {
+     "id": "annahar",
+     "name": "An Nahar",
+     "language": "ar",
+     "feed": "https://www.annahar.com/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "almodon",
+     "name": "Al Modon",
+     "language": "ar",
+     "feed": "https://www.almodon.com/rss",
+     "owner": "Fadaat Media",
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lorienttoday",
+     "name": "L’Orient Today",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Atoday.lorientlejour.com%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": "The Eddé family, the Choueiri group, the Pharaon family and others",
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "lorientlejour",
+     "name": "L’Orient Le Jour",
+     "language": "fr",
+     "feed": "https://news.google.com/rss/search?q=site%3Awww.lorientlejour.com%20when%3A3d&hl=fr&gl=FR&ceid=FR%3Afr",
+     "owner": "The Eddé family, the Choueiri group, the Pharaon family and others",
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "naharnet",
+     "name": "Naharnet",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Anaharnet.com%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "nowlebanon",
+     "name": "NOW Lebanon",
+     "language": "en",
+     "feed": "https://nowlebanon.com/feed/",
+     "owner": "M Publishing SAL",
+     "state": false,
+     "via": null
+    },
     {
      "id": "the961",
      "name": "The961",
