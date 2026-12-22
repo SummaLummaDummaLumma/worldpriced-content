@@ -1,55 +1,35 @@
 {
  "v": 1,
- "slot": "morning",
+ "slot": "evening",
  "altitudes": {
   "home": [
-   "eisenkot-trump-iran-hormuz",
-   "eu-russian-lng-ban-2027",
-   "milleproroghe-2027-fines-id-cards",
-   "parma-budget-region-tax-2027"
+   "houthi-saudi-gas-plant-oil-93",
+   "istat-producer-prices-november-2026",
+   "centre-left-programme-wealth-tax-2027",
+   "parma-wizz-air-chisinau-2027"
   ],
   "city": [
-   "parma-budget-region-tax-2027"
+   "parma-wizz-air-chisinau-2027"
   ],
   "country": [
-   "milleproroghe-2027-fines-id-cards",
-   "eu-russian-lng-ban-2027"
+   "centre-left-programme-wealth-tax-2027",
+   "istat-producer-prices-november-2026"
   ],
   "europe": [
-   "eu-russian-lng-ban-2027",
-   "ukraine-christmas-truce-crimea-bridge"
+   "eu-ukraine-loan-9-8-billion"
   ],
   "world": [
+   "houthi-saudi-gas-plant-oil-93",
    "eisenkot-trump-iran-hormuz",
-   "un-caretaker-pollard-2027",
-   "us-chip-export-law-nvidia",
-   "beirut-port-blast-indictment",
-   "ukraine-christmas-truce-crimea-bridge"
+   "congo-sange-uvira-kabila-rebels",
+   "us-consumer-confidence-december-2026"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "A heavy morning. Missiles over Kuwait, a truce two days away, and a vote without a single no."
+  "text": "A heavy evening. Missiles on both sides of Arabia, and a meeting in Florida that starts at bedtime."
  },
  "ahead": [
-  {
-   "at": "2026-12-22T09:00:00Z",
-   "label": "10:00",
-   "text": "Istat publishes what producers charged in November.",
-   "storyId": null
-  },
-  {
-   "at": null,
-   "label": "Today",
-   "text": "Italy’s cabinet is expected to approve the decree on fines and identity cards.",
-   "storyId": "milleproroghe-2027-fines-id-cards"
-  },
-  {
-   "at": "2026-12-22T15:00:00Z",
-   "label": "16:00",
-   "text": "American consumers say how confident they feel. The index stood at 103.3 in November.",
-   "storyId": null
-  },
   {
    "at": "2026-12-22T18:00:00Z",
    "label": "19:00",
@@ -65,31 +45,54 @@
   {
    "at": "2026-12-22T22:00:00Z",
    "label": "23:00",
-   "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, behind closed doors.",
+   "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, first alone, then with their advisers.",
    "storyId": "eisenkot-trump-iran-hormuz"
   },
   {
    "at": null,
+   "label": "Wednesday",
+   "text": "The ECB’s new deposit rate, 2.75%, takes effect.",
+   "storyId": "ecb-lagarde-hernandez-de-cos"
+  },
+  {
+   "at": "2026-12-23T11:00:00Z",
+   "label": "Wednesday, 12:00",
+   "text": "Parma’s permit office closes early. Permits to drive and park in the centre must be renewed by 31 December.",
+   "storyId": null
+  },
+  {
+   "at": null,
    "label": "Thursday",
-   "text": "The Christmas truce between Russia and Ukraine is due to begin.",
+   "text": "The first Christmas pause between Russia and Ukraine is due to begin.",
    "storyId": "ukraine-christmas-truce-crimea-bridge"
   }
  ],
  "longread": "2026-12-22-black-sea-other-strait",
  "better": {
-  "text": "Bhutan is free of malaria. It had almost 40,000 cases in 1994 and has not had one of its own since November 2021.",
+  "text": "Eight more countries got rid of trachoma in 2026, an infection that can blind. Chile became the first country in the Americas to be free of leprosy.",
   "asOf": "2026-12-16",
   "source": {
-   "title": "World Health Organization: Bhutan certified malaria free",
-   "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+   "title": "World Health Organization, in Xinhua and The Star",
+   "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises"
   }
  },
  "table": {
-  "question": "Would you pay more for heating if it meant buying nothing from Russia?",
-  "storyId": "eu-russian-lng-ban-2027"
+  "question": "If petrol rose by 10 cents tomorrow, what would we give up first?",
+  "storyId": "houthi-saudi-gas-plant-oil-93"
  },
- "chair": "gr-2015-07-13",
+ "chair": "it-1992-07-10",
  "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "SA",
+   "text": "Saudi Arabia sold Italy 5.8% of its crude in 2025. The Houthis claim new strikes on its oil and gas sites; exports from the Gulf have held up so far.",
+   "storyId": "houthi-saudi-gas-plant-oil-93",
+   "source": {
+    "title": "Reuters, in The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-919017"
+   }
+  },
   {
    "good": "gas",
    "status": "thin",
@@ -100,36 +103,25 @@
     "title": "ChemAnalyst: QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover (17 December 2026)",
     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989"
    }
-  },
-  {
-   "good": "gas",
-   "status": "watch",
-   "origin": "RU",
-   "text": "Russian liquefied gas is banned in the EU from 1 January. Italy got less than 2% of its gas from Russia in the first half of 2026.",
-   "storyId": "eu-russian-lng-ban-2027",
-   "source": {
-    "title": "Transizione Energetica: Gas russo, l’addio per legge",
-    "url": "https://www.transizioneenergetica.eu/gas-russo-stop-europa-date-2027-chi-sostituisce/"
-   }
   }
  ],
  "date": "2026-12-22",
+ "id": "2026-12-22-evening",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
  "stories": [
+  "houthi-saudi-gas-plant-oil-93",
+  "istat-producer-prices-november-2026",
+  "centre-left-programme-wealth-tax-2027",
+  "parma-wizz-air-chisinau-2027",
+  "eu-ukraine-loan-9-8-billion",
   "eisenkot-trump-iran-hormuz",
-  "eu-russian-lng-ban-2027",
-  "milleproroghe-2027-fines-id-cards",
-  "parma-budget-region-tax-2027",
-  "ukraine-christmas-truce-crimea-bridge",
-  "un-caretaker-pollard-2027",
-  "us-chip-export-law-nvidia",
-  "beirut-port-blast-indictment"
+  "congo-sange-uvira-kabila-rebels",
+  "us-consumer-confidence-december-2026"
  ],
  "next": {
-  "slot": "evening",
-  "at": "2026-12-22T17:30:00Z"
+  "slot": "morning",
+  "at": "2026-12-23T05:00:00Z"
  },
- "game": "games/2026-12-22.json",
- "id": "2026-12-22-morning",
- "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-22T11:37:00Z"
+ "game": "games/2026-12-22.json"
 }

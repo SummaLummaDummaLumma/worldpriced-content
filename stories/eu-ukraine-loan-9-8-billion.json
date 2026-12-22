@@ -1,0 +1,529 @@
+{
+ "id": "eu-ukraine-loan-9-8-billion",
+ "kicker": "Money for Ukraine",
+ "altitude": "europe",
+ "topic": "politics",
+ "countries": [
+  "UA",
+  "BE"
+ ],
+ "room": "ukraine-war",
+ "follow": {
+  "topic": "ukraine"
+ },
+ "wiki": null,
+ "place": {
+  "name": "European Commission, Brussels",
+  "country": "BE",
+  "lat": 50.844,
+  "lng": 4.383,
+  "tz": "Europe/Brussels"
+ },
+ "headline": "Europe pays Ukraine €9.8bn in a day, two days before the truce",
+ "dek": "Most of it is for weapons. With it the EU has paid all but €250m of what it planned for 2026, and that last slice waits for laws Kyiv has not passed.",
+ "certainty": {
+  "level": "clear",
+  "label": "Announced by the European Commission",
+  "confirmedBy": [
+   "European Commission",
+   "Eunews",
+   "Kyiv Independent"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How the €45bn planned for 2027 will be raised."
+  ],
+  "settledBy": "The law on the 2027 money, which the Commission proposed on 18 November."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No tax or bill in Italy changes today. This is a loan from the EU to Ukraine, and the EU raises such money by borrowing."
+ },
+ "gist": [
+  {
+   "t": "The European Commission paid Ukraine €9.82bn on Tuesday, of which €8.37bn is for drones, ammunition and air defence.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "That brings the total for 2026 to €44.75bn of the €45bn planned.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "The missing €250m is tied to reforms that Ukraine has not finished.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The guns are due to fall silent on Thursday, and the money for the next ones has just arrived.",
+     "src": []
+    },
+    {
+     "t": "On Tuesday the European Commission paid Ukraine €9.82bn in one go.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Defence takes €8.37bn of it: drones, ammunition, and air and missile defence.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Part of that pays for Patriot interceptors delivered recently.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The other €1.45bn helps Kyiv to pay its own bills.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It is the end of a long series.",
+     "src": []
+    },
+    {
+     "t": "This was the tenth and last payment for defence in 2026, after the first in June.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In all the EU has now paid €44.75bn of the €45bn it planned for the year.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The price of unfinished laws"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The last €250m stays in Brussels.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It belongs to a fund that pays only when reforms are done, and several are late: how senior prosecutors are chosen, the independence of the energy regulator and the next strategy against corruption.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The sum is small, about half a percent of the year’s money.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The warning is larger: billions are at stake if the laws are still missing in November 2027.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What the truce looks like from Brussels"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Three pauses of 48 hours are agreed between 24 December and 8 January.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Ursula von der Leyen, who leads the Commission, sees “hope for the dawn of peace”.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "She adds that Russia is still striking Ukraine’s infrastructure and killing civilians.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On Sunday at least five people died in strikes on Zaporizhzhia, says the city council.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Next year is not settled"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The loan is worth €90bn, half of it for 2027.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "In November the Commission proposed how to raise the second half: up to €25bn for arms and €20bn for Ukraine’s budget, all of it borrowed.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The talks are caught up in the quarrel over the EU’s next long budget, from 2028 to 2034.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Since the war began the EU and its members have given Ukraine about €266bn, by the Commission’s count.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Only €3.8bn of that came from the profits on frozen Russian assets.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "paid",
+   "text": "The EU paid Ukraine {v} on 22 December 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "€9.82bn"
+  },
+  {
+   "id": "year",
+   "text": "The EU has paid Ukraine {v} of the €45bn planned for 2026",
+   "src": [
+    2
+   ],
+   "v": "€44.75bn"
+  },
+  {
+   "id": "missing",
+   "text": "{v} of EU money for Ukraine waits for reforms that are not finished",
+   "src": [
+    2
+   ],
+   "v": "€250m"
+  },
+  {
+   "id": "total",
+   "text": "The EU and its members have given Ukraine about {v} since the war began",
+   "src": [
+    1
+   ],
+   "v": "€266bn"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "The EU has paid almost all of the €45bn it planned for Ukraine in 2026, and has yet to agree on the €45bn for 2027.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Ukraine’s parliament",
+   "role": "Has to pass the late reforms",
+   "wants": "Risks losing billions if they are still missing then",
+   "date": null,
+   "dateLabel": "By Nov 2027",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "The EU’s governments and parliament",
+   "role": "Have to agree on the money for 2027",
+   "wants": "Tie it to the budget for 2028 to 2034",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should the EU hold back money when Ukraine’s reforms are late?",
+  "a": {
+   "title": "Yes, hold it back",
+   "text": "Conditions are the only lever Brussels has.",
+   "points": [
+    "Money that arrives whatever happens changes nothing in how prosecutors are chosen.",
+    "Ukrainians who fight corruption at home ask for these deadlines, because they work.",
+    "The sum held back in December 2026 is about half a percent of the year’s money: a signal, not a wound."
+   ]
+  },
+  "b": {
+   "title": "No, pay in full",
+   "text": "A country under fire cannot write laws at the speed of peacetime.",
+   "points": [
+    "Every euro held back is one that a parliament meeting under air raids has to find elsewhere.",
+    "Moscow reads each delay as a sign that Europe is tiring.",
+    "The reforms can be asked for when the shooting has stopped, as part of joining the EU."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Eunews",
+   "title": "Christmas truce in Ukraine. Von der Leyen: “It kindles hope for the dawn of peace”",
+   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Kyiv Independent",
+   "title": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead",
+   "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "European Pravda",
+   "title": "EU disburses nearly €10bn to Ukraine, with over €8bn for weapons and Patriot missiles",
+   "url": "https://www.eurointegration.com.ua/eng/news/2026/12/22/7252665",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-06",
+   "text": "The first payment for defence leaves Brussels",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "text": "The Commission proposes how to raise the €45bn for 2027",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "The last payment of 2026",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "Is this a gift or a loan?",
+   "a": [
+    {
+     "t": "A loan, part of €90bn approved in April and split between 2026 and 2027.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is Russia paying for it?",
+   "a": [
+    {
+     "t": "Hardly.",
+     "src": []
+    },
+    {
+     "t": "Of the €266bn given since the war began, €3.8bn came from the profits on frozen Russian assets.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why pay for weapons just before a truce?",
+   "a": [
+    {
+     "t": "The truce is three short pauses, not a peace.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "And the money for 2026 had to be paid by the end of the year.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The countries of the European Union have lent Ukraine a lot of money.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Most of it is for things that stop missiles and drones.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "A small part is kept back until Ukraine passes some laws.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "The EU paid Ukraine €44.75bn in 2026.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Italy’s whole budget law for 2027 moves about €26bn.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Ukraine’s army and state",
+    "how": "€8.37bn for defence and €1.45bn for the budget.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "The EU, by borrowing",
+    "how": "The money for 2027 would be raised on the markets as well.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "See every payment so far",
+   "detail": "The European Commission’s timeline of support for Ukraine",
+   "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/timeline_en"
+  },
+  "books": [
+   {
+    "bookId": "ukraine-recovery",
+    "why": "What rebuilding Ukraine would take, and why reforms and money keep being tied together."
+   }
+  ],
+  "longread": null
+ },
+ "question": "When a country at war misses a deadline for a law, what should its friends do with the money?",
+ "keywords": [
+  "ukraine loan",
+  "european commission",
+  "von der leyen",
+  "patriot",
+  "ukraine facility",
+  "kyiv",
+  "drones",
+  "zaporizhzhia",
+  "reforms",
+  "frozen assets"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Eunews",
+   "title": "Christmas truce in Ukraine. Von der Leyen: “It kindles hope for the dawn of peace”",
+   "url": "https://www.eunews.it/en/2026/12/22/christmas-truce-in-ukraine-von-der-leyen-it-kindles-hope-for-the-dawn-of-peace/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Kyiv Independent",
+   "title": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead",
+   "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Latin Times",
+   "title": "Russian strikes kill five in Zaporizhzhia",
+   "url": "https://www.latintimes.com/russian-strikes-kill-five-zaporizhzhia-603208",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Corriere Nazionale, with DIRE",
+   "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
+   "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 1,
+ "path": "stories/eu-ukraine-loan-9-8-billion.json"
+}

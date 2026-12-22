@@ -1,0 +1,724 @@
+{
+ "id": "houthi-saudi-gas-plant-oil-93",
+ "kicker": "Saudi Arabia and Yemen",
+ "altitude": "world",
+ "topic": "energy",
+ "countries": [
+  "SA",
+  "YE",
+  "IR"
+ ],
+ "room": "iran-hormuz-energy",
+ "follow": {
+  "topic": "red-sea"
+ },
+ "wiki": "Houthis",
+ "place": {
+  "name": "Uthmaniyah, Saudi Arabia",
+  "country": "SA",
+  "lat": 25.2,
+  "lng": 49.3,
+  "tz": "Asia/Riyadh"
+ },
+ "headline": "Houthis say they hit a Saudi gas plant, and oil climbs past $93",
+ "dek": "Yemen’s rebels claim three strikes on Saudi Arabia, hours after at least 17 people died in a camp near Sanaa. Riyadh has not confirmed them. A barrel costs 3% more than on Monday; petrol in Italy, so far, does not.",
+ "certainty": {
+  "level": "disputed",
+  "label": "Claimed by the Houthis; Riyadh has not confirmed it",
+  "confirmedBy": [
+   "The Houthis’ military spokesman, for the claim",
+   "Reuters, for the oil price"
+  ],
+  "disputedBy": [
+   {
+    "who": "Yemen’s internationally recognised government",
+    "says": "A Houthi ballistic missile fell in the area near Sanaa where people died."
+   },
+   {
+    "who": "The Houthi run health ministry",
+    "says": "The deaths near Sanaa were caused by Saudi aircraft."
+   }
+  ],
+  "unknown": [
+   "Whether the gas plant was hit at all.",
+   "Who caused the deaths in the camp near Sanaa."
+  ],
+  "settledBy": "A statement by Aramco or the Saudi government, and satellite pictures of the plant."
+ },
+ "price": {
+  "impact": {
+   "kind": "fuel",
+   "value": 1,
+   "min": 0,
+   "max": 15,
+   "step": 0.5,
+   "unit": "%",
+   "note": "Our own sum: Tuesday’s rise in Brent, passed on in full at the pump.",
+   "confidence": "low",
+   "startsInMonths": 0,
+   "durationMonths": 1
+  },
+  "on": "on petrol, if today’s rise reaches the pump",
+  "how": "A barrel holds 159 litres, so a rise of $2.74 is about 1.6 euro cents a litre, or 2 with VAT. Petrol costs €1.866 a litre, so that is 1%. Pumps follow crude with a delay of days, and only if it stays up."
+ },
+ "gist": [
+  {
+   "t": "Yemen’s Houthis say they struck a gas plant, a port and an Aramco site in Saudi Arabia on Tuesday; the Saudi government has confirmed none of it.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "t": "They call it an answer to an attack that killed at least 17 people in a camp near Sanaa, for which each side blames the other.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "Brent crude rose 3% to $93.35 a barrel, close to its highest price in three weeks.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Nobody but the Houthis has confirmed it, and the market moved anyway.",
+     "src": []
+    },
+    {
+     "t": "Yahya Saree, their military spokesman, said on Tuesday that they had hit the Uthmaniyah gas plant in the east of Saudi Arabia, Aramco in Riyadh and the port of Jazan in the south west.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "They claim a large fire at the plant.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "By the afternoon the Saudi government had not answered Reuters; the coalition it leads had said earlier that it shot down a drone heading for the west of the kingdom.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "By half past two in Rome a barrel of Brent cost $93.35, which is $2.74 more than on Monday.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Earlier in the day it had touched its highest price in nearly three weeks.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "September’s peak was about $109.",
+     "src": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What came first"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The Houthis call the strikes an answer.",
+     "src": []
+    },
+    {
+     "t": "On Tuesday at least 17 people were killed and 30 wounded in a camp for poor families at Bani al Harith, on the edge of Sanaa, says the health ministry they run.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Women and children were among them.",
+     "src": [
+      3,
+      9
+     ]
+    },
+    {
+     "t": "The ministry blames Saudi aircraft.",
+     "src": [
+      3,
+      9
+     ]
+    },
+    {
+     "t": "Yemen’s internationally recognised government says a Houthi missile fell there, and Reuters could not establish who is right.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Many of the families belong to the Muhamasheen, a Black minority who are among the poorest people in Yemen.",
+     "src": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A truce that is over"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Saudi Arabia entered Yemen’s war in 2015, and a truce brokered by the UN in 2022 had largely stopped the fighting.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "It ended in September, when the Houthis seized parts of the Red Sea coast and moved towards the strait of Bab el Mandeb.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "A strike on Jazan on Sunday killed a port worker and wounded two others, says the Saudi state news agency.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "In November another had stopped the refinery there for a time.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Houthi media count more than 100 Saudi air strikes in 24 hours, a figure that nobody else has confirmed.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it does to your tank"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Nothing yet.",
+     "src": []
+    },
+    {
+     "t": "Petrol cost €1.866 a litre at self service pumps in Italy on Tuesday, against €1.878 a week earlier.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "The sum is small: Tuesday’s rise in crude is worth about 2 cents a litre.",
+     "src": []
+    },
+    {
+     "t": "Italy bought 5.8% of its crude from Saudi Arabia in 2025, much less than from Libya, which sold it 24.2%.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "What would hurt is time: a price that stays up for weeks reaches every pump, whoever sold the oil.",
+     "src": []
+    },
+    {
+     "t": "For now exports from the Gulf have held up fairly well.",
+     "src": [
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "claims",
+   "text": "The Houthis claimed {v} strikes on Saudi Arabia on 22 December 2026",
+   "src": [
+    2,
+    3
+   ],
+   "v": "three"
+  },
+  {
+   "id": "sanaa",
+   "text": "At least {v} people were killed in a camp near Sanaa on 22 December, says the Houthi run health ministry",
+   "src": [
+    3
+   ],
+   "v": "17"
+  },
+  {
+   "id": "brent",
+   "text": "Brent crude cost {v} a barrel on the afternoon of 22 December",
+   "src": [
+    1
+   ],
+   "v": "$93.35"
+  },
+  {
+   "id": "petrol",
+   "text": "Petrol in Italy cost {v} a litre on 22 December",
+   "src": [
+    6
+   ],
+   "v": "€1.866"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The Houthis now claim to reach both sides of the kingdom: Jazan on the Red Sea and the gas fields of the east.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "europe": {
+   "text": "European gas rose about 2% to almost €70 a megawatt hour, after a four month low on Monday.",
+   "src": [
+    8
+   ]
+  },
+  "country": {
+   "text": "Petrol cost €1.866 a litre in Italy on Tuesday, about a cent less than a week ago.",
+   "src": [
+    6
+   ]
+  },
+  "city": {
+   "auto": "petrol"
+  },
+  "home": {
+   "auto": "price"
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "The Saudi led coalition",
+   "role": "Fights the Houthis in Yemen",
+   "wants": "Promised on Monday to answer attacks on civilians",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "The Houthis",
+   "role": "Hold Sanaa and the north of Yemen, backed by Iran",
+   "wants": "Say their strikes answer Saudi ones",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "The American government",
+   "role": "Sells arms to Riyadh",
+   "wants": "Approved a possible $12bn sale of missile warning satellites and other equipment",
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Saudi Arabia answer the Houthis with more air strikes on Yemen?",
+  "a": {
+   "title": "Yes, strike back",
+   "text": "A country whose ports are hit has a duty to stop the next missile.",
+   "points": [
+    "A strike on the port of Jazan killed a worker on 20 December 2026, and no government can let that pass.",
+    "A launcher destroyed on the ground cannot fire at a gas plant.",
+    "Restraint was tried: the truce of 2022 ended when the Houthis advanced on the Red Sea coast."
+   ]
+  },
+  "b": {
+   "title": "No, go back to talks",
+   "text": "Eleven years of bombs have not moved the Houthis from Sanaa.",
+   "points": [
+    "Saudi Arabia entered the war in 2015, and the Houthis still hold the capital and the north.",
+    "The truce of 2022 did what air strikes had not: it largely stopped the fighting.",
+    "Raids on crowded cities put at risk people who have fired at nobody."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Reuters, in Business Recorder",
+   "title": "Oil prices jump more than 3% on escalating Middle East attacks",
+   "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Reuters, in The Jerusalem Post",
+   "title": "Iran-backed Houthis claim to target port, energy facilities in Saudi Arabia",
+   "url": "https://www.jpost.com/middle-east/article-919017",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Türkiye Today",
+   "title": "Houthis claim strike sparks fire at Saudi Arabia’s Uthmaniyah gas plant",
+   "url": "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "AFP, in Free Malaysia Today",
+   "title": "Yemen’s Houthis say 13 killed in Saudi strike on Sanaa outskirts",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/yemen-s-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-11-26",
+   "text": "A Houthi strike stops the refinery at Jazan for a time",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "A strike on the port of Jazan kills a worker",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "At least 17 people are killed in a camp near Sanaa; the Houthis claim three strikes on Saudi Arabia",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "14 September 2019",
+  "title": "The attack on Abqaiq",
+  "text": [
+   {
+    "t": "An attack on two Aramco plants took away 5.7m barrels a day, about 5% of the world’s output.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "Brent jumped by almost 20% when the markets opened.",
+    "src": [
+     10
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Two weeks later output was still 1.8m barrels a day short, by Bloomberg’s account.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "The Houthis had claimed it; UN investigators later found that they had not done it.",
+    "src": [
+     10
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is the gas plant really on fire?",
+   "a": [
+    {
+     "t": "The Houthis say so, and nobody else has confirmed it.",
+     "src": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "In 2019 they claimed an attack that UN investigators later said was not theirs.",
+     "src": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is this the same war as the one with Iran?",
+   "a": [
+    {
+     "t": "It is a second front of the same crisis.",
+     "src": []
+    },
+    {
+     "t": "Iran backs the Houthis, and their advance on the Red Sea came while America and Israel were at war with it.",
+     "src": [
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": "When would petrol cost more?",
+   "a": [
+    {
+     "t": "Not this week.",
+     "src": []
+    },
+    {
+     "t": "Pumps follow crude with a delay of days, and on Tuesday Italian prices were still falling.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "A group in Yemen says it fired at a gas plant and a port in Saudi Arabia.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Each side says it is only answering the other.",
+   "src": [
+    3,
+    5
+   ]
+  },
+  {
+   "t": "When this happens oil costs more, because buyers fear there will be less of it.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "Tuesday’s rise added 3% to the price of a barrel.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "In September 2019, when an attack on two Saudi plants was real and its damage was confirmed, the jump was almost 20%.",
+   "src": [
+    10
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Oil sellers far from the Gulf",
+    "how": "The same barrel earns them $2.74 more than on Monday.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Drivers and airlines, if it lasts",
+    "how": "About 2 cents more a litre for each rise of this size.",
+    "src": [
+     1,
+     11
+    ]
+   }
+  ]
+ },
+ "call": {
+  "id": "brent-above-95-on-2026-12-30",
+  "question": "Will a barrel of Brent cost more than $95 at the close on 30 December 2026?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-30T12:00:00Z",
+  "settledBy": "The closing price of Brent on 30 December.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Find a cheaper pump",
+   "detail": "Osservaprezzi Carburanti, the ministry’s price search, in Italian",
+   "url": "https://carburanti.mise.gov.it/ospzSearch/home"
+  },
+  "books": [
+   {
+    "bookId": "the-new-map",
+    "why": "How oil, pipelines and the rivalry between Saudi Arabia and Iran drew the map these missiles are flying over."
+   }
+  ],
+  "longread": "2026-12-22-black-sea-other-strait"
+ },
+ "question": "Should a claim that nobody has confirmed be enough to change what the whole world pays for oil?",
+ "keywords": [
+  "houthi",
+  "houthis",
+  "aramco",
+  "jazan",
+  "uthmaniyah",
+  "saudi arabia",
+  "yemen",
+  "sanaa",
+  "riyadh",
+  "red sea",
+  "brent",
+  "oil price"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, in Business Recorder",
+   "title": "Oil prices jump more than 3% on escalating Middle East attacks",
+   "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Türkiye Today",
+   "title": "Houthis claim strike sparks fire at Saudi Arabia’s Uthmaniyah gas plant",
+   "url": "https://www.turkiyetoday.com/region/houthis-claim-strike-sparks-fire-at-saudi-arabias-uthmaniyah-gas-plant-3235056",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Reuters, on KFGO",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "url": "https://kfgo.com/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Reuters, in The Jerusalem Post",
+   "title": "Iran-backed Houthis claim to target port, energy facilities in Saudi Arabia",
+   "url": "https://www.jpost.com/middle-east/article-919017",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Bloomberg, in Rigzone",
+   "title": "Saudi Port Attacked as Houthis Step Up Strikes",
+   "url": "https://www.rigzone.com/news/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Teleborsa, on data from the Italian ministry",
+   "title": "Carburanti, prezzi ancora in calo: benzina a 1,866 euro e gasolio a 2,126 euro",
+   "url": "https://www.teleborsa.it/News/2026/12/22/carburanti-prezzi-ancora-in-calo-benzina-a-1-866-euro-e-gasolio-a-2-126-euro-39.html",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Trading Economics",
+   "title": "Brent crude oil",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "AFP, in Free Malaysia Today",
+   "title": "Yemen’s Houthis say 13 killed in Saudi strike on Sanaa outskirts",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/yemen-s-houthis-say-13-killed-in-saudi-strike-on-sanaa-outskirts",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "Wikipedia",
+   "title": "Abqaiq–Khurais attack",
+   "url": "https://en.wikipedia.org/wiki/Abqaiq%E2%80%93Khurais_attack",
+   "date": "2026-11-30",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "Trading Economics",
+   "title": "Euro US Dollar Exchange Rate",
+   "url": "https://tradingeconomics.com/euro-area/currency",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "Gulf News",
+   "title": "Middle East war: Iran claims strike on US base in Kuwait; Saudi port attack kills one",
+   "url": "https://gulfnews.com/uae/middle-east-war-iran-claims-strike-on-us-base-in-kuwait-saudi-port-attack-kills-one-1.500792090",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 13,
+   "outlet": "Wikipedia",
+   "title": "2026 Iran war fuel crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "date": "2026-12-07",
+   "official": false
+  },
+  {
+   "n": 14,
+   "outlet": "Sky TG24, on data from Unem",
+   "title": "Guerra in Iran, da dove arriva il petrolio dell’Italia",
+   "url": "https://tg24.sky.it/economia/2026/03/05/guerra-iran-petrolio-italia",
+   "date": "2026-03-05",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 2,
+ "path": "stories/houthi-saudi-gas-plant-oil-93.json"
+}

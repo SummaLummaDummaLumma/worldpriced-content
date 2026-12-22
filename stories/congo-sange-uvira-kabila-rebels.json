@@ -1,0 +1,508 @@
+{
+ "id": "congo-sange-uvira-kabila-rebels",
+ "kicker": "DR Congo",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "CD",
+  "BI",
+  "RW"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "congo"
+ },
+ "wiki": "Uvira",
+ "place": {
+  "name": "Sange, South Kivu",
+  "country": "CD",
+  "lat": -3.09,
+  "lng": 29.11,
+  "tz": "Africa/Lubumbashi"
+ },
+ "headline": "Rebels led by a former president close in on a Congolese city of 700,000",
+ "dek": "They say they took Sange, 36 kilometres from Uvira. The government says the town is still its own. Meanwhile 156,000 people have left their homes in four weeks.",
+ "certainty": {
+  "level": "disputed",
+  "label": "Both sides say they hold the town",
+  "confirmedBy": [
+   "The Defense Post",
+   "Associated Press",
+   "Al Jazeera"
+  ],
+  "disputedBy": [
+   {
+    "who": "The government of South Kivu",
+    "says": "Sange is still under the army’s control, and the reports are disinformation."
+   },
+   {
+    "who": "The head of Sange’s administration",
+    "says": "Government troops have withdrawn."
+   }
+  ],
+  "unknown": [
+   "Who controls Sange today.",
+   "How many people have died in the fighting."
+  ],
+  "settledBy": "Independent reporters or UN staff reaching the town."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No household in Europe pays more because of this. The cost falls on the people of South Kivu."
+ },
+ "gist": [
+  {
+   "t": "A rebel coalition led by Joseph Kabila, Congo’s former president, says it captured the town of Sange on Sunday after six hours of fighting.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The army and the provincial government deny it, but the town’s own administrator says the soldiers have left.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The UN counts more than 156,000 people driven from their homes around Uvira since 20 November.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One town has two owners, depending on whom you ask.",
+     "src": []
+    },
+    {
+     "t": "The Front for the Refoundation of the Nation, a rebel coalition led by Joseph Kabila, says it took Sange on Sunday after six hours of fighting.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Marcellin Matabishi, who runs the town’s administration, says government troops have withdrawn and the rebels are moving on.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "An army spokesman calls that a false rumour.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Neither account could be checked independently.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Nobody disputes the map.",
+     "src": []
+    },
+    {
+     "t": "Sange lies on the road to Uvira, 36 kilometres to its north.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Uvira is a city of about 726,000 people on Lake Tanganyika, beside the border with Burundi.",
+     "src": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "It has been the provisional capital of South Kivu since the rebels took Bukavu in February 2025.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "They entered Uvira itself a year ago and left in January, under pressure from abroad.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who pays for it"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "By 17 December more than 156,000 people had fled their homes around Uvira in four weeks, says the UN’s humanitarian office.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Many of those who left Sange went to the Ruzizi plain or crossed into Burundi, says Mr Matabishi.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "A bomb that fell on the town last Wednesday killed five members of one family, two of them children, according to a local civic group.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The World Health Organization says the fighting is slowing its work against Ebola.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A war with many flags"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Burundian soldiers fight beside Congo’s army.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The UN has documented Rwanda’s support for the rebels; Rwanda denies it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Western governments asked this month that the rebels stop and that Rwanda take its soldiers home.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Mr Kabila has been sentenced to death in his absence by a military court, and calls the case political.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "About 7m people are displaced in the country, by the count the Associated Press uses.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "distance",
+   "text": "Congo’s rebels say they hold Sange, {v} from the city of Uvira",
+   "src": [
+    1
+   ],
+   "v": "36 kilometres"
+  },
+  {
+   "id": "displaced",
+   "text": "More than {v} people fled their homes around Uvira in Congo between 20 November and 17 December",
+   "src": [
+    1
+   ],
+   "v": "156,000"
+  },
+  {
+   "id": "uvira",
+   "text": "Uvira, in eastern Congo, is a city of about {v} people",
+   "src": [
+    4
+   ],
+   "v": "726,000"
+  },
+  {
+   "id": "total",
+   "text": "About {v} people are displaced in DR Congo",
+   "src": [
+    2
+   ],
+   "v": "7m"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Two armies, their militias and a rebel coalition are fighting over one lake shore, and the UN has documented Rwanda’s support for the rebels.",
+   "src": [
+    1
+   ]
+  },
+  "europe": {
+   "text": "Western governments asked the rebels this month to halt and Rwanda to withdraw.",
+   "src": [
+    1
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Joseph Kabila",
+   "role": "Former president, now leads the rebels",
+   "wants": "To run the areas the rebels hold",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "The government in Kinshasa",
+   "role": "",
+   "wants": "Says it still holds Sange",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Rwanda and Burundi",
+   "role": "Neighbours on opposite sides",
+   "wants": "Rwanda denies helping the rebels; Burundi’s soldiers fight them",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "outlets": [
+  {
+   "outlet": "The Defense Post",
+   "title": "Congo Denies Rebels Seized Town 36 Kilometers From Uvira",
+   "url": "https://thedefensepost.com/2026/12/21/congo-rebels-town-uvira",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "News Ghana, with AP",
+   "title": "Congo rebels claim Sange as fighting nears Uvira",
+   "url": "https://newsghana.com.gh/congo-rebels-sange-uvira/",
+   "date": "2026-12-20"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-02",
+   "text": "Rebels take Bukavu, the capital of South Kivu",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "text": "They take Luvungi, further up the road to Uvira",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "They say they have captured Sange",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 2025",
+  "title": "Uvira falls, and is given back",
+  "text": [
+   {
+    "t": "The M23 rebels, now part of the same coalition, captured Uvira a year ago.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "They withdrew in January under international pressure.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "t": "The war went on.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Who is Joseph Kabila?",
+   "a": [
+    {
+     "t": "He was Congo’s president and now leads the rebel coalition formed in October.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A military court has sentenced him to death in his absence, which he calls political.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What has Rwanda to do with it?",
+   "a": [
+    {
+     "t": "The UN has documented its support for the rebels, and Rwanda denies it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "America put sanctions on its army in March.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In the east of Congo soldiers and rebels are fighting over towns.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "More than 156,000 people had to leave their homes in a month.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Each side says it is the one in control.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "More than 156,000 people left their homes in four weeks.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "That is almost four fifths of the population of a city like Parma.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": {
+   "title": "Follow the UN’s reports",
+   "detail": "The UN humanitarian office on DR Congo",
+   "url": "https://www.unocha.org/democratic-republic-congo"
+  },
+  "books": [],
+  "longread": null
+ },
+ "question": "A former president and two neighbouring countries are part of this war. Whose is it to stop?",
+ "keywords": [
+  "uvira",
+  "sange",
+  "kabila",
+  "m23",
+  "south kivu",
+  "congo",
+  "burundi",
+  "rwanda",
+  "bukavu",
+  "ebola"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The Defense Post",
+   "title": "Congo Denies Rebels Seized Town 36 Kilometers From Uvira",
+   "url": "https://thedefensepost.com/2026/12/21/congo-rebels-town-uvira",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "News Ghana, with the Associated Press",
+   "title": "Congo rebels claim Sange as fighting nears Uvira",
+   "url": "https://newsghana.com.gh/congo-rebels-sange-uvira/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Wikipedia",
+   "title": "Uvira",
+   "url": "https://en.wikipedia.org/wiki/Uvira",
+   "date": "2026-11-02",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Tuttitalia, on Istat estimates",
+   "title": "Parma, population on 1 January 2026",
+   "url": "https://www.tuttitalia.it/emilia-romagna/34-parma/",
+   "date": "2026-01-01",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 1,
+ "path": "stories/congo-sange-uvira-kabila-rebels.json"
+}

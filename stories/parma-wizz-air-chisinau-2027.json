@@ -1,0 +1,447 @@
+{
+ "id": "parma-wizz-air-chisinau-2027",
+ "kicker": "Parma",
+ "altitude": "city",
+ "city": "Parma",
+ "topic": "trade",
+ "countries": [
+  "IT",
+  "MD"
+ ],
+ "room": null,
+ "follow": {
+  "topic": null,
+  "place": "Parma",
+  "country": "IT"
+ },
+ "wiki": "Parma_Airport",
+ "place": {
+  "name": "Giuseppe Verdi airport, Parma",
+  "country": "IT",
+  "lat": 44.824,
+  "lng": 10.296,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Parma’s airport wins a new airline, and a direct line to Moldova",
+ "dek": "Wizz Air will fly from the Verdi airport for the first time: to Chișinău, twice a week from 30 March, from €14.99.",
+ "certainty": {
+  "level": "clear",
+  "label": "Announced by the airline and the airport",
+  "confirmedBy": [
+   "Wizz Air and the airport, in ParmaDaily",
+   "MD80"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the airport will reach its target of 400,000 passengers in 2027."
+  ],
+  "settledBy": "The passenger figures for 2027."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "Nobody in Parma pays more because of a new route. The region does help: it covers almost €2m a year of the tax on passengers at Parma, Rimini and Forlì."
+ },
+ "gist": [
+  {
+   "t": "Wizz Air will fly between Parma and Chișinău, the capital of Moldova, on Tuesdays and Saturdays from 30 March 2027.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It is the airline’s first route from Parma, with fares from €14.99.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The airport expects to end 2026 with about 175,000 passengers and wants 400,000 in 2027.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A small airport lives or dies by its airlines, and Parma is about to have one more.",
+     "src": []
+    },
+    {
+     "t": "From 30 March Wizz Air will link the Verdi airport with Chișinău, the capital of Moldova, on Tuesdays and Saturdays.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "It has never flown from the city before.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Tickets are already on sale, from €14.99.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The choice is less odd than it sounds.",
+     "src": []
+    },
+    {
+     "t": "At the start of 2025 Parma had 2,829 residents from Moldova, its third largest foreign community after Romanians and Filipinos.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Umberto Solimeno, who runs the airport, calls the route only the first step of a lasting collaboration.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The bet behind it"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The airport thinks big.",
+     "src": []
+    },
+    {
+     "t": "It expects to end the year with about 175,000 passengers and wants 400,000 in 2027, with ten destinations.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "That means more than doubling in twelve months.",
+     "src": []
+    },
+    {
+     "t": "Its owners, local businesses among them, have put in €9m of new capital, and €20m is to be spent in three years on the terminal and the airfield.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The region helps as well: it covers almost €2m a year of the tax on passengers at Parma, Rimini and Forlì, which used to cost airlines €6.50 a head.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Others are adding flights too.",
+     "src": []
+    },
+    {
+     "t": "Ryanair, which already flies to London, Palermo and Reggio Calabria, plans to add Tirana and Cagliari in 2027, and Aeroitalia is to bring back Olbia from May.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "start",
+   "text": "Wizz Air’s first flight between Parma and Chișinău is on {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "30 March 2027"
+  },
+  {
+   "id": "fare",
+   "text": "Fares from Parma to Chișinău start at {v}",
+   "src": [
+    1
+   ],
+   "v": "€14.99"
+  },
+  {
+   "id": "target",
+   "text": "Parma’s airport wants {v} passengers in 2027",
+   "src": [
+    3
+   ],
+   "v": "400,000"
+  },
+  {
+   "id": "now",
+   "text": "Parma’s airport expects about {v} passengers in 2026",
+   "src": [
+    3
+   ],
+   "v": "175,000"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": null,
+  "city": {
+   "text": "A city of about 199,000 people wants 400,000 passengers a year.",
+   "src": [
+    3,
+    5
+   ]
+  },
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "The airport’s owners",
+   "role": "Local businesses hold 75% of it",
+   "wants": "400,000 passengers and ten destinations in 2027",
+   "date": "2027-12-31",
+   "dateLabel": "By Dec 2027",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Emilia Romagna",
+   "role": "The region",
+   "wants": "Pays most of the passenger tax for small airports",
+   "date": null,
+   "dateLabel": "Every year",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should public money help Parma’s airport to grow?",
+  "a": {
+   "title": "Yes, it pays back",
+   "text": "A city that sells food and machines to the world needs a door to it.",
+   "points": [
+    "Visitors who land in Parma sleep, eat and shop in Parma, not in Bologna.",
+    "A family from Moldova or Sardinia no longer has to drive to another city to fly home.",
+    "The region’s help is spread over three airports and comes to almost €2m a year."
+   ]
+  },
+  "b": {
+   "title": "No, let it stand alone",
+   "text": "If a route makes sense, an airline will fly it without help.",
+   "points": [
+    "Bologna’s airport is about an hour away and already flies almost everywhere.",
+    "More flights mean more noise and fumes for those who live beside the runway.",
+    "Airlines that come for a discount can leave when it ends."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "ParmaDaily",
+   "title": "Avvio del collegamento diretto Parma Airport con Chișinău Wizz Air",
+   "url": "https://www.parmadaily.it/avvio-del-collegamento-diretto-parma-airport-con-chisinau-wizz-air/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "MD80",
+   "title": "Wizz Air annuncia il debutto assoluto all’aeroporto di Parma e nuove rotte da Palermo e Treviso",
+   "url": "https://www.md80.it/2026/12/21/wizz-air-annuncia-il-debutto-assoluto-allaeroporto-di-parma-e-nuove-rotte-da-palermo-e-treviso/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Avionews",
+   "title": "Parma rilancia il “Verdi”: 20 milioni per crescere nel 2027",
+   "url": "https://www.avionews.it/item/1271926-parma-rilancia-il-verdi-20-milioni-per-crescere-nel-2027.html",
+   "date": "2026-12-11"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-12-11",
+   "text": "The airport presents its plan: €20m in three years",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Wizz Air announces its first route from Parma",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "When can I fly?",
+   "a": [
+    {
+     "t": "From 30 March 2027, on Tuesdays and Saturdays.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Where else can I fly from Parma?",
+   "a": [
+    {
+     "t": "Ryanair goes to London, Palermo and Reggio Calabria, with Tirana and Cagliari planned for 2027.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Aeroitalia is to bring back Olbia from May.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "From spring you can take a plane from Parma straight to Moldova.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Many people from Moldova live in Parma.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "The airport hopes that far more people will fly from there next year.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "The target for 2027 is 400,000 passengers.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "That is about 1,100 a day, against fewer than 500 in 2026.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Families with ties to Moldova",
+    "how": "A direct flight from €14.99.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "The region",
+    "how": "Almost €2m a year of passenger tax for three airports.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "See the flight times",
+   "detail": "Wizz Air, official site",
+   "url": "https://wizzair.com"
+  },
+  "books": [],
+  "longread": null
+ },
+ "question": "An airport that wants to double its flights in a year: what should it promise the people who live beside the runway?",
+ "keywords": [
+  "aeroporto verdi",
+  "wizz air",
+  "chișinău",
+  "parma airport",
+  "sogeap",
+  "moldova",
+  "ryanair",
+  "parma"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "ParmaDaily",
+   "title": "Avvio del collegamento diretto Parma Airport con Chișinău Wizz Air",
+   "url": "https://www.parmadaily.it/avvio-del-collegamento-diretto-parma-airport-con-chisinau-wizz-air/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "MD80",
+   "title": "Wizz Air annuncia il debutto assoluto all’aeroporto di Parma e nuove rotte da Palermo e Treviso",
+   "url": "https://www.md80.it/2026/12/21/wizz-air-annuncia-il-debutto-assoluto-allaeroporto-di-parma-e-nuove-rotte-da-palermo-e-treviso/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Avionews",
+   "title": "Parma rilancia il “Verdi”: 20 milioni per crescere nel 2027",
+   "url": "https://www.avionews.it/item/1271926-parma-rilancia-il-verdi-20-milioni-per-crescere-nel-2027.html",
+   "date": "2026-12-11",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Tuttitalia, on Istat data",
+   "title": "Cittadini stranieri a Parma, 1 January 2025",
+   "url": "https://www.tuttitalia.it/emilia-romagna/34-parma/statistiche/cittadini-stranieri-2025/",
+   "date": "2025-01-01",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Tuttitalia, on Istat estimates",
+   "title": "Parma, population on 1 January 2026",
+   "url": "https://www.tuttitalia.it/emilia-romagna/34-parma/",
+   "date": "2026-01-01",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 1,
+ "path": "stories/parma-wizz-air-chisinau-2027.json"
+}

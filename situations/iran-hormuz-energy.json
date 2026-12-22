@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-22T05:18:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -38,11 +38,27 @@
    }
   },
   {
-   "text": "Iran’s Revolutionary Guards say they fired missiles at an American Patriot battery in Kuwait on 21 December. Kuwait confirms an attack, not who launched it or what it hit.",
+   "text": "Iran’s Revolutionary Guards say four tankers caught fire in the strait on 22 December. No other authority has confirmed all four.",
    "confirmed": false,
    "source": {
-    "outlet": "Gulf News",
-    "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+    "outlet": "Reuters, in Business Recorder",
+    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+   }
+  },
+  {
+   "text": "Yemen’s Houthis claimed strikes on a gas plant, a port and an Aramco site in Saudi Arabia on 22 December. Riyadh has not confirmed them.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Reuters, in The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-919017"
+   }
+  },
+  {
+   "text": "Iran’s Revolutionary Guards say their missiles struck an American Patriot battery in Kuwait. Kuwait’s army says it intercepted missiles and drones, with no casualties or damage.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Associated Press, on News4Jax",
+    "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/"
    }
   },
   {
@@ -79,6 +95,30 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22T13:29:00Z",
+   "text": "Brent reaches $93.35 a barrel, 3% more than on Monday and close to its highest in three weeks.",
+   "source": {
+    "outlet": "Reuters, in Business Recorder",
+    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+   }
+  },
+  {
+   "time": "2026-12-22T13:10:00Z",
+   "text": "The Houthis claim strikes on the Uthmaniyah gas plant, the port of Jazan and Aramco in Riyadh.",
+   "source": {
+    "outlet": "Reuters, in The Jerusalem Post",
+    "url": "https://www.jpost.com/middle-east/article-919017"
+   }
+  },
+  {
+   "time": "2026-12-22",
+   "text": "Iran’s Revolutionary Guards say four tankers are on fire in the strait. A tanker is hit off Basra, in Iraq.",
+   "source": {
+    "outlet": "Reuters, in Business Recorder",
+    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+   }
+  },
   {
    "time": "2026-12-22",
    "text": "Kuwait’s air defences answer hostile missiles and drones. Iran’s Revolutionary Guards say they fired at an American battery at Ali Al Salem air base.",
@@ -195,7 +235,7 @@
  "keyNumbers": [
   {
    "label": "Wholesale gas in Europe",
-   "value": 68,
+   "value": 69.8,
    "unit": "€ per MWh",
    "asOf": "2026-12-22",
    "before": "€30 a year ago",
@@ -206,13 +246,13 @@
   },
   {
    "label": "Brent crude",
-   "value": 90.61,
+   "value": 93.35,
    "unit": "$ a barrel",
-   "asOf": "2026-12-21",
-   "before": "$109 in September",
+   "asOf": "2026-12-22",
+   "before": "$90.61 on 21 December",
    "source": {
-    "title": "Global Oil Shock: Brent Crude Price, $90.61 Close, Tanker Hit Off Oman",
-    "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+    "title": "Reuters, in Business Recorder: Oil prices jump more than 3%",
+    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
    }
   },
   {

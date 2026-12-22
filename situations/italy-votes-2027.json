@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-10-08",
- "updatedAt": "2026-12-22T00:05:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
  "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
  "places": [
   {
@@ -55,11 +55,19 @@
    }
   },
   {
-   "text": "The centre left has not agreed on a leader. Elly Schlein says the largest party should lead; Giuseppe Conte wants primaries.",
+   "text": "The centre left has had a common programme since 21 December. It would ask at least 1.5% of net wealth above €30m and does not mention weapons for Ukraine.",
    "confirmed": true,
    "source": {
-    "outlet": "Reuters, via Internazionale",
-    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/new-italy-election-law-puts-fragile-opposition-unity-to-the-test"
+    "outlet": "Pagella Politica",
+    "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma"
+   }
+  },
+  {
+   "text": "It still has no leader. Giuseppe Conte says he will run in primaries, which a senior Democrat places in February; the rules are not agreed.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Corriere Nazionale",
+    "url": "https://www.corrierenazionale.it/2026/12/22/il-campo-largo-trova-la-quadra-accordo-nella-notte-sul-programma-mediazione-su-ucraina-e-tassa-sugli-ultra-ricchi"
    }
   },
   {
@@ -72,6 +80,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-21T21:30:00Z",
+   "text": "The centre left agrees on a common programme after about six hours of talks, nine days after the parties fell out over Ukraine.",
+   "source": {
+    "outlet": "Corriere Nazionale",
+    "url": "https://www.corrierenazionale.it/2026/12/22/il-campo-largo-trova-la-quadra-accordo-nella-notte-sul-programma-mediazione-su-ucraina-e-tassa-sugli-ultra-ricchi"
+   }
+  },
   {
    "time": "2026-12-17T12:00:00Z",
    "text": "The last polling average of the year puts the centre left at 44.6% and the centre right at 42.5%.",
@@ -200,13 +216,13 @@
   }
  ],
  "keywords": [
-  "elezioni politiche",
+  "campo largo",
+  "schlein",
   "elezioni 2027",
+  "elezioni politiche",
   "legge elettorale",
   "stabilicum",
-  "campo largo",
   "centrodestra",
-  "schlein",
   "meloni",
   "conte",
   "vannacci",

@@ -1,0 +1,460 @@
+{
+ "id": "istat-producer-prices-november-2026",
+ "kicker": "Prices",
+ "altitude": "country",
+ "topic": "trade",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "inflation"
+ },
+ "wiki": "Producer_price_index",
+ "place": {
+  "name": "Istat, Rome",
+  "country": "IT",
+  "lat": 41.9,
+  "lng": 12.515,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italian factories charge 15% more than a year ago, and energy is why",
+ "dek": "Leave energy out and the rise at home is 3.6%. The second number is the one that ends up in the shops.",
+ "certainty": {
+  "level": "clear",
+  "label": "Official figures from Istat",
+  "confirmedBy": [
+   "Istat",
+   "Teleborsa",
+   "Fortune Italia"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How much of the rise shops will pass on."
+  ],
+  "settledBy": "Istat’s figures on consumer prices in the coming months."
+ },
+ "price": {
+  "impact": {
+   "kind": "prices",
+   "value": 3.6,
+   "min": 0,
+   "max": 15,
+   "step": 0.1,
+   "unit": "%",
+   "note": "Istat, producer prices on the Italian market without energy, November 2026 against a year earlier.",
+   "confidence": "low",
+   "startsInMonths": 3,
+   "durationMonths": 12
+  },
+  "on": "on your shopping, if shops pass all of it on",
+  "how": "Factories that sell in Italy charge 3.6% more than a year ago once energy is left out. We apply that to the shopping in your profile. Shops may absorb part of it, because the price on a shelf also pays for rent, wages and transport."
+ },
+ "gist": [
+  {
+   "t": "Italian industry charged 15.2% more in November than a year earlier, says Istat, after 16.0% in October.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Energy explains most of it: on the home market prices are up by 19.4% with it and by 3.6% without it.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "On the month they rose by 0.3%, so the climb is slowing but has not stopped.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Before a price reaches a shelf it leaves a factory, and Istat has just measured that first step.",
+     "src": []
+    },
+    {
+     "t": "In November Italian industry charged 15.2% more than a year earlier, against 16.0% in October.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Over the month prices rose by 0.3%.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The number looks frightening and is mostly one thing.",
+     "src": []
+    },
+    {
+     "t": "Suppliers of electricity and gas charged 50.3% more than a year before, up from 47.9% in October.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Refineries charged 57.1% more on the home market.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Leave energy out and prices in Italy are up by 3.6%, a shade less than October’s 3.8%.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why the small number matters more"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Energy shocks come and go; the rest tends to stay.",
+     "src": []
+    },
+    {
+     "t": "Chemicals cost 10.4% more than a year ago and metal goods 7.5%.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Both end up in packaging, detergents, cars and kitchens.",
+     "src": []
+    },
+    {
+     "t": "That is why the 3.6% deserves more of your attention than the 15.2%.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Exporters are holding back.",
+     "src": []
+    },
+    {
+     "t": "Abroad, Italian firms raised their prices by 3.6% in a year and not at all in November.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Either they are swallowing part of their costs, or their customers refuse to pay them.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What could bring it down"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Gas is the place to look.",
+     "src": []
+    },
+    {
+     "t": "On Tuesday it cost 22% less than a month ago in Europe, though still about two and a half times as much as a year ago.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "If it stays there, the frightening number should shrink first.",
+     "src": []
+    },
+    {
+     "t": "Builders are not cooling yet: what they charge for homes and other buildings rose by 3.5% in a year, against 3.3% in October.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "total",
+   "text": "Italian industry charged {v} more in November 2026 than a year earlier",
+   "src": [
+    1,
+    2
+   ],
+   "v": "15.2%"
+  },
+  {
+   "id": "core",
+   "text": "Without energy, factory prices in Italy were up by {v} in November 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "3.6%"
+  },
+  {
+   "id": "energy",
+   "text": "Italian suppliers of electricity and gas charged {v} more in November 2026 than a year earlier",
+   "src": [
+    1,
+    2
+   ],
+   "v": "50.3%"
+  },
+  {
+   "id": "abroad",
+   "text": "Italian firms raised their prices abroad by {v} in the year to November 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "3.6%"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "European gas costs 22% less than a month ago and about two and a half times as much as a year ago.",
+   "src": [
+    3
+   ]
+  },
+  "country": {
+   "text": "What industry charges in Italy is up by 19.4% on a year ago, and by 3.6% without energy.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "city": null,
+  "home": {
+   "auto": "price"
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "Factories, wholesalers and shops",
+   "role": "Decide how much of the rise reaches you",
+   "wants": "To keep their margins without losing customers",
+   "date": null,
+   "dateLabel": "Every day",
+   "src": []
+  },
+  {
+   "name": "European Central Bank",
+   "role": "Sets interest rates against inflation",
+   "wants": "Decides again in February",
+   "date": "2027-02-04",
+   "dateLabel": "4 Feb",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "outlets": [
+  {
+   "outlet": "Teleborsa",
+   "title": "Istat, a novembre si attenua la crescita congiunturale dei prezzi alla produzione dell’industria sul mercato interno",
+   "url": "https://www.teleborsa.it/News/2026/12/22/istat-a-novembre-si-attenua-la-crescita-congiunturale-dei-prezzi-alla-produzione-dell-industria-sul-mercato-interno-41.html",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Fortune Italia",
+   "title": "Istat, prezzi industriali a +15,2%: energia e gas a +50,3%",
+   "url": "https://www.fortuneita.com/2026/12/22/istat-prezzi-produzione-industriale-energia-gas/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "ANSA, via Il Nord Est",
+   "title": "Istat, fornitura energia e gas rincara ancora a novembre, +50,3% annuo",
+   "url": "https://www.ilnordest.it/italia-ed-esteri/istat-fornitura-energia-e-gas-rincara-ancora-a-novembre-50-3-annuo-xyo4ooc1",
+   "date": "2026-12-22"
+  }
+ ],
+ "asks": [
+  {
+   "q": "Why do factory prices move more than shop prices?",
+   "a": [
+    {
+     "t": "A factory buys energy and materials directly, so it feels a jump at once.",
+     "src": []
+    },
+    {
+     "t": "The price in a shop also pays for rent, wages and transport, which move slowly.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Does this mean my shopping will cost 15% more?",
+   "a": [
+    {
+     "t": "No.",
+     "src": []
+    },
+    {
+     "t": "Most of that number is energy, which you already pay for in your bills; without it the rise is 3.6%.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Factories in Italy ask for more money for what they make than a year ago.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The main reason is that electricity and gas cost much more.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Later, part of that ends up in the price of things in shops.",
+   "src": []
+  }
+ ],
+ "scale": [
+  {
+   "t": "Something that left an Italian factory at €100 a year ago now leaves it at about €115.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Made for the Italian market and counted without energy, it leaves at €103.60.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Suppliers of electricity and gas",
+    "how": "They charge 50.3% more than a year ago, though much of it pays for dearer gas.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Factories first, shoppers later",
+    "how": "The part without energy, 3.6%, is the one most likely to reach the shelf.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "Compare energy offers",
+   "detail": "Portale Offerte, the regulator’s official comparison site",
+   "url": "https://www.ilportaleofferte.it"
+  },
+  "books": [
+   {
+    "bookId": "economics-users-guide",
+    "why": "What a price is, who sets it and why economists disagree about both, told without a formula."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "If a shop raises its prices and blames energy, how would you know whether it is true?",
+ "keywords": [
+  "producer prices",
+  "prezzi alla produzione",
+  "istat",
+  "factory prices",
+  "inflation",
+  "italian industry",
+  "chemicals",
+  "refineries",
+  "energy prices"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Teleborsa, on Istat data",
+   "title": "Istat, a novembre si attenua la crescita congiunturale dei prezzi alla produzione dell’industria sul mercato interno",
+   "url": "https://www.teleborsa.it/News/2026/12/22/istat-a-novembre-si-attenua-la-crescita-congiunturale-dei-prezzi-alla-produzione-dell-industria-sul-mercato-interno-41.html",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Fortune Italia, on Istat data",
+   "title": "Istat, prezzi industriali a +15,2%: energia e gas a +50,3%",
+   "url": "https://www.fortuneita.com/2026/12/22/istat-prezzi-produzione-industriale-energia-gas/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "European Central Bank",
+   "title": "Schedules for the meetings of the Governing Council",
+   "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+   "date": "2026-12-21",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 1,
+ "path": "stories/istat-producer-prices-november-2026.json"
+}

@@ -1,6 +1,356 @@
 {
- "updatedAt": "2026-12-22T12:27:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
  "stories": [
+  {
+   "id": "congo-sange-uvira-kabila-rebels",
+   "kicker": "DR Congo",
+   "headline": "Rebels led by a former president close in on a Congolese city of 700,000",
+   "dek": "They say they took Sange, 36 kilometres from Uvira. The government says the town is still its own. Meanwhile 156,000 people have left their homes in four weeks.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "CD",
+    "BI",
+    "RW"
+   ],
+   "place": {
+    "name": "Sange, South Kivu",
+    "country": "CD",
+    "lat": -3.09,
+    "lng": 29.11,
+    "tz": "Africa/Lubumbashi"
+   },
+   "certainty": {
+    "level": "disputed",
+    "label": "Both sides say they hold the town",
+    "unknown": [
+     "Who controls Sange today."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "uvira",
+    "sange",
+    "kabila",
+    "m23",
+    "south kivu",
+    "congo",
+    "burundi",
+    "rwanda",
+    "bukavu",
+    "ebola"
+   ],
+   "path": "stories/congo-sange-uvira-kabila-rebels.json"
+  },
+  {
+   "id": "us-consumer-confidence-december-2026",
+   "kicker": "American shoppers",
+   "headline": "American consumers lose heart again, and keep on buying",
+   "dek": "The best known index of their mood fell to 92.2 from 102.4, when economists expected 102. Card spending over the holidays is up by 5%.",
+   "altitude": "world",
+   "topic": "trade",
+   "countries": [
+    "US"
+   ],
+   "place": {
+    "name": "New York",
+    "country": "US",
+    "lat": 40.754,
+    "lng": -73.977,
+    "tz": "America/New_York"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Official release, reported by Reuters and AP",
+    "unknown": [
+     "Whether the mood will reach the tills in January."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "consumer confidence",
+    "conference board",
+    "american consumers",
+    "holiday sales",
+    "visa",
+    "federal reserve",
+    "inflation",
+    "jobs"
+   ],
+   "path": "stories/us-consumer-confidence-december-2026.json"
+  },
+  {
+   "id": "eu-ukraine-loan-9-8-billion",
+   "kicker": "Money for Ukraine",
+   "headline": "Europe pays Ukraine €9.8bn in a day, two days before the truce",
+   "dek": "Most of it is for weapons. With it the EU has paid all but €250m of what it planned for 2026, and that last slice waits for laws Kyiv has not passed.",
+   "altitude": "europe",
+   "topic": "politics",
+   "countries": [
+    "UA",
+    "BE"
+   ],
+   "place": {
+    "name": "European Commission, Brussels",
+    "country": "BE",
+    "lat": 50.844,
+    "lng": 4.383,
+    "tz": "Europe/Brussels"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Announced by the European Commission",
+    "unknown": [
+     "How the €45bn planned for 2027 will be raised."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 1,
+   "room": "ukraine-war",
+   "keywords": [
+    "ukraine loan",
+    "european commission",
+    "von der leyen",
+    "patriot",
+    "ukraine facility",
+    "kyiv",
+    "drones",
+    "zaporizhzhia",
+    "reforms",
+    "frozen assets"
+   ],
+   "path": "stories/eu-ukraine-loan-9-8-billion.json"
+  },
+  {
+   "id": "parma-wizz-air-chisinau-2027",
+   "kicker": "Parma",
+   "headline": "Parma’s airport wins a new airline, and a direct line to Moldova",
+   "dek": "Wizz Air will fly from the Verdi airport for the first time: to Chișinău, twice a week from 30 March, from €14.99.",
+   "altitude": "city",
+   "city": "Parma",
+   "topic": "trade",
+   "countries": [
+    "IT",
+    "MD"
+   ],
+   "place": {
+    "name": "Giuseppe Verdi airport, Parma",
+    "country": "IT",
+    "lat": 44.824,
+    "lng": 10.296,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Announced by the airline and the airport",
+    "unknown": [
+     "Whether the airport will reach its target of 400,000 passengers in 2027."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "aeroporto verdi",
+    "wizz air",
+    "chișinău",
+    "parma airport",
+    "sogeap",
+    "moldova",
+    "ryanair",
+    "parma"
+   ],
+   "path": "stories/parma-wizz-air-chisinau-2027.json"
+  },
+  {
+   "id": "istat-producer-prices-november-2026",
+   "kicker": "Prices",
+   "headline": "Italian factories charge 15% more than a year ago, and energy is why",
+   "dek": "Leave energy out and the rise at home is 3.6%. The second number is the one that ends up in the shops.",
+   "altitude": "country",
+   "topic": "trade",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Istat, Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.515,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Official figures from Istat",
+    "unknown": [
+     "How much of the rise shops will pass on."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "prices",
+     "value": 3.6,
+     "min": 0,
+     "max": 15,
+     "step": 0.1,
+     "unit": "%",
+     "note": "Istat, producer prices on the Italian market without energy, November 2026 against a year earlier.",
+     "confidence": "low",
+     "startsInMonths": 3,
+     "durationMonths": 12
+    },
+    "on": "on your shopping, if shops pass all of it on"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "producer prices",
+    "prezzi alla produzione",
+    "istat",
+    "factory prices",
+    "inflation",
+    "italian industry",
+    "chemicals",
+    "refineries",
+    "energy prices"
+   ],
+   "path": "stories/istat-producer-prices-november-2026.json"
+  },
+  {
+   "id": "centre-left-programme-wealth-tax-2027",
+   "kicker": "Italy votes in 2027",
+   "headline": "Italy’s centre left agrees on a wealth tax, and leaves Ukraine for later",
+   "dek": "Seven parties and movements have a common programme at last. It would tax fortunes above €30m and does not mention weapons for Kyiv. Primaries, expected in February, should pick the leader.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Montecitorio, Rome",
+    "country": "IT",
+    "lat": 41.901,
+    "lng": 12.479,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The deal is official; the full text is not public yet",
+    "unknown": [
+     "How much money the tax would raise."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 2,
+   "room": "italy-votes-2027",
+   "keywords": [
+    "campo largo",
+    "schlein",
+    "patrimoniale",
+    "wealth tax",
+    "centre left",
+    "giuseppe conte",
+    "primaries",
+    "più europa",
+    "bonelli",
+    "fratoianni",
+    "ultra ricchi",
+    "italian election"
+   ],
+   "path": "stories/centre-left-programme-wealth-tax-2027.json"
+  },
+  {
+   "id": "houthi-saudi-gas-plant-oil-93",
+   "kicker": "Saudi Arabia and Yemen",
+   "headline": "Houthis say they hit a Saudi gas plant, and oil climbs past $93",
+   "dek": "Yemen’s rebels claim three strikes on Saudi Arabia, hours after at least 17 people died in a camp near Sanaa. Riyadh has not confirmed them. A barrel costs 3% more than on Monday; petrol in Italy, so far, does not.",
+   "altitude": "world",
+   "topic": "energy",
+   "countries": [
+    "SA",
+    "YE",
+    "IR"
+   ],
+   "place": {
+    "name": "Uthmaniyah, Saudi Arabia",
+    "country": "SA",
+    "lat": 25.2,
+    "lng": 49.3,
+    "tz": "Asia/Riyadh"
+   },
+   "certainty": {
+    "level": "disputed",
+    "label": "Claimed by the Houthis; Riyadh has not confirmed it",
+    "unknown": [
+     "Whether the gas plant was hit at all."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "fuel",
+     "value": 1,
+     "min": 0,
+     "max": 15,
+     "step": 0.5,
+     "unit": "%",
+     "note": "Our own sum: Tuesday’s rise in Brent, passed on in full at the pump.",
+     "confidence": "low",
+     "startsInMonths": 0,
+     "durationMonths": 1
+    },
+    "on": "on petrol, if today’s rise reaches the pump"
+   },
+   "publishedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "houthi",
+    "houthis",
+    "aramco",
+    "jazan",
+    "uthmaniyah",
+    "saudi arabia",
+    "yemen",
+    "sanaa",
+    "riyadh",
+    "red sea",
+    "brent",
+    "oil price"
+   ],
+   "path": "stories/houthi-saudi-gas-plant-oil-93.json"
+  },
   {
    "id": "un-caretaker-pollard-2027",
    "kicker": "United Nations",
@@ -343,8 +693,8 @@
   {
    "id": "eisenkot-trump-iran-hormuz",
    "kicker": "Iran and Hormuz",
-   "headline": "Missiles over Kuwait and ships on fire, hours before Eisenkot meets Trump",
-   "dek": "Iran’s Revolutionary Guards say they fired at an American battery in Kuwait. Three ships were hit in and near the Strait of Hormuz in two days. The two leaders meet tonight at 23:00 Rome time.",
+   "headline": "Iran says four tankers are burning in Hormuz as Eisenkot lands to see Trump",
+   "dek": "Two of them hit mines, says Iranian state media. Kuwait reports no damage from last night’s missiles. The two leaders meet at 23:00 Rome time.",
    "altitude": "world",
    "topic": "energy",
    "countries": [
@@ -363,9 +713,9 @@
    },
    "certainty": {
     "level": "disputed",
-    "label": "The attacks are confirmed; who hit what is not",
+    "label": "Iran’s claims are only partly confirmed",
     "unknown": [
-     "Whether the American battery in Kuwait was hit."
+     "How many tankers are really on fire in the strait."
     ]
    },
    "price": {
@@ -384,7 +734,7 @@
     "on": "on your energy bill"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-22T05:18:00Z",
+   "updatedAt": "2026-12-22T16:16:00Z",
    "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [

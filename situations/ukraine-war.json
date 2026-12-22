@@ -104,9 +104,33 @@
     "outlet": "Anadolu",
     "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
    }
+  },
+  {
+   "text": "The EU has paid Ukraine €44.75bn of the €45bn it planned for 2026. The money for 2027 is not settled.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
+   }
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22",
+   "text": "The EU pays Ukraine €9.82bn, most of it for defence: the last payment of 2026.",
+   "source": {
+    "outlet": "Kyiv Independent",
+    "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
+   }
+  },
+  {
+   "time": "2026-12-20",
+   "text": "Russian strikes on Zaporizhzhia kill at least five people, says the city council.",
+   "source": {
+    "outlet": "Latin Times",
+    "url": "https://www.latintimes.com/russian-strikes-kill-five-zaporizhzhia-603208"
+   }
+  },
   {
    "time": "2026-12-20",
    "text": "Ukraine attacks the bridge to Crimea for the second time in three days.",
@@ -332,5 +356,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-22T12:27:00Z"
+ "updatedAt": "2026-12-22T16:16:00Z"
 }

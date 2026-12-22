@@ -1,0 +1,666 @@
+{
+ "id": "centre-left-programme-wealth-tax-2027",
+ "kicker": "Italy votes in 2027",
+ "altitude": "country",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": "italy-votes-2027",
+ "follow": {
+  "topic": "italian-politics"
+ },
+ "wiki": "Elly_Schlein",
+ "place": {
+  "name": "Montecitorio, Rome",
+  "country": "IT",
+  "lat": 41.901,
+  "lng": 12.479,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italy’s centre left agrees on a wealth tax, and leaves Ukraine for later",
+ "dek": "Seven parties and movements have a common programme at last. It would tax fortunes above €30m and does not mention weapons for Kyiv. Primaries, expected in February, should pick the leader.",
+ "certainty": {
+  "level": "partly",
+  "label": "The deal is official; the full text is not public yet",
+  "confirmedBy": [
+   "A joint statement by the parties",
+   "Pagella Politica",
+   "Sky TG24",
+   "Corriere Nazionale"
+  ],
+  "disputedBy": [
+   {
+    "who": "Più Europa, one of the partners",
+    "says": "Putting off the decision on military aid to Ukraine until the primaries is a mistake."
+   }
+  ],
+  "unknown": [
+   "How much money the tax would raise.",
+   "Whether the coalition would go on sending weapons to Ukraine.",
+   "Who will lead it."
+  ],
+  "settledBy": "The published text of the programme, and the primaries."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "Nothing changes today: this is a programme for an election still to come. The tax would touch net wealth above €30m only. Its proceeds would pay for a cut in income tax, by an amount the parties have not said."
+ },
+ "gist": [
+  {
+   "t": "Italy’s centre left parties agreed on a common programme for the next election late on Monday, after about six hours of talks.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It would ask at least 1.5% of net wealth above €30m, and 2% above €100m, to pay for lower taxes on work and on firms.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "On Ukraine it promises support for the people and a negotiated peace, and says nothing about weapons.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One night was enough to agree on what to ask of the very rich, and not on what to send to Kyiv.",
+     "src": []
+    },
+    {
+     "t": "The Democratic Party, the Five Star Movement, the Greens and Left alliance and four smaller groups announced their programme late on Monday.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The talks had broken down over Ukraine on 12 December.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The tax"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The parties call it a minimum contribution.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "It is 1.5% of net wealth above €30m and 2% above €100m, less the taxes on income and assets that the same person already pays in Italy or abroad.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Capital at work in a business does not count.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "The Greens and Left had asked for a threshold of €5.4m, so the final one is more than five times as high.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The money would lower income tax on wages and taxes on firms.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "How much money? The programme does not say.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The missing word"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Support for the Ukrainian people and work for a negotiated peace are “part of the same responsibility”, says the text.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Aid should go to civilians and respect the UN Charter and Italy’s constitution.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The word weapons does not appear.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Giuseppe Conte, who leads the Five Star Movement, presents that as a success for those who are against sending them.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Più Europa calls it a mistake, and says it may not stand with an alliance that would stop them.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Other points are reported but not priced: a minimum wage of €10 an hour, and citizenship for children who finish a cycle of school in Italy or have a parent resident for three years.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Beyond the wealth tax the parties have given no costs and no funding.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who leads?"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The programme has no face yet.",
+     "src": []
+    },
+    {
+     "t": "Mr Conte says he will run in the primaries, which a senior Democrat places in February.",
+     "src": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Elly Schlein, who leads the Democrats, says the alliance has what it takes “to challenge and beat the right”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Giorgia Meloni gave her view of such taxes in November 2025: with the right in government, she wrote, they “will never see the light of day”.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The last polling average put the centre left at 44.6% and the centre right at 42.5%.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "Under the new law the larger of the two wins extra seats once it passes 42%, so two points may decide who governs.",
+     "src": [
+      7
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "threshold",
+   "text": "Italy’s centre left would tax net wealth above {v}",
+   "src": [
+    1
+   ],
+   "v": "€30m"
+  },
+  {
+   "id": "rate",
+   "text": "The minimum tax on great fortunes proposed by Italy’s centre left is {v}, or 2% above €100m",
+   "src": [
+    1
+   ],
+   "v": "1.5%"
+  },
+  {
+   "id": "wage",
+   "text": "Italy’s centre left wants a minimum wage of {v} an hour",
+   "src": [
+    2
+   ],
+   "v": "€10"
+  },
+  {
+   "id": "poll",
+   "text": "Italy’s centre left stood at {v} in the last polling average of 2026, against 42.5% for the centre right",
+   "src": [
+    6
+   ],
+   "v": "44.6%"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "France’s National Assembly rejected a tax of 2% on wealth above €100m in October 2025, by 228 votes to 172.",
+   "src": [
+    8
+   ]
+  },
+  "country": {
+   "text": "A new parliament must be elected by December 2027, and both sides stand above the 42% that brings extra seats.",
+   "src": [
+    6,
+    7,
+    9
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Voters in the primaries",
+   "role": "Choose who leads the centre left",
+   "wants": "No rules agreed yet",
+   "date": null,
+   "dateLabel": "February, perhaps",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Italy’s voters",
+   "role": "Elect a new parliament",
+   "wants": "By December 2027; no date is set",
+   "date": null,
+   "dateLabel": "By Dec 2027",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Italy ask a minimum tax of people with more than €30m?",
+  "a": {
+   "title": "Yes, ask them",
+   "text": "Those at the very top should not pay a smaller share than those who work for them.",
+   "points": [
+    "Great wealth grows by itself, and a tax on income barely sees it.",
+    "Everyone below €30m is spared, and so is capital at work in a business.",
+    "The proceeds would lower the tax on wages, which almost everyone pays."
+   ]
+  },
+  "b": {
+   "title": "No, leave it alone",
+   "text": "Money moves faster than a tax office.",
+   "points": [
+    "The richest can move their residence abroad, and then the state loses their income tax as well.",
+    "Paintings, land and firms that are not listed have no clear price, so every bill would end in court.",
+    "Its authors do not say how much it would raise, so nobody knows what it could pay for."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Pagella Politica",
+   "title": "Che cosa sappiamo dell’accordo sul programma del campo largo",
+   "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Sky TG24",
+   "title": "Campo largo trova intesa sul programma: mediazione su Ucraina e patrimoniale per ultra-ricchi",
+   "url": "https://tg24.sky.it/politica/2026/12/22/campo-largo-accordo-programma-ucraina-patrimoniale",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Secolo d’Italia",
+   "title": "Annunciazione, annunciazione: il campo largo ha un programma. Conte mette Schlein nel sacco sull’Ucraina",
+   "url": "https://www.secoloditalia.it/2026/12/annunciazione-annunciazione-il-campo-largo-ha-un-programma-conte-mette-schlein-nel-sacco-sullucraina/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Corriere Nazionale",
+   "title": "Il campo largo trova la quadra: accordo nella notte sul programma",
+   "url": "https://www.corrierenazionale.it/2026/12/22/il-campo-largo-trova-la-quadra-accordo-nella-notte-sul-programma-mediazione-su-ucraina-e-tassa-sugli-ultra-ricchi",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-10-24",
+   "text": "The new electoral law, with its bonus for a winner above 42%, comes into force",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The parties’ talks break down over Ukraine",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "They announce a common programme",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "10 July 1992",
+  "title": "The night of the bank accounts",
+  "text": [
+   {
+    "t": "With the state short of 30,000 billion lire, Giuliano Amato’s government took 0.6% of every bank deposit in Italy overnight.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "It touched everyone with an account, not only the rich.",
+    "src": []
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The money came in, and Italians still remember it.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "In 1996 the Constitutional Court ruled that the levy was lawful.",
+    "src": [
+     11
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Would I pay it?",
+   "a": [
+    {
+     "t": "Only with net wealth above €30m.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Everyone else would gain if the promised cut in income tax arrives, but its size is not stated.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Would the centre left stop sending weapons to Ukraine?",
+   "a": [
+    {
+     "t": "The programme does not say.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "The Five Star Movement is against them, Più Europa wants them, and the choice is left to the primaries.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "When does Italy vote?",
+   "a": [
+    {
+     "t": "By December 2027.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "No date is set, and spring has been suggested.",
+     "src": [
+      9
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The parties on the left in Italy have written a plan together.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They want people who own more than €30m to pay an extra tax.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They still have to choose who will lead them.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "The tax would begin at €30m.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Someone who earns €30,000 a year would need a thousand years to earn that much.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "People on wages, and firms",
+    "how": "Lower taxes, by an amount the parties have not said.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Owners of more than €30m",
+    "how": "At least 1.5% of it, or 2% above €100m, less the taxes they already pay.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "call": {
+  "id": "centre-left-primaries-by-2027-02-28",
+  "question": "Will Italy’s centre left hold its primaries by 28 February 2027?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-02-13T12:00:00Z",
+  "settledBy": "The result announced by the parties.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Read what is known, point by point",
+   "detail": "Pagella Politica, an independent fact checking site, in Italian",
+   "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma"
+  },
+  "books": [
+   {
+    "bookId": "capital-21st-century",
+    "why": "Where the modern case for taxing great fortunes comes from, with three centuries of figures to argue with."
+   }
+  ],
+  "longread": null
+ },
+ "question": "Is a programme that leaves its hardest sentence for later a compromise, or a bill passed on to the voters?",
+ "keywords": [
+  "campo largo",
+  "schlein",
+  "patrimoniale",
+  "wealth tax",
+  "centre left",
+  "giuseppe conte",
+  "primaries",
+  "più europa",
+  "bonelli",
+  "fratoianni",
+  "ultra ricchi",
+  "italian election"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Pagella Politica",
+   "title": "Che cosa sappiamo dell’accordo sul programma del campo largo",
+   "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Corriere Nazionale, with DIRE",
+   "title": "Il campo largo trova la quadra: accordo nella notte sul programma",
+   "url": "https://www.corrierenazionale.it/2026/12/22/il-campo-largo-trova-la-quadra-accordo-nella-notte-sul-programma-mediazione-su-ucraina-e-tassa-sugli-ultra-ricchi",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Sky TG24",
+   "title": "Campo largo trova intesa sul programma: mediazione su Ucraina e patrimoniale per ultra-ricchi",
+   "url": "https://tg24.sky.it/politica/2026/12/22/campo-largo-accordo-programma-ucraina-patrimoniale",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "L’Edicola",
+   "title": "Intesa nel campo largo sul programma comune",
+   "url": "https://ledicola.it/italia/campo-largo-intesa-sul-programma-schlein-battiamo-la-destra/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "LaPresse",
+   "title": "Fisco, Meloni: “Con la destra al governo, le patrimoniali non vedranno mai la luce”",
+   "url": "https://www.lapresse.it/politica/2025/11/08/fisco-meloni-con-la-destra-al-governo-le-patrimoniali-non-vedranno-mai-la-luce/",
+   "date": "2025-11-08",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "AGI and Youtrend",
+   "title": "Supermedia: the last polling average of 2026",
+   "url": "https://www.agi.it/politica/news/2026-12-17/supermedia-agi-youtrend-sondaggi-40457644/",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Reuters, via Internazionale",
+   "title": "Factbox: key points in Italy’s new electoral law",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/10/08/factbox-key-points-in-italy-s-new-electoral-law",
+   "date": "2026-10-08",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "LCP, the channel of the French National Assembly",
+   "title": "Budget 2026 : la taxe Zucman rejetée par l’Assemblée nationale",
+   "url": "https://lcp.fr/actualites/budget-2026-la-taxe-zucman-rejetee-par-l-assemblee-nationale-413632",
+   "date": "2025-10-31",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "El Itagnol",
+   "title": "Quando si vota in Italia nel 2027: le ipotesi sulla data e gli ultimi sondaggi",
+   "url": "https://www.itagnol.com/2026/12/quando-si-vota-in-italia-nel-2027-le-ipotesi-sulla-data-e-gli-ultimi-sondaggi/",
+   "date": "2026-12-01",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "Money.it",
+   "title": "La notte in cui il Governo Amato mise le mani sui conti correnti degli italiani",
+   "url": "https://www.money.it/34-anni-fa-la-notte-in-cui-il-governo-amato-mise-le-mani-sui-conti-correnti-degli-italiani",
+   "date": "2026-07-10",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "Corte costituzionale",
+   "title": "Sentenza 73/1996",
+   "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1996/73",
+   "date": "1996-03-12",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 2,
+ "path": "stories/centre-left-programme-wealth-tax-2027.json"
+}

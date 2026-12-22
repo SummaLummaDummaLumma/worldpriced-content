@@ -1,0 +1,441 @@
+{
+ "id": "us-consumer-confidence-december-2026",
+ "kicker": "American shoppers",
+ "altitude": "world",
+ "topic": "trade",
+ "countries": [
+  "US"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "markets"
+ },
+ "wiki": "Consumer_confidence_index",
+ "place": {
+  "name": "New York",
+  "country": "US",
+  "lat": 40.754,
+  "lng": -73.977,
+  "tz": "America/New_York"
+ },
+ "headline": "American consumers lose heart again, and keep on buying",
+ "dek": "The best known index of their mood fell to 92.2 from 102.4, when economists expected 102. Card spending over the holidays is up by 5%.",
+ "certainty": {
+  "level": "clear",
+  "label": "Official release, reported by Reuters and AP",
+  "confirmedBy": [
+   "The Conference Board",
+   "Reuters",
+   "Associated Press"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the mood will reach the tills in January."
+  ],
+  "settledBy": "The index for January, due at the end of next month."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No bill in Europe changes because of this. It matters because what Americans feel about prices and jobs is one of the things that move their interest rates, and with them the dollar."
+ },
+ "gist": [
+  {
+   "t": "The Conference Board’s index of consumer confidence fell by 10.2 points in December to 92.2, undoing almost all of November’s gain.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Economists polled by Reuters had expected 102.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Americans are still spending: Visa counts 5% more in sales since the start of November than a year earlier.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One good month was all it got.",
+     "src": []
+    },
+    {
+     "t": "The Conference Board’s index, which starts from 100 in 1985, fell to 92.2 in December from 102.4 in November.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Economists had expected it to stay near 102.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It is still better than September, when it was at its lowest since April 2014.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "People feel worse about today and about what comes next.",
+     "src": []
+    },
+    {
+     "t": "The measure of present conditions lost 11.4 points, to 119.9, and the one for the months ahead 9.2, to 73.8.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Jobs stand out: 26.3% of Americans say they are plentiful, against 30.1% in November, and 20.4% say they are hard to get.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What they complain about"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Asked to explain in their own words, they wrote most often about high prices and about war.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "They expect inflation of 5.4% over the next twelve months, lower for the third month in a row and still high.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Fergus McCormick, an economist at the Conference Board, adds falling share prices and the higher interest rates that the Federal Reserve has signalled.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Cheaper petrol softened the blow.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "And yet they buy"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Visa counts 5% more in card and cash sales since 1 November than in the same weeks of last year, when growth was 2.5%.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The figure does not say how much of that is higher prices.",
+     "src": []
+    },
+    {
+     "t": "A gloomy shopper with a full trolley is a familiar sight in America, and it makes the index a better guide to elections than to tills.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "index",
+   "text": "America’s consumer confidence index fell to {v} in December 2026",
+   "src": [
+    1
+   ],
+   "v": "92.2"
+  },
+  {
+   "id": "before",
+   "text": "In November 2026 America’s consumer confidence index stood at {v}",
+   "src": [
+    1
+   ],
+   "v": "102.4"
+  },
+  {
+   "id": "jobs",
+   "text": "{v} of Americans said in December 2026 that jobs were plentiful, against 30.1% in November",
+   "src": [
+    1
+   ],
+   "v": "26.3%"
+  },
+  {
+   "id": "visa",
+   "text": "Holiday sales in America rose by {v} on a year earlier, by Visa’s count from 1 November 2026",
+   "src": [
+    3
+   ],
+   "v": "5%"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "American households lost almost all the confidence they had gained in November.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "The Federal Reserve",
+   "role": "Sets American interest rates",
+   "wants": "Has signalled higher rates",
+   "date": "2027-01-27",
+   "dateLabel": "27 Jan",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "American shoppers",
+   "role": "",
+   "wants": "Say one thing and do another, so far",
+   "date": null,
+   "dateLabel": "Every day",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "outlets": [
+  {
+   "outlet": "Reuters, on WHTC",
+   "title": "US consumer confidence falls in December amid stock market selloff",
+   "url": "https://whtc.com/2026/12/22/us-consumer-confidence-falls-in-december-amid-stock-market-selloff/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Associated Press, on KSAT",
+   "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+   "url": "https://www.ksat.com/business/2026/12/22/us-consumer-confidence-slumps-this-month-as-anxiety-over-inflation-job-market-persist/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "The Conference Board",
+   "title": "US Consumer Confidence Retreated in December",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-09",
+   "text": "The index falls to its lowest since April 2014",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-11",
+   "text": "It climbs above 102 as petrol gets cheaper",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "It falls back to 92.2",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 2025",
+  "title": "The same month a year ago",
+  "text": [
+   {
+    "t": "The index fell in December 2025 as well, to 89.1 from 92.9.",
+    "src": [
+     4
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "By September 2026 it was at its lowest in more than twelve years.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "Two better months followed, thanks to cheaper petrol.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why should a European care?",
+   "a": [
+    {
+     "t": "Because America’s mood moves its interest rates and its currency, and both cross the ocean faster than any ship.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "If they are so worried, why do they spend?",
+   "a": [
+    {
+     "t": "Nobody knows for sure.",
+     "src": []
+    },
+    {
+     "t": "Cheaper petrol has left some of them a little more to spend.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Every month some people in America are asked if they feel good about money.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "This month fewer of them did.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They still bought more presents than last year.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "The index lost 10.2 points in a month.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "A year ago the December fall was 3.8 points.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": {
+   "title": "See the index",
+   "detail": "The Conference Board’s official page",
+   "url": "https://www.conference-board.org/topics/consumer-confidence"
+  },
+  "books": [
+   {
+    "bookId": "economics-users-guide",
+    "why": "Why feelings, habits and power move an economy as much as numbers do."
+   }
+  ],
+  "longread": null
+ },
+ "question": "What tells you more about a country: what people say about their money, or what they do with it?",
+ "keywords": [
+  "consumer confidence",
+  "conference board",
+  "american consumers",
+  "holiday sales",
+  "visa",
+  "federal reserve",
+  "inflation",
+  "jobs"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The Conference Board, via PR Newswire",
+   "title": "US Consumer Confidence Retreated in December",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "date": "2026-12-22",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "Reuters, on WHTC",
+   "title": "US consumer confidence falls in December amid stock market selloff",
+   "url": "https://whtc.com/2026/12/22/us-consumer-confidence-falls-in-december-amid-stock-market-selloff/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Associated Press, on KSAT",
+   "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+   "url": "https://www.ksat.com/business/2026/12/22/us-consumer-confidence-slumps-this-month-as-anxiety-over-inflation-job-market-persist/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "investingLive",
+   "title": "US consumer confidence report December 89.1 versus expected 91.0",
+   "url": "https://investinglive.com/news/us-consumer-confidence-report-december-891-versus-expected-910-20251223/amp",
+   "date": "2025-12-23",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "readMinutes": 1,
+ "path": "stories/us-consumer-confidence-december-2026.json"
+}

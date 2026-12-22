@@ -4,8 +4,8 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2023-10-07",
- "updatedAt": "2026-12-22T16:01:00Z",
- "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts 1,783 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
+ "updatedAt": "2026-12-22T16:16:00Z",
+ "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
  "places": [
   {
    "name": "Gaza City",
@@ -30,11 +30,19 @@
  ],
  "whatWeKnow": [
   {
-   "text": "Gaza’s health ministry counts 74,903 people killed since October 2023, and 1,783 since the ceasefire of 10 October 2025. The UN publishes both figures.",
+   "text": "Gaza’s health ministry counts 74,903 people killed since October 2023, by 14 December. The UN publishes the figure.",
    "confirmed": true,
    "source": {
     "outlet": "UN humanitarian office, 17 December",
     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "text": "At least 1,808 of them have died since the ceasefire of 10 October 2025, says the ministry.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Associated Press, 22 December",
+    "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/"
    }
   },
   {
@@ -119,6 +127,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22",
+   "text": "An Israeli strike on a flat in Gaza City kills one person and wounds two, say officials at Shifa hospital. The army says it was aiming at a militant.",
+   "source": {
+    "outlet": "Associated Press, on News4Jax",
+    "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/"
+   }
+  },
   {
    "time": "2026-12-21T16:01:21Z",
    "text": "Al Jazeera reports at least three killed when Israeli shelling hits an UNRWA building sheltering displaced people.",
@@ -245,13 +261,13 @@
   },
   {
    "label": "Killed since the ceasefire, health ministry",
-   "value": "1,783",
-   "unit": "people",
-   "asOf": "2026-12-14",
-   "before": "1,000 in mid June",
+   "value": "1,808",
+   "unit": "people or more",
+   "asOf": "2026-12-22",
+   "before": "1,783 on 14 December",
    "source": {
-    "title": "UN humanitarian office: Situation report, 17 December 2026",
-    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+    "title": "Associated Press, on News4Jax",
+    "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/"
    }
   },
   {
