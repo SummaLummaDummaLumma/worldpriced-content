@@ -1,279 +1,279 @@
 {
-  "id": "iran-hormuz-energy",
-  "title": "Iran, the Strait of Hormuz and Europe's energy shock",
-  "status": "active",
-  "region": "middle-east",
-  "startedAt": "2026-03-02",
-  "updatedAt": "2026-12-21T19:10:03Z",
-  "summary": "The Strait of Hormuz has been largely shut since the Iran war began in late February, and Iran says it stays closed until America lifts its naval blockade and pays reparations. The closure keeps European gas at more than twice its prewar price and drives Italy's energy bills.",
-  "places": [
-    {
-      "name": "Strait of Hormuz"
-    },
-    {
-      "name": "Ras Laffan"
-    },
-    {
-      "name": "Tehran"
-    },
-    {
-      "name": "Doha"
-    }
-  ],
-  "whatWeKnow": [
-    {
-      "text": "Traffic through the Strait of Hormuz has been heavily disrupted since late February, affecting about a fifth of world oil supply.",
-      "confirmed": true,
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "text": "The ECB has raised its deposit rate three times in 2026, to 2.75% from 2.00% in January, as the energy shock keeps inflation high.",
-      "confirmed": true,
-      "source": {
-        "outlet": "European Central Bank",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-      }
-    },
-    {
-      "text": "Donald Trump wants to defer a decision on another major offensive against Iran until after the new year.",
-      "confirmed": true,
-      "source": {
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-      }
-    },
-    {
-      "text": "Iranian officials say the strait stays closed until the US lifts its blockade, releases frozen assets and pays war reparations.",
-      "confirmed": false,
-      "source": {
-        "outlet": "Al-Monitor",
-        "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-      }
-    },
-    {
-      "text": "Benjamin Netanyahu, now out of office, says Israel must strike Iran with or without the US.",
-      "confirmed": false,
-      "source": {
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
-      }
-    }
-  ],
-  "timeline": [
-    {
-      "time": "2026-12-21T16:08:03Z",
-      "text": "Netanyahu says Israel must strike Iran with or without the US.",
-      "source": {
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
-      }
-    },
-    {
-      "time": "2026-12-17T13:15:00Z",
-      "text": "The ECB raises its deposit rate for the third time this year, to 2.75%.",
-      "source": {
-        "outlet": "European Central Bank",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-      }
-    },
-    {
-      "time": "2026-12-15",
-      "text": "Trump says Israel's new prime minister will not allow Iran a nuclear weapon, ahead of their meeting in Florida.",
-      "source": {
-        "outlet": "Al-Monitor",
-        "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-      }
-    },
-    {
-      "time": "2026-12-10",
-      "text": "Gadi Eisenkot's government is sworn in, replacing Benjamin Netanyahu's.",
-      "source": {
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-      }
-    },
-    {
-      "time": "2026-11-03",
-      "text": "Oil prices fall after Trump says the US will stop providing billions in annual military aid to Israel.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "time": "2026-09-10",
-      "text": "Brent reaches about $109 a barrel after renewed attacks on shipping and energy sites, up from about $70 in July.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "time": "2026-04-08",
-      "text": "Iran and the US announce a ceasefire, but traffic through the strait stays far below prewar levels.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "time": "2026-03-18",
-      "text": "Iran strikes Ras Laffan, cutting Qatar's LNG capacity by 17%.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "time": "2026-03-03",
-      "text": "QatarEnergy declares force majeure on its contracts.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "time": "2026-03-02",
-      "text": "Brent rises 7.6% to around $78 a barrel as Qatar halts LNG output at Ras Laffan after Iranian drone attacks.",
-      "source": {
-        "outlet": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    }
-  ],
-  "keyNumbers": [
-    {
-      "label": "Wholesale gas in Europe",
-      "value": 70,
-      "unit": "€ per MWh",
-      "asOf": "2026-12-15",
-      "before": 30,
-      "source": {
-        "title": "Tradingpedia: EU gas hovers near lows amid tight stocks, LNG inflows",
-        "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
-      }
-    },
-    {
-      "label": "ECB deposit rate",
-      "value": 2.75,
-      "unit": "%",
-      "asOf": "2026-12-17",
-      "before": 2.0,
-      "source": {
-        "title": "European Central Bank: Monetary policy decisions, 17 December 2026",
-        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
-      }
-    },
-    {
-      "label": "Italy, regulated energy prices on a year earlier",
-      "value": 62.7,
-      "unit": "%",
-      "asOf": "2026-11",
-      "source": {
-        "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
-        "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
-      }
-    },
-    {
-      "label": "Brent crude, September high",
-      "value": 109,
-      "unit": "$ a barrel",
-      "asOf": "2026-09-10",
-      "before": 70,
-      "source": {
-        "title": "Wikipedia: 2026 Iran war fuel crisis",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    },
-    {
-      "label": "Qatar LNG capacity lost at Ras Laffan",
-      "value": 17,
-      "unit": "%",
-      "asOf": "2026-03-18",
-      "source": {
-        "title": "Wikipedia: 2026 Iran war fuel crisis",
-        "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-      }
-    }
-  ],
-  "whoIsWho": [
-    {
-      "name": "Gadi Eisenkot",
-      "role": "Prime minister of Israel since 10 December 2026"
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "role": "Former prime minister of Israel, now out of office"
-    },
-    {
-      "name": "Donald Trump",
-      "role": "President of the United States"
-    },
-    {
-      "name": "QatarEnergy",
-      "role": "Qatar's state energy company, which runs Ras Laffan"
-    },
-    {
-      "name": "European Central Bank",
-      "role": "Sets interest rates for the euro area"
-    }
-  ],
-  "sides": [
-    {
-      "name": "Iran",
-      "says": "The strait stays closed until the US lifts its blockade, releases frozen assets and pays war reparations.",
-      "source": {
-        "outlet": "Al-Monitor",
-        "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-      }
-    },
-    {
-      "name": "United States",
-      "says": "Sanctions and a naval blockade are meant to make Iran reopen the strait and curb its nuclear programme; Iran will not be allowed a nuclear weapon.",
-      "source": {
-        "outlet": "Al-Monitor",
-        "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-      }
-    },
-    {
-      "name": "Israeli government",
-      "says": "Mr Eisenkot calls Iran's stockpile of highly enriched uranium the gravest threat and accuses Mr Netanyahu of wanting to restart the war to stay in power.",
-      "source": {
-        "outlet": "The Times of Israel",
-        "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-      }
-    },
-    {
-      "name": "Benjamin Netanyahu",
-      "says": "Israel must strike Iran with or without the US.",
-      "source": {
-        "outlet": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
-      }
-    }
-  ],
-  "wallet": {
-    "category": "energy",
-    "note": "The closure keeps European gas at more than twice its prewar price, the main driver of Italy's higher energy bills."
+ "id": "iran-hormuz-energy",
+ "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
+ "status": "active",
+ "region": "middle-east",
+ "startedAt": "2026-03-02",
+ "updatedAt": "2026-12-21T19:10:03Z",
+ "summary": "The Strait of Hormuz has been largely shut since the Iran war began in late February, and Iran says it stays closed until America lifts its naval blockade and pays reparations. The closure keeps European gas at more than twice its prewar price and drives Italy’s energy bills.",
+ "places": [
+  {
+   "name": "Strait of Hormuz"
   },
-  "keywords": [
-    "iran",
-    "hormuz",
-    "qatar",
-    "ras laffan",
-    "oil",
-    "gas",
-    "lng",
-    "brent",
-    "trump",
-    "eisenkot",
-    "netanyahu",
-    "ecb"
-  ],
-  "versions": [
-    "eisenkot-trump-iran-hormuz"
-  ]
+  {
+   "name": "Ras Laffan"
+  },
+  {
+   "name": "Tehran"
+  },
+  {
+   "name": "Doha"
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "Traffic through the Strait of Hormuz has been heavily disrupted since late February, affecting about a fifth of world oil supply.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "text": "The ECB has raised its deposit rate three times in 2026, to 2.75% from 2.00% in January, as the energy shock keeps inflation high.",
+   "confirmed": true,
+   "source": {
+    "outlet": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   }
+  },
+  {
+   "text": "Donald Trump wants to defer a decision on another major offensive against Iran until after the new year.",
+   "confirmed": true,
+   "source": {
+    "outlet": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+   }
+  },
+  {
+   "text": "Iranian officials say the strait stays closed until the US lifts its blockade, releases frozen assets and pays war reparations.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+   }
+  },
+  {
+   "text": "Benjamin Netanyahu, now out of office, says Israel must strike Iran with or without the US.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-21T16:08:03Z",
+   "text": "Netanyahu says Israel must strike Iran with or without the US.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
+   }
+  },
+  {
+   "time": "2026-12-17T13:15:00Z",
+   "text": "The ECB raises its deposit rate for the third time this year, to 2.75%.",
+   "source": {
+    "outlet": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   }
+  },
+  {
+   "time": "2026-12-15",
+   "text": "Trump says Israel’s new prime minister will not allow Iran a nuclear weapon, ahead of their meeting in Florida.",
+   "source": {
+    "outlet": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+   }
+  },
+  {
+   "time": "2026-12-10",
+   "text": "Gadi Eisenkot’s government is sworn in, replacing Benjamin Netanyahu’s.",
+   "source": {
+    "outlet": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+   }
+  },
+  {
+   "time": "2026-11-03",
+   "text": "Oil prices fall after Trump says the US will stop providing billions in annual military aid to Israel.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "time": "2026-09-10",
+   "text": "Brent reaches about $109 a barrel after renewed attacks on shipping and energy sites, up from about $70 in July.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "time": "2026-04-08",
+   "text": "Iran and the US announce a ceasefire, but traffic through the strait stays far below prewar levels.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "time": "2026-03-18",
+   "text": "Iran strikes Ras Laffan, cutting Qatar’s LNG capacity by 17%.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "time": "2026-03-03",
+   "text": "QatarEnergy declares force majeure on its contracts.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "time": "2026-03-02",
+   "text": "Brent rises 7.6% to around $78 a barrel as Qatar halts LNG output at Ras Laffan after Iranian drone attacks.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Wholesale gas in Europe",
+   "value": 70,
+   "unit": "€ per MWh",
+   "asOf": "2026-12-15",
+   "before": 30,
+   "source": {
+    "title": "Tradingpedia: EU gas hovers near lows amid tight stocks, LNG inflows",
+    "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
+   }
+  },
+  {
+   "label": "ECB deposit rate",
+   "value": 2.75,
+   "unit": "%",
+   "asOf": "2026-12-17",
+   "before": 2.0,
+   "source": {
+    "title": "European Central Bank: Monetary policy decisions, 17 December 2026",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   }
+  },
+  {
+   "label": "Italy, regulated energy prices on a year earlier",
+   "value": 62.7,
+   "unit": "%",
+   "asOf": "2026-11",
+   "source": {
+    "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+   }
+  },
+  {
+   "label": "Brent crude, September high",
+   "value": 109,
+   "unit": "$ a barrel",
+   "asOf": "2026-09-10",
+   "before": 70,
+   "source": {
+    "title": "Wikipedia: 2026 Iran war fuel crisis",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "label": "Qatar LNG capacity lost at Ras Laffan",
+   "value": 17,
+   "unit": "%",
+   "asOf": "2026-03-18",
+   "source": {
+    "title": "Wikipedia: 2026 Iran war fuel crisis",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Gadi Eisenkot",
+   "role": "Prime minister of Israel since 10 December 2026"
+  },
+  {
+   "name": "Benjamin Netanyahu",
+   "role": "Former prime minister of Israel, now out of office"
+  },
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States"
+  },
+  {
+   "name": "QatarEnergy",
+   "role": "Qatar’s state energy company, which runs Ras Laffan"
+  },
+  {
+   "name": "European Central Bank",
+   "role": "Sets interest rates for the euro area"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Iran",
+   "says": "The strait stays closed until the US lifts its blockade, releases frozen assets and pays war reparations.",
+   "source": {
+    "outlet": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+   }
+  },
+  {
+   "name": "United States",
+   "says": "Sanctions and a naval blockade are meant to make Iran reopen the strait and curb its nuclear programme; Iran will not be allowed a nuclear weapon.",
+   "source": {
+    "outlet": "Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+   }
+  },
+  {
+   "name": "Israeli government",
+   "says": "Mr Eisenkot calls Iran’s stockpile of highly enriched uranium the gravest threat and accuses Mr Netanyahu of wanting to restart the war to stay in power.",
+   "source": {
+    "outlet": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+   }
+  },
+  {
+   "name": "Benjamin Netanyahu",
+   "says": "Israel must strike Iran with or without the US.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
+   }
+  }
+ ],
+ "wallet": {
+  "category": "energy",
+  "note": "The closure keeps European gas at more than twice its prewar price, the main driver of Italy’s higher energy bills."
+ },
+ "keywords": [
+  "iran",
+  "hormuz",
+  "qatar",
+  "ras laffan",
+  "oil",
+  "gas",
+  "lng",
+  "brent",
+  "trump",
+  "eisenkot",
+  "netanyahu",
+  "ecb"
+ ],
+ "versions": [
+  "eisenkot-trump-iran-hormuz"
+ ]
 }

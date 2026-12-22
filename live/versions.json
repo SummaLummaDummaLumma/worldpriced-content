@@ -1,276 +1,276 @@
 {
-  "updatedAt": "2026-12-21T19:10:03Z",
-  "method": "World Priced versions are written with AI from the listed sources, in our own words, with every fact attributed. Updated around 12:30 and 18:30 Rome time.",
-  "versions": [
+ "updatedAt": "2026-12-21T19:10:03Z",
+ "method": "World Priced versions are written with AI from the listed sources, in our own words, with every fact attributed. Updated around 12:30 and 18:30 Rome time.",
+ "versions": [
+  {
+   "id": "eisenkot-trump-iran-hormuz",
+   "publishedAt": "2026-12-21T19:10:03Z",
+   "headline": "Eisenkot takes Iran to Trump, and Europe’s energy bill waits on the answer",
+   "dek": "Israel’s new prime minister meets Donald Trump in Florida on 22 December with a choice on Iran that reaches far beyond the Middle East.",
+   "blocks": [
     {
-      "id": "eisenkot-trump-iran-hormuz",
-      "publishedAt": "2026-12-21T19:10:03Z",
-      "headline": "Eisenkot takes Iran to Trump, and Europe's energy bill waits on the answer",
-      "dek": "Israel's new prime minister meets Donald Trump in Florida on 22 December with a choice on Iran that reaches far beyond the Middle East.",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Gadi Eisenkot, who replaced Benjamin Netanyahu as Israel's prime minister when his government was sworn in on 10 December, flies to Florida on Tuesday 22 December to meet Donald Trump at his Palm Beach club, the Times of Israel reports. He will spend only a few hours there. His office calls it a whirlwind visit for getting acquainted and holding working talks, yet the agenda is heavy enough for a summit."
-        },
-        {
-          "type": "p",
-          "text": "Iran comes first. Mr Trump has said he wants to put off any decision on another major offensive until after the new year, and according to the Times of Israel he rebuffed Mr Netanyahu's intensive lobbying for an earlier strike. Asked whether a path on Iran would be settled at the meeting, Mr Trump said: \"I would say yes.\" Speaking to reporters at the G20 summit this month, he said the new prime minister \"will not allow Iran to have a nuclear weapon\"."
-        },
-        {
-          "type": "p",
-          "text": "The second question is the sea. An American campaign of sanctions and a naval blockade aims to force Iran to reopen the Strait of Hormuz and curb its nuclear programme, according to a report on 15 December. Talks led by Qatar have stalled. Iranian officials insist the strait stays closed until America lifts the blockade, releases frozen assets and pays war reparations, terms that American officials call non starters."
-        },
-        {
-          "type": "p",
-          "text": "Mr Netanyahu, now out of office, is pushing the other way. Al Jazeera reported on 21 December that he said Israel must strike Iran \"with or without the US\". Mr Eisenkot has accused his predecessor of trying to restart the war to stay in power, and has called Iran's stockpile of highly enriched uranium the \"gravest threat\", a narrower aim than the regime change that the Times of Israel says Mr Netanyahu made his top goal over the past year."
-        },
-        {
-          "type": "p",
-          "text": "Gaza is on the list too, including Mr Trump's 20 point plan, the departure of several thousand vetted police recruits to train in Egypt and the disarmament of Hamas, as are Israeli buffer zones in Lebanon and Syria and settler violence in the West Bank."
-        },
-        {
-          "type": "h2",
-          "text": "Why it reaches a European wallet"
-        },
-        {
-          "type": "p",
-          "text": "Hormuz has been largely shut since late February, when the war disrupted about a fifth of the world's oil supply. Brent crude peaked at about $118 a barrel in late March, fell to roughly $70 by July after a ceasefire in April, and climbed back to about $109 in September after new attacks on shipping, according to a Wikipedia timeline of the crisis. Gas matters even more to Italy. Wholesale gas in Europe traded at around €70 per megawatt hour in mid December, Tradingpedia reported, more than double its prewar level of about €30, with EU storage almost 20 points below normal for the season."
-        },
-        {
-          "type": "p",
-          "text": "Istat's provisional figures show what that does to households: regulated energy prices in Italy were 62.7% higher in November than a year earlier, while core inflation, which leaves out energy and food, was 1.8%. A deal that reopens the strait would be the largest relief on offer. A new round of strikes would more likely push prices the other way."
-        },
-        {
-          "type": "p",
-          "text": "If Mr Trump wants to decide after the new year and Iran wants reparations before it reopens the strait, is a long blockade the likeliest outcome, and can Europe's energy bills bear it?"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "The Times of Israel",
-          "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
-          "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-        },
-        {
-          "outlet": "Al-Monitor",
-          "title": "Trump says Eisenkot 'equal with Netanyahu' on Iran's nuclear threat",
-          "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Netanyahu says Israel must strike Iran 'with or without the US'",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "'Israel no longer gets a blank cheque': Eisenkot to meet Trump in Florida",
-          "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida"
-        },
-        {
-          "outlet": "Wikipedia",
-          "title": "2026 Iran war fuel crisis",
-          "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-        },
-        {
-          "outlet": "Tradingpedia",
-          "title": "EU gas hovers near lows amid tight stocks, LNG inflows",
-          "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
-        },
-        {
-          "outlet": "Istat",
-          "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
-          "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
-        }
-      ],
-      "keywords": [
-        "eisenkot",
-        "trump",
-        "netanyahu",
-        "iran",
-        "hormuz",
-        "israel",
-        "qatar",
-        "gaza",
-        "oil",
-        "gas",
-        "sanctions",
-        "blockade"
-      ],
-      "wallet": {
-        "category": "energy",
-        "note": "European gas still costs more than twice its prewar level while Hormuz stays largely shut; a reopening would ease energy bills, a new round of strikes would likely raise them."
-      }
+     "type": "p",
+     "text": "Gadi Eisenkot, who replaced Benjamin Netanyahu as Israel’s prime minister when his government was sworn in on 10 December, flies to Florida on Tuesday 22 December to meet Donald Trump at his Palm Beach club, the Times of Israel reports. He will spend only a few hours there. His office calls it a whirlwind visit for getting acquainted and holding working talks, yet the agenda is heavy enough for a summit."
     },
     {
-      "id": "serbia-baric-blast-russia",
-      "publishedAt": "2026-12-21T19:10:03Z",
-      "headline": "Serbia's factory blast and the Russian question",
-      "dek": "Nine days after explosions at a plant that supplied ammunition to Ukraine, Moscow denies a link that American intelligence is reported to have found.",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The explosions at the Prva Iskra plant in Barič, near Belgrade, on the night of 12 December killed at least 16 people, according to agency reports carried by the Spanish outlet Demócrata on 18 December, up from 13 in the first count by the Associated Press. About 1,700 people needed medical attention and about 80 were still in hospital a week later. More than 6,000 residents had to leave their homes, RFE/RL reported."
-        },
-        {
-          "type": "p",
-          "text": "The plant matters beyond Serbia. It is one of only a few in Europe that make several military explosives in house, according to the Wall Street Journal as cited by the Atlantic Council. Christopher Hill, writing for the Atlantic Council, says much of the more than $2bn of ammunition made in Serbia that reached Ukraine came from Barič."
-        },
-        {
-          "type": "p",
-          "text": "On 21 December Al Jazeera reported that American intelligence had tied the blasts to Russia's military intelligence agency, the GRU, and that EU investigators had opened a probe. Moscow denies any role. Maria Zakharova, the Russian foreign ministry's spokeswoman, called the suspicions vile and dismissed claims linked to Ukraine being a client of the company as deliberate and unfounded speculation, while offering condolences to the victims' families, Demócrata reported."
-        },
-        {
-          "type": "p",
-          "text": "Serbian officials have been careful. Bratislav Gašić, the acting defence minister, said sabotage had not been ruled out, and the factory's director, Stanoje Biocanin, said the explosives could not have gone off except through lightning or sabotage, RFE/RL reported. Nenad Nešović, who heads the Military Security Agency, said his agency had no information pointing to sabotage, the Atlantic Council noted. The interim president, Aleksandar Cupic, has ordered tighter security at military and industrial sites."
-        },
-        {
-          "type": "p",
-          "text": "The blast fits a pattern that worries European governments. John Herbst of the Atlantic Council counts 425 confirmed or suspected hostile incidents linked to Russia in Europe up to November, 237 of them in the previous three months. In late November Estonian and British officials warned that Russia targets firms supplying Ukraine, and named Prva Iskra. In 2021 Bulgaria's prosecutors said there was reasonable suspicion that Russian intelligence officers were involved in four explosions at arms sites, and Bulgaria later sought six Russians on a European arrest warrant over blasts between 2011 and 2020. Andrius Kubilius, the EU's defence commissioner, said he \"would not rule out the possibility of something I would call a terrorist attack\"."
-        },
-        {
-          "type": "h2",
-          "text": "What is confirmed, and what is not"
-        },
-        {
-          "type": "p",
-          "text": "The toll and the damage are confirmed. The cause is not. The American intelligence finding has been reported but not published, and Serbia's own military security agency says it has seen no sign of sabotage. Ms Zakharova also said that Moscow had complained to Belgrade about arms reaching Ukraine through intermediaries, and that Serbia had agreed to tighten its controls."
-        },
-        {
-          "type": "p",
-          "text": "If investigators do find Russian fingerprints, will Belgrade, which promised Moscow tighter control of its arms exports, call the blast an attack, or leave it as an accident it would rather not explain?"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Russia accused of involvement in deadly Serbia factory blasts",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts"
-        },
-        {
-          "outlet": "Atlantic Council",
-          "title": "Experts react: Why officials aren't ruling out 'sabotage' after Serbia's explosion",
-          "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
-        },
-        {
-          "outlet": "Associated Press via WPXI",
-          "title": "AP report on the deadly blasts at the Baric explosives factory (13 December 2026)",
-          "url": "https://www.wpxi.com/news/world/deadly-blast-serbia/FH3ABZ3UEM2R7PT66WZV2URENM/"
-        },
-        {
-          "outlet": "RFE/RL",
-          "title": "The Baric explosion and the Bulgarian precedent (16 December 2026)",
-          "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
-        },
-        {
-          "outlet": "Demócrata",
-          "title": "Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
-          "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
-        }
-      ],
-      "keywords": [
-        "serbia",
-        "baric",
-        "prva iskra",
-        "russia",
-        "gru",
-        "ukraine",
-        "zakharova",
-        "belgrade",
-        "sabotage",
-        "eu",
-        "bulgaria",
-        "kubilius"
-      ]
+     "type": "p",
+     "text": "Iran comes first. Mr Trump has said he wants to put off any decision on another major offensive until after the new year, and according to the Times of Israel he rebuffed Mr Netanyahu’s intensive lobbying for an earlier strike. Asked whether a path on Iran would be settled at the meeting, Mr Trump said: “I would say yes.” Speaking to reporters at the G20 summit this month, he said the new prime minister “will not allow Iran to have a nuclear weapon”."
     },
     {
-      "id": "gaza-barrot-aid-curbs",
-      "publishedAt": "2026-12-21T19:10:03Z",
-      "headline": "France's foreign minister enters Gaza as aid curbs outlast a change of government",
-      "dek": "Mr Barrot called on Israel to lift its blockade, while aid groups say little has changed since Gadi Eisenkot took office.",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "France's foreign minister, Mr Barrot, briefly entered Gaza on 21 December alongside a convoy of seven trucks carrying aid for Palestinian families, Al Jazeera reported. He called on Israel to lift its blockade and asked for more aid, more diplomacy and more transparency while hostilities continue."
-        },
-        {
-          "type": "p",
-          "text": "The same day, Al Jazeera reported that Israeli shelling hit an UNRWA building used as a warehouse and shelter for displaced people, killing at least three, among them a child. That account comes from one outlet in our sources so far, and we have not yet seen an Israeli account of the strike."
-        },
-        {
-          "type": "p",
-          "text": "The visit lands on a grim ledger. On 18 December officials from six UN agencies and aid groups told Reuters they had seen no significant change since the new government took office on 10 December. \"We have yet to see any significant change on the ground since the new political transition,\" said Ricardo Pires of UNICEF. Only one crossing, Kerem Shalom in the south, is open, and Israeli limits on what it calls dual use goods still cover fuel for bakeries, tent poles and other shelter materials."
-        },
-        {
-          "type": "p",
-          "text": "The WHO said almost a quarter of requests for trauma and diagnostic supplies were still pending in November. Restrictions on rehabilitation supplies mean that fitting an estimated 6,600 amputees with prostheses would take almost six years at the current pace. Ziad Issa of Medical Aid for Palestinians said delays for X ray machines and laboratory analysers can be \"a matter of life and death\"."
-        },
-        {
-          "type": "p",
-          "text": "The numbers depend on who counts. Medical Aid for Palestinians says more than 150,000 tents are stuck at the border. COGAT, the Israeli military body that coordinates aid, says more than 120,000 tents have entered Gaza and that it has never turned down a request for medicine or vaccines. Both claims can hold at once, which is the point: supplies move, but more slowly than winter arrives. The Norwegian Refugee Council says prices for emergency shelter and winter supplies keep rising."
-        },
-        {
-          "type": "p",
-          "text": "Israel's tone has shifted more than its policy. The new foreign minister, Yair Lapid, has called the suffering of Gazans a human tragedy, Reuters reported, while Mr Eisenkot's office did not respond to its request for comment. Israel still holds more than 60% of the strip behind the Yellow Line drawn after the ceasefire, which leaves Gazans less than two fifths of their land."
-        },
-        {
-          "type": "h2",
-          "text": "What to watch"
-        },
-        {
-          "type": "p",
-          "text": "Mr Eisenkot meets Donald Trump in Florida on 22 December. According to the Times of Israel, Gaza is on the agenda alongside Iran, including Mr Trump's 20 point plan, the training of vetted police recruits in Egypt and the disarmament of Hamas."
-        },
-        {
-          "type": "p",
-          "text": "A new government changed the tone within days; if the trucks still queue at a single crossing by the new year, how much did the change of government really change?"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "French FM enters Gaza, calls on Israel to lift blockade",
-          "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "France's foreign minister briefly visits Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "At least three killed after Israel shells UNRWA building in Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
-        },
-        {
-          "outlet": "Reuters via Internazionale",
-          "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
-        },
-        {
-          "outlet": "The Times of Israel",
-          "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
-          "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-        }
-      ],
-      "keywords": [
-        "gaza",
-        "france",
-        "barrot",
-        "unrwa",
-        "kerem shalom",
-        "cogat",
-        "eisenkot",
-        "lapid",
-        "aid",
-        "ceasefire",
-        "israel",
-        "hamas"
-      ]
+     "type": "p",
+     "text": "The second question is the sea. An American campaign of sanctions and a naval blockade aims to force Iran to reopen the Strait of Hormuz and curb its nuclear programme, according to a report on 15 December. Talks led by Qatar have stalled. Iranian officials insist the strait stays closed until America lifts the blockade, releases frozen assets and pays war reparations, terms that American officials call non starters."
+    },
+    {
+     "type": "p",
+     "text": "Mr Netanyahu, now out of office, is pushing the other way. Al Jazeera reported on 21 December that he said Israel must strike Iran “with or without the US”. Mr Eisenkot has accused his predecessor of trying to restart the war to stay in power, and has called Iran’s stockpile of highly enriched uranium the “gravest threat”, a narrower aim than the regime change that the Times of Israel says Mr Netanyahu made his top goal over the past year."
+    },
+    {
+     "type": "p",
+     "text": "Gaza is on the list too, including Mr Trump’s 20 point plan, the departure of several thousand vetted police recruits to train in Egypt and the disarmament of Hamas, as are Israeli buffer zones in Lebanon and Syria and settler violence in the West Bank."
+    },
+    {
+     "type": "h2",
+     "text": "Why it reaches a European wallet"
+    },
+    {
+     "type": "p",
+     "text": "Hormuz has been largely shut since late February, when the war disrupted about a fifth of the world’s oil supply. Brent crude peaked at about $118 a barrel in late March, fell to roughly $70 by July after a ceasefire in April, and climbed back to about $109 in September after new attacks on shipping, according to a Wikipedia timeline of the crisis. Gas matters even more to Italy. Wholesale gas in Europe traded at around €70 per megawatt hour in mid December, Tradingpedia reported, more than double its prewar level of about €30, with EU storage almost 20 points below normal for the season."
+    },
+    {
+     "type": "p",
+     "text": "Istat’s provisional figures show what that does to households: regulated energy prices in Italy were 62.7% higher in November than a year earlier, while core inflation, which leaves out energy and food, was 1.8%. A deal that reopens the strait would be the largest relief on offer. A new round of strikes would more likely push prices the other way."
+    },
+    {
+     "type": "p",
+     "text": "If Mr Trump wants to decide after the new year and Iran wants reparations before it reopens the strait, is a long blockade the likeliest outcome, and can Europe’s energy bills bear it?"
     }
-  ]
+   ],
+   "sources": [
+    {
+     "outlet": "The Times of Israel",
+     "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
+     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    },
+    {
+     "outlet": "Al-Monitor",
+     "title": "Trump says Eisenkot 'equal with Netanyahu' on Iran's nuclear threat",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Netanyahu says Israel must strike Iran 'with or without the US'",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "'Israel no longer gets a blank cheque': Eisenkot to meet Trump in Florida",
+     "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida"
+    },
+    {
+     "outlet": "Wikipedia",
+     "title": "2026 Iran war fuel crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+    },
+    {
+     "outlet": "Tradingpedia",
+     "title": "EU gas hovers near lows amid tight stocks, LNG inflows",
+     "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
+    },
+    {
+     "outlet": "Istat",
+     "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
+     "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+    }
+   ],
+   "keywords": [
+    "eisenkot",
+    "trump",
+    "netanyahu",
+    "iran",
+    "hormuz",
+    "israel",
+    "qatar",
+    "gaza",
+    "oil",
+    "gas",
+    "sanctions",
+    "blockade"
+   ],
+   "wallet": {
+    "category": "energy",
+    "note": "European gas still costs more than twice its prewar level while Hormuz stays largely shut; a reopening would ease energy bills, a new round of strikes would likely raise them."
+   }
+  },
+  {
+   "id": "serbia-baric-blast-russia",
+   "publishedAt": "2026-12-21T19:10:03Z",
+   "headline": "Serbia’s factory blast and the Russian question",
+   "dek": "Nine days after explosions at a plant that supplied ammunition to Ukraine, Moscow denies a link that American intelligence is reported to have found.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The explosions at the Prva Iskra plant in Barič, near Belgrade, on the night of 12 December killed at least 16 people, according to agency reports carried by the Spanish outlet Demócrata on 18 December, up from 13 in the first count by the Associated Press. About 1,700 people needed medical attention and about 80 were still in hospital a week later. More than 6,000 residents had to leave their homes, RFE/RL reported."
+    },
+    {
+     "type": "p",
+     "text": "The plant matters beyond Serbia. It is one of only a few in Europe that make several military explosives in house, according to the Wall Street Journal as cited by the Atlantic Council. Christopher Hill, writing for the Atlantic Council, says much of the more than $2bn of ammunition made in Serbia that reached Ukraine came from Barič."
+    },
+    {
+     "type": "p",
+     "text": "On 21 December Al Jazeera reported that American intelligence had tied the blasts to Russia’s military intelligence agency, the GRU, and that EU investigators had opened a probe. Moscow denies any role. Maria Zakharova, the Russian foreign ministry’s spokeswoman, called the suspicions vile and dismissed claims linked to Ukraine being a client of the company as deliberate and unfounded speculation, while offering condolences to the victims’ families, Demócrata reported."
+    },
+    {
+     "type": "p",
+     "text": "Serbian officials have been careful. Bratislav Gašić, the acting defence minister, said sabotage had not been ruled out, and the factory’s director, Stanoje Biocanin, said the explosives could not have gone off except through lightning or sabotage, RFE/RL reported. Nenad Nešović, who heads the Military Security Agency, said his agency had no information pointing to sabotage, the Atlantic Council noted. The interim president, Aleksandar Cupic, has ordered tighter security at military and industrial sites."
+    },
+    {
+     "type": "p",
+     "text": "The blast fits a pattern that worries European governments. John Herbst of the Atlantic Council counts 425 confirmed or suspected hostile incidents linked to Russia in Europe up to November, 237 of them in the previous three months. In late November Estonian and British officials warned that Russia targets firms supplying Ukraine, and named Prva Iskra. In 2021 Bulgaria’s prosecutors said there was reasonable suspicion that Russian intelligence officers were involved in four explosions at arms sites, and Bulgaria later sought six Russians on a European arrest warrant over blasts between 2011 and 2020. Andrius Kubilius, the EU’s defence commissioner, said he “would not rule out the possibility of something I would call a terrorist attack”."
+    },
+    {
+     "type": "h2",
+     "text": "What is confirmed, and what is not"
+    },
+    {
+     "type": "p",
+     "text": "The toll and the damage are confirmed. The cause is not. The American intelligence finding has been reported but not published, and Serbia’s own military security agency says it has seen no sign of sabotage. Ms Zakharova also said that Moscow had complained to Belgrade about arms reaching Ukraine through intermediaries, and that Serbia had agreed to tighten its controls."
+    },
+    {
+     "type": "p",
+     "text": "If investigators do find Russian fingerprints, will Belgrade, which promised Moscow tighter control of its arms exports, call the blast an attack, or leave it as an accident it would rather not explain?"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+     "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Russia accused of involvement in deadly Serbia factory blasts",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts"
+    },
+    {
+     "outlet": "Atlantic Council",
+     "title": "Experts react: Why officials aren't ruling out 'sabotage' after Serbia's explosion",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/"
+    },
+    {
+     "outlet": "Associated Press via WPXI",
+     "title": "AP report on the deadly blasts at the Baric explosives factory (13 December 2026)",
+     "url": "https://www.wpxi.com/news/world/deadly-blast-serbia/FH3ABZ3UEM2R7PT66WZV2URENM/"
+    },
+    {
+     "outlet": "RFE/RL",
+     "title": "The Baric explosion and the Bulgarian precedent (16 December 2026)",
+     "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html"
+    },
+    {
+     "outlet": "Demócrata",
+     "title": "Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
+     "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+    }
+   ],
+   "keywords": [
+    "serbia",
+    "baric",
+    "prva iskra",
+    "russia",
+    "gru",
+    "ukraine",
+    "zakharova",
+    "belgrade",
+    "sabotage",
+    "eu",
+    "bulgaria",
+    "kubilius"
+   ]
+  },
+  {
+   "id": "gaza-barrot-aid-curbs",
+   "publishedAt": "2026-12-21T19:10:03Z",
+   "headline": "France’s foreign minister enters Gaza as aid curbs outlast a change of government",
+   "dek": "Mr Barrot called on Israel to lift its blockade, while aid groups say little has changed since Gadi Eisenkot took office.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "France’s foreign minister, Mr Barrot, briefly entered Gaza on 21 December alongside a convoy of seven trucks carrying aid for Palestinian families, Al Jazeera reported. He called on Israel to lift its blockade and asked for more aid, more diplomacy and more transparency while hostilities continue."
+    },
+    {
+     "type": "p",
+     "text": "The same day, Al Jazeera reported that Israeli shelling hit an UNRWA building used as a warehouse and shelter for displaced people, killing at least three, among them a child. That account comes from one outlet in our sources so far, and we have not yet seen an Israeli account of the strike."
+    },
+    {
+     "type": "p",
+     "text": "The visit lands on a grim ledger. On 18 December officials from six UN agencies and aid groups told Reuters they had seen no significant change since the new government took office on 10 December. “We have yet to see any significant change on the ground since the new political transition,” said Ricardo Pires of UNICEF. Only one crossing, Kerem Shalom in the south, is open, and Israeli limits on what it calls dual use goods still cover fuel for bakeries, tent poles and other shelter materials."
+    },
+    {
+     "type": "p",
+     "text": "The WHO said almost a quarter of requests for trauma and diagnostic supplies were still pending in November. Restrictions on rehabilitation supplies mean that fitting an estimated 6,600 amputees with prostheses would take almost six years at the current pace. Ziad Issa of Medical Aid for Palestinians said delays for X ray machines and laboratory analysers can be “a matter of life and death”."
+    },
+    {
+     "type": "p",
+     "text": "The numbers depend on who counts. Medical Aid for Palestinians says more than 150,000 tents are stuck at the border. COGAT, the Israeli military body that coordinates aid, says more than 120,000 tents have entered Gaza and that it has never turned down a request for medicine or vaccines. Both claims can hold at once, which is the point: supplies move, but more slowly than winter arrives. The Norwegian Refugee Council says prices for emergency shelter and winter supplies keep rising."
+    },
+    {
+     "type": "p",
+     "text": "Israel’s tone has shifted more than its policy. The new foreign minister, Yair Lapid, has called the suffering of Gazans a human tragedy, Reuters reported, while Mr Eisenkot’s office did not respond to its request for comment. Israel still holds more than 60% of the strip behind the Yellow Line drawn after the ceasefire, which leaves Gazans less than two fifths of their land."
+    },
+    {
+     "type": "h2",
+     "text": "What to watch"
+    },
+    {
+     "type": "p",
+     "text": "Mr Eisenkot meets Donald Trump in Florida on 22 December. According to the Times of Israel, Gaza is on the agenda alongside Iran, including Mr Trump’s 20 point plan, the training of vetted police recruits in Egypt and the disarmament of Hamas."
+    },
+    {
+     "type": "p",
+     "text": "A new government changed the tone within days; if the trucks still queue at a single crossing by the new year, how much did the change of government really change?"
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "French FM enters Gaza, calls on Israel to lift blockade",
+     "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "France's foreign minister briefly visits Gaza",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "At least three killed after Israel shells UNRWA building in Gaza",
+     "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza"
+    },
+    {
+     "outlet": "Reuters via Internazionale",
+     "title": "Aid groups say Gaza aid curbs persist under new Israeli government",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+    },
+    {
+     "outlet": "The Times of Israel",
+     "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
+     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    }
+   ],
+   "keywords": [
+    "gaza",
+    "france",
+    "barrot",
+    "unrwa",
+    "kerem shalom",
+    "cogat",
+    "eisenkot",
+    "lapid",
+    "aid",
+    "ceasefire",
+    "israel",
+    "hamas"
+   ]
+  }
+ ]
 }

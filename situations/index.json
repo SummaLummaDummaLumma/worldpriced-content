@@ -3,22 +3,22 @@
  "situations": [
   {
    "id": "iran-hormuz-energy",
-   "title": "Iran, the Strait of Hormuz and Europe's energy shock",
+   "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
    "status": "active",
    "region": "middle-east",
    "startedAt": "2026-03-02",
    "updatedAt": "2026-12-21T19:10:03Z",
-   "summary": "The Strait of Hormuz has been largely shut since the Iran war began in late February, and Iran says it stays closed until America lifts its naval blockade and pays reparations. The closure keeps European gas at more than twice its prewar price and drives Italy's energy bills.",
+   "summary": "The Strait of Hormuz has been largely shut since the Iran war began in late February, and Iran says it stays closed until America lifts its naval blockade and pays reparations. The closure keeps European gas at more than twice its prewar price and drives Italy’s energy bills.",
    "path": "situations/iran-hormuz-energy.json"
   },
   {
    "id": "gaza-aid-ceasefire",
-   "title": "Gaza: the ceasefire, the aid and Israel's new government",
+   "title": "Gaza: the ceasefire, the aid and Israel’s new government",
    "status": "active",
    "region": "middle-east",
    "startedAt": "2023-10-07",
    "updatedAt": "2026-12-21T19:10:03Z",
-   "summary": "Hostilities continue despite a ceasefire, Israel still holds more than 60% of the strip, and aid enters through a single crossing. Aid groups say little has changed since Gadi Eisenkot's government took office on 10 December.",
+   "summary": "Hostilities continue despite a ceasefire, Israel still holds more than 60% of the strip, and aid enters through a single crossing. Aid groups say little has changed since Gadi Eisenkot’s government took office on 10 December.",
    "path": "situations/gaza-aid-ceasefire.json"
   },
   {
@@ -28,7 +28,7 @@
    "region": "europe",
    "startedAt": "2026-12-12",
    "updatedAt": "2026-12-21T19:10:03Z",
-   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia's GRU, which Moscow denies, and investigators have not yet named a cause.",
+   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and investigators have not yet named a cause.",
    "path": "situations/serbia-baric-blast.json"
   },
   {
