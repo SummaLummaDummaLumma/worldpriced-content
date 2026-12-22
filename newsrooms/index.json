@@ -1,0 +1,2848 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-22T05:21:00Z",
+ "note": "Headlines and links only. Papers marked via Google News have no open feed of their own, so their headlines come through a Google News search. State owned or state funded outlets say so.",
+ "countries": [
+  {
+   "iso2": "IT",
+   "name": "Italy",
+   "languages": [
+    "it"
+   ],
+   "google": {
+    "hl": "it",
+    "gl": "IT",
+    "ceid": "IT:it"
+   },
+   "papers": [
+    {
+     "id": "ansa",
+     "name": "ANSA",
+     "language": "it",
+     "feed": "https://www.ansa.it/sito/ansait_rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "corriere",
+     "name": "Corriere della Sera",
+     "language": "it",
+     "feed": "https://news.google.com/rss/search?q=site%3Acorriere.it%20when%3A3d&hl=it&gl=IT&ceid=IT%3Ait",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "repubblica",
+     "name": "la Repubblica",
+     "language": "it",
+     "feed": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ilpost",
+     "name": "Il Post",
+     "language": "it",
+     "feed": "https://news.google.com/rss/search?q=site%3Ailpost.it%20when%3A3d&hl=it&gl=IT&ceid=IT%3Ait",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "sole24",
+     "name": "Il Sole 24 Ore",
+     "language": "it",
+     "feed": "https://www.ilsole24ore.com/rss/italia.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lastampa",
+     "name": "La Stampa",
+     "language": "it",
+     "feed": "https://www.lastampa.it/rss/copertina.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ilfatto",
+     "name": "Il Fatto Quotidiano",
+     "language": "it",
+     "feed": "https://www.ilfattoquotidiano.it/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rainews",
+     "name": "RaiNews",
+     "language": "it",
+     "feed": "https://www.rainews.it/rss/tutti",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "skytg24",
+     "name": "Sky TG24",
+     "language": "it",
+     "feed": "https://news.google.com/rss/search?q=site%3Atg24.sky.it%20when%3A3d&hl=it&gl=IT&ceid=IT%3Ait",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "internazionale",
+     "name": "Internazionale",
+     "language": "it",
+     "feed": "https://www.internazionale.it/sitemaps/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "parmatoday",
+     "name": "ParmaToday",
+     "language": "it",
+     "feed": "https://www.parmatoday.it/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "parma2000",
+     "name": "Parma2000",
+     "language": "it",
+     "feed": "https://www.parma2000.it/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "GB",
+   "name": "United Kingdom",
+   "languages": [
+    "en"
+   ],
+   "google": {
+    "hl": "en-GB",
+    "gl": "GB",
+    "ceid": "GB:en"
+   },
+   "papers": [
+    {
+     "id": "bbc",
+     "name": "BBC News",
+     "language": "en",
+     "feed": "https://feeds.bbci.co.uk/news/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "guardian",
+     "name": "The Guardian",
+     "language": "en",
+     "feed": "https://www.theguardian.com/uk/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "skynews",
+     "name": "Sky News",
+     "language": "en",
+     "feed": "https://feeds.skynews.com/feeds/rss/home.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "independent",
+     "name": "The Independent",
+     "language": "en",
+     "feed": "https://www.independent.co.uk/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ft",
+     "name": "Financial Times",
+     "language": "en",
+     "feed": "https://www.ft.com/rss/home",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "telegraph",
+     "name": "The Telegraph",
+     "language": "en",
+     "feed": "https://www.telegraph.co.uk/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "economist",
+     "name": "The Economist",
+     "language": "en",
+     "feed": "https://www.economist.com/latest/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "IE",
+   "name": "Ireland",
+   "languages": [
+    "en",
+    "ga"
+   ],
+   "google": {
+    "hl": "en-IE",
+    "gl": "IE",
+    "ceid": "IE:en"
+   },
+   "papers": [
+    {
+     "id": "rte",
+     "name": "RTÉ News",
+     "language": "en",
+     "feed": "https://www.rte.ie/feeds/rss/?index=/news/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "irishtimes",
+     "name": "The Irish Times",
+     "language": "en",
+     "feed": "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "thejournal",
+     "name": "The Journal",
+     "language": "en",
+     "feed": "https://www.thejournal.ie/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "FR",
+   "name": "France",
+   "languages": [
+    "fr"
+   ],
+   "google": {
+    "hl": "fr",
+    "gl": "FR",
+    "ceid": "FR:fr"
+   },
+   "papers": [
+    {
+     "id": "lemonde",
+     "name": "Le Monde",
+     "language": "fr",
+     "feed": "https://www.lemonde.fr/rss/une.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lefigaro",
+     "name": "Le Figaro",
+     "language": "fr",
+     "feed": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "liberation",
+     "name": "Libération",
+     "language": "fr",
+     "feed": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "franceinfo",
+     "name": "franceinfo",
+     "language": "fr",
+     "feed": "https://www.francetvinfo.fr/titres.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "france24fr",
+     "name": "France 24",
+     "language": "fr",
+     "feed": "https://www.france24.com/fr/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rfi",
+     "name": "RFI",
+     "language": "fr",
+     "feed": "https://www.rfi.fr/fr/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "20minutes",
+     "name": "20 Minutes",
+     "language": "fr",
+     "feed": "https://www.20minutes.fr/feeds/rss-une.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "DE",
+   "name": "Germany",
+   "languages": [
+    "de"
+   ],
+   "google": {
+    "hl": "de",
+    "gl": "DE",
+    "ceid": "DE:de"
+   },
+   "papers": [
+    {
+     "id": "tagesschau",
+     "name": "Tagesschau",
+     "language": "de",
+     "feed": "https://www.tagesschau.de/index~rss2.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "spiegel",
+     "name": "Der Spiegel",
+     "language": "de",
+     "feed": "https://www.spiegel.de/schlagzeilen/index.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "zeit",
+     "name": "Die Zeit",
+     "language": "de",
+     "feed": "https://newsfeed.zeit.de/index",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "faz",
+     "name": "Frankfurter Allgemeine",
+     "language": "de",
+     "feed": "https://www.faz.net/rss/aktuell/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "sz",
+     "name": "Süddeutsche Zeitung",
+     "language": "de",
+     "feed": "https://rss.sueddeutsche.de/rss/Topthemen",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ntv",
+     "name": "n tv",
+     "language": "de",
+     "feed": "https://www.n-tv.de/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dwde",
+     "name": "Deutsche Welle",
+     "language": "de",
+     "feed": "https://rss.dw.com/xml/rss-de-all",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "AT",
+   "name": "Austria",
+   "languages": [
+    "de"
+   ],
+   "google": {
+    "hl": "de",
+    "gl": "AT",
+    "ceid": "AT:de"
+   },
+   "papers": [
+    {
+     "id": "orf",
+     "name": "ORF",
+     "language": "de",
+     "feed": "https://rss.orf.at/news.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "derstandard",
+     "name": "Der Standard",
+     "language": "de",
+     "feed": "https://www.derstandard.at/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "diepresse",
+     "name": "Die Presse",
+     "language": "de",
+     "feed": "https://www.diepresse.com/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "CH",
+   "name": "Switzerland",
+   "languages": [
+    "de",
+    "fr",
+    "it"
+   ],
+   "google": {
+    "hl": "de",
+    "gl": "CH",
+    "ceid": "CH:de"
+   },
+   "papers": [
+    {
+     "id": "srf",
+     "name": "SRF",
+     "language": "de",
+     "feed": "https://www.srf.ch/news/bnf/rss/1646",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "nzz",
+     "name": "Neue Zürcher Zeitung",
+     "language": "de",
+     "feed": "https://www.nzz.ch/recent.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "letemps",
+     "name": "Le Temps",
+     "language": "fr",
+     "feed": "https://www.letemps.ch/articles.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rts",
+     "name": "RTS",
+     "language": "fr",
+     "feed": "https://www.rts.ch/info/?format=rss/news",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "ES",
+   "name": "Spain",
+   "languages": [
+    "es",
+    "ca"
+   ],
+   "google": {
+    "hl": "es",
+    "gl": "ES",
+    "ceid": "ES:es"
+   },
+   "papers": [
+    {
+     "id": "elpais",
+     "name": "El País",
+     "language": "es",
+     "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "elmundo",
+     "name": "El Mundo",
+     "language": "es",
+     "feed": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "abces",
+     "name": "ABC",
+     "language": "es",
+     "feed": "https://www.abc.es/rss/2.0/portada/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lavanguardia",
+     "name": "La Vanguardia",
+     "language": "es",
+     "feed": "https://www.lavanguardia.com/rss/home.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "eldiario",
+     "name": "elDiario.es",
+     "language": "es",
+     "feed": "https://www.eldiario.es/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rtve",
+     "name": "RTVE",
+     "language": "es",
+     "feed": "https://news.google.com/rss/search?q=site%3Artve.es%20when%3A3d&hl=es&gl=ES&ceid=ES%3Aes",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "PT",
+   "name": "Portugal",
+   "languages": [
+    "pt"
+   ],
+   "google": {
+    "hl": "pt-PT",
+    "gl": "PT",
+    "ceid": "PT:pt-150"
+   },
+   "papers": [
+    {
+     "id": "publico",
+     "name": "Público",
+     "language": "pt",
+     "feed": "https://feeds.feedburner.com/PublicoRSS",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "observador",
+     "name": "Observador",
+     "language": "pt",
+     "feed": "https://observador.pt/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rtp",
+     "name": "RTP",
+     "language": "pt",
+     "feed": "https://www.rtp.pt/noticias/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "NL",
+   "name": "Netherlands",
+   "languages": [
+    "nl"
+   ],
+   "google": {
+    "hl": "nl",
+    "gl": "NL",
+    "ceid": "NL:nl"
+   },
+   "papers": [
+    {
+     "id": "nos",
+     "name": "NOS",
+     "language": "nl",
+     "feed": "https://feeds.nos.nl/nosnieuwsalgemeen",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "nunl",
+     "name": "NU.nl",
+     "language": "nl",
+     "feed": "https://www.nu.nl/rss/Algemeen",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "nrc",
+     "name": "NRC",
+     "language": "nl",
+     "feed": "https://www.nrc.nl/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "BE",
+   "name": "Belgium",
+   "languages": [
+    "nl",
+    "fr"
+   ],
+   "google": {
+    "hl": "fr",
+    "gl": "BE",
+    "ceid": "BE:fr"
+   },
+   "papers": [
+    {
+     "id": "vrt",
+     "name": "VRT NWS",
+     "language": "nl",
+     "feed": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "rtbf",
+     "name": "RTBF",
+     "language": "fr",
+     "feed": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lesoir",
+     "name": "Le Soir",
+     "language": "fr",
+     "feed": "https://news.google.com/rss/search?q=site%3Alesoir.be%20when%3A3d&hl=fr&gl=BE&ceid=BE%3Afr",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "SE",
+   "name": "Sweden",
+   "languages": [
+    "sv"
+   ],
+   "google": {
+    "hl": "sv",
+    "gl": "SE",
+    "ceid": "SE:sv"
+   },
+   "papers": [
+    {
+     "id": "svt",
+     "name": "SVT Nyheter",
+     "language": "sv",
+     "feed": "https://www.svt.se/nyheter/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dn",
+     "name": "Dagens Nyheter",
+     "language": "sv",
+     "feed": "https://www.dn.se/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "aftonbladet",
+     "name": "Aftonbladet",
+     "language": "sv",
+     "feed": "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "NO",
+   "name": "Norway",
+   "languages": [
+    "no"
+   ],
+   "google": {
+    "hl": "no",
+    "gl": "NO",
+    "ceid": "NO:no"
+   },
+   "papers": [
+    {
+     "id": "nrk",
+     "name": "NRK",
+     "language": "no",
+     "feed": "https://www.nrk.no/toppsaker.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "vg",
+     "name": "VG",
+     "language": "no",
+     "feed": "https://www.vg.no/rss/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "aftenposten",
+     "name": "Aftenposten",
+     "language": "no",
+     "feed": "https://www.aftenposten.no/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "DK",
+   "name": "Denmark",
+   "languages": [
+    "da"
+   ],
+   "google": {
+    "hl": "da",
+    "gl": "DK",
+    "ceid": "DK:da"
+   },
+   "papers": [
+    {
+     "id": "dr",
+     "name": "DR",
+     "language": "da",
+     "feed": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "politiken",
+     "name": "Politiken",
+     "language": "da",
+     "feed": "https://politiken.dk/rss/senestenyt.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "FI",
+   "name": "Finland",
+   "languages": [
+    "fi",
+    "sv"
+   ],
+   "google": {
+    "hl": "fi",
+    "gl": "FI",
+    "ceid": "FI:fi"
+   },
+   "papers": [
+    {
+     "id": "yle",
+     "name": "Yle",
+     "language": "fi",
+     "feed": "https://yle.fi/rss/uutiset/paauutiset",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "hs",
+     "name": "Helsingin Sanomat",
+     "language": "fi",
+     "feed": "https://www.hs.fi/rss/tuoreimmat.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "PL",
+   "name": "Poland",
+   "languages": [
+    "pl"
+   ],
+   "google": {
+    "hl": "pl",
+    "gl": "PL",
+    "ceid": "PL:pl"
+   },
+   "papers": [
+    {
+     "id": "tvn24",
+     "name": "TVN24",
+     "language": "pl",
+     "feed": "https://tvn24.pl/najnowsze.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "polsatnews",
+     "name": "Polsat News",
+     "language": "pl",
+     "feed": "https://www.polsatnews.pl/rss/wszystkie.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "notespoland",
+     "name": "Notes from Poland",
+     "language": "en",
+     "feed": "https://notesfrompoland.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "CZ",
+   "name": "Czechia",
+   "languages": [
+    "cs"
+   ],
+   "google": {
+    "hl": "cs",
+    "gl": "CZ",
+    "ceid": "CZ:cs"
+   },
+   "papers": [
+    {
+     "id": "idnes",
+     "name": "iDNES",
+     "language": "cs",
+     "feed": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ct24",
+     "name": "ČT24",
+     "language": "cs",
+     "feed": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "novinky",
+     "name": "Novinky",
+     "language": "cs",
+     "feed": "https://www.novinky.cz/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "GR",
+   "name": "Greece",
+   "languages": [
+    "el"
+   ],
+   "google": {
+    "hl": "el",
+    "gl": "GR",
+    "ceid": "GR:el"
+   },
+   "papers": [
+    {
+     "id": "kathimerini",
+     "name": "Kathimerini",
+     "language": "el",
+     "feed": "https://news.google.com/rss/search?q=site%3Akathimerini.gr%20when%3A3d&hl=el&gl=GR&ceid=GR%3Ael",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "RO",
+   "name": "Romania",
+   "languages": [
+    "ro"
+   ],
+   "google": {
+    "hl": "ro",
+    "gl": "RO",
+    "ceid": "RO:ro"
+   },
+   "papers": [
+    {
+     "id": "digi24",
+     "name": "Digi24",
+     "language": "ro",
+     "feed": "https://www.digi24.ro/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "hotnews",
+     "name": "HotNews",
+     "language": "ro",
+     "feed": "https://hotnews.ro/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "romaniainsider",
+     "name": "Romania Insider",
+     "language": "en",
+     "feed": "https://www.romania-insider.com/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "HU",
+   "name": "Hungary",
+   "languages": [
+    "hu"
+   ],
+   "google": {
+    "hl": "hu",
+    "gl": "HU",
+    "ceid": "HU:hu"
+   },
+   "papers": [
+    {
+     "id": "telex",
+     "name": "Telex",
+     "language": "hu",
+     "feed": "https://telex.hu/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "hvg",
+     "name": "HVG",
+     "language": "hu",
+     "feed": "https://hvg.hu/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "BG",
+   "name": "Bulgaria",
+   "languages": [
+    "bg"
+   ],
+   "google": {
+    "hl": "bg",
+    "gl": "BG",
+    "ceid": "BG:bg"
+   },
+   "papers": [
+    {
+     "id": "dnevnik",
+     "name": "Dnevnik",
+     "language": "bg",
+     "feed": "https://www.dnevnik.bg/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "novinite",
+     "name": "Novinite",
+     "language": "en",
+     "feed": "https://www.novinite.com/services/news_rdf.php",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "HR",
+   "name": "Croatia",
+   "languages": [
+    "hr"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "indexhr",
+     "name": "Index",
+     "language": "hr",
+     "feed": "https://www.index.hr/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "n1hr",
+     "name": "N1 Croatia",
+     "language": "hr",
+     "feed": "https://n1info.hr/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "RS",
+   "name": "Serbia",
+   "languages": [
+    "sr"
+   ],
+   "google": {
+    "hl": "sr",
+    "gl": "RS",
+    "ceid": "RS:sr"
+   },
+   "papers": [
+    {
+     "id": "n1rs",
+     "name": "N1 Serbia",
+     "language": "sr",
+     "feed": "https://n1info.rs/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "b92",
+     "name": "B92",
+     "language": "sr",
+     "feed": "https://www.b92.net/info/rss/vesti.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "AL",
+   "name": "Albania",
+   "languages": [
+    "sq"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "balkaninsight",
+     "name": "Balkan Insight",
+     "language": "en",
+     "feed": "https://balkaninsight.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "UA",
+   "name": "Ukraine",
+   "languages": [
+    "uk",
+    "ru"
+   ],
+   "google": {
+    "hl": "uk",
+    "gl": "UA",
+    "ceid": "UA:uk"
+   },
+   "papers": [
+    {
+     "id": "kyivindependent",
+     "name": "The Kyiv Independent",
+     "language": "en",
+     "feed": "https://kyivindependent.com/news-archive/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "pravdaua",
+     "name": "Ukrainska Pravda",
+     "language": "uk",
+     "feed": "https://www.pravda.com.ua/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ukrinform",
+     "name": "Ukrinform",
+     "language": "en",
+     "feed": "https://www.ukrinform.net/rss/block-lastnews",
+     "owner": "Government of Ukraine",
+     "state": true,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "RU",
+   "name": "Russia",
+   "languages": [
+    "ru"
+   ],
+   "google": {
+    "hl": "ru",
+    "gl": "RU",
+    "ceid": "RU:ru"
+   },
+   "papers": [
+    {
+     "id": "tass",
+     "name": "TASS",
+     "language": "en",
+     "feed": "https://tass.com/rss/v2.xml",
+     "owner": "Government of Russia",
+     "state": true,
+     "via": null
+    },
+    {
+     "id": "meduza",
+     "name": "Meduza, from exile",
+     "language": "en",
+     "feed": "https://meduza.io/rss/en/all",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "moscowtimes",
+     "name": "The Moscow Times, from exile",
+     "language": "en",
+     "feed": "https://www.themoscowtimes.com/rss/news",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "TR",
+   "name": "Turkey",
+   "languages": [
+    "tr"
+   ],
+   "google": {
+    "hl": "tr",
+    "gl": "TR",
+    "ceid": "TR:tr"
+   },
+   "papers": [
+    {
+     "id": "hurriyetdn",
+     "name": "Hürriyet Daily News",
+     "language": "en",
+     "feed": "https://www.hurriyetdailynews.com/rss/news",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dailysabah",
+     "name": "Daily Sabah",
+     "language": "en",
+     "feed": "https://www.dailysabah.com/rssFeed/home_page",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "bianet",
+     "name": "Bianet",
+     "language": "en",
+     "feed": "https://bianet.org/english.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "US",
+   "name": "United States",
+   "languages": [
+    "en",
+    "es"
+   ],
+   "google": {
+    "hl": "en-US",
+    "gl": "US",
+    "ceid": "US:en"
+   },
+   "papers": [
+    {
+     "id": "nyt",
+     "name": "The New York Times",
+     "language": "en",
+     "feed": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "wapo",
+     "name": "The Washington Post",
+     "language": "en",
+     "feed": "https://feeds.washingtonpost.com/rss/national",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "npr",
+     "name": "NPR",
+     "language": "en",
+     "feed": "https://feeds.npr.org/1001/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "wsj",
+     "name": "The Wall Street Journal",
+     "language": "en",
+     "feed": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "cbs",
+     "name": "CBS News",
+     "language": "en",
+     "feed": "https://www.cbsnews.com/latest/rss/main",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "abcus",
+     "name": "ABC News",
+     "language": "en",
+     "feed": "https://abcnews.go.com/abcnews/topstories",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "latimes",
+     "name": "Los Angeles Times",
+     "language": "en",
+     "feed": "https://www.latimes.com/local/rss2.0.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "politico",
+     "name": "Politico",
+     "language": "en",
+     "feed": "https://rss.politico.com/politics-news.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "CA",
+   "name": "Canada",
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "google": {
+    "hl": "en-CA",
+    "gl": "CA",
+    "ceid": "CA:en"
+   },
+   "papers": [
+    {
+     "id": "cbc",
+     "name": "CBC News",
+     "language": "en",
+     "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "globeandmail",
+     "name": "The Globe and Mail",
+     "language": "en",
+     "feed": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lapresse",
+     "name": "La Presse",
+     "language": "fr",
+     "feed": "https://www.lapresse.ca/actualites/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "radiocanada",
+     "name": "Radio Canada",
+     "language": "fr",
+     "feed": "https://ici.radio-canada.ca/rss/4159",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "MX",
+   "name": "Mexico",
+   "languages": [
+    "es"
+   ],
+   "google": {
+    "hl": "es-419",
+    "gl": "MX",
+    "ceid": "MX:es-419"
+   },
+   "papers": [
+    {
+     "id": "eluniversalmx",
+     "name": "El Universal",
+     "language": "es",
+     "feed": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lajornada",
+     "name": "La Jornada",
+     "language": "es",
+     "feed": "https://www.jornada.com.mx/rss/edicion.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "BR",
+   "name": "Brazil",
+   "languages": [
+    "pt"
+   ],
+   "google": {
+    "hl": "pt-BR",
+    "gl": "BR",
+    "ceid": "BR:pt-419"
+   },
+   "papers": [
+    {
+     "id": "folha",
+     "name": "Folha de S.Paulo",
+     "language": "pt",
+     "feed": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "g1",
+     "name": "G1",
+     "language": "pt",
+     "feed": "https://g1.globo.com/rss/g1/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "agenciabrasil",
+     "name": "Agência Brasil",
+     "language": "pt",
+     "feed": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+     "owner": "Government of Brazil",
+     "state": true,
+     "via": null
+    },
+    {
+     "id": "uol",
+     "name": "UOL",
+     "language": "pt",
+     "feed": "https://news.google.com/rss/search?q=site%3Anoticias.uol.com.br%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "AR",
+   "name": "Argentina",
+   "languages": [
+    "es"
+   ],
+   "google": {
+    "hl": "es-419",
+    "gl": "AR",
+    "ceid": "AR:es-419"
+   },
+   "papers": [
+    {
+     "id": "clarin",
+     "name": "Clarín",
+     "language": "es",
+     "feed": "https://www.clarin.com/rss/lo-ultimo/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "lanacionar",
+     "name": "La Nación",
+     "language": "es",
+     "feed": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "pagina12",
+     "name": "Página 12",
+     "language": "es",
+     "feed": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "batimes",
+     "name": "Buenos Aires Times",
+     "language": "en",
+     "feed": "https://www.batimes.com.ar/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "CL",
+   "name": "Chile",
+   "languages": [
+    "es"
+   ],
+   "google": {
+    "hl": "es-419",
+    "gl": "CL",
+    "ceid": "CL:es-419"
+   },
+   "papers": [
+    {
+     "id": "latercera",
+     "name": "La Tercera",
+     "language": "es",
+     "feed": "https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "CO",
+   "name": "Colombia",
+   "languages": [
+    "es"
+   ],
+   "google": {
+    "hl": "es-419",
+    "gl": "CO",
+    "ceid": "CO:es-419"
+   },
+   "papers": [
+    {
+     "id": "eltiempo",
+     "name": "El Tiempo",
+     "language": "es",
+     "feed": "https://www.eltiempo.com/rss/colombia.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "elespectador",
+     "name": "El Espectador",
+     "language": "es",
+     "feed": "https://www.elespectador.com/arc/outboundfeeds/discover/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "PE",
+   "name": "Peru",
+   "languages": [
+    "es"
+   ],
+   "google": {
+    "hl": "es-419",
+    "gl": "PE",
+    "ceid": "PE:es-419"
+   },
+   "papers": [
+    {
+     "id": "rpp",
+     "name": "RPP",
+     "language": "es",
+     "feed": "https://rpp.pe/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "elcomerciope",
+     "name": "El Comercio",
+     "language": "es",
+     "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "IL",
+   "name": "Israel",
+   "languages": [
+    "he",
+    "en"
+   ],
+   "google": {
+    "hl": "he",
+    "gl": "IL",
+    "ceid": "IL:he"
+   },
+   "papers": [
+    {
+     "id": "haaretz",
+     "name": "Haaretz",
+     "language": "en",
+     "feed": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "timesofisrael",
+     "name": "The Times of Israel",
+     "language": "en",
+     "feed": "https://www.timesofisrael.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "jpost",
+     "name": "The Jerusalem Post",
+     "language": "en",
+     "feed": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "mag972",
+     "name": "+972 Magazine",
+     "language": "en",
+     "feed": "https://www.972mag.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "PS",
+   "name": "Palestinian Territories",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "wafa",
+     "name": "WAFA",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Aenglish.wafa.ps%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": "Palestinian Authority",
+     "state": true,
+     "via": "Google News"
+    },
+    {
+     "id": "mondoweiss",
+     "name": "Mondoweiss",
+     "language": "en",
+     "feed": "https://mondoweiss.net/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "LB",
+   "name": "Lebanon",
+   "languages": [
+    "ar",
+    "fr",
+    "en"
+   ],
+   "google": {
+    "hl": "ar",
+    "gl": "LB",
+    "ceid": "LB:ar"
+   },
+   "papers": [
+    {
+     "id": "the961",
+     "name": "The961",
+     "language": "en",
+     "feed": "https://www.the961.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "EG",
+   "name": "Egypt",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": {
+    "hl": "ar",
+    "gl": "EG",
+    "ceid": "EG:ar"
+   },
+   "papers": [
+    {
+     "id": "egyptindependent",
+     "name": "Egypt Independent",
+     "language": "en",
+     "feed": "https://www.egyptindependent.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "madamasr",
+     "name": "Mada Masr",
+     "language": "en",
+     "feed": "https://www.madamasr.com/en/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dailynewsegypt",
+     "name": "Daily News Egypt",
+     "language": "en",
+     "feed": "https://www.dailynewsegypt.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "SA",
+   "name": "Saudi Arabia",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": {
+    "hl": "ar",
+    "gl": "SA",
+    "ceid": "SA:ar"
+   },
+   "papers": [
+    {
+     "id": "arabnews",
+     "name": "Arab News",
+     "language": "en",
+     "feed": "https://www.arabnews.com/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "saudigazette",
+     "name": "Saudi Gazette",
+     "language": "en",
+     "feed": "https://saudigazette.com.sa/rssFeed/74",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "AE",
+   "name": "United Arab Emirates",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": {
+    "hl": "ar",
+    "gl": "AE",
+    "ceid": "AE:ar"
+   },
+   "papers": [
+    {
+     "id": "thenational",
+     "name": "The National",
+     "language": "en",
+     "feed": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "QA",
+   "name": "Qatar",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "aljazeera",
+     "name": "Al Jazeera",
+     "language": "en",
+     "feed": "https://www.aljazeera.com/xml/rss/all.xml",
+     "owner": "Funded by the state of Qatar",
+     "state": true,
+     "via": null
+    },
+    {
+     "id": "dohanews",
+     "name": "Doha News",
+     "language": "en",
+     "feed": "https://dohanews.co/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "IQ",
+   "name": "Iraq",
+   "languages": [
+    "ar",
+    "ku"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "iraqinews",
+     "name": "Iraqi News",
+     "language": "en",
+     "feed": "https://www.iraqinews.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "IR",
+   "name": "Iran",
+   "languages": [
+    "fa"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "tehrantimes",
+     "name": "Tehran Times",
+     "language": "en",
+     "feed": "https://www.tehrantimes.com/rss",
+     "owner": "Iranian state body",
+     "state": true,
+     "via": null
+    },
+    {
+     "id": "iranintl",
+     "name": "Iran International, from London",
+     "language": "en",
+     "feed": "https://www.iranintl.com/en/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "MA",
+   "name": "Morocco",
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "google": {
+    "hl": "fr",
+    "gl": "MA",
+    "ceid": "MA:fr"
+   },
+   "papers": [
+    {
+     "id": "hespress",
+     "name": "Hespress",
+     "language": "en",
+     "feed": "https://en.hespress.com/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "medias24",
+     "name": "Médias24",
+     "language": "fr",
+     "feed": "https://news.google.com/rss/search?q=site%3Amedias24.com%20when%3A3d&hl=fr&gl=MA&ceid=MA%3Afr",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "TN",
+   "name": "Tunisia",
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "lapressetn",
+     "name": "La Presse de Tunisie",
+     "language": "fr",
+     "feed": "https://lapresse.tn/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "kapitalis",
+     "name": "Kapitalis",
+     "language": "fr",
+     "feed": "https://kapitalis.com/tunisie/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "DZ",
+   "name": "Algeria",
+   "languages": [
+    "ar",
+    "fr"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "tsa",
+     "name": "TSA",
+     "language": "fr",
+     "feed": "https://www.tsa-algerie.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "NG",
+   "name": "Nigeria",
+   "languages": [
+    "en"
+   ],
+   "google": {
+    "hl": "en-NG",
+    "gl": "NG",
+    "ceid": "NG:en"
+   },
+   "papers": [
+    {
+     "id": "punch",
+     "name": "The Punch",
+     "language": "en",
+     "feed": "https://punchng.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "vanguardng",
+     "name": "Vanguard",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Avanguardngr.com%20when%3A3d&hl=en-NG&gl=NG&ceid=NG%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "channelstv",
+     "name": "Channels Television",
+     "language": "en",
+     "feed": "https://www.channelstv.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "KE",
+   "name": "Kenya",
+   "languages": [
+    "en",
+    "sw"
+   ],
+   "google": {
+    "hl": "en-KE",
+    "gl": "KE",
+    "ceid": "KE:en"
+   },
+   "papers": [
+    {
+     "id": "standardke",
+     "name": "The Standard",
+     "language": "en",
+     "feed": "https://www.standardmedia.co.ke/rss/headlines.php",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "capitalfm",
+     "name": "Capital News",
+     "language": "en",
+     "feed": "https://www.capitalfm.co.ke/news/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "ZA",
+   "name": "South Africa",
+   "languages": [
+    "en"
+   ],
+   "google": {
+    "hl": "en-ZA",
+    "gl": "ZA",
+    "ceid": "ZA:en"
+   },
+   "papers": [
+    {
+     "id": "news24",
+     "name": "News24",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Anews24.com%20when%3A3d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "dailymaverick",
+     "name": "Daily Maverick",
+     "language": "en",
+     "feed": "https://www.dailymaverick.co.za/dmrss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "mg",
+     "name": "Mail and Guardian",
+     "language": "en",
+     "feed": "https://mg.co.za/rss/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "GH",
+   "name": "Ghana",
+   "languages": [
+    "en"
+   ],
+   "google": {
+    "hl": "en-GH",
+    "gl": "GH",
+    "ceid": "GH:en"
+   },
+   "papers": [
+    {
+     "id": "citinews",
+     "name": "Citi Newsroom",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Acitinewsroom.com%20when%3A3d&hl=en-GH&gl=GH&ceid=GH%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "myjoy",
+     "name": "MyJoyOnline",
+     "language": "en",
+     "feed": "https://www.myjoyonline.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "ET",
+   "name": "Ethiopia",
+   "languages": [
+    "am",
+    "en"
+   ],
+   "google": {
+    "hl": "en-ET",
+    "gl": "ET",
+    "ceid": "ET:en"
+   },
+   "papers": [
+    {
+     "id": "addisstandard",
+     "name": "Addis Standard",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Aaddisstandard.com%20when%3A3d&hl=en-ET&gl=ET&ceid=ET%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "reporteret",
+     "name": "The Reporter",
+     "language": "en",
+     "feed": "https://www.thereporterethiopia.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "SN",
+   "name": "Senegal",
+   "languages": [
+    "fr"
+   ],
+   "google": {
+    "hl": "fr",
+    "gl": "SN",
+    "ceid": "SN:fr"
+   },
+   "papers": [
+    {
+     "id": "dakaractu",
+     "name": "Dakaractu",
+     "language": "fr",
+     "feed": "https://www.dakaractu.com/xml/syndication.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "SD",
+   "name": "Sudan",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "sudantribune",
+     "name": "Sudan Tribune",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Asudantribune.com%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "dabanga",
+     "name": "Radio Dabanga",
+     "language": "en",
+     "feed": "https://www.dabangasudan.org/en/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "IN",
+   "name": "India",
+   "languages": [
+    "en",
+    "hi"
+   ],
+   "google": {
+    "hl": "en-IN",
+    "gl": "IN",
+    "ceid": "IN:en"
+   },
+   "papers": [
+    {
+     "id": "timesofindia",
+     "name": "The Times of India",
+     "language": "en",
+     "feed": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "thehindu",
+     "name": "The Hindu",
+     "language": "en",
+     "feed": "https://www.thehindu.com/news/national/feeder/default.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "indianexpress",
+     "name": "The Indian Express",
+     "language": "en",
+     "feed": "https://indianexpress.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "ndtv",
+     "name": "NDTV",
+     "language": "en",
+     "feed": "https://feeds.feedburner.com/ndtvnews-top-stories",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "PK",
+   "name": "Pakistan",
+   "languages": [
+    "ur",
+    "en"
+   ],
+   "google": {
+    "hl": "en-PK",
+    "gl": "PK",
+    "ceid": "PK:en"
+   },
+   "papers": [
+    {
+     "id": "dawn",
+     "name": "Dawn",
+     "language": "en",
+     "feed": "https://www.dawn.com/feeds/home",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "tribunepk",
+     "name": "The Express Tribune",
+     "language": "en",
+     "feed": "https://tribune.com.pk/feed/home",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "BD",
+   "name": "Bangladesh",
+   "languages": [
+    "bn",
+    "en"
+   ],
+   "google": {
+    "hl": "bn",
+    "gl": "BD",
+    "ceid": "BD:bn"
+   },
+   "papers": [
+    {
+     "id": "prothomalo",
+     "name": "Prothom Alo in English",
+     "language": "en",
+     "feed": "https://en.prothomalo.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dhakatribune",
+     "name": "Dhaka Tribune",
+     "language": "en",
+     "feed": "https://www.dhakatribune.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "LK",
+   "name": "Sri Lanka",
+   "languages": [
+    "si",
+    "ta",
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "dailymirrorlk",
+     "name": "Daily Mirror",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Adailymirror.lk%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "NP",
+   "name": "Nepal",
+   "languages": [
+    "ne",
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "kathmandupost",
+     "name": "The Kathmandu Post",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Akathmandupost.com%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    }
+   ]
+  },
+  {
+   "iso2": "CN",
+   "name": "China",
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "google": {
+    "hl": "zh-CN",
+    "gl": "CN",
+    "ceid": "CN:zh-Hans"
+   },
+   "papers": [
+    {
+     "id": "scmp",
+     "name": "South China Morning Post, Hong Kong",
+     "language": "en",
+     "feed": "https://www.scmp.com/rss/91/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "TW",
+   "name": "Taiwan",
+   "languages": [
+    "zh",
+    "en"
+   ],
+   "google": {
+    "hl": "zh-TW",
+    "gl": "TW",
+    "ceid": "TW:zh-Hant"
+   },
+   "papers": [
+    {
+     "id": "taipeitimes",
+     "name": "Taipei Times",
+     "language": "en",
+     "feed": "https://www.taipeitimes.com/xml/index.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "JP",
+   "name": "Japan",
+   "languages": [
+    "ja"
+   ],
+   "google": {
+    "hl": "ja",
+    "gl": "JP",
+    "ceid": "JP:ja"
+   },
+   "papers": [
+    {
+     "id": "asahi",
+     "name": "The Asahi Shimbun",
+     "language": "ja",
+     "feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "japantimes",
+     "name": "The Japan Times",
+     "language": "en",
+     "feed": "https://www.japantimes.co.jp/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "mainichi",
+     "name": "The Mainichi",
+     "language": "ja",
+     "feed": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "KR",
+   "name": "South Korea",
+   "languages": [
+    "ko"
+   ],
+   "google": {
+    "hl": "ko",
+    "gl": "KR",
+    "ceid": "KR:ko"
+   },
+   "papers": [
+    {
+     "id": "yonhap",
+     "name": "Yonhap",
+     "language": "en",
+     "feed": "https://en.yna.co.kr/RSS/news.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "PH",
+   "name": "Philippines",
+   "languages": [
+    "en",
+    "tl"
+   ],
+   "google": {
+    "hl": "en-PH",
+    "gl": "PH",
+    "ceid": "PH:en"
+   },
+   "papers": [
+    {
+     "id": "rappler",
+     "name": "Rappler",
+     "language": "en",
+     "feed": "https://www.rappler.com/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "inquirer",
+     "name": "Philippine Daily Inquirer",
+     "language": "en",
+     "feed": "https://www.inquirer.net/fullfeed",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "philstar",
+     "name": "The Philippine Star",
+     "language": "en",
+     "feed": "https://www.philstar.com/rss/headlines",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "ID",
+   "name": "Indonesia",
+   "languages": [
+    "id"
+   ],
+   "google": {
+    "hl": "id",
+    "gl": "ID",
+    "ceid": "ID:id"
+   },
+   "papers": [
+    {
+     "id": "antara",
+     "name": "Antara",
+     "language": "en",
+     "feed": "https://en.antaranews.com/rss/news.xml",
+     "owner": "Government of Indonesia",
+     "state": true,
+     "via": null
+    },
+    {
+     "id": "tempo",
+     "name": "Tempo",
+     "language": "id",
+     "feed": "https://rss.tempo.co/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "MY",
+   "name": "Malaysia",
+   "languages": [
+    "ms",
+    "en"
+   ],
+   "google": {
+    "hl": "en-MY",
+    "gl": "MY",
+    "ceid": "MY:en"
+   },
+   "papers": [
+    {
+     "id": "thestarmy",
+     "name": "The Star",
+     "language": "en",
+     "feed": "https://news.google.com/rss/search?q=site%3Athestar.com.my%20when%3A3d&hl=en-MY&gl=MY&ceid=MY%3Aen",
+     "owner": null,
+     "state": false,
+     "via": "Google News"
+    },
+    {
+     "id": "malaymail",
+     "name": "Malay Mail",
+     "language": "en",
+     "feed": "https://www.malaymail.com/feed/rss/malaysia",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "malaysiakini",
+     "name": "Malaysiakini",
+     "language": "en",
+     "feed": "https://www.malaysiakini.com/rss/en/news.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "SG",
+   "name": "Singapore",
+   "languages": [
+    "en",
+    "zh"
+   ],
+   "google": {
+    "hl": "en-SG",
+    "gl": "SG",
+    "ceid": "SG:en"
+   },
+   "papers": [
+    {
+     "id": "cna",
+     "name": "CNA",
+     "language": "en",
+     "feed": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "straitstimes",
+     "name": "The Straits Times",
+     "language": "en",
+     "feed": "https://www.straitstimes.com/news/singapore/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "TH",
+   "name": "Thailand",
+   "languages": [
+    "th"
+   ],
+   "google": {
+    "hl": "th",
+    "gl": "TH",
+    "ceid": "TH:th"
+   },
+   "papers": [
+    {
+     "id": "bangkokpost",
+     "name": "Bangkok Post",
+     "language": "en",
+     "feed": "https://www.bangkokpost.com/rss/data/topstories.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "VN",
+   "name": "Vietnam",
+   "languages": [
+    "vi"
+   ],
+   "google": {
+    "hl": "vi",
+    "gl": "VN",
+    "ceid": "VN:vi"
+   },
+   "papers": [
+    {
+     "id": "vnexpress",
+     "name": "VnExpress",
+     "language": "vi",
+     "feed": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "vnexpressen",
+     "name": "VnExpress International",
+     "language": "en",
+     "feed": "https://e.vnexpress.net/rss/news.rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "AU",
+   "name": "Australia",
+   "languages": [
+    "en"
+   ],
+   "google": {
+    "hl": "en-AU",
+    "gl": "AU",
+    "ceid": "AU:en"
+   },
+   "papers": [
+    {
+     "id": "abcau",
+     "name": "ABC News",
+     "language": "en",
+     "feed": "https://www.abc.net.au/news/feed/51120/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "guardianau",
+     "name": "Guardian Australia",
+     "language": "en",
+     "feed": "https://www.theguardian.com/au/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "smh",
+     "name": "The Sydney Morning Herald",
+     "language": "en",
+     "feed": "https://www.smh.com.au/rss/feed.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "sbs",
+     "name": "SBS News",
+     "language": "en",
+     "feed": "https://www.sbs.com.au/news/topic/latest/feed",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "NZ",
+   "name": "New Zealand",
+   "languages": [
+    "en",
+    "mi"
+   ],
+   "google": {
+    "hl": "en-NZ",
+    "gl": "NZ",
+    "ceid": "NZ:en"
+   },
+   "papers": [
+    {
+     "id": "rnz",
+     "name": "RNZ",
+     "language": "en",
+     "feed": "https://www.rnz.co.nz/rss/national.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "stuff",
+     "name": "Stuff",
+     "language": "en",
+     "feed": "https://www.stuff.co.nz/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "nzherald",
+     "name": "The New Zealand Herald",
+     "language": "en",
+     "feed": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  },
+  {
+   "iso2": "WORLD",
+   "name": "The world desk",
+   "languages": [
+    "en"
+   ],
+   "google": null,
+   "papers": [
+    {
+     "id": "bbcworld",
+     "name": "BBC World",
+     "language": "en",
+     "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "guardianworld",
+     "name": "The Guardian, world",
+     "language": "en",
+     "feed": "https://www.theguardian.com/world/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "dw",
+     "name": "Deutsche Welle",
+     "language": "en",
+     "feed": "https://rss.dw.com/rdf/rss-en-all",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "france24",
+     "name": "France 24",
+     "language": "en",
+     "feed": "https://www.france24.com/en/rss",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "unnews",
+     "name": "UN News",
+     "language": "en",
+     "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "newhumanitarian",
+     "name": "The New Humanitarian",
+     "language": "en",
+     "feed": "https://www.thenewhumanitarian.org/rss/all.xml",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "restofworld",
+     "name": "Rest of World",
+     "language": "en",
+     "feed": "https://restofworld.org/feed/latest",
+     "owner": null,
+     "state": false,
+     "via": null
+    },
+    {
+     "id": "globalvoices",
+     "name": "Global Voices",
+     "language": "en",
+     "feed": "https://globalvoices.org/feed/",
+     "owner": null,
+     "state": false,
+     "via": null
+    }
+   ]
+  }
+ ]
+}
