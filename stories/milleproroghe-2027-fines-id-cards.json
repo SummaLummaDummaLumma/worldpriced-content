@@ -17,20 +17,21 @@
   "lng": 12.48,
   "tz": "Europe/Rome"
  },
- "headline": "Rome plans to freeze traffic fines again and save the paper identity card",
- "dek": "The cabinet is expected to approve its yearly decree of postponements today. Without it, fines would rise by about 6.2% on 1 January and paper cards would expire at the end of that month.",
+ "headline": "Rome freezes traffic fines again and saves the paper identity card",
+ "dek": "The cabinet approved its yearly decree of postponements on Tuesday evening. Fines stay where they have been since 2019, and paper cards keep working inside Italy until the end of 2027.",
  "certainty": {
   "level": "partly",
-  "label": "A draft: the cabinet still has to approve it",
+  "label": "Approved by the cabinet; the final text is not published yet",
   "confirmedBy": [
-   "Open",
-   "BlogSicilia"
+   "Fanpage",
+   "il Giornale",
+   "TGCOM24"
   ],
   "disputedBy": [],
   "unknown": [
-   "Whether the final text keeps everything that is in the draft."
+   "The exact wording. What is known of the details comes from the last draft."
   ],
-  "settledBy": "The cabinet meeting, then the text in the Gazzetta Ufficiale."
+  "settledBy": "The text in the Gazzetta Ufficiale."
  },
  "price": {
   "impact": null,
@@ -39,10 +40,10 @@
  },
  "gist": [
   {
-   "t": "A draft decree, expected in cabinet today, would leave traffic fines in Italy unchanged until 1 January 2028.",
+   "t": "Italy’s cabinet approved a decree on Tuesday evening that leaves traffic fines unchanged until 1 January 2028.",
    "src": [
-    1,
-    2
+    3,
+    4
    ]
   },
   {
@@ -52,9 +53,10 @@
    ]
   },
   {
-   "t": "Paper identity cards would stay valid inside Italy until 31 December 2027 instead of 31 January.",
+   "t": "Paper identity cards stay valid inside Italy until 31 December 2027 instead of 31 January.",
    "src": [
-    2
+    3,
+    4
    ]
   }
  ],
@@ -67,15 +69,16 @@
      "src": []
     },
     {
-     "t": "This year’s draft has 17 articles, one for each ministry.",
+     "t": "This year’s went through the cabinet on Tuesday evening, but its final text has not been published.",
      "src": [
-      2
+      3
      ]
     },
     {
-     "t": "Once it is published, parliament has 60 days to turn it into law.",
+     "t": "Once it is, it applies at once, and parliament has 60 days to turn it into law.",
      "src": [
-      1
+      1,
+      4
      ]
     }
    ]
@@ -102,10 +105,10 @@
      ]
     },
     {
-     "t": "The draft puts the next adjustment off to 1 January 2028.",
+     "t": "The decree puts the next adjustment off to 1 January 2028.",
      "src": [
-      1,
-      2
+      3,
+      4
      ]
     }
    ]
@@ -137,19 +140,20 @@
     {
      "t": "The paper identity card stopped being valid for travel abroad on 3 August, under an EU rule.",
      "src": [
-      2
+      2,
+      3
      ]
     },
     {
      "t": "At home it was due to follow on 31 January.",
      "src": [
-      2
+      3
      ]
     },
     {
-     "t": "The draft keeps it alive until the end of 2027 for offices, doctors, banks and the post.",
+     "t": "The decree keeps it alive until the end of 2027 for offices, doctors, banks and the post.",
      "src": [
-      2
+      3
      ]
     }
    ]
@@ -160,19 +164,37 @@
     {
      "t": "Doctors keep their shield too: where staff is badly short, they answer in a criminal court only for gross negligence, until the end of 2027.",
      "src": [
-      2
+      3,
+      4
      ]
     },
     {
-     "t": "Officials who manage public money get one more year, until 1 January 2028, before they must insure themselves.",
+     "t": "By the last draft, officials who manage public money get one more year, until 1 January 2028, before they must insure themselves.",
      "src": [
-      2
+      3
      ]
     },
     {
-     "t": "Health care for people who fled Ukraine is extended to the end of 2027.",
+     "t": "The same draft extends health care for people who fled Ukraine.",
      "src": [
-      2
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One group is told to wait.",
+     "src": []
+    },
+    {
+     "t": "Judges and prosecutors won back pay in court, due by 31 January; the decree is expected to move it to 31 December 2027.",
+     "src": [
+      5,
+      3
      ]
     }
    ]
@@ -200,7 +222,7 @@
  "facts": [
   {
    "id": "rise",
-   "text": "Without a freeze, Italy’s traffic fines would rise by {v}",
+   "text": "Without a freeze, Italy’s traffic fines would have risen by {v}",
    "src": [
     1
    ],
@@ -210,16 +232,17 @@
    "id": "until",
    "text": "The next rise in Italy’s traffic fines moves to {v}",
    "src": [
-    1,
-    2
+    3,
+    4
    ],
    "v": "1 January 2028"
   },
   {
    "id": "card",
-   "text": "Paper identity cards would stay valid in Italy until {v}",
+   "text": "Paper identity cards stay valid in Italy until {v}",
    "src": [
-    2
+    3,
+    4
    ],
    "v": "31 December 2027"
   },
@@ -258,12 +281,12 @@
   {
    "name": "Italy’s cabinet",
    "role": "Approves the decree",
-   "wants": "Expected today",
+   "wants": "Approved it on Tuesday evening",
    "date": "2026-12-22",
    "dateLabel": "22 Dec",
    "src": [
-    1,
-    2
+    3,
+    4
    ]
   },
   {
@@ -298,6 +321,24 @@
  },
  "outlets": [
   {
+   "outlet": "Fanpage",
+   "title": "Milleproroghe, via libera del Cdm: multe, carta d'identità cartacea e scudo medici fino a fine 2027",
+   "url": "https://www.fanpage.it/politica/milleproroghe-via-libera-del-cdm-multe-carta-didentita-cartacea-e-scudo-medici-fino-a-fine-2027/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "il Giornale",
+   "title": "Milleproroghe, via libera del Cdm: dalle multe alla sanità, cosa prevede il decreto",
+   "url": "https://www.ilgiornale.it/news/interni/milleproroghe-via-libera-del-cdm-dalle-multe-alla-sanita-cosa-prevede-il-decreto/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "TGCOM24",
+   "title": "Decreto Milleproroghe, via libera del Consiglio dei ministri",
+   "url": "https://www.tgcom24.mediaset.it/politica/decreto-milleproroghe-via-libera-consiglio-ministri_120442957-202602k.shtml",
+   "date": "2026-12-22"
+  },
+  {
    "outlet": "Open",
    "title": "Multe stradali, carta d’identità cartacea e scudo per i medici. Gli stop e i rinvii nel decreto Milleproroghe: quando scattano gli aumenti",
    "url": "https://www.open.online/2026/12/19/dl-milleproroghe-2026-multe-scudo-medici-cosa-prevede/",
@@ -308,12 +349,6 @@
    "title": "Multe, niente aumenti nel 2027: evitato un rincaro del 6,2%",
    "url": "https://www.blogsicilia.it/oltrelostretto/multe-stradali-niente-aumenti-2027-milleproroghe-inflazione/1350934/",
    "date": "2026-12-21"
-  },
-  {
-   "outlet": "La Verità",
-   "title": "Milleproroghe, stop agli aumenti delle multe fino al 2028",
-   "url": "https://www.laverita.info/economia/milleproroghe-stop-aumenti-multe-2027-condono",
-   "date": "2026-12-20"
   }
  ],
  "roots": [
@@ -362,14 +397,15 @@
    "q": "Is it law yet?",
    "a": [
     {
-     "t": "No.",
-     "src": []
+     "t": "Not until it is published in the Gazzetta Ufficiale.",
+     "src": [
+      4
+     ]
     },
     {
-     "t": "It is a draft reported before the cabinet meets, and parts of it may change.",
+     "t": "From that day it applies, and parliament has 60 days to confirm it, or it lapses.",
      "src": [
-      1,
-      2
+      4
      ]
     }
    ]
@@ -393,10 +429,10 @@
    "q": "When will fines go up?",
    "a": [
     {
-     "t": "On 1 January 2028, if the draft is approved, by the inflation of 2026 and 2027.",
+     "t": "On 1 January 2028, by the inflation of 2026 and 2027.",
      "src": [
       1,
-      2
+      3
      ]
     }
    ]
@@ -410,15 +446,15 @@
    ]
   },
   {
-   "t": "The government wants to skip it again.",
+   "t": "The government has decided to skip it again.",
    "src": [
-    1
+    3
    ]
   },
   {
-   "t": "Old paper identity cards would also keep working inside Italy until the end of 2027.",
+   "t": "Old paper identity cards will also keep working inside Italy until the end of 2027.",
    "src": [
-    2
+    3
    ]
   }
  ],
@@ -495,12 +531,36 @@
    "url": "https://www.open.online/2026/12/19/dl-milleproroghe-2026-multe-scudo-medici-cosa-prevede/",
    "date": "2026-12-19",
    "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Fanpage",
+   "title": "Milleproroghe, via libera del Cdm: multe, carta d'identità cartacea e scudo medici fino a fine 2027",
+   "url": "https://www.fanpage.it/politica/milleproroghe-via-libera-del-cdm-multe-carta-didentita-cartacea-e-scudo-medici-fino-a-fine-2027/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "il Giornale",
+   "title": "Milleproroghe, via libera del Cdm: dalle multe alla sanità, cosa prevede il decreto",
+   "url": "https://www.ilgiornale.it/news/interni/milleproroghe-via-libera-del-cdm-dalle-multe-alla-sanita-cosa-prevede-il-decreto/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "TGCOM24",
+   "title": "Decreto Milleproroghe, via libera del Consiglio dei ministri",
+   "url": "https://www.tgcom24.mediaset.it/politica/decreto-milleproroghe-via-libera-consiglio-ministri_120442957-202602k.shtml",
+   "date": "2026-12-22",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-22T05:18:00Z",
- "readMinutes": 1,
+ "updatedAt": "2026-12-22T21:06:00Z",
+ "readMinutes": 2,
  "path": "stories/milleproroghe-2027-fines-id-cards.json"
 }

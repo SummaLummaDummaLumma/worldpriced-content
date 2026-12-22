@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:18:00Z",
+ "updatedAt": "2026-12-22T21:06:00Z",
  "stories": [
   {
    "id": "congo-sange-uvira-kabila-rebels",
@@ -405,8 +405,8 @@
   {
    "id": "milleproroghe-2027-fines-id-cards",
    "kicker": "Italy, the small print",
-   "headline": "Rome plans to freeze traffic fines again and save the paper identity card",
-   "dek": "The cabinet is expected to approve its yearly decree of postponements today. Without it, fines would rise by about 6.2% on 1 January and paper cards would expire at the end of that month.",
+   "headline": "Rome freezes traffic fines again and saves the paper identity card",
+   "dek": "The cabinet approved its yearly decree of postponements on Tuesday evening. Fines stay where they have been since 2019, and paper cards keep working inside Italy until the end of 2027.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -421,9 +421,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "A draft: the cabinet still has to approve it",
+    "label": "Approved by the cabinet; the final text is not published yet",
     "unknown": [
-     "Whether the final text keeps everything that is in the draft."
+     "The exact wording. What is known of the details comes from the last draft."
     ]
    },
    "price": {
@@ -431,8 +431,8 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-22T05:18:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-22T21:06:00Z",
+   "readMinutes": 2,
    "room": null,
    "keywords": [
     "milleproroghe",
@@ -757,8 +757,8 @@
   {
    "id": "italy-budget-2027-confidence",
    "kicker": "Italy’s budget",
-   "headline": "Rome’s budget survives its confidence vote, with ten days left to become law",
-   "dek": "The Chamber backed the government by 216 votes to 134 on Monday evening. The final vote is due on Tuesday, then the Senate has until the end of the year.",
+   "headline": "Italy’s budget passes the Chamber, and the Senate has nine days",
+   "dek": "Deputies approved it by 210 votes to 139 on Tuesday evening. One small car per person stops paying car tax for good; the income tax cut reaches only those above €50,000.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -773,7 +773,7 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "Confirmed by 3 outlets",
+    "label": "Confirmed by 4 outlets",
     "unknown": [
      "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber."
     ]
@@ -790,8 +790,8 @@
     "on": "on your income tax"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-21T20:34:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-22T21:06:00Z",
+   "readMinutes": 2,
    "room": null,
    "keywords": [
     "manovra",
@@ -802,7 +802,11 @@
     "ciriani",
     "giorgetti",
     "irpef",
-    "budget law"
+    "budget law",
+    "bollo auto",
+    "car tax",
+    "conto cointestato",
+    "quota 64"
    ],
    "path": "stories/italy-budget-2027-confidence.json"
   },

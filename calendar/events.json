@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T10:20:00Z",
+ "updatedAt": "2026-12-22",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -10,14 +10,14 @@
    "kind": "budget",
    "title": "Italy’s budget: closing speeches and the final vote in the Chamber",
    "place": "Rome",
-   "whatToWatch": "The text then goes to the Senate, which must pass it word for word by 31 December.",
+   "whatToWatch": "Passed on Tuesday evening by 210 votes to 139. The Senate must now pass the same text, word for word, by 31 December.",
    "walletLink": "taxes",
    "callIt": null,
    "outcome": null,
    "sources": [
     {
-     "title": "The Social Post: Manovra 2027, il governo pone la fiducia",
-     "url": "https://www.thesocialpost.it/2026/12/20/manovra-2027-il-governo-pone-la-fiducia-dopo-il-ritorno-lampo-in-commissione/"
+     "title": "L'Unione Sarda: La Camera approva la Manovra con 210 sì",
+     "url": "https://www.unionesarda.it/politica/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato-hk6hw2e1"
     }
    ]
   },

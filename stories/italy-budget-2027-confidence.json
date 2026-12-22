@@ -14,21 +14,23 @@
   "lng": 12.479,
   "tz": "Europe/Rome"
  },
- "headline": "Rome’s budget survives its confidence vote, with ten days left to become law",
- "dek": "The Chamber backed the government by 216 votes to 134 on Monday evening. The final vote is due on Tuesday, then the Senate has until the end of the year.",
+ "headline": "Italy’s budget passes the Chamber, and the Senate has nine days",
+ "dek": "Deputies approved it by 210 votes to 139 on Tuesday evening. One small car per person stops paying car tax for good; the income tax cut reaches only those above €50,000.",
  "certainty": {
   "level": "clear",
-  "label": "Confirmed by 3 outlets",
+  "label": "Confirmed by 4 outlets",
   "confirmedBy": [
-   "ANSA",
-   "Agimeg",
-   "Corriere Nazionale"
+   "L’Unione Sarda",
+   "Firenze Post",
+   "alanews",
+   "The Social Post"
   ],
   "disputedBy": [],
   "unknown": [
-   "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber."
+   "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber.",
+   "Whether the ban on paying wages into joint accounts will survive until July."
   ],
-  "settledBy": "The final vote in the Chamber on Tuesday evening, and the Senate vote the government wants by 30 December."
+  "settledBy": "The vote in the Senate, which the government wants on 29 or 30 December."
  },
  "price": {
   "impact": {
@@ -40,26 +42,28 @@
    "durationMonths": 12
   },
   "on": "on your income tax",
-  "how": "The bill keeps the 33% income tax rate up to €55,000 of taxable income instead of €50,000. Between the two, each euro is taxed at 33% rather than 43%, so the most anyone saves is €500 a year. At or below €50,000 nothing changes."
+  "how": "The bill keeps the 33% income tax rate up to €55,000 of taxable income instead of €50,000, for 2027 only. Between the two, each euro is taxed at 33% rather than 43%, so the most anyone saves is €500 a year. At or below €50,000 that part changes nothing. The end of car tax on one car of up to 80kW comes on top: about €168 a year on average."
  },
  "gist": [
   {
-   "t": "The government won a confidence vote on its 2027 budget in the Chamber of Deputies on Monday evening, by 216 votes to 134 with 4 abstentions.",
+   "t": "Italy’s Chamber of Deputies passed the 2027 budget on Tuesday evening by 210 votes to 139, a day after the government won a confidence vote on it by 216 to 134.",
    "src": [
+    9,
     1
    ]
   },
   {
-   "t": "The final vote is due on Tuesday evening, and the Senate must then pass the same text by 31 December.",
+   "t": "The Senate must pass the same text by 31 December, and the government wants it done on 29 or 30 December.",
    "src": [
-    1,
-    2
+    9,
+    3
    ]
   },
   {
-   "t": "Its headline tax change is worth up to €500 a year, and nothing to anyone with a taxable income of €50,000 or less.",
+   "t": "The income tax cut is worth up to €500 a year and nothing at or below €50,000; the end of car tax on small cars covers 13.2m of them, for about €168 a year on average.",
    "src": [
-    4
+    4,
+    11
    ]
   }
  ],
@@ -68,22 +72,27 @@
    "type": "p",
    "s": [
     {
-     "t": "The government tied its own survival to Article 1 of the budget, a single article of 890 paragraphs, and won.",
+     "t": "Italy’s budget is halfway home.",
+     "src": []
+    },
+    {
+     "t": "The Chamber passed it on Tuesday evening by 210 votes to 139.",
+     "src": [
+      9,
+      10
+     ]
+    },
+    {
+     "t": "A day earlier the government had tied its own survival to Article 1, a single article of 890 paragraphs, and won by 216 votes to 134 with 4 abstentions.",
      "src": [
       3,
       1
      ]
     },
     {
-     "t": "Luca Ciriani, the minister for relations with parliament, called the vote on Sunday evening after a debate of just over four hours.",
+     "t": "The Senate now has nine days to approve the same text, word for word.",
      "src": [
-      2
-     ]
-    },
-    {
-     "t": "The closing speeches are on live television from 19:00 on Tuesday, with the final vote in the Chamber to follow.",
-     "src": [
-      2
+      9
      ]
     }
    ]
@@ -123,7 +132,7 @@
      ]
     },
     {
-     "t": "On income tax, the 33% rate will apply up to €55,000 of taxable income instead of €50,000.",
+     "t": "On income tax, the 33% rate will apply up to €55,000 of taxable income instead of €50,000, for 2027 only.",
      "src": [
       4
      ]
@@ -133,17 +142,86 @@
      "src": [
       4
      ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The car tax reaches further down.",
+     "src": []
     },
     {
-     "t": "Working mothers of at least two children who earn up to €40,000 get a bonus of €100 a month.",
+     "t": "One petrol, diesel or hybrid car per person stops paying it if the engine has up to 80kW, about 109 horsepower.",
      "src": [
+      11,
+      12
+     ]
+    },
+    {
+     "t": "A decree had already cancelled the payments due in 2027; the budget makes that permanent.",
+     "src": [
+      12,
+      10
+     ]
+    },
+    {
+     "t": "The government’s own report counts 13.2m such cars and an average saving of about €168 a year, at a cost to the state of about €2.3bn.",
+     "src": [
+      11
+     ]
+    },
+    {
+     "t": "In places with a special statute, from Sicily to Trento, it still needs an agreement with the state.",
+     "src": [
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Working mothers get €100 a month: all those with three children or more, and those with two if they earn up to €40,000.",
+     "src": [
+      10,
       4
      ]
     },
     {
-     "t": "Landlords who sign new rent controlled contracts pay a flat tax of 5%, or 1% when the tenant is under 36.",
+     "t": "Landlords who sign a rent controlled contract in 2027 pay a flat tax of 5% instead of 10%, or 1% when the tenant is under 36.",
      "src": [
+      10,
       4
+     ]
+    },
+    {
+     "t": "People who reach 64 by the end of this year with 39 years of contributions, or 38 for women, can retire early if they apply by 30 April; about 40,000 are expected to.",
+     "src": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One line may not live long.",
+     "src": []
+    },
+    {
+     "t": "From July, wages would have to go into an account in the worker’s name alone and not into a joint one, so that nobody can be cut off from their own pay.",
+     "src": [
+      13
+     ]
+    },
+    {
+     "t": "The labour ministry already plans to rewrite it in the first suitable bill.",
+     "src": [
+      14
      ]
     }
    ]
@@ -227,16 +305,34 @@
    "src": [
     3
    ]
+  },
+  {
+   "id": "final",
+   "v": "210 votes to 139",
+   "text": "Italy’s Chamber passed the whole budget by {v}",
+   "src": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": "car",
+   "v": "80kW",
+   "text": "In Italy one car per person pays no car tax up to {v}",
+   "src": [
+    11,
+    12
+   ]
   }
  ],
  "ladder": {
   "world": null,
   "europe": null,
   "country": {
-   "text": "A budget of about €26bn must pass both houses in the same words by 31 December.",
+   "text": "The Chamber has passed a budget of about €26bn; the Senate must pass the same words by 31 December.",
    "src": [
-    3,
-    2
+    9,
+    3
    ]
   },
   "city": null,
@@ -250,11 +346,11 @@
   {
    "name": "Chamber of Deputies",
    "role": "",
-   "wants": "Votes on the whole budget",
+   "wants": "Passed the whole budget by 210 votes to 139",
    "date": "2026-12-22",
    "dateLabel": "22 Dec",
    "src": [
-    1
+    9
    ]
   },
   {
@@ -299,21 +395,33 @@
  },
  "outlets": [
   {
+   "outlet": "L'Unione Sarda",
+   "title": "La Camera approva la Manovra con 210 sì: il testo passa al Senato",
+   "url": "https://www.unionesarda.it/politica/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato-hk6hw2e1",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Firenze Post",
+   "title": "Manovra: la Camera approva con 210 sì. Dagli affitti al condono, dalle rottamazioni a Quota 64. Tutte le misure",
+   "url": "https://www.firenzepost.it/2026/12/22/manovra-la-camera-approva-con-210-si-dagli-affitti-al-condono-dalle-rottamazioni-a-quota-64-tutte-le-misure/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Sky TG24",
+   "title": "Legge di Bilancio, oggi voto finale alla Camera sulla Manovra 2027. Diretta news",
+   "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "alanews",
+   "title": "Manovra 2027, via libera della Camera con 210 sì: il testo passa al Senato",
+   "url": "https://www.alanews.it/2026/12/22/politica/camera-approva-manovra-210-testo-passa-senato",
+   "date": "2026-12-22"
+  },
+  {
    "outlet": "ANSA, via Il Nord Est",
    "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
    "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
-   "date": "2026-12-21"
-  },
-  {
-   "outlet": "AGI",
-   "title": "Manovra, la Camera approva la fiducia con 216 sì",
-   "url": "https://www.agi.it/economia/news/2026-12-21/manovra-camera-fiducia-senato-40545247/",
-   "date": "2026-12-21"
-  },
-  {
-   "outlet": "Corriere Nazionale",
-   "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
-   "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
    "date": "2026-12-21"
   }
  ],
@@ -344,6 +452,13 @@
    "text": "The Chamber backs it by 216 votes to 134",
    "src": [
     1
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "The Chamber passes the whole budget by 210 votes to 139",
+   "src": [
+    9
    ]
   }
  ],
@@ -380,6 +495,29 @@
   ]
  },
  "asks": [
+  {
+   "q": "Do I still pay car tax in 2027?",
+   "a": [
+    {
+     "t": "Not on one petrol, diesel or hybrid car of up to 80kW, as long as it is insured.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "The power is in field P.2 of the registration document.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "If your payment was due by December 2026, you still pay that one in full.",
+     "src": [
+      12
+     ]
+    }
+   ]
+  },
   {
    "q": "What is a confidence vote?",
    "a": [
@@ -436,9 +574,9 @@
    ]
   },
   {
-   "t": "It has to agree by the last day of December.",
+   "t": "One half of it has said yes; the other half must agree to the same words by the last day of December.",
    "src": [
-    2
+    9
    ]
   },
   {
@@ -483,7 +621,11 @@
   "ciriani",
   "giorgetti",
   "irpef",
-  "budget law"
+  "budget law",
+  "bollo auto",
+  "car tax",
+  "conto cointestato",
+  "quota 64"
  ],
  "sources": [
   {
@@ -549,13 +691,61 @@
    "url": "https://www.besicilymag.it/2026/12/societa/ponte-stretto-cipess-dicembre-corte-conti-2027/",
    "date": "2026-12-07",
    "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "L'Unione Sarda",
+   "title": "La Camera approva la Manovra con 210 sì: il testo passa al Senato",
+   "url": "https://www.unionesarda.it/politica/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato-hk6hw2e1",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "Firenze Post",
+   "title": "Manovra: la Camera approva con 210 sì. Dagli affitti al condono, dalle rottamazioni a Quota 64. Tutte le misure",
+   "url": "https://www.firenzepost.it/2026/12/22/manovra-la-camera-approva-con-210-si-dagli-affitti-al-condono-dalle-rottamazioni-a-quota-64-tutte-le-misure/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "QuiFinanza",
+   "title": "Bollo auto 2027, esenzione fino a 80 kW e superbollo ridotto: chi risparmia fino a 300 euro",
+   "url": "https://quifinanza.it/fisco-tasse/bollo-auto-2027-esenzione-risparmio/1028014/",
+   "date": "2026-12-15",
+   "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "Altroconsumo",
+   "title": "Bollo auto esenzioni dal 2027: chi non dovrà pagarlo e quanto risparmierà",
+   "url": "https://www.altroconsumo.it/auto-e-moto/automobili/news/sospensione-bollo-auto-2027",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 13,
+   "outlet": "QuiFinanza",
+   "title": "Stop allo stipendio su conto cointestato in Manovra: da quando scatta il divieto e quali sono le alternative",
+   "url": "https://quifinanza.it/lavoro/stop-stipendio-conto-cointestato-cosa-cambia/1028719/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 14,
+   "outlet": "Sky TG24",
+   "title": "Legge di Bilancio, oggi voto finale alla Camera sulla Manovra 2027. Diretta news",
+   "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
+   "date": "2026-12-22",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-21T20:34:00Z",
- "readMinutes": 1,
+ "updatedAt": "2026-12-22T21:06:00Z",
+ "readMinutes": 2,
  "scale": [
   {
    "t": "The whole budget is worth about €26bn.",
@@ -580,9 +770,17 @@
     ]
    },
    {
-    "who": "Working mothers of two or more",
-    "how": "A bonus of €100 a month with earnings of up to €40,000.",
+    "who": "Owners of a small car",
+    "how": "No more car tax on one car each of up to 80kW, about €168 a year on average.",
     "src": [
+     11
+    ]
+   },
+   {
+    "who": "Working mothers of two or more",
+    "how": "A bonus of €100 a month; with two children, on earnings of up to €40,000.",
+    "src": [
+     10,
      4
     ]
    }
@@ -600,6 +798,13 @@
     "how": "The headline tax cut brings them nothing.",
     "src": [
      4
+    ]
+   },
+   {
+    "who": "The treasury",
+    "how": "About €2.3bn of car tax that no longer comes in.",
+    "src": [
+     11
     ]
    }
   ]

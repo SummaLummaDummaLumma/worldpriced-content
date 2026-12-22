@@ -4,6 +4,7 @@
  "altitudes": {
   "home": [
    "houthi-saudi-gas-plant-oil-93",
+   "italy-budget-2027-confidence",
    "istat-producer-prices-november-2026",
    "centre-left-programme-wealth-tax-2027",
    "parma-wizz-air-chisinau-2027"
@@ -12,8 +13,10 @@
    "parma-wizz-air-chisinau-2027"
   ],
   "country": [
+   "italy-budget-2027-confidence",
    "centre-left-programme-wealth-tax-2027",
-   "istat-producer-prices-november-2026"
+   "istat-producer-prices-november-2026",
+   "milleproroghe-2027-fines-id-cards"
   ],
   "europe": [
    "eu-ukraine-loan-9-8-billion"
@@ -30,18 +33,6 @@
   "text": "A heavy evening. Missiles on both sides of Arabia, and a meeting in Florida that starts at bedtime."
  },
  "ahead": [
-  {
-   "at": "2026-12-22T18:00:00Z",
-   "label": "19:00",
-   "text": "Closing speeches on Italy’s budget, then the Chamber’s final vote.",
-   "storyId": "italy-budget-2027-confidence"
-  },
-  {
-   "at": "2026-12-22T20:00:00Z",
-   "label": "21:00",
-   "text": "Inter and Lazio play for the Italian Super Cup at San Siro, free on Canale 5.",
-   "storyId": null
-  },
   {
    "at": "2026-12-22T22:00:00Z",
    "label": "23:00",
@@ -108,12 +99,14 @@
  "date": "2026-12-22",
  "id": "2026-12-22-evening",
  "publishedAt": "2026-12-22T16:16:00Z",
- "updatedAt": "2026-12-22T16:18:00Z",
+ "updatedAt": "2026-12-22T21:06:00Z",
  "stories": [
   "houthi-saudi-gas-plant-oil-93",
+  "italy-budget-2027-confidence",
   "istat-producer-prices-november-2026",
   "centre-left-programme-wealth-tax-2027",
   "parma-wizz-air-chisinau-2027",
+  "milleproroghe-2027-fines-id-cards",
   "eu-ukraine-loan-9-8-billion",
   "eisenkot-trump-iran-hormuz",
   "congo-sange-uvira-kabila-rebels",
