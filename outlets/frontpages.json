@@ -37,7 +37,7 @@
    "iso2": "IT",
    "country": "Italy",
    "language": "it",
-   "feed": "https://www.ansa.it/sito/ansait_rss.xml",
+   "feed": "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml",
    "owner": "A cooperative of Italian newspapers",
    "state": false
   },
