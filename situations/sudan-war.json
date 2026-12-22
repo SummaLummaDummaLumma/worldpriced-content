@@ -34,7 +34,7 @@
  ],
  "whatWeKnow": [
   {
-   "text": "The war has driven 11.4 million people from their homes: 6.4 million inside Sudan and 4.7 million across its borders. The UN’s refugee agency lowered its count on 18 December; earlier ones were near 14 million.",
+   "text": "The war has driven 11.4 million people from their homes. About 6.4 million of them are displaced inside Sudan, 3.7 million fled abroad as refugees, almost 1 million were refugees from other countries who went home, most of them to South Sudan, and 270,000 were refugees who moved within Sudan. The UN’s refugee agency lowered its count on 18 December; earlier ones were near 14 million.",
    "confirmed": true,
    "source": {
     "outlet": "Sudan Tribune, on UN data",
@@ -208,7 +208,7 @@
    }
   },
   {
-   "label": "Refugees and asylum seekers in neighbouring countries",
+   "label": "Of them, refugees and asylum seekers in neighbouring countries",
    "value": "3.7m",
    "unit": "people",
    "asOf": "2026-12-18",
@@ -220,7 +220,7 @@
   {
    "label": "People facing acute hunger",
    "value": "19.5m",
-   "unit": "41% of the population",
+   "unit": "people, 41% of the population",
    "asOf": "2026-05",
    "source": {
     "title": "IPC, in the Sudan Tribune",
@@ -337,5 +337,5 @@
  "versions": [
   "sudan-nyala-market-drone-strike"
  ],
- "updatedAt": "2026-12-22T12:27:00Z"
+ "updatedAt": "2026-12-22T16:01:00Z"
 }

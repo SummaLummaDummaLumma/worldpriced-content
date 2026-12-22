@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2023-10-07",
- "updatedAt": "2026-12-22T12:27:00Z",
+ "updatedAt": "2026-12-22T16:01:00Z",
  "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts 1,783 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
  "places": [
   {
@@ -278,7 +278,7 @@
   {
    "label": "People in tents and makeshift shelters",
    "value": "1.4m",
-   "unit": "65% of the population",
+   "unit": "people, 65% of the population",
    "asOf": "2026-12-17",
    "source": {
     "title": "UN humanitarian office: Situation report, 17 December 2026",

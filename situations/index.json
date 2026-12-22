@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:27:00Z",
+ "updatedAt": "2026-12-22T16:01:00Z",
  "situations": [
   {
    "id": "iran-hormuz-energy",
@@ -27,7 +27,7 @@
    "status": "active",
    "region": "middle-east",
    "startedAt": "2023-10-07",
-   "updatedAt": "2026-12-22T12:27:00Z",
+   "updatedAt": "2026-12-22T16:01:00Z",
    "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts 1,783 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
    "path": "situations/gaza-aid-ceasefire.json"
   },
@@ -37,7 +37,7 @@
    "status": "active",
    "region": "africa",
    "startedAt": "2023-04-15",
-   "updatedAt": "2026-12-22T12:27:00Z",
+   "updatedAt": "2026-12-22T16:01:00Z",
    "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and both now fight with drones. The UN counts 11.4 million people driven from their homes, about 19.5 million are short of food, and every truce so far has failed.",
    "path": "situations/sudan-war.json"
   },
