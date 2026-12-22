@@ -1,0 +1,324 @@
+{
+ "id": "black-sea-shipping",
+ "title": "The Black Sea: merchant ships under fire",
+ "status": "active",
+ "region": "europe",
+ "startedAt": "2026-07-06",
+ "summary": "Drones have hit hundreds of merchant ships in the Black Sea since July, first in a Ukrainian campaign against Russian ports and then mostly in Russian attacks. Traffic through the Bosporus has almost halved, and Ukraine’s deep water ports have seen no large merchant ship since 22 July.",
+ "places": [
+  {
+   "name": "Istanbul"
+  },
+  {
+   "name": "Odesa"
+  },
+  {
+   "name": "Novorossiysk"
+  },
+  {
+   "name": "Constanța"
+  },
+  {
+   "name": "Varna"
+  },
+  {
+   "name": "Sulina"
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "Ukraine’s deep water ports, Odesa, Chornomorsk and Pivdennyi, have handled no large merchant ship since 22 July.",
+   "confirmed": true,
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "text": "Between July and mid November 420 to 460 vessels were hit, almost four times as many as in the first half of 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "text": "Seven merchant ships were sunk off Romania and Bulgaria in October and November.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "text": "Russia is behind about 90% of attacks on ships since mid September, by an estimate of the Financial Times.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "text": "Ukraine’s drone forces claimed 300 hits by 1 October. Analysts think confirmed losses were far lower.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "text": "Russia’s holiday truces, from 24 December to 8 January, do not cover the sea, says the Kremlin.",
+   "confirmed": true,
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "text": "Moscow says Ukraine attacked merchant ships first. Kyiv rejects this.",
+   "confirmed": false,
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-17",
+   "text": "The Kremlin says the holiday truces make no mention of the Black Sea.",
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "time": "2026-12-17",
+   "text": "Volodymyr Zelensky says Russia still blocks a plan by India and others for safe food exports by sea.",
+   "source": {
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi"
+   }
+  },
+  {
+   "time": "2026-12-14",
+   "text": "Two Turkish controlled ships carrying citrus to Russia, the Mira and the Aurelia, are reported hit by drones. Nobody claims it.",
+   "source": {
+    "outlet": "Splash247",
+    "url": "https://splash247.com/black-sea-shipping-takes-another-pounding/"
+   }
+  },
+  {
+   "time": "2026-12-14",
+   "text": "Russia orders three pauses for the holidays, starting on 24 December.",
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "time": "2026-11-19",
+   "text": "Vladimir Putin shelves talks on a truce at sea and in energy.",
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "time": "2026-11-13",
+   "text": "Over three days drones hit four ships near the mouth of the Danube, three of them inside Romanian waters.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "time": "2026-11-10",
+   "text": "The European Commission sets aside €50m for a Black Sea maritime security centre.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "time": "2026-10-28",
+   "text": "The container ship Contship Jet is sunk off Bulgaria.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "time": "2026-10-15",
+   "text": "Bulgaria and Romania propose a moratorium on attacks against shipping.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "time": "2026-09-17",
+   "text": "Turkey hands Moscow and Kyiv a draft agreement to protect civilian ships.",
+   "source": {
+    "outlet": "Money.it",
+    "url": "https://www.money.it/il-grano-arretra-dai-massimi-dopo-l-apertura-diplomatica-sul-mar-nero-ma-l-export-ucraino-resta-ai-minimi"
+   }
+  },
+  {
+   "time": "2026-07-22",
+   "text": "Traffic to the ports around Odesa almost stops.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "time": "2026-07-06",
+   "text": "Ukraine’s drone forces begin an operation to paralyse shipping to Russian ports.",
+   "source": {
+    "outlet": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Ships through the Bosporus",
+   "value": "50",
+   "unit": "a day",
+   "asOf": "2026-12-13",
+   "before": "92 a year ago",
+   "source": {
+    "title": "IMF PortWatch, copy on DataHub",
+    "url": "https://datahub.io/core/shipping-chokepoints"
+   }
+  },
+  {
+   "label": "Ukraine’s grain shipments",
+   "value": "1.48m",
+   "unit": "tonnes in November",
+   "asOf": "2026-11",
+   "before": "twice that a year ago",
+   "source": {
+    "title": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "label": "Cargo ships at work in the Black Sea",
+   "value": "1,370",
+   "unit": "in October",
+   "asOf": "2026-10",
+   "before": "2,091 in March",
+   "source": {
+    "title": "Lloyd’s List, via Intent",
+    "url": "https://intent.press/en/news/war/2026/cargo-ship-traffic-in-the-black-sea-has-decreased-by-37-percent/"
+   }
+  },
+  {
+   "label": "World vegetable oil prices",
+   "value": "+20.2%",
+   "unit": "on a year ago",
+   "asOf": "2026-11",
+   "before": null,
+   "source": {
+    "title": "FAO Food Price Index",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   }
+  },
+  {
+   "label": "Sailors killed in Russian attacks",
+   "value": "45",
+   "unit": "",
+   "asOf": "2026-11-27",
+   "before": null,
+   "source": {
+    "title": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  },
+  {
+   "label": "Sailors killed in Ukrainian attacks since January",
+   "value": "10",
+   "unit": "",
+   "asOf": "2026-11-27",
+   "before": null,
+   "source": {
+    "title": "Centre for Eastern Studies",
+    "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Turkey",
+   "role": "Controls the straits under the Montreux Convention and first proposed a truce at sea"
+  },
+  {
+   "name": "Bulgaria and Romania",
+   "role": "NATO members whose waters the attacks have reached; they lead the push for a moratorium"
+  },
+  {
+   "name": "Egypt and India",
+   "role": "Large buyers of food and backers of the moratorium"
+  },
+  {
+   "name": "Hakan Fidan",
+   "role": "Turkey’s foreign minister"
+  },
+  {
+   "name": "Andrii Sybiha",
+   "role": "Ukraine’s foreign minister"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Ukraine",
+   "says": "Ready for reciprocal steps at sea, and says Russia blocks the plan for safe food exports. It would discuss oil exports only within a wider truce on energy.",
+   "source": {
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi"
+   }
+  },
+  {
+   "name": "Russia",
+   "says": "Says Ukraine attacked merchant ships first, that its own targets carry weapons, and that there are no substantive talks on a truce at sea.",
+   "source": {
+    "outlet": "bne IntelliNews",
+    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+   }
+  },
+  {
+   "name": "Bulgaria, Romania, Turkey, Egypt and India",
+   "says": "Want a moratorium on attacks against merchant ships.",
+   "source": {
+    "outlet": "Splash247",
+    "url": "https://splash247.com/black-sea-shipping-takes-another-pounding/"
+   }
+  }
+ ],
+ "wallet": {
+  "category": "food",
+  "note": "The link to an Italian till is still weak: food cost 2.9% more in November than a year earlier. Cooking oil is the likeliest place to feel it first."
+ },
+ "keywords": [
+  "black sea",
+  "bosporus",
+  "bosphorus",
+  "odesa",
+  "odessa",
+  "novorossiysk",
+  "sulina",
+  "constanta",
+  "varna",
+  "grain corridor",
+  "mar nero",
+  "merchant ship",
+  "azov",
+  "shipping",
+  "grain"
+ ],
+ "wiki": "Bosporus",
+ "versions": [],
+ "updatedAt": "2026-12-22T00:22:00Z"
+}

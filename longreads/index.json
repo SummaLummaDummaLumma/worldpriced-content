@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T14:00:00Z",
+ "updated": "2026-12-22T00:22:00Z",
  "items": [
+  {
+   "id": "2026-12-22-black-sea-other-strait",
+   "date": "2026-12-22",
+   "title": "The other strait",
+   "dek": "The world watches Hormuz. Meanwhile the Bosporus has lost almost half its ships since the spring, and nobody ordered it shut.",
+   "topic": "trade",
+   "region": "europe",
+   "readMinutes": 7,
+   "hero": {
+    "symbol": "ferry.fill",
+    "color": "blue"
+   },
+   "path": "longreads/2026-12-22-black-sea-other-strait.json"
+  },
   {
    "id": "2026-12-21-energy-crisis-rate-hike",
    "date": "2026-12-21",

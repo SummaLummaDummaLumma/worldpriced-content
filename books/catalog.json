@@ -366,6 +366,31 @@
     "Mussolini",
     "Republic"
    ]
+  },
+  {
+   "id": "black-sea-king",
+   "title": "The Black Sea: A History",
+   "author": "Charles King",
+   "year": 2004,
+   "topics": [
+    "europe",
+    "trade",
+    "global"
+   ],
+   "level": "deep",
+   "why": "The history of the sea between Istanbul, Odesa and the Caucasus, told from the water rather than from any one shore.",
+   "keywords": [
+    "Black Sea",
+    "Bosporus",
+    "Odessa",
+    "straits",
+    "Crimea",
+    "Danube",
+    "grain",
+    "trade",
+    "Montreux",
+    "Constantinople"
+   ]
   }
  ]
 }

@@ -1,0 +1,393 @@
+{
+ "id": "2026-12-22-black-sea-other-strait",
+ "date": "2026-12-22",
+ "title": "The other strait",
+ "dek": "The world watches Hormuz. Meanwhile the Bosporus has lost almost half its ships since the spring, and nobody ordered it shut.",
+ "byline": "World Priced",
+ "topic": "trade",
+ "region": "europe",
+ "hero": {
+  "symbol": "ferry.fill",
+  "color": "blue"
+ },
+ "argument": "A sea does not have to be closed to stop working. In the Black Sea, drones and insurers have done together what no navy has declared, and the bill goes first to sailors and to countries that buy their bread and cooking oil abroad.",
+ "keyPoints": [
+  "About 50 ships a day passed the Bosporus in the week to 13 December, against 92 in the same week of 2025.",
+  "Ukraine’s deep water ports have received no large merchant ship since 22 July. In July they had received 169.",
+  "Insurance for a voyage has reached up to a fifth of a ship’s value, against about 1% in July.",
+  "World vegetable oil prices are 20.2% above a year ago. Wheat, so far, is held down by good harvests elsewhere.",
+  "The Christmas truce that Moscow has announced on land does not mention the sea."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "In the week to 13 December about 50 ships a day passed the Bosporus, the channel that runs through the middle of Istanbul. In the same week of 2025 it was 92. [1] The Strait of Hormuz has lost far more, from 56 ships a day to 4, and has the world’s attention for it. [1] The difference is that Hormuz was shut by a war between states, in public. Nobody has shut the Bosporus. It is open, it is lit, and almost half the ships have stopped coming."
+  },
+  {
+   "type": "p",
+   "text": "What lies behind it is the Black Sea. In the past six months it has become, in the words of the Centre for Eastern Studies in Warsaw, part of “the world’s most dangerous waters for civilian shipping”. [2] The cause is a campaign of drones against merchant ships, fought by both sides of the war in Ukraine and, since the autumn, mostly by one. The effect is something that navies used to need a declaration for: a blockade that nobody has announced."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "line",
+    "title": "Ships a day through the Bosporus, monthly average",
+    "unit": "ships",
+    "source": "IMF PortWatch and UN Global Platform. December covers 1 to 13 December.",
+    "series": [
+     {
+      "label": "Bosporus",
+      "points": [
+       {
+        "x": "Jan 25",
+        "y": 92.4
+       },
+       {
+        "x": "Feb 25",
+        "y": 83.7
+       },
+       {
+        "x": "Mar 25",
+        "y": 89.6
+       },
+       {
+        "x": "Apr 25",
+        "y": 93.3
+       },
+       {
+        "x": "May 25",
+        "y": 93.8
+       },
+       {
+        "x": "Jun 25",
+        "y": 91.4
+       },
+       {
+        "x": "Jul 25",
+        "y": 91.8
+       },
+       {
+        "x": "Aug 25",
+        "y": 92.1
+       },
+       {
+        "x": "Sep 25",
+        "y": 94.1
+       },
+       {
+        "x": "Oct 25",
+        "y": 98.4
+       },
+       {
+        "x": "Nov 25",
+        "y": 101.0
+       },
+       {
+        "x": "Dec 25",
+        "y": 86.5
+       },
+       {
+        "x": "Jan 26",
+        "y": 81.7
+       },
+       {
+        "x": "Feb 26",
+        "y": 78.7
+       },
+       {
+        "x": "Mar 26",
+        "y": 90.7
+       },
+       {
+        "x": "Apr 26",
+        "y": 92.0
+       },
+       {
+        "x": "May 26",
+        "y": 87.8
+       },
+       {
+        "x": "Jun 26",
+        "y": 81.7
+       },
+       {
+        "x": "Jul 26",
+        "y": 72.1
+       },
+       {
+        "x": "Aug 26",
+        "y": 62.1
+       },
+       {
+        "x": "Sep 26",
+        "y": 50.8
+       },
+       {
+        "x": "Oct 26",
+        "y": 49.4
+       },
+       {
+        "x": "Nov 26",
+        "y": 45.4
+       },
+       {
+        "x": "Dec 26",
+        "y": 45.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "How a sea empties"
+  },
+  {
+   "type": "p",
+   "text": "The story starts with a bargain that broke. When Russia left the grain agreement in July 2023, Ukraine opened a route of its own, hugging the coasts of Romania and Bulgaria down to the Turkish straits. [2] It worked for three years. Then, on 6 July this year, Ukraine’s drone forces began an operation meant to paralyse shipping to Russian ports in the Black Sea and the Sea of Azov. By 1 October they claimed 300 hits. The Warsaw analysts think the confirmed losses were far lower. [2]"
+  },
+  {
+   "type": "p",
+   "text": "Russia answered at the ports that matter most to Kyiv. The three deep water harbours around Odesa received 169 merchant ships in July, almost all of them before the 22nd. In August they received 16, in September and October fewer than ten a month, and in the first half of November none. [2] Before the summer more than 90% of Ukraine’s farm exports left through them. [3]"
+  },
+  {
+   "type": "p",
+   "text": "Then the attacks moved west, into waters off two members of NATO. Seven merchant ships were sunk off Romania and Bulgaria in October and November and at least 12 more were damaged. One of them, the container ship Contship Jet, went down on 28 October. [2] In mid November drones hit three ships inside Romanian waters, a few miles from the mouth of the Danube. [2]"
+  },
+  {
+   "type": "p",
+   "text": "Between July and the middle of November, 420 to 460 vessels were hit, almost four times as many as in the first half of the year. About 30 sank or were badly damaged. [2] The analysts count 45 sailors killed in Russian attacks, and 10 in Ukrainian ones since January. [2] Kyiv in effect stopped its large attacks on shipping at the end of September; an estimate by the Financial Times puts Russia behind nine in ten attacks since the middle of that month. [2] Moscow says that Ukraine struck merchant ships first. Kyiv rejects that. [4]"
+  },
+  {
+   "type": "h2",
+   "text": "The blockade is written in a policy"
+  },
+  {
+   "type": "p",
+   "text": "A captain can be brave. A contract cannot. A ship that enters a dangerous sea pays extra insurance against war, voyage by voyage, and that price tells the story better than any communiqué. In the second half of July a call at a Black Sea terminal cost about 1% of the value of the ship. Two weeks later it cost as much as 2%. [3] By November Lloyd’s List reported policies of up to a fifth of the ship’s value. [5]"
+  },
+  {
+   "type": "p",
+   "text": "Put that on a ship worth $20m. At 1%, a voyage costs $200,000 in insurance. At a fifth, it costs $4m. That is our own sum, and it explains the empty strait better than fear does. The owners who can choose have chosen: the newest and dearest ships are the likeliest to stay away, and the number of container ships and bulk carriers in the Black Sea has almost halved since June. [5] In October 1,370 cargo ships were at work there, against 2,091 in March. [5]"
+  },
+  {
+   "type": "p",
+   "text": "What is left goes the slow way round. In August the small ports of the Danube handled 592 ships, or 97% of all calls at Ukrainian harbours. By early November between 90 and 115 ships were waiting at the mouth of the river, for 40 to 60 days each. [2] The Danube carries about 700,000 tonnes of grain a month. The harbours around Odesa used to carry 3m to 4m. [4]"
+  },
+  {
+   "type": "callout",
+   "title": "How sure is the count?",
+   "text": "PortWatch, run by the IMF with the UN, counts ships by the signal they send. A captain who fears drones may switch it off, so the true fall can be smaller. Turkish Business World puts the daily count much lower, at 20 to 30. [6] The Turkish Shipowners’ Association counts 147 incidents in the whole of 2026, far fewer than the analysts in Warsaw, who also count attacks in the Sea of Azov. [7] We use PortWatch because it counts every strait in the same way. Read “almost half” as the best estimate available, not as the last word."
+  },
+  {
+   "type": "h2",
+   "text": "What is missing from the table"
+  },
+  {
+   "type": "p",
+   "text": "Ukraine sells about 10% of the wheat that crosses the world’s borders, 14% of the maize and 37% of the sunflower oil. [8] In November it shipped 1.48m tonnes of grain, half as much as a year before. [4] Russia, the biggest wheat exporter of all, is no better off: in the first five months of the season its wheat exports were 47% below their three year average. [4]"
+  },
+  {
+   "type": "p",
+   "text": "Yet the world has not run out of bread. The food price index of the FAO, the UN’s food agency, was 5.4% higher in November than a year earlier, but still 17.6% below its peak of March 2022, just after the war began. Cereals cost 7.6% more than a year ago and fell during the month, because harvests elsewhere were good. [9] Cooking oil is another matter. Vegetable oils cost 20.2% more than a year earlier, and sunflower oil rose again in November because so little of it leaves the Black Sea. [9]"
+  },
+  {
+   "type": "p",
+   "text": "This is why the crisis has stayed quiet in Europe. It does not empty shelves in Parma. It lands first on countries that buy their food in bulk, by tender, and for whom a dearer ship is a dearer loaf. It is no accident that Egypt and India have joined Bulgaria, Romania and Turkey in asking for a ban on attacks on merchant ships. [7]"
+  },
+  {
+   "type": "h2",
+   "text": "What reaches Italy"
+  },
+  {
+   "type": "p",
+   "text": "Italy has two lines into this sea. One is oil. Kazakhstan supplied 13.1% of Italy’s crude in 2025, more than Iraq and Saudi Arabia together. [10] About four fifths of what Kazakhstan exports arrives by pipeline at a terminal beside Novorossiysk, on the Russian coast, and leaves by ship. In July attacks stopped loading there for a time. [3] The other line is food. Italian shoppers have felt little so far: food cost 2.9% more in November than a year earlier, against 30.4% for energy on the free market. [11]"
+  },
+  {
+   "type": "wallet",
+   "text": "What a year of dearer food adds to your shopping, whatever its cause",
+   "impact": {
+    "kind": "prices",
+    "value": 2.9,
+    "note": "Istat, food prices, November 2026 against a year earlier. The Black Sea is one cause among several, and nobody can say honestly how large."
+   }
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "Drones begin to hit merchant ships in large numbers",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "War insurance doubles within two weeks, and later reaches a fifth of a ship’s value",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "Owners stay away and the harbours around Odesa empty",
+     "lagMonths": 1,
+     "confidence": "high"
+    },
+    {
+     "text": "Grain moves by river, road and rail, slowly and at a higher price",
+     "lagMonths": 2,
+     "confidence": "high"
+    },
+    {
+     "text": "Vegetable oil on world markets costs a fifth more than a year before",
+     "lagMonths": 4,
+     "confidence": "medium"
+    },
+    {
+     "text": "The rise works its way into cooking oil and packaged food on Italian shelves",
+     "lagMonths": 7,
+     "confidence": "low"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Can it be opened again?"
+  },
+  {
+   "type": "p",
+   "text": "In theory, quickly. The terminals around Odesa are largely intact, says Ukraine’s agriculture minister, and could start work soon after a ceasefire. [4] In practice every proposal has died on the same rock. Turkey suggested a moratorium in August and Moscow refused it. Romania and Bulgaria tried again in October. On 19 November Vladimir Putin shelved talks on a truce at sea and in energy after strikes on the Crimean bridge. [2,4] Moscow wants its oil exports included, according to Ukraine’s foreign minister. Kyiv will discuss that only as part of a wider truce on energy. [4]"
+  },
+  {
+   "type": "p",
+   "text": "The newest hope lasted three days. On 14 December Russia ordered pauses for the holidays: 24 to 26 December, 31 December to 2 January and 6 to 8 January. On the 17th the Kremlin’s spokesman said the order “made no mention whatsoever of the Black Sea”. [4] The same day Volodymyr Zelensky said Russia “continues to block” a plan by India and others for safe exports of food by sea. [12] That week, according to Moscow, its drones hit another cargo ship near Odesa; the claim could not be checked. [4]"
+  },
+  {
+   "type": "p",
+   "text": "Europe’s answer is measured in months. The European Commission has set aside €50m for a maritime security centre, with offices in Constanța and Varna, which should work from the first half of 2027. [2] NATO has added patrol aircraft and practised clearing mines. The analysts in Warsaw judge that this does not protect merchant ships. [2] There are limits to what anyone can do: the Montreux Convention restricts the warships that may enter the Black Sea, and Turkey, which holds the key, does not want a clash with Russia. [2]"
+  },
+  {
+   "type": "p",
+   "text": "There is a lesson here that goes beyond this sea. For two centuries the freedom of the seas rested on the idea that closing a strait takes a fleet, and that a fleet can be fought. The Black Sea shows a cheaper way. A few hundred drones raise the price of a policy, the policy keeps the ships in port, and no government has to answer for it. Whoever reads that price list in the next crisis, near Taiwan or at the mouth of the Red Sea, will have learned something."
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Pays: sailors first, with at least 55 dead by the count of the Warsaw analysts; Ukrainian farmers and the state, which could lose more than $2bn of export income in the second half of 2026 by the estimate of the country’s central bank [8]; Turkish shipowners; countries that import their bread and oil. Gains: insurers who dare to sign, and farmers elsewhere with a harvest to sell."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "PortWatch: ships a day through the world’s straits, to 13 December 2026 (copy on DataHub)",
+   "publisher": "International Monetary Fund and UN Global Platform",
+   "date": "2026-12-18",
+   "url": "https://datahub.io/core/shipping-chokepoints"
+  },
+  {
+   "n": 2,
+   "label": "Rocking the boat: Russia’s expanding campaign against Black Sea shipping",
+   "publisher": "Centre for Eastern Studies (OSW), Warsaw",
+   "date": "2026-11-27",
+   "url": "https://www.osw.waw.pl/en/publikacje/osw-commentary/2026-11-27/rocking-boat-russias-expanding-campaign-against-black-sea"
+  },
+  {
+   "n": 3,
+   "label": "Black Sea attacks strain global commodity markets",
+   "publisher": "Reuters, via MarineLink",
+   "date": "2026-08-05",
+   "url": "https://marinelink.com/news/black-sea-attacks-strain-global-commodity-541820"
+  },
+  {
+   "n": 4,
+   "label": "Russia leaves Black Sea shipping out of Ukraine holiday truces",
+   "publisher": "bne IntelliNews, via Yahoo News",
+   "date": "2026-12-17",
+   "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+  },
+  {
+   "n": 5,
+   "label": "Cargo ship traffic in the Black Sea has decreased by 37%",
+   "publisher": "Intent, on data from Lloyd’s List",
+   "date": "2026-11-09",
+   "url": "https://intent.press/en/news/war/2026/cargo-ship-traffic-in-the-black-sea-has-decreased-by-37-percent/"
+  },
+  {
+   "n": 6,
+   "label": "How the Black Sea shipping crisis is affecting Türkiye’s economy",
+   "publisher": "Turkish Business World",
+   "date": "2026-10-07",
+   "url": "https://trbusinessworld.com/en/2026/10/07/black-sea-shipping-crisis-turkiye-economy/"
+  },
+  {
+   "n": 7,
+   "label": "Black Sea shipping takes another pounding",
+   "publisher": "Splash247",
+   "date": "2026-12-14",
+   "url": "https://splash247.com/black-sea-shipping-takes-another-pounding/"
+  },
+  {
+   "n": 8,
+   "label": "Il grano arretra dai massimi dopo l’apertura diplomatica sul Mar Nero",
+   "publisher": "Money.it",
+   "date": "2026-09-23",
+   "url": "https://www.money.it/il-grano-arretra-dai-massimi-dopo-l-apertura-diplomatica-sul-mar-nero-ma-l-export-ucraino-resta-ai-minimi"
+  },
+  {
+   "n": 9,
+   "label": "FAO Food Price Index, November 2026",
+   "publisher": "Food and Agriculture Organization of the United Nations",
+   "date": "2026-12-04",
+   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+  },
+  {
+   "n": 10,
+   "label": "Italy sources most of its oil from Africa and former Soviet states",
+   "publisher": "9Colonne",
+   "date": "2026-03-09",
+   "url": "https://www.9colonne.it/598256/italy-sources-most-of-its-oil-from-africa-and-former-soviet-states"
+  },
+  {
+   "n": 11,
+   "label": "Prezzi al consumo, stime provvisorie, novembre 2026",
+   "publisher": "Istat",
+   "date": "2026-11-30",
+   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+  },
+  {
+   "n": 12,
+   "label": "Zelenskyy calls out Russia over stalled Black Sea food exports after talks with Modi",
+   "publisher": "Euronews",
+   "date": "2026-12-17",
+   "url": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi"
+  }
+ ],
+ "question": "If a sea can be emptied without anyone declaring it closed, who has the duty to reopen it: the coastal states, the insurers who set the price, or the countries whose bread depends on it?",
+ "method": "Researched and written by World Priced on 22 December 2026 from the sources listed, with every figure checked against them on that date. Household figures are World Priced calculations for an illustrative family and are not financial advice. World Priced uses AI to research and draft its articles.",
+ "goDeeper": [
+  {
+   "bookId": "black-sea-king",
+   "why": "Two and a half thousand years of a sea that kept changing owners, told as the history of the water and not of one shore. It shows how often trade there has stopped, and what started it again."
+  },
+  {
+   "bookId": "the-new-map",
+   "why": "Its chapters on Russia and Ukraine explain why oil, gas and grain from this corner ended up in the same quarrel."
+  }
+ ],
+ "deeperKeywords": [
+  "Bosporus",
+  "Black Sea",
+  "straits",
+  "Montreux",
+  "Odessa",
+  "grain",
+  "shipping",
+  "Novorossiysk",
+  "Danube",
+  "blockade",
+  "insurance",
+  "Crimea",
+  "Azov",
+  "Constantinople"
+ ],
+ "wordCount": 1541,
+ "readMinutes": 7
+}
