@@ -18,7 +18,7 @@
   },
   {
    "id": "mediaset",
-   "name": "Canale 5 and Italia 1",
+   "name": "Canale 5, Italia 1",
    "free": true,
    "month": 0,
    "contractMonths": 0,
@@ -183,7 +183,7 @@
    "services": [
     "mediaset"
    ],
-   "note": "Free on Canale 5 and Italia 1.",
+   "note": "Free to watch, on Canale 5 or Italia 1.",
    "src": {
     "title": "Everyeye Tech, guide to football on television 2026/27",
     "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
