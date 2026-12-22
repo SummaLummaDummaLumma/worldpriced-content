@@ -413,8 +413,221 @@
    ],
    "free": {
     "url": "https://library.oapen.org/handle/20.500.12657/30809",
+    "page": "https://library.oapen.org/handle/20.500.12657/30809",
     "licence": "CC BY NC ND 4.0",
-    "note": "Second edition, free to read by permission of the publisher"
+    "note": "Second edition, free to read on the OAPEN library"
+   }
+  },
+  {
+   "id": "keynes-peace",
+   "title": "The Economic Consequences of the Peace",
+   "author": "John Maynard Keynes",
+   "year": 1919,
+   "topics": [
+    "europe",
+    "global",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "A Treasury official walks out of the peace talks of 1919 and explains why a peace that ruins the loser will ruin the winners too.",
+   "keywords": [
+    "peace",
+    "treaty",
+    "reparations",
+    "ceasefire",
+    "Germany",
+    "debt",
+    "war",
+    "Versailles"
+   ],
+   "free": {
+    "url": "https://standardebooks.org/ebooks/john-maynard-keynes/the-economic-consequences-of-the-peace/downloads/john-maynard-keynes_the-economic-consequences-of-the-peace.epub",
+    "page": "https://standardebooks.org/ebooks/john-maynard-keynes/the-economic-consequences-of-the-peace",
+    "licence": "Out of copyright",
+    "note": "Standard Ebooks edition, about three and a half hours of reading. The author died in 1946."
+   }
+  },
+  {
+   "id": "wealth-of-nations",
+   "title": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "year": 1776,
+   "topics": [
+    "trade",
+    "global"
+   ],
+   "level": "deep",
+   "why": "The book that asked why some countries are rich, and answered with work and trade rather than gold.",
+   "keywords": [
+    "trade",
+    "tariffs",
+    "wages",
+    "prices",
+    "markets",
+    "labour"
+   ],
+   "free": {
+    "url": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations/downloads/adam-smith_the-wealth-of-nations.epub",
+    "page": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations",
+    "licence": "Out of copyright",
+    "note": "Standard Ebooks edition, about 24 hours of reading. The author died in 1790."
+   }
+  },
+  {
+   "id": "on-liberty",
+   "title": "On Liberty",
+   "author": "John Stuart Mill",
+   "year": 1859,
+   "topics": [
+    "politics"
+   ],
+   "level": "deep",
+   "why": "How far may a state, or a majority, go in telling one person what to do? Still the shortest good answer.",
+   "keywords": [
+    "freedom",
+    "free speech",
+    "censorship",
+    "protest",
+    "rights",
+    "democracy"
+   ],
+   "free": {
+    "url": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty/downloads/john-stuart-mill_on-liberty.epub",
+    "page": "https://standardebooks.org/ebooks/john-stuart-mill/on-liberty",
+    "licence": "Out of copyright",
+    "note": "Standard Ebooks edition, about three hours of reading. The author died in 1873."
+   }
+  },
+  {
+   "id": "the-prince",
+   "title": "The Prince",
+   "author": "Niccolò Machiavelli",
+   "year": 1532,
+   "topics": [
+    "politics",
+    "europe"
+   ],
+   "level": "deep",
+   "why": "A Florentine out of a job writes down how power is won, kept and lost, without pretending it is pretty.",
+   "keywords": [
+    "power",
+    "leader",
+    "coup",
+    "Italy",
+    "strategy",
+    "government"
+   ],
+   "free": {
+    "url": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott/downloads/niccolo-machiavelli_the-prince_w-k-marriott.epub",
+    "page": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott",
+    "licence": "Out of copyright",
+    "note": "Standard Ebooks edition, translated by W. K. Marriott. The author died in 1527."
+   }
+  },
+  {
+   "id": "leisure-class",
+   "title": "The Theory of the Leisure Class",
+   "author": "Thorstein Veblen",
+   "year": 1899,
+   "topics": [
+    "global"
+   ],
+   "level": "deep",
+   "why": "Why people buy things to be seen with them, by the economist who gave us the words conspicuous consumption.",
+   "keywords": [
+    "luxury",
+    "fashion",
+    "inequality",
+    "wealth",
+    "consumers",
+    "brands"
+   ],
+   "free": {
+    "url": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class/downloads/thorstein-veblen_the-theory-of-the-leisure-class.epub",
+    "page": "https://standardebooks.org/ebooks/thorstein-veblen/the-theory-of-the-leisure-class",
+    "licence": "Out of copyright",
+    "note": "Standard Ebooks edition, about six and a half hours of reading. The author died in 1929."
+   }
+  },
+  {
+   "id": "popular-delusions",
+   "title": "Memoirs of Extraordinary Popular Delusions and the Madness of Crowds",
+   "author": "Charles Mackay",
+   "year": 1841,
+   "topics": [
+    "global",
+    "trade"
+   ],
+   "level": "deep",
+   "why": "Tulips, the South Sea and other times when everyone was sure at once. The oldest good book on bubbles.",
+   "keywords": [
+    "bubble",
+    "markets",
+    "crash",
+    "crypto",
+    "speculation",
+    "gold",
+    "shares"
+   ],
+   "free": {
+    "url": "https://www.gutenberg.org/ebooks/24518.epub3.images",
+    "page": "https://www.gutenberg.org/ebooks/24518",
+    "licence": "Out of copyright",
+    "note": "Project Gutenberg edition with the original pictures. The author died in 1889."
+   }
+  },
+  {
+   "id": "energy-transition-geopolitics",
+   "title": "The Geopolitics of the Global Energy Transition",
+   "author": "Manfred Hafner and Simone Tagliapietra (editors)",
+   "year": 2020,
+   "topics": [
+    "energy",
+    "global"
+   ],
+   "level": "deep",
+   "why": "Who gains and who loses power when the world moves away from oil and gas, country by country.",
+   "keywords": [
+    "energy",
+    "gas",
+    "oil",
+    "renewables",
+    "LNG",
+    "Russia",
+    "Gulf",
+    "solar"
+   ],
+   "free": {
+    "url": "https://library.oapen.org/handle/20.500.12657/39553",
+    "page": "https://library.oapen.org/handle/20.500.12657/39553",
+    "licence": "Open access",
+    "note": "Free to read on the OAPEN library"
+   }
+  },
+  {
+   "id": "ukraine-recovery",
+   "title": "Ukraine’s Journey to Recovery, Reform and Post War Reconstruction",
+   "author": "Silviu Nate (editor)",
+   "year": 2025,
+   "topics": [
+    "europe",
+    "global"
+   ],
+   "level": "deep",
+   "why": "What it would take to rebuild the country, from mines in the fields to the power grid.",
+   "keywords": [
+    "Ukraine",
+    "reconstruction",
+    "ceasefire",
+    "peace",
+    "Zelensky",
+    "Russia"
+   ],
+   "free": {
+    "url": "https://library.oapen.org/handle/20.500.12657/94605",
+    "page": "https://library.oapen.org/handle/20.500.12657/94605",
+    "licence": "CC BY 4.0",
+    "note": "Free to read on the OAPEN library"
    }
   }
  ]
