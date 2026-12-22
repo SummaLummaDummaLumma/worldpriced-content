@@ -53,23 +53,23 @@
    "leagues": [
     {
      "name": "Serie A",
-     "slug": null
+     "slug": "italian-serie-a"
     },
     {
      "name": "Serie B",
-     "slug": null
+     "slug": "italian-serie-b"
     },
     {
      "name": "Coppa Italia",
-     "slug": null
+     "slug": "coppa-italia"
     },
     {
      "name": "Premier League",
-     "slug": null
+     "slug": "english-premier-league"
     },
     {
      "name": "Championship",
-     "slug": null
+     "slug": "english-football-league-championship"
     },
     {
      "name": "FA Cup",
@@ -77,19 +77,19 @@
     },
     {
      "name": "LaLiga",
-     "slug": null
+     "slug": "spanish-la-liga"
     },
     {
      "name": "Bundesliga",
-     "slug": null
+     "slug": "bundesliga"
     },
     {
      "name": "Ligue 1",
-     "slug": null
+     "slug": "french-ligue-1"
     },
     {
      "name": "Eredivisie",
-     "slug": null
+     "slug": "netherlands-eredivisie"
     },
     {
      "name": "Primeira Liga",
@@ -97,23 +97,23 @@
     },
     {
      "name": "Süper Lig",
-     "slug": null
+     "slug": "turkish-super-league"
     },
     {
      "name": "Saudi Pro League",
-     "slug": null
+     "slug": "saudi-professional-league"
     },
     {
      "name": "Egyptian Premier League",
-     "slug": null
+     "slug": "egyptian-premier-league"
     },
     {
      "name": "MLS",
-     "slug": null
+     "slug": "united-states-major-league-soccer"
     },
     {
      "name": "Brasileirão",
-     "slug": null
+     "slug": "brazilian-serie-a"
     },
     {
      "name": "Liga Profesional Argentina",
@@ -121,67 +121,67 @@
     },
     {
      "name": "Liga MX",
-     "slug": null
+     "slug": "mexico-liga-mx"
     },
     {
      "name": "J1 League",
-     "slug": null
+     "slug": "japanese-j1-league"
     },
     {
      "name": "K League 1",
-     "slug": null
+     "slug": "korean-k-league-1"
     },
     {
      "name": "Champions League",
-     "slug": null
+     "slug": "uefa-champions-league"
     },
     {
      "name": "Europa League",
-     "slug": null
+     "slug": "uefa-europa-league"
     },
     {
      "name": "Conference League",
-     "slug": null
+     "slug": "uefa-europa-conference-league"
     },
     {
      "name": "Nations League",
-     "slug": null
+     "slug": "uefa-nations-league"
     },
     {
      "name": "World Cup",
-     "slug": null
+     "slug": "fifa-world-cup"
     },
     {
      "name": "European Championship",
-     "slug": null
+     "slug": "uefa-european-championship"
     },
     {
      "name": "Copa Libertadores",
-     "slug": null
+     "slug": "conmebol-copa-libertadores"
     },
     {
      "name": "Africa Cup of Nations",
-     "slug": null
+     "slug": "caf-africa-cup-of-nations"
     },
     {
      "name": "Asian Cup",
-     "slug": null
+     "slug": "afc-asian-cup"
     },
     {
      "name": "Women’s Champions League",
-     "slug": null
+     "slug": "uefa-womens-champions-league"
     },
     {
      "name": "Women’s Super League",
-     "slug": null
+     "slug": "english-fa-womens-super-league"
     },
     {
      "name": "Serie A Women",
-     "slug": null
+     "slug": "italian-womens-serie-a"
     },
     {
      "name": "Women’s World Cup",
-     "slug": null
+     "slug": "fifa-womens-world-cup"
     }
    ]
   },
@@ -295,7 +295,7 @@
    "leagues": [
     {
      "name": "NBA",
-     "slug": null
+     "slug": "national-basketball-association"
     },
     {
      "name": "WNBA",
@@ -303,7 +303,7 @@
     },
     {
      "name": "EuroLeague",
-     "slug": null
+     "slug": "euroleague"
     },
     {
      "name": "EuroCup",
@@ -311,7 +311,7 @@
     },
     {
      "name": "Lega Basket Serie A",
-     "slug": null
+     "slug": "lega-basket-serie-a"
     },
     {
      "name": "Liga ACB",
@@ -331,7 +331,7 @@
     },
     {
      "name": "Basketball World Cup",
-     "slug": null
+     "slug": "fiba-basketball-world-cup"
     }
    ]
   },
@@ -1102,7 +1102,7 @@
    "group": "Ball games",
    "symbol": "figure.hockey",
    "data": null,
-   "bbc": "https://feeds.bbci.co.uk/sport/gaelic-games/rss.xml",
+   "bbc": null,
    "guardian": null,
    "words": {
     "en": [
@@ -1666,19 +1666,19 @@
    "leagues": [
     {
      "name": "ATP Tour",
-     "slug": null
+     "slug": "atp-tour"
     },
     {
      "name": "WTA Tour",
-     "slug": null
+     "slug": "wta-tour"
     },
     {
      "name": "Australian Open",
-     "slug": null
+     "slug": "australian-open"
     },
     {
      "name": "French Open",
-     "slug": null
+     "slug": "french-open"
     },
     {
      "name": "Wimbledon",
@@ -1690,11 +1690,11 @@
     },
     {
      "name": "Davis Cup",
-     "slug": null
+     "slug": "davis-cup"
     },
     {
      "name": "Billie Jean King Cup",
-     "slug": null
+     "slug": "billie-jean-king-cup"
     },
     {
      "name": "ATP Finals",
@@ -2047,7 +2047,7 @@
    "leagues": [
     {
      "name": "Indian Premier League",
-     "slug": null
+     "slug": "indian-premier-league"
     },
     {
      "name": "Women’s Premier League",
@@ -2055,19 +2055,19 @@
     },
     {
      "name": "Big Bash League",
-     "slug": null
+     "slug": "big-bash-league"
     },
     {
      "name": "The Hundred",
-     "slug": null
+     "slug": "the-hundred"
     },
     {
      "name": "Pakistan Super League",
-     "slug": null
+     "slug": "pakistan-super-league"
     },
     {
      "name": "County Championship",
-     "slug": null
+     "slug": "county-championship"
     },
     {
      "name": "Cricket World Cup",
@@ -2075,11 +2075,11 @@
     },
     {
      "name": "T20 World Cup",
-     "slug": null
+     "slug": "icc-mens-t20-world-cup"
     },
     {
      "name": "The Ashes",
-     "slug": null
+     "slug": "the-ashes"
     }
    ]
   },
