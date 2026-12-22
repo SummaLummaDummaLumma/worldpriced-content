@@ -1,0 +1,6837 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-22T01:10:00Z",
+ "sports": [
+  {
+   "id": "football",
+   "name": "Football",
+   "group": "Ball games",
+   "symbol": "soccerball",
+   "data": "sportscore:football",
+   "bbc": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   "guardian": "https://www.theguardian.com/football/rss",
+   "words": {
+    "en": [
+     "football",
+     "soccer"
+    ],
+    "it": [
+     "calcio"
+    ],
+    "es": [
+     "fútbol"
+    ],
+    "fr": [
+     "football"
+    ],
+    "de": [
+     "Fußball"
+    ],
+    "pt": [
+     "futebol"
+    ]
+   },
+   "win": "Score more goals than the other side in 90 minutes.",
+   "how": "Eleven a side, and only the goalkeeper may use hands. A league win is worth three points, a draw one. Knockout ties can go to extra time and penalties.",
+   "look": "Watch the space between midfield and defence. Most goals begin there.",
+   "terms": [
+    {
+     "t": "Offside",
+     "d": "being nearer the goal than the ball and the second last defender when the pass is played"
+    },
+    {
+     "t": "VAR",
+     "d": "video review of goals, penalties and red cards"
+    },
+    {
+     "t": "Clean sheet",
+     "d": "a match without conceding"
+    }
+   ],
+   "body": "IFAB, the keeper of the laws",
+   "bodyUrl": "https://www.theifab.com",
+   "leagues": [
+    {
+     "name": "Serie A",
+     "slug": null
+    },
+    {
+     "name": "Serie B",
+     "slug": null
+    },
+    {
+     "name": "Coppa Italia",
+     "slug": null
+    },
+    {
+     "name": "Premier League",
+     "slug": null
+    },
+    {
+     "name": "Championship",
+     "slug": null
+    },
+    {
+     "name": "FA Cup",
+     "slug": null
+    },
+    {
+     "name": "LaLiga",
+     "slug": null
+    },
+    {
+     "name": "Bundesliga",
+     "slug": null
+    },
+    {
+     "name": "Ligue 1",
+     "slug": null
+    },
+    {
+     "name": "Eredivisie",
+     "slug": null
+    },
+    {
+     "name": "Primeira Liga",
+     "slug": null
+    },
+    {
+     "name": "Süper Lig",
+     "slug": null
+    },
+    {
+     "name": "Saudi Pro League",
+     "slug": null
+    },
+    {
+     "name": "Egyptian Premier League",
+     "slug": null
+    },
+    {
+     "name": "MLS",
+     "slug": null
+    },
+    {
+     "name": "Brasileirão",
+     "slug": null
+    },
+    {
+     "name": "Liga Profesional Argentina",
+     "slug": null
+    },
+    {
+     "name": "Liga MX",
+     "slug": null
+    },
+    {
+     "name": "J1 League",
+     "slug": null
+    },
+    {
+     "name": "K League 1",
+     "slug": null
+    },
+    {
+     "name": "Champions League",
+     "slug": null
+    },
+    {
+     "name": "Europa League",
+     "slug": null
+    },
+    {
+     "name": "Conference League",
+     "slug": null
+    },
+    {
+     "name": "Nations League",
+     "slug": null
+    },
+    {
+     "name": "World Cup",
+     "slug": null
+    },
+    {
+     "name": "European Championship",
+     "slug": null
+    },
+    {
+     "name": "Copa Libertadores",
+     "slug": null
+    },
+    {
+     "name": "Africa Cup of Nations",
+     "slug": null
+    },
+    {
+     "name": "Asian Cup",
+     "slug": null
+    },
+    {
+     "name": "Women’s Champions League",
+     "slug": null
+    },
+    {
+     "name": "Women’s Super League",
+     "slug": null
+    },
+    {
+     "name": "Serie A Women",
+     "slug": null
+    },
+    {
+     "name": "Women’s World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "futsal",
+   "name": "Futsal",
+   "group": "Ball games",
+   "symbol": "figure.indoor.soccer",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "calcio a 5",
+     "futsal"
+    ],
+    "es": [
+     "fútbol sala"
+    ],
+    "fr": [
+     "futsal"
+    ],
+    "de": [
+     "Futsal"
+    ],
+    "pt": [
+     "futsal"
+    ],
+    "en": [
+     "futsal"
+    ]
+   },
+   "win": "Score more goals in two halves of 20 minutes.",
+   "how": "Five a side on a hard indoor court with a heavier ball that barely bounces. The clock stops when the ball is out, and substitutions never do.",
+   "look": "Watch the goalkeeper: near the end many teams send him forward as a fifth attacker.",
+   "terms": [
+    {
+     "t": "Power play",
+     "d": "replacing the goalkeeper with an outfield player"
+    },
+    {
+     "t": "Sixth foul",
+     "d": "from then on every foul gives a free kick without a wall"
+    },
+    {
+     "t": "Pivot",
+     "d": "the attacker who plays with his back to goal"
+    }
+   ],
+   "body": "FIFA",
+   "bodyUrl": "https://www.fifa.com",
+   "leagues": [
+    {
+     "name": "UEFA Futsal Champions League",
+     "slug": null
+    },
+    {
+     "name": "Futsal World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "basketball",
+   "name": "Basketball",
+   "group": "Ball games",
+   "symbol": "basketball",
+   "data": "sportscore:basketball",
+   "bbc": "https://feeds.bbci.co.uk/sport/basketball/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/basketball/rss",
+   "words": {
+    "it": [
+     "basket",
+     "pallacanestro"
+    ],
+    "es": [
+     "baloncesto"
+    ],
+    "fr": [
+     "basket"
+    ],
+    "de": [
+     "Basketball"
+    ],
+    "pt": [
+     "basquete"
+    ],
+    "en": [
+     "basketball"
+    ]
+   },
+   "win": "Score more points before time runs out. There are no draws.",
+   "how": "Five a side. A basket is worth two points, three from beyond the arc, one from a free throw. A team has 24 seconds to shoot.",
+   "look": "Watch the last two minutes: they can take a quarter of an hour, and decide most close games.",
+   "terms": [
+    {
+     "t": "Pick and roll",
+     "d": "one player blocks a defender, then runs to the basket"
+    },
+    {
+     "t": "Rebound",
+     "d": "catching a missed shot"
+    },
+    {
+     "t": "Triple double",
+     "d": "ten or more in three statistics"
+    }
+   ],
+   "body": "FIBA",
+   "bodyUrl": "https://www.fiba.basketball",
+   "leagues": [
+    {
+     "name": "NBA",
+     "slug": null
+    },
+    {
+     "name": "WNBA",
+     "slug": null
+    },
+    {
+     "name": "EuroLeague",
+     "slug": null
+    },
+    {
+     "name": "EuroCup",
+     "slug": null
+    },
+    {
+     "name": "Lega Basket Serie A",
+     "slug": null
+    },
+    {
+     "name": "Liga ACB",
+     "slug": null
+    },
+    {
+     "name": "Basketball Champions League",
+     "slug": null
+    },
+    {
+     "name": "NCAA Men",
+     "slug": null
+    },
+    {
+     "name": "NCAA Women",
+     "slug": null
+    },
+    {
+     "name": "Basketball World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "basketball-3x3",
+   "name": "3x3 basketball",
+   "group": "Ball games",
+   "symbol": "figure.basketball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "basket 3x3"
+    ],
+    "es": [
+     "baloncesto 3x3"
+    ],
+    "fr": [
+     "basket 3x3"
+    ],
+    "de": [
+     "3x3 Basketball"
+    ],
+    "pt": [
+     "basquete 3x3"
+    ],
+    "en": [
+     "3x3 basketball"
+    ]
+   },
+   "win": "Be first to 21 points, or ahead after 10 minutes.",
+   "how": "Three a side on half a court with one basket. A shot is worth one, or two from beyond the arc, and the attack has 12 seconds.",
+   "look": "Watch how fast defence becomes attack: the scored ball is live at once.",
+   "terms": [
+    {
+     "t": "Clear",
+     "d": "taking the ball beyond the arc before attacking"
+    },
+    {
+     "t": "Check ball",
+     "d": "how play restarts"
+    },
+    {
+     "t": "Buzzer beater",
+     "d": "a shot that wins as time ends"
+    }
+   ],
+   "body": "FIBA 3x3",
+   "bodyUrl": "https://fiba3x3.com",
+   "leagues": [
+    {
+     "name": "FIBA 3x3 World Cup",
+     "slug": null
+    },
+    {
+     "name": "FIBA 3x3 World Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "american-football",
+   "name": "American football",
+   "group": "Ball games",
+   "symbol": "football",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/american-football/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/nfl/rss",
+   "words": {
+    "en": [
+     "nfl",
+     "american football"
+    ],
+    "it": [
+     "football americano",
+     "Nfl"
+    ],
+    "es": [
+     "fútbol americano",
+     "NFL"
+    ],
+    "fr": [
+     "football américain",
+     "NFL"
+    ],
+    "de": [
+     "American Football",
+     "NFL"
+    ],
+    "pt": [
+     "futebol americano",
+     "NFL"
+    ]
+   },
+   "win": "Score more points over four quarters of 15 minutes.",
+   "how": "Eleven a side. The attack has four attempts, called downs, to gain ten yards, or it loses the ball. A touchdown is worth six points, a field goal three.",
+   "look": "Watch the quarterback’s eyes, then where the ball really goes.",
+   "terms": [
+    {
+     "t": "Blitz",
+     "d": "sending extra defenders at the quarterback"
+    },
+    {
+     "t": "Interception",
+     "d": "the defence catches a pass"
+    },
+    {
+     "t": "Red zone",
+     "d": "the last 20 yards before the goal line"
+    }
+   ],
+   "body": "NFL",
+   "bodyUrl": "https://operations.nfl.com",
+   "leagues": [
+    {
+     "name": "NFL",
+     "slug": null
+    },
+    {
+     "name": "Super Bowl",
+     "slug": null
+    },
+    {
+     "name": "College Football",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "flag-football",
+   "name": "Flag football",
+   "group": "Ball games",
+   "symbol": "flag",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "flag football"
+    ],
+    "es": [
+     "flag football"
+    ],
+    "fr": [
+     "flag football"
+    ],
+    "de": [
+     "Flag Football"
+    ],
+    "pt": [
+     "flag football"
+    ],
+    "en": [
+     "flag football"
+    ]
+   },
+   "win": "Score more points without a single tackle.",
+   "how": "Five a side on a short field. A play ends when a defender pulls a flag from the runner’s belt. It becomes an Olympic sport at Los Angeles 2028.",
+   "look": "Watch the feints: with no contact, balance is everything.",
+   "terms": [
+    {
+     "t": "Flag pull",
+     "d": "the tackle of this sport"
+    },
+    {
+     "t": "Conversion",
+     "d": "one or two extra points after a touchdown"
+    },
+    {
+     "t": "Rush",
+     "d": "running at the quarterback from a marked distance"
+    }
+   ],
+   "body": "IFAF",
+   "bodyUrl": "https://www.americanfootball.sport",
+   "leagues": [
+    {
+     "name": "Flag Football World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "baseball",
+   "name": "Baseball",
+   "group": "Ball games",
+   "symbol": "baseball",
+   "data": "mlb",
+   "bbc": "https://feeds.bbci.co.uk/sport/baseball/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/mlb/rss",
+   "words": {
+    "it": [
+     "baseball"
+    ],
+    "es": [
+     "béisbol"
+    ],
+    "fr": [
+     "baseball"
+    ],
+    "de": [
+     "Baseball"
+    ],
+    "pt": [
+     "beisebol"
+    ],
+    "en": [
+     "baseball"
+    ]
+   },
+   "win": "Score more runs over nine innings, with no clock.",
+   "how": "Teams take turns to bat. A batter who goes round four bases scores a run, and three outs end the turn. A tie goes to extra innings.",
+   "look": "Watch the duel between pitcher and batter: every throw is a guess about the next one.",
+   "terms": [
+    {
+     "t": "Home run",
+     "d": "a hit out of the field that scores at once"
+    },
+    {
+     "t": "Strike",
+     "d": "a good pitch the batter misses or lets go, three and he is out"
+    },
+    {
+     "t": "Bullpen",
+     "d": "the reserve pitchers"
+    }
+   ],
+   "body": "WBSC",
+   "bodyUrl": "https://www.wbsc.org",
+   "leagues": [
+    {
+     "name": "MLB",
+     "slug": null
+    },
+    {
+     "name": "World Series",
+     "slug": null
+    },
+    {
+     "name": "World Baseball Classic",
+     "slug": null
+    },
+    {
+     "name": "Nippon Professional Baseball",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "softball",
+   "name": "Softball",
+   "group": "Ball games",
+   "symbol": "figure.softball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "softball"
+    ],
+    "es": [
+     "sóftbol"
+    ],
+    "fr": [
+     "softball"
+    ],
+    "de": [
+     "Softball"
+    ],
+    "pt": [
+     "softbol"
+    ],
+    "en": [
+     "softball"
+    ]
+   },
+   "win": "Score more runs over seven innings.",
+   "how": "Baseball’s cousin with a larger ball, a smaller field and an underarm pitch.",
+   "look": "Watch the pitch: it arrives from so close that the batter has less than half a second.",
+   "terms": [
+    {
+     "t": "Rise ball",
+     "d": "a pitch that seems to climb"
+    },
+    {
+     "t": "Slapper",
+     "d": "a batter who starts running while hitting"
+    },
+    {
+     "t": "Mercy rule",
+     "d": "a big lead ends the game early"
+    }
+   ],
+   "body": "WBSC",
+   "bodyUrl": "https://www.wbsc.org",
+   "leagues": [
+    {
+     "name": "Softball World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "volleyball",
+   "name": "Volleyball",
+   "group": "Ball games",
+   "symbol": "volleyball",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/volleyball/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "pallavolo",
+     "volley"
+    ],
+    "es": [
+     "voleibol"
+    ],
+    "fr": [
+     "volley ball"
+    ],
+    "de": [
+     "Volleyball"
+    ],
+    "pt": [
+     "vôlei"
+    ],
+    "en": [
+     "volleyball"
+    ]
+   },
+   "win": "Win three sets. A set goes to 25 points, with a lead of two.",
+   "how": "Six a side. A team may touch the ball three times before it must cross the net, and nobody may touch it twice in a row. A fifth set goes to 15.",
+   "look": "Watch the setter: the second touch decides who attacks.",
+   "terms": [
+    {
+     "t": "Libero",
+     "d": "the defender in a different shirt"
+    },
+    {
+     "t": "Ace",
+     "d": "a serve nobody can play"
+    },
+    {
+     "t": "Block",
+     "d": "jumping at the net to stop an attack"
+    }
+   ],
+   "body": "FIVB",
+   "bodyUrl": "https://www.fivb.com",
+   "leagues": [
+    {
+     "name": "SuperLega",
+     "slug": null
+    },
+    {
+     "name": "Serie A1 Women",
+     "slug": null
+    },
+    {
+     "name": "CEV Champions League",
+     "slug": null
+    },
+    {
+     "name": "Volleyball Nations League",
+     "slug": null
+    },
+    {
+     "name": "Volleyball World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "beach-volleyball",
+   "name": "Beach volleyball",
+   "group": "Ball games",
+   "symbol": "figure.volleyball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "beach volley"
+    ],
+    "es": [
+     "voley playa"
+    ],
+    "fr": [
+     "beach volley"
+    ],
+    "de": [
+     "Beachvolleyball"
+    ],
+    "pt": [
+     "vôlei de praia"
+    ],
+    "en": [
+     "beach volleyball"
+    ]
+   },
+   "win": "Win two sets. A set goes to 21 points.",
+   "how": "Two a side on sand, with no substitutes. A third set goes to 15.",
+   "look": "Watch the hand signs behind the back: they tell the partner what the block will cover.",
+   "terms": [
+    {
+     "t": "Pokey",
+     "d": "a soft touch with the knuckles over the block"
+    },
+    {
+     "t": "Sideout",
+     "d": "winning the point on the other side’s serve"
+    },
+    {
+     "t": "Cut shot",
+     "d": "a sharp shot along the net"
+    }
+   ],
+   "body": "FIVB",
+   "bodyUrl": "https://www.fivb.com",
+   "leagues": [
+    {
+     "name": "Beach Pro Tour",
+     "slug": null
+    },
+    {
+     "name": "Beach Volleyball World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "handball",
+   "name": "Handball",
+   "group": "Ball games",
+   "symbol": "figure.handball",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/handball/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "pallamano"
+    ],
+    "es": [
+     "balonmano"
+    ],
+    "fr": [
+     "handball"
+    ],
+    "de": [
+     "Handball"
+    ],
+    "pt": [
+     "handebol"
+    ],
+    "en": [
+     "handball"
+    ]
+   },
+   "win": "Score more goals in two halves of 30 minutes.",
+   "how": "Seven a side indoors. A player may take three steps with the ball, and only the goalkeeper may stand inside the six metre line. Scores near 30 each are normal.",
+   "look": "Watch the wingers: they shoot in mid air from almost no angle.",
+   "terms": [
+    {
+     "t": "Pivot",
+     "d": "the attacker who lives among the defenders"
+    },
+    {
+     "t": "Seven metre throw",
+     "d": "the penalty"
+    },
+    {
+     "t": "Two minutes",
+     "d": "the usual suspension"
+    }
+   ],
+   "body": "IHF",
+   "bodyUrl": "https://www.ihf.info",
+   "leagues": [
+    {
+     "name": "EHF Champions League",
+     "slug": null
+    },
+    {
+     "name": "Handball Bundesliga",
+     "slug": null
+    },
+    {
+     "name": "Handball World Championship",
+     "slug": null
+    },
+    {
+     "name": "European Handball Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rugby-union",
+   "name": "Rugby union",
+   "group": "Ball games",
+   "symbol": "figure.rugby",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/rugby-union/rss",
+   "words": {
+    "en": [
+     "rugby union",
+     "rugby"
+    ],
+    "it": [
+     "rugby"
+    ],
+    "es": [
+     "rugby"
+    ],
+    "fr": [
+     "rugby"
+    ],
+    "de": [
+     "Rugby"
+    ],
+    "pt": [
+     "rugby"
+    ]
+   },
+   "win": "Score more points in 80 minutes.",
+   "how": "Fifteen a side, and the ball may only be passed backwards. A try is worth five points, its conversion two, a penalty three.",
+   "look": "Watch the scrum and the ruck: who wins the ball there usually wins the match.",
+   "terms": [
+    {
+     "t": "Try",
+     "d": "grounding the ball over the line"
+    },
+    {
+     "t": "Lineout",
+     "d": "the throw in, with players lifted into the air"
+    },
+    {
+     "t": "Turnover",
+     "d": "stealing the ball in contact"
+    }
+   ],
+   "body": "World Rugby",
+   "bodyUrl": "https://www.world.rugby",
+   "leagues": [
+    {
+     "name": "Six Nations",
+     "slug": null
+    },
+    {
+     "name": "United Rugby Championship",
+     "slug": null
+    },
+    {
+     "name": "Top 14",
+     "slug": null
+    },
+    {
+     "name": "Premiership Rugby",
+     "slug": null
+    },
+    {
+     "name": "Champions Cup",
+     "slug": null
+    },
+    {
+     "name": "Super Rugby Pacific",
+     "slug": null
+    },
+    {
+     "name": "The Rugby Championship",
+     "slug": null
+    },
+    {
+     "name": "Nations Championship",
+     "slug": null
+    },
+    {
+     "name": "Rugby World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rugby-sevens",
+   "name": "Rugby sevens",
+   "group": "Ball games",
+   "symbol": "figure.rugby",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "rugby a 7"
+    ],
+    "es": [
+     "rugby 7"
+    ],
+    "fr": [
+     "rugby à sept"
+    ],
+    "de": [
+     "Siebener Rugby"
+    ],
+    "pt": [
+     "rugby sevens"
+    ],
+    "en": [
+     "rugby sevens"
+    ]
+   },
+   "win": "Score more points in two halves of seven minutes.",
+   "how": "Rugby’s field with half the players, so there is room to run. A tournament lasts two or three days.",
+   "look": "Watch the first missed tackle: it is usually a try.",
+   "terms": [
+    {
+     "t": "Sin bin",
+     "d": "two minutes off the field"
+    },
+    {
+     "t": "Drop goal",
+     "d": "a kick from the hand off the bounce"
+    },
+    {
+     "t": "Kick off",
+     "d": "the scoring side kicks, unlike in fifteens"
+    }
+   ],
+   "body": "World Rugby",
+   "bodyUrl": "https://www.world.rugby",
+   "leagues": [
+    {
+     "name": "HSBC SVNS",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rugby-league",
+   "name": "Rugby league",
+   "group": "Ball games",
+   "symbol": "figure.rugby",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/rugby-league/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/rugbyleague/rss",
+   "words": {
+    "it": [
+     "rugby league"
+    ],
+    "es": [
+     "rugby league"
+    ],
+    "fr": [
+     "rugby à XIII"
+    ],
+    "de": [
+     "Rugby League"
+    ],
+    "pt": [
+     "rugby league"
+    ],
+    "en": [
+     "rugby league"
+    ]
+   },
+   "win": "Score more points in 80 minutes.",
+   "how": "Thirteen a side. The attack has six tackles to score before it hands the ball over. A try is worth four points.",
+   "look": "Watch the fifth tackle: that is when the kick comes.",
+   "terms": [
+    {
+     "t": "Play the ball",
+     "d": "heeling it back after a tackle"
+    },
+    {
+     "t": "Forty twenty",
+     "d": "a long kick that wins possession"
+    },
+    {
+     "t": "State of Origin",
+     "d": "Queensland against New South Wales"
+    }
+   ],
+   "body": "International Rugby League",
+   "bodyUrl": "https://www.intrl.sport",
+   "leagues": [
+    {
+     "name": "Super League",
+     "slug": null
+    },
+    {
+     "name": "NRL",
+     "slug": null
+    },
+    {
+     "name": "State of Origin",
+     "slug": null
+    },
+    {
+     "name": "Rugby League World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "australian-football",
+   "name": "Australian football",
+   "group": "Ball games",
+   "symbol": "figure.australian.football",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/sport/afl/rss",
+   "words": {
+    "en": [
+     "afl",
+     "aussie rules"
+    ],
+    "it": [
+     "football australiano"
+    ],
+    "es": [
+     "fútbol australiano"
+    ],
+    "fr": [
+     "football australien"
+    ],
+    "de": [
+     "Australian Football"
+    ],
+    "pt": [
+     "futebol australiano"
+    ]
+   },
+   "win": "Score more points over four quarters.",
+   "how": "Eighteen a side on a huge oval. A kick between the two tall posts is a goal, worth six points. Between a tall and a short post it is worth one.",
+   "look": "Watch the high marks: a clean catch gives a free kick.",
+   "terms": [
+    {
+     "t": "Mark",
+     "d": "catching a kick of 15 metres or more"
+    },
+    {
+     "t": "Handball",
+     "d": "punching the ball to a teammate"
+    },
+    {
+     "t": "Behind",
+     "d": "the one point score"
+    }
+   ],
+   "body": "AFL",
+   "bodyUrl": "https://www.afl.com.au",
+   "leagues": [
+    {
+     "name": "AFL",
+     "slug": null
+    },
+    {
+     "name": "AFLW",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "gaelic-games",
+   "name": "Gaelic games",
+   "group": "Ball games",
+   "symbol": "figure.hockey",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/gaelic-games/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "gaelic football",
+     "hurling",
+     "gaa"
+    ],
+    "it": [
+     "hurling"
+    ],
+    "es": [
+     "hurling"
+    ],
+    "fr": [
+     "hurling",
+     "football gaélique"
+    ],
+    "de": [
+     "Hurling"
+    ],
+    "pt": [
+     "hurling"
+    ]
+   },
+   "win": "Score more. A goal is worth three points, a shot over the bar one, or two from far out in Gaelic football.",
+   "how": "Fifteen a side, all of them amateurs. Gaelic football is played with hands and feet, hurling with a wooden stick and a ball that can pass 150 km an hour.",
+   "look": "Watch the county colours: people play for where they come from.",
+   "terms": [
+    {
+     "t": "Hurley",
+     "d": "the stick, of ash or bamboo"
+    },
+    {
+     "t": "Sliotar",
+     "d": "the ball of hurling"
+    },
+    {
+     "t": "Croke Park",
+     "d": "the Dublin stadium of the finals"
+    }
+   ],
+   "body": "GAA",
+   "bodyUrl": "https://www.gaa.ie",
+   "leagues": [
+    {
+     "name": "All Ireland Football",
+     "slug": null
+    },
+    {
+     "name": "All Ireland Hurling",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "hockey",
+   "name": "Hockey",
+   "group": "Ball games",
+   "symbol": "figure.field.hockey",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/hockey/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/hockey/rss",
+   "words": {
+    "en": [
+     "field hockey",
+     "hockey"
+    ],
+    "it": [
+     "hockey su prato"
+    ],
+    "es": [
+     "hockey hierba"
+    ],
+    "fr": [
+     "hockey sur gazon"
+    ],
+    "de": [
+     "Feldhockey"
+    ],
+    "pt": [
+     "hóquei sobre grama"
+    ]
+   },
+   "win": "Score more goals over four quarters of 15 minutes.",
+   "how": "Eleven a side with sticks, and a goal counts only if the shot comes from inside the circle.",
+   "look": "Watch the penalty corner: it is the rehearsed attack of this sport.",
+   "terms": [
+    {
+     "t": "Penalty corner",
+     "d": "a set attack from the back line"
+    },
+    {
+     "t": "Drag flick",
+     "d": "a sweeping shot at great speed"
+    },
+    {
+     "t": "Green card",
+     "d": "two minutes off"
+    }
+   ],
+   "body": "FIH",
+   "bodyUrl": "https://www.fih.hockey",
+   "leagues": [
+    {
+     "name": "FIH Pro League",
+     "slug": null
+    },
+    {
+     "name": "Hockey World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "lacrosse",
+   "name": "Lacrosse",
+   "group": "Ball games",
+   "symbol": "figure.lacrosse",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "lacrosse"
+    ],
+    "es": [
+     "lacrosse"
+    ],
+    "fr": [
+     "crosse"
+    ],
+    "de": [
+     "Lacrosse"
+    ],
+    "pt": [
+     "lacrosse"
+    ],
+    "en": [
+     "lacrosse"
+    ]
+   },
+   "win": "Score more goals with a net on a stick.",
+   "how": "A game of the first peoples of North America, now ten a side, or six a side in the version that returns to the Olympics in 2028.",
+   "look": "Watch the cradle: the rocking of the stick that keeps the ball in.",
+   "terms": [
+    {
+     "t": "Face off",
+     "d": "how play starts"
+    },
+    {
+     "t": "Crease",
+     "d": "the area around the goal"
+    },
+    {
+     "t": "Cradle",
+     "d": "rocking the stick to hold the ball"
+    }
+   ],
+   "body": "World Lacrosse",
+   "bodyUrl": "https://worldlacrosse.sport",
+   "leagues": [
+    {
+     "name": "PLL",
+     "slug": null
+    },
+    {
+     "name": "NLL",
+     "slug": null
+    },
+    {
+     "name": "World Lacrosse Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "netball",
+   "name": "Netball",
+   "group": "Ball games",
+   "symbol": "basketball",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/netball/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/netball/rss",
+   "words": {
+    "it": [
+     "netball"
+    ],
+    "es": [
+     "netball"
+    ],
+    "fr": [
+     "netball"
+    ],
+    "de": [
+     "Netball"
+    ],
+    "pt": [
+     "netball"
+    ],
+    "en": [
+     "netball"
+    ]
+   },
+   "win": "Score more goals over four quarters of 15 minutes.",
+   "how": "Seven a side. Nobody may run with the ball, each player is limited to parts of the court, and only two may shoot.",
+   "look": "Watch the feet: a step too many gives the ball away.",
+   "terms": [
+    {
+     "t": "Goal attack",
+     "d": "one of the two who may shoot"
+    },
+    {
+     "t": "Three feet",
+     "d": "the distance a defender must keep"
+    },
+    {
+     "t": "Super shot",
+     "d": "two points in some leagues"
+    }
+   ],
+   "body": "World Netball",
+   "bodyUrl": "https://netball.sport",
+   "leagues": [
+    {
+     "name": "Netball Super League",
+     "slug": null
+    },
+    {
+     "name": "Super Netball",
+     "slug": null
+    },
+    {
+     "name": "Netball World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "kabaddi",
+   "name": "Kabaddi",
+   "group": "Ball games",
+   "symbol": "figure.wrestling",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "kabaddi"
+    ],
+    "es": [
+     "kabaddi"
+    ],
+    "fr": [
+     "kabaddi"
+    ],
+    "de": [
+     "Kabaddi"
+    ],
+    "pt": [
+     "kabaddi"
+    ],
+    "en": [
+     "kabaddi"
+    ]
+   },
+   "win": "Score more points by tagging or by catching.",
+   "how": "Seven a side. One raider crosses into the other half, touches whoever he can and must get back, all in one breath while repeating the word kabaddi.",
+   "look": "Watch the chain of defenders closing in from both corners.",
+   "terms": [
+    {
+     "t": "Raid",
+     "d": "one attack, 30 seconds at most"
+    },
+    {
+     "t": "Super tackle",
+     "d": "a catch by three defenders or fewer"
+    },
+    {
+     "t": "All out",
+     "d": "when a whole side has been removed"
+    }
+   ],
+   "body": "Pro Kabaddi",
+   "bodyUrl": "https://www.prokabaddi.com",
+   "leagues": [
+    {
+     "name": "Pro Kabaddi League",
+     "slug": null
+    },
+    {
+     "name": "Kabaddi World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "korfball",
+   "name": "Korfball",
+   "group": "Ball games",
+   "symbol": "figure.basketball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "korfball"
+    ],
+    "es": [
+     "korfbal"
+    ],
+    "fr": [
+     "korfbal"
+    ],
+    "de": [
+     "Korbball",
+     "Korfball"
+    ],
+    "pt": [
+     "corfebol"
+    ],
+    "en": [
+     "korfball"
+    ]
+   },
+   "win": "Score more goals in a basket 3.5 metres high.",
+   "how": "Four women and four men in each team, a rule since the Dutch teacher Nico Broekhuysen invented it in 1902. No running with the ball.",
+   "look": "Watch the free player: a shot is allowed only when no defender is in reach.",
+   "terms": [
+    {
+     "t": "Korf",
+     "d": "the basket"
+    },
+    {
+     "t": "Zone",
+     "d": "teams swap halves after two goals"
+    },
+    {
+     "t": "Defended",
+     "d": "too well covered to shoot"
+    }
+   ],
+   "body": "International Korfball Federation",
+   "bodyUrl": "https://korfball.sport",
+   "leagues": [
+    {
+     "name": "Korfball World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "floorball",
+   "name": "Floorball",
+   "group": "Ball games",
+   "symbol": "figure.hockey",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "floorball"
+    ],
+    "es": [
+     "floorball"
+    ],
+    "fr": [
+     "floorball"
+    ],
+    "de": [
+     "Floorball",
+     "Unihockey"
+    ],
+    "pt": [
+     "floorball"
+    ],
+    "en": [
+     "floorball"
+    ]
+   },
+   "win": "Score more goals over three periods of 20 minutes.",
+   "how": "Five players and a goalkeeper without a stick, with a light plastic ball full of holes.",
+   "look": "Watch the goalkeepers: they play on their knees.",
+   "terms": [
+    {
+     "t": "Zorro",
+     "d": "lifting the ball on the blade"
+    },
+    {
+     "t": "Boards",
+     "d": "the low wall around the court"
+    },
+    {
+     "t": "Face off",
+     "d": "how play starts"
+    }
+   ],
+   "body": "International Floorball Federation",
+   "bodyUrl": "https://floorball.sport",
+   "leagues": [
+    {
+     "name": "Floorball World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "ultimate",
+   "name": "Ultimate frisbee",
+   "group": "Ball games",
+   "symbol": "figure.disc.sports",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "ultimate frisbee"
+    ],
+    "it": [
+     "ultimate frisbee"
+    ],
+    "es": [
+     "ultimate frisbee"
+    ],
+    "fr": [
+     "ultimate frisbee"
+    ],
+    "de": [
+     "Ultimate Frisbee"
+    ],
+    "pt": [
+     "ultimate frisbee"
+    ]
+   },
+   "win": "Be first to 15 by catching the disc in the end zone.",
+   "how": "Seven a side, no running with the disc, and no referee: the players call their own fouls.",
+   "look": "Watch the long throw that bends around the defence.",
+   "terms": [
+    {
+     "t": "Pull",
+     "d": "the opening throw"
+    },
+    {
+     "t": "Layout",
+     "d": "a full stretch dive"
+    },
+    {
+     "t": "Spirit of the game",
+     "d": "the honour code that replaces the referee"
+    }
+   ],
+   "body": "World Flying Disc Federation",
+   "bodyUrl": "https://wfdf.sport",
+   "leagues": [
+    {
+     "name": "World Ultimate Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "sepak-takraw",
+   "name": "Sepak takraw",
+   "group": "Ball games",
+   "symbol": "figure.kickboxing",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "sepak takraw"
+    ],
+    "it": [
+     "sepak takraw"
+    ],
+    "es": [
+     "sepak takraw"
+    ],
+    "fr": [
+     "sepak takraw"
+    ],
+    "de": [
+     "Sepak Takraw"
+    ],
+    "pt": [
+     "sepaktakraw"
+    ]
+   },
+   "win": "Win two sets by keeping the ball off your floor.",
+   "how": "Volleyball with the feet, from Southeast Asia. Three a side and three touches, with no hands and no arms.",
+   "look": "Watch the spike: a somersault kick above the net.",
+   "terms": [
+    {
+     "t": "Tekong",
+     "d": "the server"
+    },
+    {
+     "t": "Regu",
+     "d": "a team of three"
+    },
+    {
+     "t": "Rattan",
+     "d": "what the ball was made of"
+    }
+   ],
+   "body": "ISTAF",
+   "bodyUrl": null,
+   "leagues": [
+    {
+     "name": "King’s Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "tennis",
+   "name": "Tennis",
+   "group": "Racket and bat",
+   "symbol": "tennis.racket",
+   "data": "sportscore:tennis",
+   "bbc": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/tennis/rss",
+   "words": {
+    "it": [
+     "tennis"
+    ],
+    "es": [
+     "tenis"
+    ],
+    "fr": [
+     "tennis"
+    ],
+    "de": [
+     "Tennis"
+    ],
+    "pt": [
+     "tênis"
+    ],
+    "en": [
+     "tennis"
+    ]
+   },
+   "win": "Win two sets, or three at the men’s Grand Slams.",
+   "how": "A set goes to six games with a lead of two, or to a tie break at six all. Points count 15, 30, 40.",
+   "look": "Watch who wins the points on the second serve: it tells you who is really on top.",
+   "terms": [
+    {
+     "t": "Break",
+     "d": "winning a game the other player serves"
+    },
+    {
+     "t": "Deuce",
+     "d": "forty all, and two points in a row are needed"
+    },
+    {
+     "t": "Tie break",
+     "d": "first to seven, with a lead of two"
+    }
+   ],
+   "body": "International Tennis Federation",
+   "bodyUrl": "https://www.itftennis.com",
+   "leagues": [
+    {
+     "name": "ATP Tour",
+     "slug": null
+    },
+    {
+     "name": "WTA Tour",
+     "slug": null
+    },
+    {
+     "name": "Australian Open",
+     "slug": null
+    },
+    {
+     "name": "French Open",
+     "slug": null
+    },
+    {
+     "name": "Wimbledon",
+     "slug": null
+    },
+    {
+     "name": "US Open",
+     "slug": null
+    },
+    {
+     "name": "Davis Cup",
+     "slug": null
+    },
+    {
+     "name": "Billie Jean King Cup",
+     "slug": null
+    },
+    {
+     "name": "ATP Finals",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "padel",
+   "name": "Padel",
+   "group": "Racket and bat",
+   "symbol": "figure.racquetball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "padel"
+    ],
+    "es": [
+     "pádel"
+    ],
+    "fr": [
+     "padel"
+    ],
+    "de": [
+     "Padel"
+    ],
+    "pt": [
+     "padel"
+    ],
+    "en": [
+     "padel"
+    ]
+   },
+   "win": "Win two sets, scored as in tennis.",
+   "how": "Always doubles, on a small court with glass walls. The ball may bounce off the glass, the serve is underarm and the racket has no strings.",
+   "look": "Watch the lob: the pair at the net usually wins the point.",
+   "terms": [
+    {
+     "t": "Bandeja",
+     "d": "a soft smash that keeps the net"
+    },
+    {
+     "t": "Vibora",
+     "d": "the same with side spin"
+    },
+    {
+     "t": "Por tres",
+     "d": "a smash that leaves the court over the side"
+    }
+   ],
+   "body": "International Padel Federation",
+   "bodyUrl": "https://www.padelfip.com",
+   "leagues": [
+    {
+     "name": "Premier Padel",
+     "slug": null
+    },
+    {
+     "name": "Padel World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "table-tennis",
+   "name": "Table tennis",
+   "group": "Racket and bat",
+   "symbol": "figure.table.tennis",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/table-tennis/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "tennistavolo",
+     "ping pong"
+    ],
+    "es": [
+     "tenis de mesa"
+    ],
+    "fr": [
+     "tennis de table"
+    ],
+    "de": [
+     "Tischtennis"
+    ],
+    "pt": [
+     "tênis de mesa"
+    ],
+    "en": [
+     "table tennis"
+    ]
+   },
+   "win": "Win four games out of seven, each to 11 points.",
+   "how": "Players serve twice in turn, and at ten all they need a lead of two.",
+   "look": "Watch the wrist at the serve: the spin decides the next three shots.",
+   "terms": [
+    {
+     "t": "Loop",
+     "d": "a shot with heavy top spin"
+    },
+    {
+     "t": "Penhold",
+     "d": "holding the bat like a pen"
+    },
+    {
+     "t": "Let",
+     "d": "a serve that clips the net and is played again"
+    }
+   ],
+   "body": "ITTF",
+   "bodyUrl": "https://www.ittf.com",
+   "leagues": [
+    {
+     "name": "WTT Series",
+     "slug": null
+    },
+    {
+     "name": "World Table Tennis Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "badminton",
+   "name": "Badminton",
+   "group": "Racket and bat",
+   "symbol": "figure.badminton",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/badminton/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "badminton"
+    ],
+    "es": [
+     "bádminton"
+    ],
+    "fr": [
+     "badminton"
+    ],
+    "de": [
+     "Badminton"
+    ],
+    "pt": [
+     "badminton"
+    ],
+    "en": [
+     "badminton"
+    ]
+   },
+   "win": "Win two games, each to 21 points.",
+   "how": "The shuttle must not touch the floor. Smashes above 400 km an hour make it the fastest racket sport.",
+   "look": "Watch the drop shot after three smashes.",
+   "terms": [
+    {
+     "t": "Clear",
+     "d": "a high shot to the back"
+    },
+    {
+     "t": "Net kill",
+     "d": "a downward tap at the net"
+    },
+    {
+     "t": "Rally point",
+     "d": "every rally scores, whoever serves"
+    }
+   ],
+   "body": "BWF",
+   "bodyUrl": "https://bwfbadminton.com",
+   "leagues": [
+    {
+     "name": "BWF World Tour",
+     "slug": null
+    },
+    {
+     "name": "All England Open",
+     "slug": null
+    },
+    {
+     "name": "Thomas and Uber Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "squash",
+   "name": "Squash",
+   "group": "Racket and bat",
+   "symbol": "figure.squash",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/squash/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "squash"
+    ],
+    "es": [
+     "squash"
+    ],
+    "fr": [
+     "squash"
+    ],
+    "de": [
+     "Squash"
+    ],
+    "pt": [
+     "squash"
+    ],
+    "en": [
+     "squash"
+    ]
+   },
+   "win": "Win three games, each to 11 points.",
+   "how": "Two players share one court and hit the front wall above a metal strip. It joins the Olympics in 2028.",
+   "look": "Watch who stands on the T: that player is making the other one run.",
+   "terms": [
+    {
+     "t": "Boast",
+     "d": "a shot off the side wall first"
+    },
+    {
+     "t": "Let",
+     "d": "the point is played again"
+    },
+    {
+     "t": "Stroke",
+     "d": "the point is given because the way was blocked"
+    }
+   ],
+   "body": "World Squash",
+   "bodyUrl": "https://www.worldsquash.org",
+   "leagues": [
+    {
+     "name": "PSA World Tour",
+     "slug": null
+    },
+    {
+     "name": "World Squash Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "pickleball",
+   "name": "Pickleball",
+   "group": "Racket and bat",
+   "symbol": "figure.pickleball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "pickleball"
+    ],
+    "es": [
+     "pickleball"
+    ],
+    "fr": [
+     "pickleball"
+    ],
+    "de": [
+     "Pickleball"
+    ],
+    "pt": [
+     "pickleball"
+    ],
+    "en": [
+     "pickleball"
+    ]
+   },
+   "win": "Be first to 11, with a lead of two.",
+   "how": "A court the size of badminton’s, a solid bat and a plastic ball with holes. The serve is underarm.",
+   "look": "Watch the soft exchanges at the net: patience beats power.",
+   "terms": [
+    {
+     "t": "Kitchen",
+     "d": "the zone at the net where you may not volley"
+    },
+    {
+     "t": "Dink",
+     "d": "a soft shot into it"
+    },
+    {
+     "t": "Third shot drop",
+     "d": "how the serving side reaches the net"
+    }
+   ],
+   "body": "USA Pickleball",
+   "bodyUrl": "https://usapickleball.org",
+   "leagues": [
+    {
+     "name": "PPA Tour",
+     "slug": null
+    },
+    {
+     "name": "Major League Pickleball",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "cricket",
+   "name": "Cricket",
+   "group": "Racket and bat",
+   "symbol": "cricket.ball",
+   "data": "sportscore:cricket",
+   "bbc": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/cricket/rss",
+   "words": {
+    "it": [
+     "cricket"
+    ],
+    "es": [
+     "críquet"
+    ],
+    "fr": [
+     "cricket"
+    ],
+    "de": [
+     "Cricket"
+    ],
+    "pt": [
+     "críquete"
+    ],
+    "en": [
+     "cricket"
+    ]
+   },
+   "win": "Score more runs than the other side.",
+   "how": "Eleven a side. Ten wickets, or a set number of balls, end an innings. A Twenty20 match takes three hours, a one day match a day, a Test up to five.",
+   "look": "Watch the field: where the captain puts people tells you what the bowler will try.",
+   "terms": [
+    {
+     "t": "Wicket",
+     "d": "the three stumps, and also a batter who is out"
+    },
+    {
+     "t": "Over",
+     "d": "six balls"
+    },
+    {
+     "t": "Century",
+     "d": "a hundred runs by one batter"
+    }
+   ],
+   "body": "ICC",
+   "bodyUrl": "https://www.icc-cricket.com",
+   "leagues": [
+    {
+     "name": "Indian Premier League",
+     "slug": null
+    },
+    {
+     "name": "Women’s Premier League",
+     "slug": null
+    },
+    {
+     "name": "Big Bash League",
+     "slug": null
+    },
+    {
+     "name": "The Hundred",
+     "slug": null
+    },
+    {
+     "name": "Pakistan Super League",
+     "slug": null
+    },
+    {
+     "name": "County Championship",
+     "slug": null
+    },
+    {
+     "name": "Cricket World Cup",
+     "slug": null
+    },
+    {
+     "name": "T20 World Cup",
+     "slug": null
+    },
+    {
+     "name": "The Ashes",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "athletics",
+   "name": "Athletics",
+   "group": "Running and endurance",
+   "symbol": "figure.track.and.field",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/athletics/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/athletics/rss",
+   "words": {
+    "en": [
+     "athletics",
+     "track and field"
+    ],
+    "it": [
+     "atletica"
+    ],
+    "es": [
+     "atletismo"
+    ],
+    "fr": [
+     "athlétisme"
+    ],
+    "de": [
+     "Leichtathletik"
+    ],
+    "pt": [
+     "atletismo"
+    ]
+   },
+   "win": "Run faster, jump further, throw longer than the rest.",
+   "how": "About 25 events: sprints, middle and long distance, hurdles, relays, jumps, throws, and the decathlon and heptathlon that add them up.",
+   "look": "Watch the wind reading: a sprint or jump record counts only up to two metres a second behind the athlete.",
+   "terms": [
+    {
+     "t": "False start",
+     "d": "one, and you are out"
+    },
+    {
+     "t": "Personal best",
+     "d": "the number athletes really race against"
+    },
+    {
+     "t": "Splits",
+     "d": "the times at each stage of a race"
+    }
+   ],
+   "body": "World Athletics",
+   "bodyUrl": "https://worldathletics.org",
+   "leagues": [
+    {
+     "name": "Diamond League",
+     "slug": null
+    },
+    {
+     "name": "World Athletics Championships",
+     "slug": null
+    },
+    {
+     "name": "European Athletics Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "marathon",
+   "name": "Marathon and road running",
+   "group": "Running and endurance",
+   "symbol": "figure.run",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "marathon",
+     "half marathon"
+    ],
+    "it": [
+     "maratona"
+    ],
+    "es": [
+     "maratón"
+    ],
+    "fr": [
+     "marathon"
+    ],
+    "de": [
+     "Marathon"
+    ],
+    "pt": [
+     "maratona"
+    ]
+   },
+   "win": "Cover 42.195 km first.",
+   "how": "The big city races mix the best in the world with tens of thousands of amateurs on the same road and day.",
+   "look": "Watch what happens after 30 km: that is where bodies run out of sugar.",
+   "terms": [
+    {
+     "t": "Pacemaker",
+     "d": "a runner paid to set the speed"
+    },
+    {
+     "t": "Negative split",
+     "d": "a faster second half"
+    },
+    {
+     "t": "The wall",
+     "d": "when the energy is gone"
+    }
+   ],
+   "body": "World Athletics",
+   "bodyUrl": "https://worldathletics.org",
+   "leagues": [
+    {
+     "name": "World Marathon Majors",
+     "slug": null
+    },
+    {
+     "name": "Rome Marathon",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "trail-running",
+   "name": "Trail and ultra running",
+   "group": "Running and endurance",
+   "symbol": "figure.hiking",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "trail running",
+     "ultramarathon"
+    ],
+    "it": [
+     "trail running",
+     "ultramaratona"
+    ],
+    "es": [
+     "trail running"
+    ],
+    "fr": [
+     "trail",
+     "ultra trail"
+    ],
+    "de": [
+     "Trailrunning",
+     "Ultralauf"
+    ],
+    "pt": [
+     "corrida de trilha"
+    ]
+   },
+   "win": "Finish a mountain course first, sometimes after a night or two.",
+   "how": "Distances run from 20 km to more than 160, with thousands of metres of climbing.",
+   "look": "Watch the food stops: an ultra is an eating contest with running in between.",
+   "terms": [
+    {
+     "t": "Ultra",
+     "d": "anything longer than a marathon"
+    },
+    {
+     "t": "Vertical gain",
+     "d": "the metres climbed"
+    },
+    {
+     "t": "Cut off",
+     "d": "the time by which you must reach a checkpoint"
+    }
+   ],
+   "body": "ITRA",
+   "bodyUrl": "https://itra.run",
+   "leagues": [
+    {
+     "name": "UTMB World Series",
+     "slug": null
+    },
+    {
+     "name": "Golden Trail Series",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "triathlon",
+   "name": "Triathlon",
+   "group": "Running and endurance",
+   "symbol": "figure.open.water.swim",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/triathlon/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/triathlon/rss",
+   "words": {
+    "it": [
+     "triathlon"
+    ],
+    "es": [
+     "triatlón"
+    ],
+    "fr": [
+     "triathlon"
+    ],
+    "de": [
+     "Triathlon"
+    ],
+    "pt": [
+     "triatlo"
+    ],
+    "en": [
+     "triathlon"
+    ]
+   },
+   "win": "Swim, ride and run faster than everyone, without a break.",
+   "how": "The Olympic distance is 1.5 km, 40 km and 10 km. An Ironman is 3.8 km, 180 km and a full marathon.",
+   "look": "Watch the changes between sports: seconds lost there cost minutes on the road.",
+   "terms": [
+    {
+     "t": "Transition",
+     "d": "the change from one sport to the next"
+    },
+    {
+     "t": "Drafting",
+     "d": "riding in another’s slipstream"
+    },
+    {
+     "t": "Brick",
+     "d": "training two sports in a row"
+    }
+   ],
+   "body": "World Triathlon",
+   "bodyUrl": "https://triathlon.org",
+   "leagues": [
+    {
+     "name": "World Triathlon Championship Series",
+     "slug": null
+    },
+    {
+     "name": "Ironman World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "modern-pentathlon",
+   "name": "Modern pentathlon",
+   "group": "Running and endurance",
+   "symbol": "figure.fencing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/modern-pentathlon/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "pentathlon moderno"
+    ],
+    "es": [
+     "pentatlón moderno"
+    ],
+    "fr": [
+     "pentathlon moderne"
+    ],
+    "de": [
+     "Moderner Fünfkampf"
+    ],
+    "pt": [
+     "pentatlo moderno"
+    ],
+    "en": [
+     "modern pentathlon"
+    ]
+   },
+   "win": "Score most across fencing, swimming, obstacles, shooting and running.",
+   "how": "The five now fit into about 90 minutes. An obstacle course has replaced riding after the Paris Games of 2024.",
+   "look": "Watch the last race: they start in order of points, so the first over the line wins.",
+   "terms": [
+    {
+     "t": "Laser run",
+     "d": "running with stops to shoot"
+    },
+    {
+     "t": "Bonus round",
+     "d": "extra fencing points"
+    },
+    {
+     "t": "Head start",
+     "d": "the seconds earned before the final race"
+    }
+   ],
+   "body": "UIPM",
+   "bodyUrl": "https://www.uipmworld.org",
+   "leagues": [
+    {
+     "name": "Modern Pentathlon World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "road-cycling",
+   "name": "Road cycling",
+   "group": "Running and endurance",
+   "symbol": "figure.outdoor.cycle",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/cycling/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/cycling/rss",
+   "words": {
+    "en": [
+     "cycling",
+     "tour de france",
+     "giro"
+    ],
+    "it": [
+     "ciclismo"
+    ],
+    "es": [
+     "ciclismo"
+    ],
+    "fr": [
+     "cyclisme"
+    ],
+    "de": [
+     "Radsport"
+    ],
+    "pt": [
+     "ciclismo"
+    ]
+   },
+   "win": "Finish first today, or with the lowest total time after three weeks.",
+   "how": "Teams of about eight ride for one leader. Riding behind another saves up to a third of the effort, so tactics are about who takes the wind.",
+   "look": "Watch the last ten kilometres, and the teams that move to the front before them.",
+   "terms": [
+    {
+     "t": "Peloton",
+     "d": "the main bunch"
+    },
+    {
+     "t": "Breakaway",
+     "d": "the riders who escaped it"
+    },
+    {
+     "t": "Domestique",
+     "d": "a rider who works for the leader"
+    }
+   ],
+   "body": "UCI",
+   "bodyUrl": "https://www.uci.org",
+   "leagues": [
+    {
+     "name": "Giro d’Italia",
+     "slug": null
+    },
+    {
+     "name": "Tour de France",
+     "slug": null
+    },
+    {
+     "name": "Vuelta a España",
+     "slug": null
+    },
+    {
+     "name": "Milan San Remo",
+     "slug": null
+    },
+    {
+     "name": "Paris Roubaix",
+     "slug": null
+    },
+    {
+     "name": "Tour of Flanders",
+     "slug": null
+    },
+    {
+     "name": "Il Lombardia",
+     "slug": null
+    },
+    {
+     "name": "Strade Bianche",
+     "slug": null
+    },
+    {
+     "name": "Road World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "track-cycling",
+   "name": "Track cycling",
+   "group": "Running and endurance",
+   "symbol": "figure.indoor.cycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "ciclismo su pista"
+    ],
+    "es": [
+     "ciclismo en pista"
+    ],
+    "fr": [
+     "cyclisme sur piste"
+    ],
+    "de": [
+     "Bahnradsport"
+    ],
+    "pt": [
+     "ciclismo de pista"
+    ],
+    "en": [
+     "track cycling"
+    ]
+   },
+   "win": "Be fastest, or cleverest, on a steep wooden oval of 250 metres.",
+   "how": "Bikes have one gear and no brakes. Some races are against the clock, others are games of position.",
+   "look": "Watch the sprint: two riders may almost stop, each waiting for the other to go first.",
+   "terms": [
+    {
+     "t": "Keirin",
+     "d": "a sprint behind a motorbike"
+    },
+    {
+     "t": "Madison",
+     "d": "a relay where riders sling each other forward"
+    },
+    {
+     "t": "Omnium",
+     "d": "four races, one winner"
+    }
+   ],
+   "body": "UCI",
+   "bodyUrl": "https://www.uci.org",
+   "leagues": [
+    {
+     "name": "Track World Championships",
+     "slug": null
+    },
+    {
+     "name": "Track Nations Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "mountain-bike",
+   "name": "Mountain biking",
+   "group": "Running and endurance",
+   "symbol": "bicycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "mountain bike"
+    ],
+    "it": [
+     "mountain bike"
+    ],
+    "es": [
+     "bicicleta de montaña"
+    ],
+    "fr": [
+     "VTT"
+    ],
+    "de": [
+     "Mountainbike"
+    ],
+    "pt": [
+     "mountain bike"
+    ]
+   },
+   "win": "Ride a rough course first, or fastest.",
+   "how": "Cross country is a mass start of about 90 minutes. Downhill is one rider at a time, against the clock, in a few minutes.",
+   "look": "Watch the lines: every rider picks a different way through the rocks.",
+   "terms": [
+    {
+     "t": "Rock garden",
+     "d": "a stretch of loose boulders"
+    },
+    {
+     "t": "Drop",
+     "d": "a step to jump down"
+    },
+    {
+     "t": "Dropper post",
+     "d": "a saddle that sinks at the touch of a button"
+    }
+   ],
+   "body": "UCI",
+   "bodyUrl": "https://www.uci.org",
+   "leagues": [
+    {
+     "name": "UCI Mountain Bike World Series",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "bmx",
+   "name": "BMX",
+   "group": "Running and endurance",
+   "symbol": "bicycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "bmx"
+    ],
+    "es": [
+     "bmx"
+    ],
+    "fr": [
+     "BMX"
+    ],
+    "de": [
+     "BMX"
+    ],
+    "pt": [
+     "bmx"
+    ],
+    "en": [
+     "bmx"
+    ]
+   },
+   "win": "Cross the line first, or impress the judges.",
+   "how": "Racing puts eight riders down a ramp and over jumps for about 40 seconds. Freestyle scores tricks out of 100.",
+   "look": "Watch the first two seconds: whoever leads at the first bend usually wins.",
+   "terms": [
+    {
+     "t": "Gate",
+     "d": "the starting ramp"
+    },
+    {
+     "t": "Tailwhip",
+     "d": "spinning the frame around the bars"
+    },
+    {
+     "t": "Pump",
+     "d": "gaining speed over bumps without pedalling"
+    }
+   ],
+   "body": "UCI",
+   "bodyUrl": "https://www.uci.org",
+   "leagues": [
+    {
+     "name": "BMX World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "cyclo-cross",
+   "name": "Cyclo cross",
+   "group": "Running and endurance",
+   "symbol": "figure.outdoor.cycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "cyclo cross",
+     "cyclocross"
+    ],
+    "it": [
+     "ciclocross"
+    ],
+    "es": [
+     "ciclocross"
+    ],
+    "fr": [
+     "cyclo cross"
+    ],
+    "de": [
+     "Querfeldein"
+    ],
+    "pt": [
+     "ciclocross"
+    ]
+   },
+   "win": "Ride laps through mud and sand for about an hour, first.",
+   "how": "The winter sport of cycling. Riders carry the bike over what they cannot ride, and may change it when it is full of mud.",
+   "look": "Watch Belgium: there it fills fields with tens of thousands of people.",
+   "terms": [
+    {
+     "t": "Barriers",
+     "d": "planks to jump over"
+    },
+    {
+     "t": "Pit",
+     "d": "where a clean bike waits"
+    },
+    {
+     "t": "Run up",
+     "d": "a slope climbed on foot"
+    }
+   ],
+   "body": "UCI",
+   "bodyUrl": "https://www.uci.org",
+   "leagues": [
+    {
+     "name": "UCI Cyclo Cross World Cup",
+     "slug": null
+    },
+    {
+     "name": "Superprestige",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "orienteering",
+   "name": "Orienteering",
+   "group": "Running and endurance",
+   "symbol": "map",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "orienteering"
+    ],
+    "es": [
+     "orientación deportiva"
+    ],
+    "fr": [
+     "course d’orientation"
+    ],
+    "de": [
+     "Orientierungslauf"
+    ],
+    "pt": [
+     "orientação"
+    ],
+    "en": [
+     "orienteering"
+    ]
+   },
+   "win": "Visit every control in order, fastest, with only a map and a compass.",
+   "how": "Nobody sees the course before the start. The best way is rarely the straight one.",
+   "look": "Watch two runners leave the same point in opposite directions.",
+   "terms": [
+    {
+     "t": "Control",
+     "d": "the flag to find"
+    },
+    {
+     "t": "Route choice",
+     "d": "the way you pick between two of them"
+    },
+    {
+     "t": "Contour",
+     "d": "the brown lines that show hills"
+    }
+   ],
+   "body": "International Orienteering Federation",
+   "bodyUrl": "https://orienteering.sport",
+   "leagues": [
+    {
+     "name": "World Orienteering Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "swimming",
+   "name": "Swimming",
+   "group": "Water",
+   "symbol": "figure.pool.swim",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/swimming/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/swimming/rss",
+   "words": {
+    "it": [
+     "nuoto"
+    ],
+    "es": [
+     "natación"
+    ],
+    "fr": [
+     "natation"
+    ],
+    "de": [
+     "Schwimmen"
+    ],
+    "pt": [
+     "natação"
+    ],
+    "en": [
+     "swimming"
+    ]
+   },
+   "win": "Touch the wall first.",
+   "how": "Four strokes, from 50 to 1,500 metres. Championship pools are 50 metres long.",
+   "look": "Watch the turns: up to 15 metres under water are the fastest part of the race.",
+   "terms": [
+    {
+     "t": "Medley",
+     "d": "all four strokes in one race"
+    },
+    {
+     "t": "Split",
+     "d": "the time of each length"
+    },
+    {
+     "t": "Long course",
+     "d": "the 50 metre pool"
+    }
+   ],
+   "body": "World Aquatics",
+   "bodyUrl": "https://www.worldaquatics.com",
+   "leagues": [
+    {
+     "name": "World Aquatics Championships",
+     "slug": null
+    },
+    {
+     "name": "European Aquatics Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "open-water",
+   "name": "Open water swimming",
+   "group": "Water",
+   "symbol": "figure.open.water.swim",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "nuoto in acque libere"
+    ],
+    "es": [
+     "aguas abiertas"
+    ],
+    "fr": [
+     "nage en eau libre"
+    ],
+    "de": [
+     "Freiwasserschwimmen"
+    ],
+    "pt": [
+     "águas abertas"
+    ],
+    "en": [
+     "open water swimming"
+    ]
+   },
+   "win": "Finish first in sea, lake or river, over 3 to 10 km and sometimes much more.",
+   "how": "The Olympic race is 10 km, about two hours. Swimmers use each other’s wake, currents and elbows.",
+   "look": "Watch the feeding pontoon, where cups are handed out on long poles.",
+   "terms": [
+    {
+     "t": "Drafting",
+     "d": "swimming in another’s wake"
+    },
+    {
+     "t": "Buoy",
+     "d": "the corner where fights happen"
+    },
+    {
+     "t": "Feed",
+     "d": "a drink taken without stopping"
+    }
+   ],
+   "body": "World Aquatics",
+   "bodyUrl": "https://www.worldaquatics.com",
+   "leagues": [
+    {
+     "name": "Open Water World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "diving",
+   "name": "Diving",
+   "group": "Water",
+   "symbol": "figure.fall",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/diving/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "tuffi"
+    ],
+    "es": [
+     "saltos de trampolín"
+    ],
+    "fr": [
+     "plongeon"
+    ],
+    "de": [
+     "Wasserspringen"
+    ],
+    "pt": [
+     "saltos ornamentais"
+    ],
+    "en": [
+     "diving"
+    ]
+   },
+   "win": "Collect the best marks for dives from three or ten metres.",
+   "how": "Judges mark each dive out of ten, then the marks are multiplied by its difficulty.",
+   "look": "Watch the entry: the less splash, the better the dive.",
+   "terms": [
+    {
+     "t": "Pike",
+     "d": "bent at the hips with straight legs"
+    },
+    {
+     "t": "Tuck",
+     "d": "rolled into a ball"
+    },
+    {
+     "t": "Synchro",
+     "d": "two divers, one dive"
+    }
+   ],
+   "body": "World Aquatics",
+   "bodyUrl": "https://www.worldaquatics.com",
+   "leagues": [
+    {
+     "name": "Diving World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "artistic-swimming",
+   "name": "Artistic swimming",
+   "group": "Water",
+   "symbol": "figure.dance",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/synchronised-swimming/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "artistic swimming"
+    ],
+    "it": [
+     "nuoto artistico",
+     "nuoto sincronizzato"
+    ],
+    "es": [
+     "natación artística"
+    ],
+    "fr": [
+     "natation artistique"
+    ],
+    "de": [
+     "Synchronschwimmen"
+    ],
+    "pt": [
+     "nado artístico"
+    ]
+   },
+   "win": "Get the highest marks for a routine to music.",
+   "how": "Duets and teams declare every move in advance, and lose its value if the judges do not see it done.",
+   "look": "Watch the lifts: nobody may touch the floor of the pool.",
+   "terms": [
+    {
+     "t": "Hybrid",
+     "d": "a long sequence with legs in the air"
+    },
+    {
+     "t": "Eggbeater",
+     "d": "the kick that keeps them up"
+    },
+    {
+     "t": "Base mark",
+     "d": "what is left when a move fails"
+    }
+   ],
+   "body": "World Aquatics",
+   "bodyUrl": "https://www.worldaquatics.com",
+   "leagues": [
+    {
+     "name": "Artistic Swimming World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "water-polo",
+   "name": "Water polo",
+   "group": "Water",
+   "symbol": "figure.waterpolo",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/water-polo/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "pallanuoto"
+    ],
+    "es": [
+     "waterpolo"
+    ],
+    "fr": [
+     "water polo"
+    ],
+    "de": [
+     "Wasserball"
+    ],
+    "pt": [
+     "polo aquático"
+    ],
+    "en": [
+     "water polo"
+    ]
+   },
+   "win": "Score more goals over four quarters of eight minutes.",
+   "how": "Seven a side in deep water, one hand on the ball, and no touching the floor.",
+   "look": "Watch what happens under water: most of the wrestling is there.",
+   "terms": [
+    {
+     "t": "Man up",
+     "d": "attacking while an opponent is excluded"
+    },
+    {
+     "t": "Centre",
+     "d": "the attacker in front of goal"
+    },
+    {
+     "t": "Exclusion",
+     "d": "20 seconds or less out of play"
+    }
+   ],
+   "body": "World Aquatics",
+   "bodyUrl": "https://www.worldaquatics.com",
+   "leagues": [
+    {
+     "name": "Water Polo World Cup",
+     "slug": null
+    },
+    {
+     "name": "Champions League",
+     "slug": null
+    },
+    {
+     "name": "Serie A1",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rowing",
+   "name": "Rowing",
+   "group": "Water",
+   "symbol": "figure.outdoor.rowing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/rowing/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/rowing/rss",
+   "words": {
+    "it": [
+     "canottaggio"
+    ],
+    "es": [
+     "remo"
+    ],
+    "fr": [
+     "aviron"
+    ],
+    "de": [
+     "Rudern"
+    ],
+    "pt": [
+     "remo"
+    ],
+    "en": [
+     "rowing"
+    ]
+   },
+   "win": "Cover 2,000 metres first, facing backwards.",
+   "how": "Boats carry one, two, four or eight people, with one oar each or two.",
+   "look": "Watch the third quarter: that is where races are lost.",
+   "terms": [
+    {
+     "t": "Sculling",
+     "d": "rowing with two oars each"
+    },
+    {
+     "t": "Cox",
+     "d": "the one who steers and shouts"
+    },
+    {
+     "t": "Lightweight",
+     "d": "a class with a weight limit"
+    }
+   ],
+   "body": "World Rowing",
+   "bodyUrl": "https://worldrowing.com",
+   "leagues": [
+    {
+     "name": "World Rowing Cup",
+     "slug": null
+    },
+    {
+     "name": "World Rowing Championships",
+     "slug": null
+    },
+    {
+     "name": "The Boat Race",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "canoe-kayak",
+   "name": "Canoe and kayak",
+   "group": "Water",
+   "symbol": "figure.outdoor.rowing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/canoeing/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "canoe",
+     "kayak"
+    ],
+    "it": [
+     "canoa",
+     "kayak"
+    ],
+    "es": [
+     "piragüismo"
+    ],
+    "fr": [
+     "canoë kayak"
+    ],
+    "de": [
+     "Kanu"
+    ],
+    "pt": [
+     "canoagem"
+    ]
+   },
+   "win": "Paddle fastest on flat water, or cleanest through rapids.",
+   "how": "In sprint, boats race side by side over 200 to 1,000 metres. In slalom they go one at a time through hanging gates.",
+   "look": "Watch the green and red gates: red must be passed going upstream.",
+   "terms": [
+    {
+     "t": "Canoe",
+     "d": "one blade, kneeling"
+    },
+    {
+     "t": "Kayak",
+     "d": "two blades, sitting"
+    },
+    {
+     "t": "Gate touch",
+     "d": "two seconds added"
+    }
+   ],
+   "body": "International Canoe Federation",
+   "bodyUrl": "https://www.canoeicf.com",
+   "leagues": [
+    {
+     "name": "ICF Canoe Sprint World Cup",
+     "slug": null
+    },
+    {
+     "name": "Canoe Slalom World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "sailing",
+   "name": "Sailing",
+   "group": "Water",
+   "symbol": "sailboat",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/sailing/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/sailing/rss",
+   "words": {
+    "en": [
+     "sailing",
+     "america’s cup"
+    ],
+    "it": [
+     "vela"
+    ],
+    "es": [
+     "vela"
+    ],
+    "fr": [
+     "voile"
+    ],
+    "de": [
+     "Segeln"
+    ],
+    "pt": [
+     "vela"
+    ]
+   },
+   "win": "Round the marks in the right order, first.",
+   "how": "Boats cannot sail straight into the wind, so they zigzag. In a series the lowest total of places wins.",
+   "look": "Watch the start: crossing the line early means going back.",
+   "terms": [
+    {
+     "t": "Tack",
+     "d": "turning the bow through the wind"
+    },
+    {
+     "t": "Foil",
+     "d": "the wing that lifts the hull out of the water"
+    },
+    {
+     "t": "Dirty air",
+     "d": "the bad wind behind a rival"
+    }
+   ],
+   "body": "World Sailing",
+   "bodyUrl": "https://www.sailing.org",
+   "leagues": [
+    {
+     "name": "America’s Cup",
+     "slug": null
+    },
+    {
+     "name": "SailGP",
+     "slug": null
+    },
+    {
+     "name": "Vendée Globe",
+     "slug": null
+    },
+    {
+     "name": "The Ocean Race",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "surfing",
+   "name": "Surfing",
+   "group": "Water",
+   "symbol": "figure.surfing",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/sport/surfing/rss",
+   "words": {
+    "it": [
+     "surf"
+    ],
+    "es": [
+     "surf"
+    ],
+    "fr": [
+     "surf"
+    ],
+    "de": [
+     "Surfen"
+    ],
+    "pt": [
+     "surfe"
+    ],
+    "en": [
+     "surfing"
+    ]
+   },
+   "win": "Get the highest total from your two best waves.",
+   "how": "Heats last about half an hour. Judges mark each wave out of ten for difficulty, variety and power.",
+   "look": "Watch the waiting: choosing the right wave is half the skill.",
+   "terms": [
+    {
+     "t": "Barrel",
+     "d": "riding inside the breaking wave"
+    },
+    {
+     "t": "Priority",
+     "d": "the right to take the next wave"
+    },
+    {
+     "t": "Goofy",
+     "d": "right foot forward"
+    }
+   ],
+   "body": "World Surf League",
+   "bodyUrl": "https://www.worldsurfleague.com",
+   "leagues": [
+    {
+     "name": "Championship Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "freediving",
+   "name": "Freediving",
+   "group": "Water",
+   "symbol": "water.waves.and.arrow.down",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "apnea"
+    ],
+    "es": [
+     "apnea"
+    ],
+    "fr": [
+     "apnée"
+    ],
+    "de": [
+     "Apnoetauchen"
+    ],
+    "pt": [
+     "mergulho livre"
+    ],
+    "en": [
+     "freediving"
+    ]
+   },
+   "win": "Go deepest, furthest or longest on one breath.",
+   "how": "Divers announce a depth in advance and must bring back a tag to prove it.",
+   "look": "Watch the last ten metres on the way up: that is where blackouts happen.",
+   "terms": [
+    {
+     "t": "Static",
+     "d": "holding your breath without moving"
+    },
+    {
+     "t": "Constant weight",
+     "d": "down and up with the same weight"
+    },
+    {
+     "t": "Surface protocol",
+     "d": "the signs you must give to show you are well"
+    }
+   ],
+   "body": "AIDA",
+   "bodyUrl": "https://www.aidainternational.org",
+   "leagues": [
+    {
+     "name": "AIDA World Championship",
+     "slug": null
+    },
+    {
+     "name": "Vertical Blue",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "alpine-skiing",
+   "name": "Alpine skiing",
+   "group": "Snow and ice",
+   "symbol": "figure.skiing.downhill",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/winter-sports/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/skiing/rss",
+   "words": {
+    "en": [
+     "alpine skiing",
+     "ski world cup"
+    ],
+    "it": [
+     "sci alpino"
+    ],
+    "es": [
+     "esquí alpino"
+    ],
+    "fr": [
+     "ski alpin"
+    ],
+    "de": [
+     "Ski alpin"
+    ],
+    "pt": [
+     "esqui alpino"
+    ]
+   },
+   "win": "Reach the bottom fastest without missing a gate.",
+   "how": "Downhill and super G are one run at up to 150 km an hour. Slalom and giant slalom are two runs, added together.",
+   "look": "Watch the split times: green means ahead, red behind.",
+   "terms": [
+    {
+     "t": "Gate",
+     "d": "the poles to ski between"
+    },
+    {
+     "t": "Bib number",
+     "d": "early starters get the best snow"
+    },
+    {
+     "t": "Overall",
+     "d": "the World Cup for all events together"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "FIS Alpine World Cup",
+     "slug": null
+    },
+    {
+     "name": "Alpine World Ski Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "cross-country",
+   "name": "Cross country skiing",
+   "group": "Snow and ice",
+   "symbol": "figure.skiing.crosscountry",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "cross country skiing"
+    ],
+    "it": [
+     "sci di fondo"
+    ],
+    "es": [
+     "esquí de fondo"
+    ],
+    "fr": [
+     "ski de fond"
+    ],
+    "de": [
+     "Langlauf"
+    ],
+    "pt": [
+     "esqui cross country"
+    ]
+   },
+   "win": "Ski up to 50 km first.",
+   "how": "Two styles: classic, in straight tracks, and skating. Races start together, in pursuit, or one by one.",
+   "look": "Watch the wax: a team that gets it wrong has lost before the start.",
+   "terms": [
+    {
+     "t": "Double poling",
+     "d": "pushing with both arms and no kick"
+    },
+    {
+     "t": "Skiathlon",
+     "d": "both styles in one race"
+    },
+    {
+     "t": "Relay",
+     "d": "four skiers, one team"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "Tour de Ski",
+     "slug": null
+    },
+    {
+     "name": "FIS Cross Country World Cup",
+     "slug": null
+    },
+    {
+     "name": "Marcialonga",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "ski-jumping",
+   "name": "Ski jumping",
+   "group": "Snow and ice",
+   "symbol": "figure.skiing.downhill",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "salto con gli sci"
+    ],
+    "es": [
+     "saltos de esquí"
+    ],
+    "fr": [
+     "saut à ski"
+    ],
+    "de": [
+     "Skispringen"
+    ],
+    "pt": [
+     "salto de esqui"
+    ],
+    "en": [
+     "ski jumping"
+    ]
+   },
+   "win": "Jump furthest, with the best style.",
+   "how": "Points come from distance and from five judges, then are corrected for wind and starting height.",
+   "look": "Watch the take off: a tenth of a second too late costs ten metres.",
+   "terms": [
+    {
+     "t": "K point",
+     "d": "the distance worth 60 points"
+    },
+    {
+     "t": "Telemark",
+     "d": "landing with one foot forward"
+    },
+    {
+     "t": "Gate",
+     "d": "the bar they start from"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "Four Hills Tournament",
+     "slug": null
+    },
+    {
+     "name": "FIS Ski Jumping World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "nordic-combined",
+   "name": "Nordic combined",
+   "group": "Snow and ice",
+   "symbol": "figure.skiing.crosscountry",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "combinata nordica"
+    ],
+    "es": [
+     "combinada nórdica"
+    ],
+    "fr": [
+     "combiné nordique"
+    ],
+    "de": [
+     "Nordische Kombination"
+    ],
+    "pt": [
+     "combinado nórdico"
+    ],
+    "en": [
+     "nordic combined"
+    ]
+   },
+   "win": "Jump far, then finish first in a ski race of up to 10 km.",
+   "how": "The best jumper starts first, and the others chase with the gaps they earned on the hill.",
+   "look": "Watch the chasers: they often work together until the last hill.",
+   "terms": [
+    {
+     "t": "Gundersen",
+     "d": "the staggered start"
+    },
+    {
+     "t": "Compact race",
+     "d": "smaller gaps from the jump"
+    },
+    {
+     "t": "Mass start",
+     "d": "the race first, the jump after"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "FIS Nordic Combined World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "biathlon",
+   "name": "Biathlon",
+   "group": "Snow and ice",
+   "symbol": "target",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "biathlon"
+    ],
+    "es": [
+     "biatlón"
+    ],
+    "fr": [
+     "biathlon"
+    ],
+    "de": [
+     "Biathlon"
+    ],
+    "pt": [
+     "biatlo"
+    ],
+    "en": [
+     "biathlon"
+    ]
+   },
+   "win": "Ski fast, then shoot straight with a racing heart.",
+   "how": "Skiers stop two or four times to hit five targets, lying or standing. A miss costs a 150 metre penalty loop, or a minute.",
+   "look": "Watch the last standing shoot: whole races turn there.",
+   "terms": [
+    {
+     "t": "Prone",
+     "d": "shooting lying down"
+    },
+    {
+     "t": "Penalty loop",
+     "d": "150 extra metres for a miss"
+    },
+    {
+     "t": "Pursuit",
+     "d": "starting with the gaps of the last race"
+    }
+   ],
+   "body": "IBU",
+   "bodyUrl": "https://www.biathlonworld.com",
+   "leagues": [
+    {
+     "name": "IBU World Cup",
+     "slug": null
+    },
+    {
+     "name": "Biathlon World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "freestyle-skiing",
+   "name": "Freestyle skiing",
+   "group": "Snow and ice",
+   "symbol": "figure.skiing.downhill",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "freestyle sci"
+    ],
+    "es": [
+     "esquí acrobático"
+    ],
+    "fr": [
+     "ski freestyle"
+    ],
+    "de": [
+     "Ski Freestyle"
+    ],
+    "pt": [
+     "esqui estilo livre"
+    ],
+    "en": [
+     "freestyle skiing"
+    ]
+   },
+   "win": "Win the judges, or a race of four side by side.",
+   "how": "Halfpipe, slopestyle, big air, moguls and aerials are judged. Ski cross is a race over jumps.",
+   "look": "Watch the landings: a perfect trick with a hand on the snow is not perfect.",
+   "terms": [
+    {
+     "t": "Moguls",
+     "d": "the field of bumps"
+    },
+    {
+     "t": "Cork",
+     "d": "an off axis spin"
+    },
+    {
+     "t": "Switch",
+     "d": "landing or starting backwards"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "FIS Freestyle World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "snowboarding",
+   "name": "Snowboarding",
+   "group": "Snow and ice",
+   "symbol": "figure.snowboarding",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/sport/snowboarding/rss",
+   "words": {
+    "it": [
+     "snowboard"
+    ],
+    "es": [
+     "snowboard"
+    ],
+    "fr": [
+     "snowboard"
+    ],
+    "de": [
+     "Snowboard"
+    ],
+    "pt": [
+     "snowboard"
+    ],
+    "en": [
+     "snowboarding"
+    ]
+   },
+   "win": "Beat the judges, the clock or the rider beside you.",
+   "how": "Halfpipe, slopestyle and big air are judged. Parallel slalom and snowboard cross are races.",
+   "look": "Watch the height out of the pipe: seven metres is normal at the top.",
+   "terms": [
+    {
+     "t": "McTwist",
+     "d": "a flip with a turn and a half"
+    },
+    {
+     "t": "Regular",
+     "d": "left foot forward"
+    },
+    {
+     "t": "Best trick",
+     "d": "one attempt, one mark"
+    }
+   ],
+   "body": "FIS",
+   "bodyUrl": "https://www.fis-ski.com",
+   "leagues": [
+    {
+     "name": "FIS Snowboard World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "ski-mountaineering",
+   "name": "Ski mountaineering",
+   "group": "Snow and ice",
+   "symbol": "mountain.2",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "scialpinismo"
+    ],
+    "es": [
+     "esquí de montaña"
+    ],
+    "fr": [
+     "ski alpinisme"
+    ],
+    "de": [
+     "Skibergsteigen"
+    ],
+    "pt": [
+     "esqui de montanha"
+    ],
+    "en": [
+     "ski mountaineering"
+    ]
+   },
+   "win": "Climb a mountain on skis and ski down it, first.",
+   "how": "Skins under the skis grip on the way up and come off for the descent. It became an Olympic sport at Milan Cortina 2026.",
+   "look": "Watch the changes: tearing off the skins takes seconds, or ruins the race.",
+   "terms": [
+    {
+     "t": "Skins",
+     "d": "the strips that grip the snow"
+    },
+    {
+     "t": "Bootpack",
+     "d": "climbing with skis on the back"
+    },
+    {
+     "t": "Sprint",
+     "d": "one lap of about three minutes"
+    }
+   ],
+   "body": "ISMF",
+   "bodyUrl": "https://www.ismf-ski.com",
+   "leagues": [
+    {
+     "name": "ISMF World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "figure-skating",
+   "name": "Figure skating",
+   "group": "Snow and ice",
+   "symbol": "figure.ice.skating",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "pattinaggio artistico",
+     "pattinaggio di figura"
+    ],
+    "es": [
+     "patinaje artístico"
+    ],
+    "fr": [
+     "patinage artistique"
+    ],
+    "de": [
+     "Eiskunstlauf"
+    ],
+    "pt": [
+     "patinação artística"
+    ],
+    "en": [
+     "figure skating"
+    ]
+   },
+   "win": "Get the most points over a short and a free programme.",
+   "how": "Each jump, spin and step has a value, and judges add marks for how well it is done and for the skating itself.",
+   "look": "Watch the edge at take off: it names the jump.",
+   "terms": [
+    {
+     "t": "Axel",
+     "d": "the jump that starts forwards, with an extra half turn"
+    },
+    {
+     "t": "Quad",
+     "d": "four turns in the air"
+    },
+    {
+     "t": "Kiss and cry",
+     "d": "where skaters wait for the marks"
+    }
+   ],
+   "body": "ISU",
+   "bodyUrl": "https://www.isu.org",
+   "leagues": [
+    {
+     "name": "ISU Grand Prix",
+     "slug": null
+    },
+    {
+     "name": "World Figure Skating Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "speed-skating",
+   "name": "Speed skating",
+   "group": "Snow and ice",
+   "symbol": "figure.ice.skating",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "pattinaggio di velocità"
+    ],
+    "es": [
+     "patinaje de velocidad"
+    ],
+    "fr": [
+     "patinage de vitesse"
+    ],
+    "de": [
+     "Eisschnelllauf"
+    ],
+    "pt": [
+     "patinação de velocidade"
+    ],
+    "en": [
+     "speed skating"
+    ]
+   },
+   "win": "Be fastest around a 400 metre oval.",
+   "how": "Two skaters go at a time and change lanes each lap, but both race the clock. Distances run from 500 to 10,000 metres.",
+   "look": "Watch the lap times rather than the pair: they are the real race.",
+   "terms": [
+    {
+     "t": "Clap skate",
+     "d": "the blade that opens at the heel"
+    },
+    {
+     "t": "Mass start",
+     "d": "everyone together"
+    },
+    {
+     "t": "Crossing",
+     "d": "where the lanes change"
+    }
+   ],
+   "body": "ISU",
+   "bodyUrl": "https://www.isu.org",
+   "leagues": [
+    {
+     "name": "ISU Speed Skating World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "short-track",
+   "name": "Short track",
+   "group": "Snow and ice",
+   "symbol": "figure.ice.skating",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "short track"
+    ],
+    "es": [
+     "patinaje en pista corta"
+    ],
+    "fr": [
+     "short track"
+    ],
+    "de": [
+     "Shorttrack"
+    ],
+    "pt": [
+     "patinação em pista curta"
+    ],
+    "en": [
+     "short track"
+    ]
+   },
+   "win": "Cross the line first on a tight oval of 111 metres.",
+   "how": "Four to six skaters race together, so passing, pushing and falling are part of it.",
+   "look": "Watch the judges after the finish: a penalty can change the podium.",
+   "terms": [
+    {
+     "t": "Relay",
+     "d": "teammates push each other into the race"
+    },
+    {
+     "t": "Advance",
+     "d": "moving on because you were impeded"
+    },
+    {
+     "t": "Blade lunge",
+     "d": "kicking the skate over the line"
+    }
+   ],
+   "body": "ISU",
+   "bodyUrl": "https://www.isu.org",
+   "leagues": [
+    {
+     "name": "ISU Short Track World Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "ice-hockey",
+   "name": "Ice hockey",
+   "group": "Snow and ice",
+   "symbol": "hockey.puck",
+   "data": "nhl",
+   "bbc": "https://feeds.bbci.co.uk/sport/ice-hockey/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/nhl/rss",
+   "words": {
+    "en": [
+     "ice hockey",
+     "nhl"
+    ],
+    "it": [
+     "hockey su ghiaccio"
+    ],
+    "es": [
+     "hockey sobre hielo"
+    ],
+    "fr": [
+     "hockey sur glace"
+    ],
+    "de": [
+     "Eishockey"
+    ],
+    "pt": [
+     "hóquei no gelo"
+    ]
+   },
+   "win": "Score more goals over three periods of 20 minutes.",
+   "how": "Five skaters and a goalkeeper, changed on the fly every 45 seconds or so. Fouls cost minutes in the box.",
+   "look": "Watch the power play: a fifth of attacks with one more man end in a goal.",
+   "terms": [
+    {
+     "t": "Power play",
+     "d": "one player more after a penalty"
+    },
+    {
+     "t": "Icing",
+     "d": "clearing the puck too far"
+    },
+    {
+     "t": "Hat trick",
+     "d": "three goals by one player"
+    }
+   ],
+   "body": "IIHF",
+   "bodyUrl": "https://www.iihf.com",
+   "leagues": [
+    {
+     "name": "NHL",
+     "slug": null
+    },
+    {
+     "name": "Stanley Cup",
+     "slug": null
+    },
+    {
+     "name": "Champions Hockey League",
+     "slug": null
+    },
+    {
+     "name": "Ice Hockey World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "curling",
+   "name": "Curling",
+   "group": "Snow and ice",
+   "symbol": "figure.curling",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "curling"
+    ],
+    "es": [
+     "curling"
+    ],
+    "fr": [
+     "curling"
+    ],
+    "de": [
+     "Curling"
+    ],
+    "pt": [
+     "curling"
+    ],
+    "en": [
+     "curling"
+    ]
+   },
+   "win": "Put more stones nearest the centre over ten ends.",
+   "how": "Two teams slide eight stones each per end. Only the side with the closest stone scores, one point for each stone nearer than the other side’s best.",
+   "look": "Watch the sweepers: brushing makes the stone run further and straighter.",
+   "terms": [
+    {
+     "t": "Hammer",
+     "d": "the last stone of an end"
+    },
+    {
+     "t": "House",
+     "d": "the target"
+    },
+    {
+     "t": "Skip",
+     "d": "the captain who reads the ice"
+    }
+   ],
+   "body": "World Curling",
+   "bodyUrl": "https://worldcurling.org",
+   "leagues": [
+    {
+     "name": "World Curling Championships",
+     "slug": null
+    },
+    {
+     "name": "European Curling Championships",
+     "slug": null
+    },
+    {
+     "name": "Grand Slam of Curling",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "bobsleigh",
+   "name": "Bobsleigh",
+   "group": "Snow and ice",
+   "symbol": "snowflake",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "bob"
+    ],
+    "es": [
+     "bobsleigh"
+    ],
+    "fr": [
+     "bobsleigh"
+    ],
+    "de": [
+     "Bobsport"
+    ],
+    "pt": [
+     "bobsled"
+    ],
+    "en": [
+     "bobsleigh"
+    ]
+   },
+   "win": "Have the lowest total time over two or four runs.",
+   "how": "Two or four athletes push, jump in and steer down an ice channel at up to 150 km an hour.",
+   "look": "Watch the start: a tenth lost there is three at the bottom.",
+   "terms": [
+    {
+     "t": "Pilot",
+     "d": "the one who steers"
+    },
+    {
+     "t": "Brakeman",
+     "d": "the last to jump in"
+    },
+    {
+     "t": "Monobob",
+     "d": "one woman alone"
+    }
+   ],
+   "body": "IBSF",
+   "bodyUrl": "https://www.ibsf.org",
+   "leagues": [
+    {
+     "name": "IBSF World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "skeleton",
+   "name": "Skeleton",
+   "group": "Snow and ice",
+   "symbol": "snowflake",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "skeleton"
+    ],
+    "es": [
+     "skeleton"
+    ],
+    "fr": [
+     "skeleton"
+    ],
+    "de": [
+     "Skeleton"
+    ],
+    "pt": [
+     "skeleton"
+    ],
+    "en": [
+     "skeleton"
+    ]
+   },
+   "win": "Go down an ice channel head first, fastest.",
+   "how": "One athlete, face down, steers with the shoulders and knees. There are no brakes.",
+   "look": "Watch the head: a chin a finger above the ice is slower.",
+   "terms": [
+    {
+     "t": "Load",
+     "d": "jumping on after the sprint"
+    },
+    {
+     "t": "Runners",
+     "d": "the steel tubes under the sled"
+    },
+    {
+     "t": "G force",
+     "d": "up to five times your own weight"
+    }
+   ],
+   "body": "IBSF",
+   "bodyUrl": "https://www.ibsf.org",
+   "leagues": [
+    {
+     "name": "IBSF World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "luge",
+   "name": "Luge",
+   "group": "Snow and ice",
+   "symbol": "snowflake",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "slittino"
+    ],
+    "es": [
+     "luge"
+    ],
+    "fr": [
+     "luge"
+    ],
+    "de": [
+     "Rodeln"
+    ],
+    "pt": [
+     "luge"
+    ],
+    "en": [
+     "luge"
+    ]
+   },
+   "win": "Go down an ice channel feet first, fastest.",
+   "how": "The most precise sport on ice, timed to the thousandth of a second. There are singles, doubles and a relay.",
+   "look": "Watch nothing move: the best runs look still.",
+   "terms": [
+    {
+     "t": "Paddling",
+     "d": "pushing off the ice with spiked gloves"
+    },
+    {
+     "t": "Touch pad",
+     "d": "what opens the gate in the relay"
+    },
+    {
+     "t": "Kufen",
+     "d": "the runners steered by the calves"
+    }
+   ],
+   "body": "FIL",
+   "bodyUrl": "https://www.fil-luge.org",
+   "leagues": [
+    {
+     "name": "Luge World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "formula-1",
+   "name": "Formula 1",
+   "group": "Engines",
+   "symbol": "flag.checkered",
+   "data": "jolpica",
+   "bbc": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/formulaone/rss",
+   "words": {
+    "en": [
+     "formula 1",
+     "f1",
+     "grand prix"
+    ],
+    "it": [
+     "Formula 1",
+     "Ferrari"
+    ],
+    "es": [
+     "Fórmula 1"
+    ],
+    "fr": [
+     "Formule 1"
+    ],
+    "de": [
+     "Formel 1"
+    ],
+    "pt": [
+     "Fórmula 1"
+    ]
+   },
+   "win": "Score the most points over the season. A win is worth 25.",
+   "how": "Two cars in each team. Qualifying sets the starting order, and in a dry race every car must use at least two kinds of tyre.",
+   "look": "Watch the gap to the car behind: about 20 seconds is what a pit stop costs.",
+   "terms": [
+    {
+     "t": "Undercut",
+     "d": "stopping first to gain time on new tyres"
+    },
+    {
+     "t": "Safety car",
+     "d": "the car that slows everyone after an accident"
+    },
+    {
+     "t": "Parc fermé",
+     "d": "when the cars may no longer be changed"
+    }
+   ],
+   "body": "FIA",
+   "bodyUrl": "https://www.fia.com",
+   "leagues": [
+    {
+     "name": "Formula 1 World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "formula-e",
+   "name": "Formula E",
+   "group": "Engines",
+   "symbol": "bolt.car",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "Formula E"
+    ],
+    "es": [
+     "Fórmula E"
+    ],
+    "fr": [
+     "Formule E"
+    ],
+    "de": [
+     "Formel E"
+    ],
+    "pt": [
+     "Fórmula E"
+    ],
+    "en": [
+     "formula e"
+    ]
+   },
+   "win": "Win a city race with a battery that must last to the end.",
+   "how": "Electric cars on street circuits. Drivers save energy as they race and may use bursts of extra power.",
+   "look": "Watch the energy figures: the leader is often the one who has spent too much.",
+   "terms": [
+    {
+     "t": "Attack mode",
+     "d": "extra power, reached by leaving the ideal line"
+    },
+    {
+     "t": "Regeneration",
+     "d": "braking that charges the battery"
+    },
+    {
+     "t": "Slipstream",
+     "d": "the pack that saves everyone energy"
+    }
+   ],
+   "body": "FIA Formula E",
+   "bodyUrl": "https://www.fiaformulae.com",
+   "leagues": [
+    {
+     "name": "Formula E World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "indycar",
+   "name": "IndyCar",
+   "group": "Engines",
+   "symbol": "flag.checkered",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "IndyCar"
+    ],
+    "es": [
+     "IndyCar"
+    ],
+    "fr": [
+     "IndyCar"
+    ],
+    "de": [
+     "IndyCar"
+    ],
+    "pt": [
+     "Fórmula Indy"
+    ],
+    "en": [
+     "indycar"
+    ]
+   },
+   "win": "Score the most points on ovals, streets and road courses.",
+   "how": "The Indianapolis 500 is its heart: 200 laps, with speeds above 350 km an hour.",
+   "look": "Watch the pit lane: on an oval one slow stop can cost a lap.",
+   "terms": [
+    {
+     "t": "Oval",
+     "d": "a circuit that only turns left"
+    },
+    {
+     "t": "Push to pass",
+     "d": "a button for extra power"
+    },
+    {
+     "t": "Yellow",
+     "d": "racing stops after an accident"
+    }
+   ],
+   "body": "IndyCar",
+   "bodyUrl": "https://www.indycar.com",
+   "leagues": [
+    {
+     "name": "IndyCar Series",
+     "slug": null
+    },
+    {
+     "name": "Indianapolis 500",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "nascar",
+   "name": "NASCAR",
+   "group": "Engines",
+   "symbol": "flag.checkered",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "Nascar"
+    ],
+    "es": [
+     "NASCAR"
+    ],
+    "fr": [
+     "Nascar"
+    ],
+    "de": [
+     "Nascar"
+    ],
+    "pt": [
+     "Nascar"
+    ],
+    "en": [
+     "nascar"
+    ]
+   },
+   "win": "Score the most points when it counts: the last ten races decide the title.",
+   "how": "Heavy cars race inches apart on ovals, for three hours and more.",
+   "look": "Watch the draft: two cars in line go faster than one.",
+   "terms": [
+    {
+     "t": "Drafting",
+     "d": "racing nose to tail"
+    },
+    {
+     "t": "Stage",
+     "d": "a part of the race with its own points"
+    },
+    {
+     "t": "Superspeedway",
+     "d": "the longest and fastest ovals"
+    }
+   ],
+   "body": "NASCAR",
+   "bodyUrl": "https://www.nascar.com",
+   "leagues": [
+    {
+     "name": "NASCAR Cup Series",
+     "slug": null
+    },
+    {
+     "name": "Daytona 500",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "endurance-racing",
+   "name": "Endurance racing",
+   "group": "Engines",
+   "symbol": "flag.checkered",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "le mans",
+     "world endurance championship"
+    ],
+    "it": [
+     "Le Mans",
+     "Wec"
+    ],
+    "es": [
+     "Le Mans",
+     "WEC"
+    ],
+    "fr": [
+     "24 Heures du Mans",
+     "WEC"
+    ],
+    "de": [
+     "Le Mans",
+     "WEC"
+    ],
+    "pt": [
+     "Le Mans",
+     "WEC"
+    ]
+   },
+   "win": "Cover the most distance in 6, 8 or 24 hours.",
+   "how": "Three drivers share a car. Fast prototypes and slower road based cars race together.",
+   "look": "Watch Le Mans at dawn: that is when tired crews make mistakes.",
+   "terms": [
+    {
+     "t": "Hypercar",
+     "d": "the top class"
+    },
+    {
+     "t": "Stint",
+     "d": "one turn at the wheel"
+    },
+    {
+     "t": "Balance of performance",
+     "d": "weight and power set so different cars can compete"
+    }
+   ],
+   "body": "FIA WEC",
+   "bodyUrl": "https://www.fiawec.com",
+   "leagues": [
+    {
+     "name": "FIA World Endurance Championship",
+     "slug": null
+    },
+    {
+     "name": "24 Hours of Le Mans",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rally",
+   "name": "Rally",
+   "group": "Engines",
+   "symbol": "car.side",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "wrc",
+     "rally"
+    ],
+    "it": [
+     "rally",
+     "Wrc"
+    ],
+    "es": [
+     "rally",
+     "WRC"
+    ],
+    "fr": [
+     "rallye",
+     "WRC"
+    ],
+    "de": [
+     "Rallye",
+     "WRC"
+    ],
+    "pt": [
+     "rali",
+     "WRC"
+    ]
+   },
+   "win": "Have the lowest total time over three days of closed roads.",
+   "how": "Cars start one by one on gravel, asphalt, snow or ice. A co driver reads out every bend from notes.",
+   "look": "Watch the road order: on gravel the first car sweeps the road for the others.",
+   "terms": [
+    {
+     "t": "Special stage",
+     "d": "a timed stretch of closed road"
+    },
+    {
+     "t": "Pace notes",
+     "d": "the bends, written as code"
+    },
+    {
+     "t": "Power stage",
+     "d": "the last one, with extra points"
+    }
+   ],
+   "body": "WRC",
+   "bodyUrl": "https://www.wrc.com",
+   "leagues": [
+    {
+     "name": "World Rally Championship",
+     "slug": null
+    },
+    {
+     "name": "Dakar Rally",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "motogp",
+   "name": "MotoGP",
+   "group": "Engines",
+   "symbol": "motorcycle",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/motorsport/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "motogp"
+    ],
+    "it": [
+     "MotoGP",
+     "Bagnaia",
+     "Ducati"
+    ],
+    "es": [
+     "MotoGP"
+    ],
+    "fr": [
+     "MotoGP"
+    ],
+    "de": [
+     "MotoGP"
+    ],
+    "pt": [
+     "MotoGP"
+    ]
+   },
+   "win": "Score the most points over the season. A Sunday win is worth 25.",
+   "how": "A short race on Saturday and a long one on Sunday, on bikes that reach 360 km an hour and lean until elbows touch the ground.",
+   "look": "Watch the braking points: most passes happen in the last metres before a bend.",
+   "terms": [
+    {
+     "t": "Sprint",
+     "d": "the Saturday race, for half the points"
+    },
+    {
+     "t": "High side",
+     "d": "being thrown over the bike"
+    },
+    {
+     "t": "Long lap",
+     "d": "a penalty ridden on a longer line"
+    }
+   ],
+   "body": "MotoGP",
+   "bodyUrl": "https://www.motogp.com",
+   "leagues": [
+    {
+     "name": "MotoGP World Championship",
+     "slug": null
+    },
+    {
+     "name": "Moto2",
+     "slug": null
+    },
+    {
+     "name": "Moto3",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "superbike",
+   "name": "Superbikes",
+   "group": "Engines",
+   "symbol": "motorcycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "superbike",
+     "worldsbk"
+    ],
+    "it": [
+     "Superbike"
+    ],
+    "es": [
+     "Superbike"
+    ],
+    "fr": [
+     "Superbike"
+    ],
+    "de": [
+     "Superbike"
+    ],
+    "pt": [
+     "Superbike"
+    ]
+   },
+   "win": "Score the most points in three races a weekend.",
+   "how": "The bikes are tuned versions of ones you can buy.",
+   "look": "Watch the short Sunday race: it decides who starts at the front later.",
+   "terms": [
+    {
+     "t": "Superpole",
+     "d": "the session for the starting order"
+    },
+    {
+     "t": "Homologation",
+     "d": "proof that the bike is on sale"
+    },
+    {
+     "t": "Slick",
+     "d": "a tyre without grooves"
+    }
+   ],
+   "body": "WorldSBK",
+   "bodyUrl": "https://www.worldsbk.com",
+   "leagues": [
+    {
+     "name": "WorldSBK",
+     "slug": null
+    },
+    {
+     "name": "Isle of Man TT",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "motocross",
+   "name": "Motocross",
+   "group": "Engines",
+   "symbol": "motorcycle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "motocross"
+    ],
+    "es": [
+     "motocross"
+    ],
+    "fr": [
+     "motocross"
+    ],
+    "de": [
+     "Motocross"
+    ],
+    "pt": [
+     "motocross"
+    ],
+    "en": [
+     "motocross"
+    ]
+   },
+   "win": "Add up the best results of two races on dirt.",
+   "how": "Forty riders start side by side towards one bend. A race lasts half an hour and two laps.",
+   "look": "Watch the first bend: from tenth place there is no easy way back.",
+   "terms": [
+    {
+     "t": "Holeshot",
+     "d": "being first at the first bend"
+    },
+    {
+     "t": "Whoops",
+     "d": "a row of bumps"
+    },
+    {
+     "t": "Scrub",
+     "d": "staying low over a jump"
+    }
+   ],
+   "body": "MXGP",
+   "bodyUrl": "https://www.mxgp.com",
+   "leagues": [
+    {
+     "name": "MXGP",
+     "slug": null
+    },
+    {
+     "name": "Supercross",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "boxing",
+   "name": "Boxing",
+   "group": "Combat",
+   "symbol": "figure.boxing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/boxing/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/boxing/rss",
+   "words": {
+    "it": [
+     "boxe",
+     "pugilato"
+    ],
+    "es": [
+     "boxeo"
+    ],
+    "fr": [
+     "boxe"
+    ],
+    "de": [
+     "Boxen"
+    ],
+    "pt": [
+     "boxe"
+    ],
+    "en": [
+     "boxing"
+    ]
+   },
+   "win": "Stop the opponent, or win more rounds for the judges.",
+   "how": "Professional title fights last twelve rounds of three minutes, and the winner of a round usually gets ten points against nine.",
+   "look": "Watch the feet: who controls the middle of the ring chooses the fight.",
+   "terms": [
+    {
+     "t": "Jab",
+     "d": "the straight punch of the front hand"
+    },
+    {
+     "t": "TKO",
+     "d": "the referee stops the fight"
+    },
+    {
+     "t": "Split decision",
+     "d": "the judges disagree"
+    }
+   ],
+   "body": "World Boxing",
+   "bodyUrl": "https://worldboxing.org",
+   "leagues": [
+    {
+     "name": "World title fights",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "name": "Mixed martial arts",
+   "group": "Combat",
+   "symbol": "figure.kickboxing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/mixed-martial-arts/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/ufc/rss",
+   "words": {
+    "en": [
+     "mma",
+     "ufc"
+    ],
+    "it": [
+     "Ufc",
+     "Mma"
+    ],
+    "es": [
+     "UFC",
+     "MMA"
+    ],
+    "fr": [
+     "MMA",
+     "UFC"
+    ],
+    "de": [
+     "MMA",
+     "UFC"
+    ],
+    "pt": [
+     "UFC",
+     "MMA"
+    ]
+   },
+   "win": "Win by knockout, by submission or on points.",
+   "how": "Three rounds of five minutes, five for a title. Punches, kicks, throws and holds are all allowed, standing or on the ground.",
+   "look": "Watch the fence: that is where wrestlers tire a striker out.",
+   "terms": [
+    {
+     "t": "Submission",
+     "d": "making the other give up"
+    },
+    {
+     "t": "Takedown",
+     "d": "bringing the fight to the ground"
+    },
+    {
+     "t": "Rear naked choke",
+     "d": "the most common hold to end it"
+    }
+   ],
+   "body": "IMMAF",
+   "bodyUrl": "https://immaf.org",
+   "leagues": [
+    {
+     "name": "UFC",
+     "slug": null
+    },
+    {
+     "name": "PFL",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "judo",
+   "name": "Judo",
+   "group": "Combat",
+   "symbol": "figure.martial.arts",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/judo/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "judo"
+    ],
+    "es": [
+     "judo"
+    ],
+    "fr": [
+     "judo"
+    ],
+    "de": [
+     "Judo"
+    ],
+    "pt": [
+     "judô"
+    ],
+    "en": [
+     "judo"
+    ]
+   },
+   "win": "Throw the opponent flat on the back.",
+   "how": "A clean throw, a hold of 20 seconds or a submission ends the match at once. Otherwise it lasts four minutes, then goes on until someone scores.",
+   "look": "Watch the hands: the fight for the grip comes before every throw.",
+   "terms": [
+    {
+     "t": "Ippon",
+     "d": "the full point that ends it"
+    },
+    {
+     "t": "Waza ari",
+     "d": "half of that"
+    },
+    {
+     "t": "Golden score",
+     "d": "extra time, the first score wins"
+    }
+   ],
+   "body": "IJF",
+   "bodyUrl": "https://www.ijf.org",
+   "leagues": [
+    {
+     "name": "World Judo Tour",
+     "slug": null
+    },
+    {
+     "name": "World Judo Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "wrestling",
+   "name": "Wrestling",
+   "group": "Combat",
+   "symbol": "figure.wrestling",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/wrestling/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "lotta"
+    ],
+    "es": [
+     "lucha"
+    ],
+    "fr": [
+     "lutte"
+    ],
+    "de": [
+     "Ringen"
+    ],
+    "pt": [
+     "luta olímpica"
+    ],
+    "en": [
+     "wrestling"
+    ]
+   },
+   "win": "Pin both shoulders to the mat, or lead on points.",
+   "how": "Two halves of three minutes. In freestyle legs may be used, in Greco Roman only the upper body.",
+   "look": "Watch the first touch of a leg: it often starts the whole move.",
+   "terms": [
+    {
+     "t": "Pin",
+     "d": "both shoulders down"
+    },
+    {
+     "t": "Technical superiority",
+     "d": "a lead so large the match ends"
+    },
+    {
+     "t": "Par terre",
+     "d": "continuing from the ground"
+    }
+   ],
+   "body": "United World Wrestling",
+   "bodyUrl": "https://uww.org",
+   "leagues": [
+    {
+     "name": "World Wrestling Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "taekwondo",
+   "name": "Taekwondo",
+   "group": "Combat",
+   "symbol": "figure.martial.arts",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/taekwondo/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "taekwondo"
+    ],
+    "es": [
+     "taekwondo"
+    ],
+    "fr": [
+     "taekwondo"
+    ],
+    "de": [
+     "Taekwondo"
+    ],
+    "pt": [
+     "taekwondo"
+    ],
+    "en": [
+     "taekwondo"
+    ]
+   },
+   "win": "Win two rounds with kicks that sensors count.",
+   "how": "A kick to the body is worth two points, to the head three, and more with a turn.",
+   "look": "Watch the front leg: it works like a jab.",
+   "terms": [
+    {
+     "t": "Dobok",
+     "d": "the white uniform"
+    },
+    {
+     "t": "Gam jeom",
+     "d": "a penalty that gives the other side a point"
+    },
+    {
+     "t": "Hogu",
+     "d": "the electronic body armour"
+    }
+   ],
+   "body": "World Taekwondo",
+   "bodyUrl": "https://www.worldtaekwondo.org",
+   "leagues": [
+    {
+     "name": "World Taekwondo Grand Prix",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "karate",
+   "name": "Karate",
+   "group": "Combat",
+   "symbol": "figure.martial.arts",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/karate/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "karate"
+    ],
+    "es": [
+     "kárate"
+    ],
+    "fr": [
+     "karaté"
+    ],
+    "de": [
+     "Karate"
+    ],
+    "pt": [
+     "caratê"
+    ],
+    "en": [
+     "karate"
+    ]
+   },
+   "win": "Lead on points in kumite, or convince the judges in kata.",
+   "how": "Kumite is a fight with controlled contact. Kata is a set of moves done alone.",
+   "look": "Watch the distance: the point is usually won by the one who waits.",
+   "terms": [
+    {
+     "t": "Ippon",
+     "d": "three points"
+    },
+    {
+     "t": "Yuko",
+     "d": "one point"
+    },
+    {
+     "t": "Senshu",
+     "d": "the edge for scoring first"
+    }
+   ],
+   "body": "WKF",
+   "bodyUrl": "https://www.wkf.net",
+   "leagues": [
+    {
+     "name": "Karate1 Premier League",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "fencing",
+   "name": "Fencing",
+   "group": "Combat",
+   "symbol": "figure.fencing",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/fencing/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "scherma"
+    ],
+    "es": [
+     "esgrima"
+    ],
+    "fr": [
+     "escrime"
+    ],
+    "de": [
+     "Fechten"
+    ],
+    "pt": [
+     "esgrima"
+    ],
+    "en": [
+     "fencing"
+    ]
+   },
+   "win": "Be first to 15 touches.",
+   "how": "Three weapons. In foil and sabre the attacker has priority, in épée both can score at once. An electric signal shows the touch.",
+   "look": "Watch the retreat: the best attacks begin while going backwards.",
+   "terms": [
+    {
+     "t": "Parry",
+     "d": "blocking the blade"
+    },
+    {
+     "t": "Riposte",
+     "d": "the attack right after it"
+    },
+    {
+     "t": "Piste",
+     "d": "the strip they fight on"
+    }
+   ],
+   "body": "FIE",
+   "bodyUrl": "https://fie.org",
+   "leagues": [
+    {
+     "name": "Fencing World Cup",
+     "slug": null
+    },
+    {
+     "name": "World Fencing Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "kickboxing",
+   "name": "Kickboxing and Muay Thai",
+   "group": "Combat",
+   "symbol": "figure.kickboxing",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "kickboxing",
+     "muay thai"
+    ],
+    "it": [
+     "kickboxing",
+     "muay thai"
+    ],
+    "es": [
+     "kickboxing",
+     "muay thai"
+    ],
+    "fr": [
+     "kickboxing",
+     "muay thaï"
+    ],
+    "de": [
+     "Kickboxen",
+     "Muay Thai"
+    ],
+    "pt": [
+     "kickboxing",
+     "muay thai"
+    ]
+   },
+   "win": "Win by knockout or on points.",
+   "how": "Kickboxing allows punches and kicks. Muay Thai adds elbows, knees and holding, and is called the art of eight limbs.",
+   "look": "Watch the low kicks: they do nothing for a round, then the leg stops working.",
+   "terms": [
+    {
+     "t": "Clinch",
+     "d": "holding the neck to use the knees"
+    },
+    {
+     "t": "Teep",
+     "d": "the push kick"
+    },
+    {
+     "t": "Wai kru",
+     "d": "the dance before a Thai fight"
+    }
+   ],
+   "body": "IFMA",
+   "bodyUrl": "https://muaythai.sport",
+   "leagues": [
+    {
+     "name": "Glory",
+     "slug": null
+    },
+    {
+     "name": "ONE Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "sumo",
+   "name": "Sumo",
+   "group": "Combat",
+   "symbol": "figure.wrestling",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "sumo"
+    ],
+    "es": [
+     "sumo"
+    ],
+    "fr": [
+     "sumo"
+    ],
+    "de": [
+     "Sumo"
+    ],
+    "pt": [
+     "sumô"
+    ],
+    "en": [
+     "sumo"
+    ]
+   },
+   "win": "Push the opponent out of the ring, or make him touch the ground.",
+   "how": "Six tournaments a year of 15 days, one bout a day. Most last a few seconds, and there are no weight classes.",
+   "look": "Watch the crouch before the charge: both must move at the same moment.",
+   "terms": [
+    {
+     "t": "Yokozuna",
+     "d": "the highest rank"
+    },
+    {
+     "t": "Basho",
+     "d": "a tournament"
+    },
+    {
+     "t": "Tachiai",
+     "d": "the first clash"
+    }
+   ],
+   "body": "Japan Sumo Association",
+   "bodyUrl": "https://www.sumo.or.jp/En/",
+   "leagues": [
+    {
+     "name": "Grand Sumo Tournament",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "gymnastics",
+   "name": "Artistic gymnastics",
+   "group": "Strength and gymnastics",
+   "symbol": "figure.gymnastics",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/gymnastics/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/gymnastics/rss",
+   "words": {
+    "it": [
+     "ginnastica artistica"
+    ],
+    "es": [
+     "gimnasia artística"
+    ],
+    "fr": [
+     "gymnastique artistique"
+    ],
+    "de": [
+     "Turnen"
+    ],
+    "pt": [
+     "ginástica artística"
+    ],
+    "en": [
+     "artistic gymnastics"
+    ]
+   },
+   "win": "Collect the highest marks on the apparatus.",
+   "how": "Men have six, women four. The mark adds difficulty, which has no limit, and execution, which starts at ten.",
+   "look": "Watch the landing: a small step costs a tenth, a fall a whole point.",
+   "terms": [
+    {
+     "t": "All around",
+     "d": "the best on every apparatus together"
+    },
+    {
+     "t": "Release",
+     "d": "letting go of the bar and catching it again"
+    },
+    {
+     "t": "Stick",
+     "d": "a landing without moving"
+    }
+   ],
+   "body": "FIG",
+   "bodyUrl": "https://www.gymnastics.sport",
+   "leagues": [
+    {
+     "name": "World Artistic Gymnastics Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "rhythmic-gymnastics",
+   "name": "Rhythmic gymnastics",
+   "group": "Strength and gymnastics",
+   "symbol": "figure.dance",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "ginnastica ritmica"
+    ],
+    "es": [
+     "gimnasia rítmica"
+    ],
+    "fr": [
+     "gymnastique rythmique"
+    ],
+    "de": [
+     "Rhythmische Sportgymnastik"
+    ],
+    "pt": [
+     "ginástica rítmica"
+    ],
+    "en": [
+     "rhythmic gymnastics"
+    ]
+   },
+   "win": "Get the highest marks with hoop, ball, clubs and ribbon.",
+   "how": "Alone for about 90 seconds, or five together. The apparatus should never stop moving.",
+   "look": "Watch the throws: they are caught without looking.",
+   "terms": [
+    {
+     "t": "Hoop",
+     "d": "one of the four apparatus"
+    },
+    {
+     "t": "Group",
+     "d": "five gymnasts as one"
+    },
+    {
+     "t": "Artistry",
+     "d": "a mark of its own"
+    }
+   ],
+   "body": "FIG",
+   "bodyUrl": "https://www.gymnastics.sport",
+   "leagues": [
+    {
+     "name": "Rhythmic Gymnastics World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "trampoline",
+   "name": "Trampoline",
+   "group": "Strength and gymnastics",
+   "symbol": "figure.gymnastics",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "trampolino elastico"
+    ],
+    "es": [
+     "gimnasia en trampolín"
+    ],
+    "fr": [
+     "trampoline"
+    ],
+    "de": [
+     "Trampolinturnen"
+    ],
+    "pt": [
+     "ginástica de trampolim"
+    ],
+    "en": [
+     "trampoline"
+    ]
+   },
+   "win": "Score most for ten jumps in a row.",
+   "how": "Gymnasts rise about eight metres. Marks cover difficulty, form, time in the air and staying in the middle.",
+   "look": "Watch the cross in the centre: the further from it, the fewer points.",
+   "terms": [
+    {
+     "t": "Triffus",
+     "d": "a triple somersault with a half turn"
+    },
+    {
+     "t": "Time of flight",
+     "d": "the seconds in the air"
+    },
+    {
+     "t": "Tumbling",
+     "d": "the same idea on a long track"
+    }
+   ],
+   "body": "FIG",
+   "bodyUrl": "https://www.gymnastics.sport",
+   "leagues": [
+    {
+     "name": "Trampoline World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "weightlifting",
+   "name": "Weightlifting",
+   "group": "Strength and gymnastics",
+   "symbol": "figure.strengthtraining.traditional",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/weightlifting/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "sollevamento pesi"
+    ],
+    "es": [
+     "halterofilia"
+    ],
+    "fr": [
+     "haltérophilie"
+    ],
+    "de": [
+     "Gewichtheben"
+    ],
+    "pt": [
+     "levantamento de peso"
+    ],
+    "en": [
+     "weightlifting"
+    ]
+   },
+   "win": "Lift the highest total of two lifts.",
+   "how": "Three attempts at the snatch, in one movement, and three at the clean and jerk, in two.",
+   "look": "Watch the choice of the third weight: it is a bet.",
+   "terms": [
+    {
+     "t": "Snatch",
+     "d": "floor to overhead in one go"
+    },
+    {
+     "t": "Clean and jerk",
+     "d": "to the shoulders, then up"
+    },
+    {
+     "t": "No lift",
+     "d": "two of three judges said no"
+    }
+   ],
+   "body": "IWF",
+   "bodyUrl": "https://iwf.sport",
+   "leagues": [
+    {
+     "name": "World Weightlifting Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "powerlifting",
+   "name": "Powerlifting",
+   "group": "Strength and gymnastics",
+   "symbol": "dumbbell",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "powerlifting"
+    ],
+    "es": [
+     "powerlifting"
+    ],
+    "fr": [
+     "force athlétique",
+     "powerlifting"
+    ],
+    "de": [
+     "Kraftdreikampf"
+    ],
+    "pt": [
+     "powerlifting"
+    ],
+    "en": [
+     "powerlifting"
+    ]
+   },
+   "win": "Lift the highest total of squat, bench press and deadlift.",
+   "how": "Three attempts at each lift, and the best of each count.",
+   "look": "Watch the bench: the bar must rest still on the chest before it goes up.",
+   "terms": [
+    {
+     "t": "Raw",
+     "d": "without supportive suits"
+    },
+    {
+     "t": "Lockout",
+     "d": "arms or knees fully straight"
+    },
+    {
+     "t": "Depth",
+     "d": "how low a squat must go"
+    }
+   ],
+   "body": "IPF",
+   "bodyUrl": "https://www.powerlifting.sport",
+   "leagues": [
+    {
+     "name": "World Classic Powerlifting Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "golf",
+   "name": "Golf",
+   "group": "Precision and mind",
+   "symbol": "figure.golf",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/golf/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/golf/rss",
+   "words": {
+    "it": [
+     "golf"
+    ],
+    "es": [
+     "golf"
+    ],
+    "fr": [
+     "golf"
+    ],
+    "de": [
+     "Golf"
+    ],
+    "pt": [
+     "golfe"
+    ],
+    "en": [
+     "golf"
+    ]
+   },
+   "win": "Take the fewest strokes over 72 holes.",
+   "how": "Four rounds of 18 holes. Par is what a good player needs, so minus ten means ten better than that. Half the field goes home after two days.",
+   "look": "Watch the putts inside two metres on Sunday.",
+   "terms": [
+    {
+     "t": "Birdie",
+     "d": "one stroke under par"
+    },
+    {
+     "t": "Cut",
+     "d": "the score needed to play the weekend"
+    },
+    {
+     "t": "Links",
+     "d": "a course by the sea"
+    }
+   ],
+   "body": "The R&A",
+   "bodyUrl": "https://www.randa.org",
+   "leagues": [
+    {
+     "name": "PGA Tour",
+     "slug": null
+    },
+    {
+     "name": "DP World Tour",
+     "slug": null
+    },
+    {
+     "name": "LIV Golf",
+     "slug": null
+    },
+    {
+     "name": "The Masters",
+     "slug": null
+    },
+    {
+     "name": "US PGA Championship",
+     "slug": null
+    },
+    {
+     "name": "US Open Golf",
+     "slug": null
+    },
+    {
+     "name": "The Open Championship",
+     "slug": null
+    },
+    {
+     "name": "Ryder Cup",
+     "slug": null
+    },
+    {
+     "name": "LPGA Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "archery",
+   "name": "Archery",
+   "group": "Precision and mind",
+   "symbol": "figure.archery",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/archery/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "tiro con l’arco"
+    ],
+    "es": [
+     "tiro con arco"
+    ],
+    "fr": [
+     "tir à l’arc"
+    ],
+    "de": [
+     "Bogenschießen"
+    ],
+    "pt": [
+     "tiro com arco"
+    ],
+    "en": [
+     "archery"
+    ]
+   },
+   "win": "Win sets of three arrows at 70 metres.",
+   "how": "The inner ring, 12 cm wide, is worth ten. A set brings two points, and six points win.",
+   "look": "Watch the flags on the target: a little wind moves an arrow by a ring.",
+   "terms": [
+    {
+     "t": "Recurve",
+     "d": "the Olympic bow"
+    },
+    {
+     "t": "Compound",
+     "d": "the bow with wheels"
+    },
+    {
+     "t": "Shoot off",
+     "d": "one arrow each, the closest wins"
+    }
+   ],
+   "body": "World Archery",
+   "bodyUrl": "https://www.worldarchery.sport",
+   "leagues": [
+    {
+     "name": "Archery World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "shooting",
+   "name": "Shooting",
+   "group": "Precision and mind",
+   "symbol": "target",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/shooting/rss.xml",
+   "guardian": null,
+   "words": {
+    "it": [
+     "tiro a segno",
+     "tiro a volo"
+    ],
+    "es": [
+     "tiro olímpico"
+    ],
+    "fr": [
+     "tir sportif"
+    ],
+    "de": [
+     "Schießsport"
+    ],
+    "pt": [
+     "tiro esportivo"
+    ],
+    "en": [
+     "shooting"
+    ]
+   },
+   "win": "Score highest on paper targets, or break the most clays.",
+   "how": "Rifle and pistol are about stillness. In trap and skeet the targets fly.",
+   "look": "Watch the breathing: shots are fired between two heartbeats.",
+   "terms": [
+    {
+     "t": "Trap",
+     "d": "clays that fly away"
+    },
+    {
+     "t": "Skeet",
+     "d": "clays that cross"
+    },
+    {
+     "t": "Final",
+     "d": "the lowest score leaves after each series"
+    }
+   ],
+   "body": "ISSF",
+   "bodyUrl": "https://www.issf-sports.org",
+   "leagues": [
+    {
+     "name": "ISSF World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "darts",
+   "name": "Darts",
+   "group": "Precision and mind",
+   "symbol": "target",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/darts/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/darts/rss",
+   "words": {
+    "it": [
+     "freccette"
+    ],
+    "es": [
+     "dardos"
+    ],
+    "fr": [
+     "fléchettes"
+    ],
+    "de": [
+     "Darts"
+    ],
+    "pt": [
+     "dardos"
+    ],
+    "en": [
+     "darts"
+    ]
+   },
+   "win": "Bring 501 down to exactly zero, ending on a double.",
+   "how": "Three darts a turn, 180 at most. Matches are made of legs, and legs of sets.",
+   "look": "Watch the doubles: that is where nerves show.",
+   "terms": [
+    {
+     "t": "Checkout",
+     "d": "finishing the leg"
+    },
+    {
+     "t": "Nine darter",
+     "d": "the perfect leg"
+    },
+    {
+     "t": "Bullseye",
+     "d": "the centre, worth 50"
+    }
+   ],
+   "body": "PDC",
+   "bodyUrl": "https://www.pdc.tv",
+   "leagues": [
+    {
+     "name": "PDC World Darts Championship",
+     "slug": null
+    },
+    {
+     "name": "Premier League Darts",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "snooker",
+   "name": "Snooker",
+   "group": "Precision and mind",
+   "symbol": "circle.hexagongrid",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/snooker/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/snooker/rss",
+   "words": {
+    "it": [
+     "snooker"
+    ],
+    "es": [
+     "snooker"
+    ],
+    "fr": [
+     "snooker"
+    ],
+    "de": [
+     "Snooker"
+    ],
+    "pt": [
+     "snooker"
+    ],
+    "en": [
+     "snooker"
+    ]
+   },
+   "win": "Win more frames.",
+   "how": "Pot a red, then a colour, in turn. When the reds are gone the colours follow in order. The highest normal break is 147.",
+   "look": "Watch the white ball: good players care more about where it stops than about the pot.",
+   "terms": [
+    {
+     "t": "Break",
+     "d": "the points of one visit"
+    },
+    {
+     "t": "Safety",
+     "d": "leaving nothing to hit"
+    },
+    {
+     "t": "Century",
+     "d": "a break of a hundred"
+    }
+   ],
+   "body": "World Snooker Tour",
+   "bodyUrl": "https://www.wst.tv",
+   "leagues": [
+    {
+     "name": "World Snooker Championship",
+     "slug": null
+    },
+    {
+     "name": "The Masters Snooker",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "billiards",
+   "name": "Pool and billiards",
+   "group": "Precision and mind",
+   "symbol": "8.circle",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "nine ball",
+     "billiards",
+     "pool"
+    ],
+    "it": [
+     "biliardo"
+    ],
+    "es": [
+     "billar"
+    ],
+    "fr": [
+     "billard"
+    ],
+    "de": [
+     "Billard"
+    ],
+    "pt": [
+     "bilhar",
+     "sinuca"
+    ]
+   },
+   "win": "Pot the balls in order, or score with cannons.",
+   "how": "In nine ball you must hit the lowest number first, and the nine wins. Italian billiards uses five skittles instead of pockets.",
+   "look": "Watch the break: one good shot can win a rack.",
+   "terms": [
+    {
+     "t": "Rack",
+     "d": "the triangle of balls, and a game"
+    },
+    {
+     "t": "Cannon",
+     "d": "hitting two balls with one"
+    },
+    {
+     "t": "Jump shot",
+     "d": "making the white ball fly"
+    }
+   ],
+   "body": "WPA",
+   "bodyUrl": "https://wpapool.com",
+   "leagues": [
+    {
+     "name": "World Nine Ball Championship",
+     "slug": null
+    },
+    {
+     "name": "Mosconi Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "bowling",
+   "name": "Bowling",
+   "group": "Precision and mind",
+   "symbol": "figure.bowling",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "tenpin bowling"
+    ],
+    "it": [
+     "bowling"
+    ],
+    "es": [
+     "bolos"
+    ],
+    "fr": [
+     "bowling"
+    ],
+    "de": [
+     "Bowling"
+    ],
+    "pt": [
+     "boliche"
+    ]
+   },
+   "win": "Knock down the most pins over ten frames.",
+   "how": "Two balls a frame for ten pins. A perfect game is 300, twelve strikes in a row.",
+   "look": "Watch the hook: the ball bends into the gap beside the front pin.",
+   "terms": [
+    {
+     "t": "Strike",
+     "d": "all ten at once"
+    },
+    {
+     "t": "Spare",
+     "d": "all ten in two"
+    },
+    {
+     "t": "Split",
+     "d": "pins left far apart"
+    }
+   ],
+   "body": "International Bowling Federation",
+   "bodyUrl": "https://www.bowling.sport",
+   "leagues": [
+    {
+     "name": "PBA Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "boules",
+   "name": "Bocce and pétanque",
+   "group": "Precision and mind",
+   "symbol": "circle.grid.2x2",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/bowls/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "bocce",
+     "petanque",
+     "bowls"
+    ],
+    "it": [
+     "bocce"
+    ],
+    "es": [
+     "petanca"
+    ],
+    "fr": [
+     "pétanque"
+    ],
+    "de": [
+     "Boule",
+     "Pétanque"
+    ],
+    "pt": [
+     "bocha"
+    ]
+   },
+   "win": "Get your balls closest to the small one.",
+   "how": "In pétanque the feet stay on the ground. In Italian bocce the players may run up. Points go to every ball nearer than the other side’s best.",
+   "look": "Watch the shot that knocks a rival’s ball away and stops in its place.",
+   "terms": [
+    {
+     "t": "Pallino",
+     "d": "the small ball"
+    },
+    {
+     "t": "Carreau",
+     "d": "replacing a rival’s ball exactly"
+    },
+    {
+     "t": "Pointer",
+     "d": "the player who rolls it close"
+    }
+   ],
+   "body": "FIPJP",
+   "bodyUrl": null,
+   "leagues": [
+    {
+     "name": "Pétanque World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "chess",
+   "name": "Chess",
+   "group": "Precision and mind",
+   "symbol": "crown",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/sport/chess/rss",
+   "words": {
+    "it": [
+     "scacchi"
+    ],
+    "es": [
+     "ajedrez"
+    ],
+    "fr": [
+     "échecs"
+    ],
+    "de": [
+     "Schach"
+    ],
+    "pt": [
+     "xadrez"
+    ],
+    "en": [
+     "chess"
+    ]
+   },
+   "win": "Checkmate the king, or make the other resign.",
+   "how": "A classical game can last six hours, a blitz game six minutes. At the top most classical games are drawn, so one win can decide a tournament.",
+   "look": "Watch the clock as much as the board.",
+   "terms": [
+    {
+     "t": "Elo",
+     "d": "the number that ranks players"
+    },
+    {
+     "t": "Opening",
+     "d": "the first moves, often prepared at home"
+    },
+    {
+     "t": "Zugzwang",
+     "d": "when any move makes things worse"
+    }
+   ],
+   "body": "FIDE",
+   "bodyUrl": "https://www.fide.com",
+   "leagues": [
+    {
+     "name": "World Chess Championship",
+     "slug": null
+    },
+    {
+     "name": "Candidates Tournament",
+     "slug": null
+    },
+    {
+     "name": "Norway Chess",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "esports",
+   "name": "Esports",
+   "group": "Precision and mind",
+   "symbol": "gamecontroller",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/games/esports/rss",
+   "words": {
+    "en": [
+     "esports",
+     "league of legends worlds",
+     "counter strike major"
+    ],
+    "it": [
+     "esport"
+    ],
+    "es": [
+     "esports"
+    ],
+    "fr": [
+     "esport"
+    ],
+    "de": [
+     "E Sport"
+    ],
+    "pt": [
+     "esports"
+    ]
+   },
+   "win": "Win the map, the round or the series.",
+   "how": "Each game has its own rules and season. League of Legends and Counter Strike fill arenas, with five players a side.",
+   "look": "Watch the money: in many games teams buy their equipment each round.",
+   "terms": [
+    {
+     "t": "Meta",
+     "d": "the way of playing that works best this month"
+    },
+    {
+     "t": "Major",
+     "d": "one of the big tournaments"
+    },
+    {
+     "t": "Ban",
+     "d": "removing a character or map before play"
+    }
+   ],
+   "body": "Esports World Cup Foundation",
+   "bodyUrl": "https://esportsworldcup.com",
+   "leagues": [
+    {
+     "name": "League of Legends Worlds",
+     "slug": null
+    },
+    {
+     "name": "Counter Strike Major",
+     "slug": null
+    },
+    {
+     "name": "Valorant Champions",
+     "slug": null
+    },
+    {
+     "name": "Esports World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "horse-racing",
+   "name": "Horse racing",
+   "group": "Horses",
+   "symbol": "figure.equestrian.sports",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/horse-racing/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/horse-racing/rss",
+   "words": {
+    "it": [
+     "ippica"
+    ],
+    "es": [
+     "carreras de caballos"
+    ],
+    "fr": [
+     "courses hippiques"
+    ],
+    "de": [
+     "Pferderennen",
+     "Galopp"
+    ],
+    "pt": [
+     "turfe"
+    ],
+    "en": [
+     "horse racing"
+    ]
+   },
+   "win": "Pass the post first.",
+   "how": "Flat races last one to three minutes. Over jumps, the Grand National is almost seven kilometres.",
+   "look": "Watch the weights: better horses carry more in a handicap.",
+   "terms": [
+    {
+     "t": "Furlong",
+     "d": "201 metres"
+    },
+    {
+     "t": "Handicap",
+     "d": "weights set to level the chances"
+    },
+    {
+     "t": "Going",
+     "d": "how soft the ground is"
+    }
+   ],
+   "body": "IFHA",
+   "bodyUrl": "https://www.ifhaonline.org",
+   "leagues": [
+    {
+     "name": "Kentucky Derby",
+     "slug": null
+    },
+    {
+     "name": "Grand National",
+     "slug": null
+    },
+    {
+     "name": "Royal Ascot",
+     "slug": null
+    },
+    {
+     "name": "Prix de l’Arc de Triomphe",
+     "slug": null
+    },
+    {
+     "name": "Melbourne Cup",
+     "slug": null
+    },
+    {
+     "name": "Cheltenham Festival",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "equestrian",
+   "name": "Equestrian",
+   "group": "Horses",
+   "symbol": "figure.equestrian.sports",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/equestrian/rss.xml",
+   "guardian": null,
+   "words": {
+    "en": [
+     "show jumping",
+     "dressage",
+     "eventing"
+    ],
+    "it": [
+     "equitazione",
+     "salto ostacoli"
+    ],
+    "es": [
+     "hípica"
+    ],
+    "fr": [
+     "équitation",
+     "saut d’obstacles"
+    ],
+    "de": [
+     "Reitsport",
+     "Springreiten"
+    ],
+    "pt": [
+     "hipismo"
+    ]
+   },
+   "win": "Clear the jumps, please the judges, or do both across three days.",
+   "how": "Jumping counts faults, dressage marks harmony, eventing adds a gallop across country. Men and women compete together.",
+   "look": "Watch the ears of the horse: they show where its mind is.",
+   "terms": [
+    {
+     "t": "Clear round",
+     "d": "no fence down"
+    },
+    {
+     "t": "Oxer",
+     "d": "a wide double fence"
+    },
+    {
+     "t": "Piaffe",
+     "d": "a trot on the spot"
+    }
+   ],
+   "body": "FEI",
+   "bodyUrl": "https://www.fei.org",
+   "leagues": [
+    {
+     "name": "Longines Global Champions Tour",
+     "slug": null
+    },
+    {
+     "name": "FEI World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "polo",
+   "name": "Polo",
+   "group": "Horses",
+   "symbol": "figure.equestrian.sports",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "polo"
+    ],
+    "es": [
+     "polo"
+    ],
+    "fr": [
+     "polo"
+    ],
+    "de": [
+     "Polo"
+    ],
+    "pt": [
+     "polo"
+    ],
+    "en": [
+     "polo"
+    ]
+   },
+   "win": "Score more goals on horseback.",
+   "how": "Four riders a side on a field of about 275 metres. Play is split into periods of seven minutes, and ponies are changed between them.",
+   "look": "Watch the line of the ball: crossing it is the worst foul.",
+   "terms": [
+    {
+     "t": "Chukka",
+     "d": "one period"
+    },
+    {
+     "t": "Handicap",
+     "d": "each player’s rating, up to ten"
+    },
+    {
+     "t": "Nearside",
+     "d": "the left of the horse"
+    }
+   ],
+   "body": "Federation of International Polo",
+   "bodyUrl": "https://www.fippolo.com",
+   "leagues": [
+    {
+     "name": "Argentine Open",
+     "slug": null
+    },
+    {
+     "name": "World Polo Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "climbing",
+   "name": "Sport climbing",
+   "group": "Street and new",
+   "symbol": "figure.climbing",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "arrampicata sportiva"
+    ],
+    "es": [
+     "escalada"
+    ],
+    "fr": [
+     "escalade"
+    ],
+    "de": [
+     "Klettern"
+    ],
+    "pt": [
+     "escalada"
+    ],
+    "en": [
+     "sport climbing"
+    ]
+   },
+   "win": "Climb highest, solve most, or be fastest.",
+   "how": "Boulder is short walls without a rope, lead is one long climb, speed is a race up 15 metres in about five seconds.",
+   "look": "Watch the minutes before the climb, when they read the wall with their hands.",
+   "terms": [
+    {
+     "t": "Beta",
+     "d": "the way to do a climb"
+    },
+    {
+     "t": "Zone",
+     "d": "the hold that gives part of the points"
+    },
+    {
+     "t": "Flash",
+     "d": "at the first try"
+    }
+   ],
+   "body": "World Climbing",
+   "bodyUrl": "https://www.worldclimbing.com",
+   "leagues": [
+    {
+     "name": "World Climbing Series",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "skateboarding",
+   "name": "Skateboarding",
+   "group": "Street and new",
+   "symbol": "figure.skateboarding",
+   "data": null,
+   "bbc": null,
+   "guardian": "https://www.theguardian.com/sport/skateboarding/rss",
+   "words": {
+    "it": [
+     "skateboard"
+    ],
+    "es": [
+     "skateboarding"
+    ],
+    "fr": [
+     "skateboard"
+    ],
+    "de": [
+     "Skateboard"
+    ],
+    "pt": [
+     "skate"
+    ],
+    "en": [
+     "skateboarding"
+    ]
+   },
+   "win": "Get the best marks for a run or for single tricks.",
+   "how": "Street uses stairs and rails, park a bowl with curves. Many of the best are teenagers.",
+   "look": "Watch the feet at landing: over the bolts means full control.",
+   "terms": [
+    {
+     "t": "Ollie",
+     "d": "the jump without hands"
+    },
+    {
+     "t": "Grind",
+     "d": "sliding on the axles"
+    },
+    {
+     "t": "Kickflip",
+     "d": "the board turns once under the feet"
+    }
+   ],
+   "body": "World Skate",
+   "bodyUrl": "https://www.worldskate.org",
+   "leagues": [
+    {
+     "name": "Street League Skateboarding",
+     "slug": null
+    },
+    {
+     "name": "World Skateboarding Tour",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "breaking",
+   "name": "Breaking",
+   "group": "Street and new",
+   "symbol": "figure.dance",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "breaking",
+     "breakdance"
+    ],
+    "it": [
+     "breaking"
+    ],
+    "es": [
+     "breaking"
+    ],
+    "fr": [
+     "breaking"
+    ],
+    "de": [
+     "Breaking"
+    ],
+    "pt": [
+     "breaking"
+    ]
+   },
+   "win": "Win more rounds than the dancer you face.",
+   "how": "Two dancers answer each other to music neither has chosen. Judges compare technique, vocabulary, originality and musicality.",
+   "look": "Watch who listens to the beat rather than who spins most.",
+   "terms": [
+    {
+     "t": "Toprock",
+     "d": "steps done standing"
+    },
+    {
+     "t": "Freeze",
+     "d": "stopping on a beat"
+    },
+    {
+     "t": "Powermove",
+     "d": "the spins"
+    }
+   ],
+   "body": "World DanceSport Federation",
+   "bodyUrl": "https://www.worlddancesport.org",
+   "leagues": [
+    {
+     "name": "Red Bull BC One",
+     "slug": null
+    },
+    {
+     "name": "Breaking World Championship",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "parkour",
+   "name": "Parkour",
+   "group": "Street and new",
+   "symbol": "figure.run",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "it": [
+     "parkour"
+    ],
+    "es": [
+     "parkour"
+    ],
+    "fr": [
+     "parkour"
+    ],
+    "de": [
+     "Parkour"
+    ],
+    "pt": [
+     "parkour"
+    ],
+    "en": [
+     "parkour"
+    ]
+   },
+   "win": "Cross a course fastest, or with the best line.",
+   "how": "Runners vault, climb and jump obstacles that copy a city.",
+   "look": "Watch how little they stop.",
+   "terms": [
+    {
+     "t": "Precision",
+     "d": "a jump onto a small spot"
+    },
+    {
+     "t": "Kong",
+     "d": "a vault with both hands between the legs"
+    },
+    {
+     "t": "Flow",
+     "d": "moving without a break"
+    }
+   ],
+   "body": "FIG",
+   "bodyUrl": "https://www.gymnastics.sport",
+   "leagues": [
+    {
+     "name": "Parkour World Cup",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "roller-sports",
+   "name": "Roller sports",
+   "group": "Street and new",
+   "symbol": "figure.skating",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "inline skating",
+     "roller hockey"
+    ],
+    "it": [
+     "pattinaggio a rotelle",
+     "hockey pista"
+    ],
+    "es": [
+     "hockey patines"
+    ],
+    "fr": [
+     "roller",
+     "rink hockey"
+    ],
+    "de": [
+     "Rollhockey",
+     "Inline Skating"
+    ],
+    "pt": [
+     "hóquei em patins"
+    ]
+   },
+   "win": "Race, dance or score goals on wheels.",
+   "how": "One family, many sports: speed, artistic, slalom and rink hockey, which Italy, Spain and Portugal love most.",
+   "look": "Watch rink hockey: the ball is hard and the sticks are short.",
+   "terms": [
+    {
+     "t": "Inline",
+     "d": "wheels in one row"
+    },
+    {
+     "t": "Quad",
+     "d": "two and two"
+    },
+    {
+     "t": "Rink hockey",
+     "d": "five a side with a ball"
+    }
+   ],
+   "body": "World Skate",
+   "bodyUrl": "https://www.worldskate.org",
+   "leagues": [
+    {
+     "name": "World Skate Games",
+     "slug": null
+    },
+    {
+     "name": "Rink Hockey Champions League",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "teqball",
+   "name": "Teqball",
+   "group": "Street and new",
+   "symbol": "soccerball",
+   "data": null,
+   "bbc": null,
+   "guardian": null,
+   "words": {
+    "en": [
+     "teqball"
+    ],
+    "it": [
+     "teqball"
+    ],
+    "es": [
+     "teqball"
+    ],
+    "fr": [
+     "teqball"
+    ],
+    "de": [
+     "Teqball"
+    ],
+    "pt": [
+     "teqball"
+    ]
+   },
+   "win": "Win two sets of 12 points on a curved table.",
+   "how": "Football without contact over a table that bends. Three touches at most, and never twice with the same part of the body.",
+   "look": "Watch the return after a smash from five metres back.",
+   "terms": [
+    {
+     "t": "Edgeball",
+     "d": "touching the edge, played again"
+    },
+    {
+     "t": "Doubles",
+     "d": "two a side"
+    },
+    {
+     "t": "Teq",
+     "d": "the curved table"
+    }
+   ],
+   "body": "FITEQ",
+   "bodyUrl": "https://fiteq.org",
+   "leagues": [
+    {
+     "name": "Teqball World Championships",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "olympics",
+   "name": "The Olympic Games",
+   "group": "The big gatherings",
+   "symbol": "medal",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/olympics/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/olympic-games/rss",
+   "words": {
+    "en": [
+     "olympics",
+     "olympic games"
+    ],
+    "it": [
+     "Olimpiadi"
+    ],
+    "es": [
+     "Juegos Olímpicos"
+    ],
+    "fr": [
+     "Jeux olympiques"
+    ],
+    "de": [
+     "Olympische Spiele"
+    ],
+    "pt": [
+     "Olimpíadas"
+    ]
+   },
+   "win": "Be among the best three, once every four years.",
+   "how": "Summer and winter Games alternate every two years. Next are Los Angeles in 2028 and the French Alps in 2030.",
+   "look": "Watch the sports you never see: this is their one night.",
+   "terms": [
+    {
+     "t": "IOC",
+     "d": "the committee that owns the Games"
+    },
+    {
+     "t": "Quota",
+     "d": "the places a country has earned"
+    },
+    {
+     "t": "Repechage",
+     "d": "a second chance for losers"
+    }
+   ],
+   "body": "IOC",
+   "bodyUrl": "https://www.olympics.com",
+   "leagues": [
+    {
+     "name": "Los Angeles 2028",
+     "slug": null
+    },
+    {
+     "name": "French Alps 2030",
+     "slug": null
+    }
+   ]
+  },
+  {
+   "id": "para-sport",
+   "name": "Para sport",
+   "group": "The big gatherings",
+   "symbol": "figure.roll",
+   "data": null,
+   "bbc": "https://feeds.bbci.co.uk/sport/disability-sport/rss.xml",
+   "guardian": "https://www.theguardian.com/sport/paralympics/rss",
+   "words": {
+    "en": [
+     "paralympics",
+     "para sport",
+     "para athletics"
+    ],
+    "it": [
+     "Paralimpiadi",
+     "sport paralimpico"
+    ],
+    "es": [
+     "Juegos Paralímpicos"
+    ],
+    "fr": [
+     "Jeux paralympiques"
+    ],
+    "de": [
+     "Paralympics"
+    ],
+    "pt": [
+     "Paralimpíadas"
+    ]
+   },
+   "win": "Win among athletes whose impairment affects the sport to a similar degree.",
+   "how": "Classes keep races fair: a letter for the sport, a number for how much the body can do. Some sports, such as goalball and boccia, exist only here.",
+   "look": "Watch the guides: in some races two people run as one, tied at the wrist.",
+   "terms": [
+    {
+     "t": "Classification",
+     "d": "the grouping by impairment"
+    },
+    {
+     "t": "Goalball",
+     "d": "a ball with bells, played blindfolded"
+    },
+    {
+     "t": "Boccia",
+     "d": "precision bowls from a wheelchair"
+    }
+   ],
+   "body": "International Paralympic Committee",
+   "bodyUrl": "https://www.paralympic.org",
+   "leagues": [
+    {
+     "name": "Paralympic Games",
+     "slug": null
+    },
+    {
+     "name": "Para Athletics World Championships",
+     "slug": null
+    }
+   ]
+  }
+ ]
+}

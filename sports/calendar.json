@@ -1,0 +1,3632 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-22T01:11:00Z",
+ "events": [
+  {
+   "id": "pdc-world-darts-championship-alexandra-pala-2026-12-11",
+   "sport": "darts",
+   "name": "PDC World Darts Championship",
+   "start": "2026-12-11",
+   "end": "2027-01-03",
+   "place": "Alexandra Palace, London",
+   "country": "GB",
+   "note": "The final is on 3 January.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "supercoppa-italiana-inter-v-lazio-san-siro-milan-2026-12-22",
+   "sport": "football",
+   "name": "Supercoppa Italiana, Inter v Lazio",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "place": "San Siro, Milan",
+   "country": "IT",
+   "note": "One match, 21:00 in Italy.",
+   "src": {
+    "title": "Calcio e Finanza, 1 October 2026",
+    "url": "https://www.calcioefinanza.it/2026/10/01/supercoppa-italiana-inter-lazio-data-orario/"
+   }
+  },
+  {
+   "id": "nfl-christmas-games-united-states-2026-12-24",
+   "sport": "american-football",
+   "name": "NFL Christmas games",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "place": "United States",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Northeast Times, December 2026 sports calendar",
+    "url": "https://northeasttimes.com/december-2026-sports-calendar/"
+   }
+  },
+  {
+   "id": "nba-christmas-day-five-games-united-states-2026-12-25",
+   "sport": "basketball",
+   "name": "NBA Christmas Day, five games",
+   "start": "2026-12-25",
+   "end": "2026-12-25",
+   "place": "United States",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Northeast Times, December 2026 sports calendar",
+    "url": "https://northeasttimes.com/december-2026-sports-calendar/"
+   }
+  },
+  {
+   "id": "premier-league-on-boxing-day-england-2026-12-26",
+   "sport": "football",
+   "name": "Premier League on Boxing Day",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "England",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Northeast Times, December 2026 sports calendar",
+    "url": "https://northeasttimes.com/december-2026-sports-calendar/"
+   }
+  },
+  {
+   "id": "spengler-cup-begins-davos-2026-12-26",
+   "sport": "ice-hockey",
+   "name": "Spengler Cup begins",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "Davos",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Northeast Times, December 2026 sports calendar",
+    "url": "https://northeasttimes.com/december-2026-sports-calendar/"
+   }
+  },
+  {
+   "id": "sydney-to-hobart-the-start-sydney-harbour-2026-12-26",
+   "sport": "sailing",
+   "name": "Sydney to Hobart, the start",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "place": "Sydney Harbour",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Northeast Times, December 2026 sports calendar",
+    "url": "https://northeasttimes.com/december-2026-sports-calendar/"
+   }
+  },
+  {
+   "id": "world-junior-championship-edmonton-and-r-2026-12-26",
+   "sport": "ice-hockey",
+   "name": "World Junior Championship",
+   "start": "2026-12-26",
+   "end": "2027-01-05",
+   "place": "Edmonton and Red Deer",
+   "country": "CA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-downhill-and-super-g-bormio-2026-12-28",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: downhill and super G",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "place": "Bormio",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-and-slalom-gosau-2026-12-28",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom and slalom",
+   "start": "2026-12-28",
+   "end": "2026-12-29",
+   "place": "Gosau",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "four-hills-tournament-germany-and-au-2026-12-28",
+   "sport": "ski-jumping",
+   "name": "Four Hills Tournament",
+   "start": "2026-12-28",
+   "end": "2027-01-06",
+   "place": "Germany and Austria",
+   "country": "DE",
+   "note": "The last hill is Bischofshofen, on 6 January.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nhl-winter-classic-outdoors-salt-lake-city-2026-12-31",
+   "sport": "ice-hockey",
+   "name": "NHL Winter Classic, outdoors",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "place": "Salt Lake City",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "united-cup-perth-and-sydn-2027-01-01",
+   "sport": "tennis",
+   "name": "United Cup",
+   "start": "2027-01-01",
+   "end": "2027-01-10",
+   "place": "Perth and Sydney",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "hakone-ekiden-the-student-relay-tokyo-to-hakon-2027-01-02",
+   "sport": "marathon",
+   "name": "Hakone Ekiden, the student relay",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "place": "Tokyo to Hakone",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-giant-slalom-and-slalom-kranjska-gora-2027-01-02",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: giant slalom and slalom",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "place": "Kranjska Gora",
+   "country": "SI",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-and-slalom-flachau-2027-01-04",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom and slalom",
+   "start": "2027-01-04",
+   "end": "2027-01-05",
+   "place": "Flachau",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "afc-asian-cup-saudi-arabia-2027-01-07",
+   "sport": "football",
+   "name": "AFC Asian Cup",
+   "start": "2027-01-07",
+   "end": "2027-02-05",
+   "place": "Saudi Arabia",
+   "country": "SA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-giant-slalom-and-slalom-adelboden-2027-01-09",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: giant slalom and slalom",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "place": "Adelboden",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-downhill-and-super-g-val-di-fassa-2027-01-09",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: downhill and super G",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "place": "Val di Fassa",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "dakar-rally-loule-portugal-2027-01-09",
+   "sport": "rally",
+   "name": "Dakar Rally",
+   "start": "2027-01-09",
+   "end": "2027-01-23",
+   "place": "Loulé, Portugal, to Marrakech, Morocco",
+   "country": "MA",
+   "note": "Moved from Saudi Arabia for this edition.",
+   "src": {
+    "title": "Al Jazeera, 30 October 2026",
+    "url": "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
+   }
+  },
+  {
+   "id": "the-masters-alexandra-pala-2027-01-10",
+   "sport": "snooker",
+   "name": "The Masters",
+   "start": "2027-01-10",
+   "end": "2027-01-17",
+   "place": "Alexandra Palace, London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "january-grand-sumo-tournament-tokyo-2027-01-10",
+   "sport": "sumo",
+   "name": "January Grand Sumo Tournament",
+   "start": "2027-01-10",
+   "end": "2027-01-24",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-handball-championship-men-germany-2027-01-13",
+   "sport": "handball",
+   "name": "World Handball Championship, men",
+   "start": "2027-01-13",
+   "end": "2027-01-31",
+   "place": "Germany",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "lauberhorn-races-wengen-2027-01-15",
+   "sport": "alpine-skiing",
+   "name": "Lauberhorn races",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "place": "Wengen",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-women-two-downhills-and-super-cortina-dampez-2027-01-15",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: two downhills and super G",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "place": "Cortina d’Ampezzo",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "winter-world-university-games-changchun-2027-01-15",
+   "sport": "olympics",
+   "name": "Winter World University Games",
+   "start": "2027-01-15",
+   "end": "2027-01-25",
+   "place": "Changchun",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "tata-steel-chess-tournament-wijk-aan-zee-2027-01-15",
+   "sport": "chess",
+   "name": "Tata Steel Chess Tournament",
+   "start": "2027-01-15",
+   "end": "2027-01-31",
+   "place": "Wijk aan Zee",
+   "country": "NL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "australian-open-melbourne-2027-01-17",
+   "sport": "tennis",
+   "name": "Australian Open",
+   "start": "2027-01-17",
+   "end": "2027-01-31",
+   "place": "Melbourne",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "hahnenkamm-races-kitzbuhel-2027-01-18",
+   "sport": "alpine-skiing",
+   "name": "Hahnenkamm races",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "place": "Kitzbühel",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-plan-de-corone-2027-01-19",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "place": "Plan de Corones",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "tour-down-under-adelaide-2027-01-19",
+   "sport": "road-cycling",
+   "name": "Tour Down Under",
+   "start": "2027-01-19",
+   "end": "2027-01-24",
+   "place": "Adelaide",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "rallye-monte-carlo-monaco-and-the-2027-01-21",
+   "sport": "rally",
+   "name": "Rallye Monte Carlo",
+   "start": "2027-01-21",
+   "end": "2027-01-24",
+   "place": "Monaco and the French Alps",
+   "country": "MC",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-and-slalom-jasna-2027-01-23",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom and slalom",
+   "start": "2027-01-23",
+   "end": "2027-01-24",
+   "place": "Jasná",
+   "country": "SK",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-men-giant-slalom-and-slalom-schladming-2027-01-26",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: giant slalom and slalom",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "place": "Schladming",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "iem-krakow-counter-strike-2-krakow-2027-01-27",
+   "sport": "esports",
+   "name": "IEM Kraków, Counter Strike 2",
+   "start": "2027-01-27",
+   "end": "2027-02-07",
+   "place": "Kraków",
+   "country": "PL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "24-hours-of-daytona-florida-2027-01-28",
+   "sport": "endurance-racing",
+   "name": "24 Hours of Daytona",
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "place": "Florida",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-and-slalom-kranjska-gora-2027-01-29",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom and slalom",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "place": "Kranjska Gora",
+   "country": "SI",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "winter-x-games-aspen-2027-01-29",
+   "sport": "snowboarding",
+   "name": "Winter X Games",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "place": "Aspen",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-slalom-chamonix-2027-01-30",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: slalom",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "place": "Chamonix",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "alpine-world-ski-championships-crans-montana-2027-02-01",
+   "sport": "alpine-skiing",
+   "name": "Alpine World Ski Championships",
+   "start": "2027-02-01",
+   "end": "2027-02-14",
+   "place": "Crans Montana",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "luge-world-championships-innsbruck-2027-02-05",
+   "sport": "luge",
+   "name": "Luge World Championships",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "place": "Innsbruck",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "six-nations-italy-france-e-2027-02-05",
+   "sport": "rugby-union",
+   "name": "Six Nations",
+   "start": "2027-02-05",
+   "end": "2027-03-13",
+   "place": "Italy, France, England, Ireland, Wales and Scotland",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "biathlon-world-championships-otepaa-2027-02-10",
+   "sport": "biathlon",
+   "name": "Biathlon World Championships",
+   "start": "2027-02-10",
+   "end": "2027-02-21",
+   "place": "Otepää",
+   "country": "EE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "super-bowl-lxi-inglewood-cali-2027-02-14",
+   "sport": "american-football",
+   "name": "Super Bowl LXI",
+   "start": "2027-02-14",
+   "end": "2027-02-14",
+   "place": "Inglewood, California",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "bobsleigh-and-skeleton-world-championshi-lillehammer-2027-02-15",
+   "sport": "bobsleigh",
+   "name": "Bobsleigh and Skeleton World Championships",
+   "start": "2027-02-15",
+   "end": "2027-02-28",
+   "place": "Lillehammer",
+   "country": "NO",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-downhill-and-super-g-garmisch-2027-02-20",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: downhill and super G",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "place": "Garmisch",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-two-super-g-races-lenzerheide-2027-02-20",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: two super G races",
+   "start": "2027-02-20",
+   "end": "2027-02-21",
+   "place": "Lenzerheide",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "daytona-500-daytona-beach-2027-02-21",
+   "sport": "nascar",
+   "name": "Daytona 500",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "place": "Daytona Beach",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nba-all-star-game-phoenix-2027-02-21",
+   "sport": "basketball",
+   "name": "NBA All Star Game",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "place": "Phoenix",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "water-polo-world-cup-final-athens-2027-02-24",
+   "sport": "water-polo",
+   "name": "Water Polo World Cup Final",
+   "start": "2027-02-24",
+   "end": "2027-02-28",
+   "place": "Athens",
+   "country": "GR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nordic-world-ski-championships-falun-2027-02-24",
+   "sport": "cross-country",
+   "name": "Nordic World Ski Championships",
+   "start": "2027-02-24",
+   "end": "2027-03-07",
+   "place": "Falun",
+   "country": "SE",
+   "note": "Cross country, ski jumping and nordic combined.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "speed-skating-world-championships-beijing-2027-02-25",
+   "sport": "speed-skating",
+   "name": "Speed Skating World Championships",
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "place": "Beijing",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-downhill-and-super-g-saalbach-2027-02-27",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: downhill and super G",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "place": "Saalbach",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-two-downhills-garmisch-2027-02-27",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: two downhills",
+   "start": "2027-02-27",
+   "end": "2027-02-28",
+   "place": "Garmisch",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "indian-wells-open-california-2027-02-28",
+   "sport": "tennis",
+   "name": "Indian Wells Open",
+   "start": "2027-02-28",
+   "end": "2027-03-14",
+   "place": "California",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "all-england-open-birmingham-2027-03-04",
+   "sport": "badminton",
+   "name": "All England Open",
+   "start": "2027-03-04",
+   "end": "2027-03-14",
+   "place": "Birmingham",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-thailand-buriram-2027-03-05",
+   "sport": "motogp",
+   "name": "Grand Prix of Thailand",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "place": "Buriram",
+   "country": "TH",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "world-cup-men-downhill-and-super-g-kvitfjell-2027-03-06",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: downhill and super G",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "place": "Kvitfjell",
+   "country": "NO",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-cup-women-giant-slalom-and-slalom-soldeu-2027-03-06",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: giant slalom and slalom",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "place": "Soldeu",
+   "country": "AD",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "tokyo-marathon-tokyo-2027-03-07",
+   "sport": "marathon",
+   "name": "Tokyo Marathon",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "vasaloppet-90-km-on-skis-salen-to-mora-2027-03-07",
+   "sport": "cross-country",
+   "name": "Vasaloppet, 90 km on skis",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "place": "Sälen to Mora",
+   "country": "SE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-players-championship-ponte-vedra-be-2027-03-11",
+   "sport": "golf",
+   "name": "The Players Championship",
+   "start": "2027-03-11",
+   "end": "2027-03-14",
+   "place": "Ponte Vedra Beach",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "australia-v-england-150th-anniversary-te-melbourne-2027-03-11",
+   "sport": "cricket",
+   "name": "Australia v England, 150th Anniversary Test",
+   "start": "2027-03-11",
+   "end": "2027-03-15",
+   "place": "Melbourne",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-women-downhill-and-super-g-narvik-2027-03-12",
+   "sport": "alpine-skiing",
+   "name": "World Cup, women: downhill and super G",
+   "start": "2027-03-12",
+   "end": "2027-03-13",
+   "place": "Narvik",
+   "country": "NO",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "bahrain-grand-prix-sakhir-2027-03-12",
+   "sport": "formula-1",
+   "name": "Bahrain Grand Prix",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "place": "Sakhir",
+   "country": "BH",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "grand-prix-of-qatar-lusail-2027-03-12",
+   "sport": "motogp",
+   "name": "Grand Prix of Qatar",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "place": "Lusail",
+   "country": "QA",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "holmenkollen-ski-festival-oslo-2027-03-12",
+   "sport": "ski-jumping",
+   "name": "Holmenkollen Ski Festival",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "place": "Oslo",
+   "country": "NO",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-men-giant-slalom-and-slalom-are-2027-03-13",
+   "sport": "alpine-skiing",
+   "name": "World Cup, men: giant slalom and slalom",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "place": "Åre",
+   "country": "SE",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "world-curling-championship-women-place-to-be-co-2027-03-13",
+   "sport": "curling",
+   "name": "World Curling Championship, women",
+   "start": "2027-03-13",
+   "end": "2027-03-21",
+   "place": "Place to be confirmed",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "march-grand-sumo-tournament-osaka-2027-03-14",
+   "sport": "sumo",
+   "name": "March Grand Sumo Tournament",
+   "start": "2027-03-14",
+   "end": "2027-03-28",
+   "place": "Osaka",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "miami-open-miami-gardens-2027-03-14",
+   "sport": "tennis",
+   "name": "Miami Open",
+   "start": "2027-03-14",
+   "end": "2027-03-28",
+   "place": "Miami Gardens",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "cheltenham-festival-cheltenham-2027-03-16",
+   "sport": "horse-racing",
+   "name": "Cheltenham Festival",
+   "start": "2027-03-16",
+   "end": "2027-03-19",
+   "place": "Cheltenham",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "march-madness-men-united-states-2027-03-16",
+   "sport": "basketball",
+   "name": "March Madness, men",
+   "start": "2027-03-16",
+   "end": "2027-04-05",
+   "place": "United States",
+   "country": "US",
+   "note": "The Final Four is in Detroit.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-figure-skating-championships-tampere-2027-03-17",
+   "sport": "figure-skating",
+   "name": "World Figure Skating Championships",
+   "start": "2027-03-17",
+   "end": "2027-03-21",
+   "place": "Tampere",
+   "country": "FI",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "pakistan-super-league-pakistan-2027-03-18",
+   "sport": "cricket",
+   "name": "Pakistan Super League",
+   "start": "2027-03-18",
+   "end": "2027-05-02",
+   "place": "Pakistan",
+   "country": "PK",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "saudi-arabian-grand-prix-jeddah-2027-03-19",
+   "sport": "formula-1",
+   "name": "Saudi Arabian Grand Prix",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "place": "Jeddah",
+   "country": "SA",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "milan-san-remo-italy-2027-03-20",
+   "sport": "road-cycling",
+   "name": "Milan San Remo",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "place": "Italy",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-cup-finals-men-and-women-sun-valley-2027-03-20",
+   "sport": "alpine-skiing",
+   "name": "World Cup finals, men and women",
+   "start": "2027-03-20",
+   "end": "2027-03-25",
+   "place": "Sun Valley",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "mlb-opening-day-united-states-2027-03-25",
+   "sport": "baseball",
+   "name": "MLB Opening Day",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "place": "United States and Canada",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-curling-championship-men-saint-john-2027-03-26",
+   "sport": "curling",
+   "name": "World Curling Championship, men",
+   "start": "2027-03-26",
+   "end": "2027-04-04",
+   "place": "Saint John",
+   "country": "CA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "dubai-world-cup-dubai-2027-03-27",
+   "sport": "horse-racing",
+   "name": "Dubai World Cup",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "place": "Dubai",
+   "country": "AE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-squash-championships-london-2027-03-27",
+   "sport": "squash",
+   "name": "World Squash Championships",
+   "start": "2027-03-27",
+   "end": "2027-04-04",
+   "place": "London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "australian-grand-prix-melbourne-2027-04-02",
+   "sport": "formula-1",
+   "name": "Australian Grand Prix",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "place": "Melbourne",
+   "country": "AU",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "grand-prix-of-brazil-goiania-2027-04-02",
+   "sport": "motogp",
+   "name": "Grand Prix of Brazil",
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "place": "Goiânia",
+   "country": "BR",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "tour-of-flanders-belgium-2027-04-04",
+   "sport": "road-cycling",
+   "name": "Tour of Flanders",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "place": "Belgium",
+   "country": "BE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "womens-softball-world-cup-finals-redcliffe-2027-04-05",
+   "sport": "softball",
+   "name": "Women’s Softball World Cup Finals",
+   "start": "2027-04-05",
+   "end": "2027-04-11",
+   "place": "Redcliffe",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-national-festival-aintree-liverp-2027-04-08",
+   "sport": "horse-racing",
+   "name": "Grand National Festival",
+   "start": "2027-04-08",
+   "end": "2027-04-10",
+   "place": "Aintree, Liverpool",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-masters-augusta-georgi-2027-04-08",
+   "sport": "golf",
+   "name": "The Masters",
+   "start": "2027-04-08",
+   "end": "2027-04-11",
+   "place": "Augusta, Georgia",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-argentina-buenos-aires-2027-04-09",
+   "sport": "motogp",
+   "name": "Grand Prix of Argentina",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "hong-kong-sevens-hong-kong-2027-04-09",
+   "sport": "rugby-sevens",
+   "name": "Hong Kong Sevens",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "place": "Hong Kong",
+   "country": "HK",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "japanese-grand-prix-suzuka-2027-04-09",
+   "sport": "formula-1",
+   "name": "Japanese Grand Prix",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "place": "Suzuka",
+   "country": "JP",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "womens-six-nations-six-countries-2027-04-10",
+   "sport": "rugby-union",
+   "name": "Women’s Six Nations",
+   "start": "2027-04-10",
+   "end": "2027-05-15",
+   "place": "Six countries",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "paris-roubaix-northern-franc-2027-04-11",
+   "sport": "road-cycling",
+   "name": "Paris Roubaix",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "place": "Northern France",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-boat-race-river-thames-l-2027-04-11",
+   "sport": "rowing",
+   "name": "The Boat Race",
+   "start": "2027-04-11",
+   "end": "2027-04-11",
+   "place": "River Thames, London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "chinese-grand-prix-shanghai-2027-04-16",
+   "sport": "formula-1",
+   "name": "Chinese Grand Prix",
+   "start": "2027-04-16",
+   "end": "2027-04-18",
+   "place": "Shanghai",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "us-open-pickleball-championships-naples-florida-2027-04-17",
+   "sport": "pickleball",
+   "name": "US Open Pickleball Championships",
+   "start": "2027-04-17",
+   "end": "2027-04-24",
+   "place": "Naples, Florida",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-snooker-championship-sheffield-2027-04-17",
+   "sport": "snooker",
+   "name": "World Snooker Championship",
+   "start": "2027-04-17",
+   "end": "2027-05-03",
+   "place": "Sheffield",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "boston-marathon-boston-2027-04-19",
+   "sport": "marathon",
+   "name": "Boston Marathon",
+   "start": "2027-04-19",
+   "end": "2027-04-19",
+   "place": "Boston",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "madrid-open-madrid-2027-04-21",
+   "sport": "tennis",
+   "name": "Madrid Open",
+   "start": "2027-04-21",
+   "end": "2027-05-02",
+   "place": "Madrid",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "sudirman-cup-beijing-2027-04-21",
+   "sport": "badminton",
+   "name": "Sudirman Cup",
+   "start": "2027-04-21",
+   "end": "2027-05-02",
+   "place": "Beijing",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "kentucky-three-day-event-lexington-2027-04-22",
+   "sport": "equestrian",
+   "name": "Kentucky Three Day Event",
+   "start": "2027-04-22",
+   "end": "2027-04-25",
+   "place": "Lexington",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-the-united-states-austin-2027-04-23",
+   "sport": "motogp",
+   "name": "Grand Prix of the United States",
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "place": "Austin",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "copa-del-rey-final-seville-2027-04-24",
+   "sport": "football",
+   "name": "Copa del Rey Final",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "place": "Seville",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "london-marathon-over-two-days-london-2027-04-24",
+   "sport": "marathon",
+   "name": "London Marathon, over two days",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "place": "London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "bledisloe-cup-australia-v-new-zealand-brisbane-2027-04-25",
+   "sport": "rugby-union",
+   "name": "Bledisloe Cup, Australia v New Zealand",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "place": "Brisbane",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "liege-bastogne-liege-liege-2027-04-25",
+   "sport": "road-cycling",
+   "name": "Liège Bastogne Liège",
+   "start": "2027-04-25",
+   "end": "2027-04-25",
+   "place": "Liège",
+   "country": "BE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "miami-grand-prix-miami-2027-04-30",
+   "sport": "formula-1",
+   "name": "Miami Grand Prix",
+   "start": "2027-04-30",
+   "end": "2027-05-02",
+   "place": "Miami",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "kentucky-derby-louisville-2027-05-01",
+   "sport": "horse-racing",
+   "name": "Kentucky Derby",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "place": "Louisville",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "badminton-horse-trials-gloucestershir-2027-05-05",
+   "sport": "equestrian",
+   "name": "Badminton Horse Trials",
+   "start": "2027-05-05",
+   "end": "2027-05-09",
+   "place": "Gloucestershire",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "italian-open-foro-italico-r-2027-05-05",
+   "sport": "tennis",
+   "name": "Italian Open",
+   "start": "2027-05-05",
+   "end": "2027-05-16",
+   "place": "Foro Italico, Rome",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-spain-jerez-2027-05-07",
+   "sport": "motogp",
+   "name": "Grand Prix of Spain",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "place": "Jerez",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "giro-ditalia-trieste-to-rom-2027-05-08",
+   "sport": "road-cycling",
+   "name": "Giro d’Italia",
+   "start": "2027-05-08",
+   "end": "2027-05-30",
+   "place": "Trieste to Rome",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "may-grand-sumo-tournament-tokyo-2027-05-09",
+   "sport": "sumo",
+   "name": "May Grand Sumo Tournament",
+   "start": "2027-05-09",
+   "end": "2027-05-23",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-france-le-mans-2027-05-14",
+   "sport": "motogp",
+   "name": "Grand Prix of France",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "place": "Le Mans",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "ice-hockey-world-championship-dusseldorf-and-2027-05-14",
+   "sport": "ice-hockey",
+   "name": "Ice Hockey World Championship",
+   "start": "2027-05-14",
+   "end": "2027-05-30",
+   "place": "Düsseldorf and Mannheim",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "coppa-italia-final-stadio-olimpic-2027-05-19",
+   "sport": "football",
+   "name": "Coppa Italia Final",
+   "start": "2027-05-19",
+   "end": "2027-05-19",
+   "place": "Stadio Olimpico, Rome",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "pga-championship-frisco-texas-2027-05-20",
+   "sport": "golf",
+   "name": "PGA Championship",
+   "start": "2027-05-20",
+   "end": "2027-05-23",
+   "place": "Frisco, Texas",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "canadian-grand-prix-montreal-2027-05-21",
+   "sport": "formula-1",
+   "name": "Canadian Grand Prix",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "place": "Montreal",
+   "country": "CA",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "champions-cup-final-lyon-2027-05-22",
+   "sport": "rugby-union",
+   "name": "Champions Cup Final",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "place": "Lyon",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "fa-cup-final-wembley-london-2027-05-22",
+   "sport": "football",
+   "name": "FA Cup Final",
+   "start": "2027-05-22",
+   "end": "2027-05-22",
+   "place": "Wembley, London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "french-open-roland-garros-2027-05-23",
+   "sport": "tennis",
+   "name": "French Open",
+   "start": "2027-05-23",
+   "end": "2027-06-06",
+   "place": "Roland Garros, Paris",
+   "country": "FR",
+   "note": "The women’s final is on 5 June, the men’s on 6 June.",
+   "src": {
+    "title": "LTA, Roland Garros 2027 schedule, provisional",
+    "url": "https://www.lta.org.uk/fan-zone/grand-slam/roland-garros/news/2027/what-is-the-schedule/"
+   }
+  },
+  {
+   "id": "europa-league-final-frankfurt-2027-05-26",
+   "sport": "football",
+   "name": "Europa League Final",
+   "start": "2027-05-26",
+   "end": "2027-05-26",
+   "place": "Frankfurt",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "state-of-origin-three-games-brisbane-and-a-2027-05-26",
+   "sport": "rugby-league",
+   "name": "State of Origin, three games",
+   "start": "2027-05-26",
+   "end": "2027-07-07",
+   "place": "Brisbane and Auckland",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "premier-league-darts-finals-night-london-2027-05-27",
+   "sport": "darts",
+   "name": "Premier League Darts Finals Night",
+   "start": "2027-05-27",
+   "end": "2027-05-27",
+   "place": "London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "24-hours-of-the-nurburgring-nurburgring-2027-05-27",
+   "sport": "endurance-racing",
+   "name": "24 Hours of the Nürburgring",
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "place": "Nürburgring",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "euroleague-final-four-abu-dhabi-2027-05-28",
+   "sport": "basketball",
+   "name": "EuroLeague Final Four",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "place": "Abu Dhabi",
+   "country": "AE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-italy-mugello-2027-05-28",
+   "sport": "motogp",
+   "name": "Grand Prix of Italy",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "place": "Mugello",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "hsbc-svns-world-championship-bordeaux-2027-05-28",
+   "sport": "rugby-sevens",
+   "name": "HSBC SVNS World Championship",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "place": "Bordeaux",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "german-cup-final-berlin-2027-05-29",
+   "sport": "football",
+   "name": "German Cup Final",
+   "start": "2027-05-29",
+   "end": "2027-05-29",
+   "place": "Berlin",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "indianapolis-500-indianapolis-2027-05-30",
+   "sport": "indycar",
+   "name": "Indianapolis 500",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "place": "Indianapolis",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "premier-league-the-last-day-england-2027-05-30",
+   "sport": "football",
+   "name": "Premier League, the last day",
+   "start": "2027-05-30",
+   "end": "2027-05-30",
+   "place": "England",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "isle-of-man-tt-isle-of-man-2027-05-31",
+   "sport": "superbike",
+   "name": "Isle of Man TT",
+   "start": "2027-05-31",
+   "end": "2027-06-12",
+   "place": "Isle of Man",
+   "country": "IM",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "counter-strike-2-major-buenos-aires-2027-05-31",
+   "sport": "esports",
+   "name": "Counter Strike 2 Major",
+   "start": "2027-05-31",
+   "end": "2027-06-20",
+   "place": "Buenos Aires",
+   "country": "AR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "conference-league-final-istanbul-2027-06-02",
+   "sport": "football",
+   "name": "Conference League Final",
+   "start": "2027-06-02",
+   "end": "2027-06-02",
+   "place": "Istanbul",
+   "country": "TR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "us-womens-open-toledo-ohio-2027-06-03",
+   "sport": "golf",
+   "name": "US Women’s Open",
+   "start": "2027-06-03",
+   "end": "2027-06-06",
+   "place": "Toledo, Ohio",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-derby-at-epsom-epsom-2027-06-04",
+   "sport": "horse-racing",
+   "name": "The Derby at Epsom",
+   "start": "2027-06-04",
+   "end": "2027-06-05",
+   "place": "Epsom",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "monaco-grand-prix-monaco-2027-06-04",
+   "sport": "formula-1",
+   "name": "Monaco Grand Prix",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "place": "Monaco",
+   "country": "MC",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "challenge-cup-final-wembley-london-2027-06-05",
+   "sport": "rugby-league",
+   "name": "Challenge Cup Final",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "place": "Wembley, London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "champions-league-final-metropolitano-2027-06-05",
+   "sport": "football",
+   "name": "Champions League Final",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "place": "Metropolitano, Madrid",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-judo-championships-astana-2027-06-07",
+   "sport": "judo",
+   "name": "World Judo Championships",
+   "start": "2027-06-07",
+   "end": "2027-06-14",
+   "place": "Astana",
+   "country": "KZ",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nations-league-finals-place-to-be-de-2027-06-09",
+   "sport": "football",
+   "name": "Nations League Finals",
+   "start": "2027-06-09",
+   "end": "2027-06-13",
+   "place": "Place to be decided",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-test-championship-final-the-oval-londo-2027-06-09",
+   "sport": "cricket",
+   "name": "World Test Championship Final",
+   "start": "2027-06-09",
+   "end": "2027-06-13",
+   "place": "The Oval, London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-catalonia-barcelona-2027-06-11",
+   "sport": "motogp",
+   "name": "Grand Prix of Catalonia",
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "place": "Barcelona",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "24-hours-of-le-mans-le-mans-2027-06-12",
+   "sport": "endurance-racing",
+   "name": "24 Hours of Le Mans",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "place": "Le Mans",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "comrades-marathon-pietermaritzbu-2027-06-13",
+   "sport": "marathon",
+   "name": "Comrades Marathon",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "place": "Pietermaritzburg to Durban",
+   "country": "ZA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "royal-ascot-ascot-2027-06-15",
+   "sport": "horse-racing",
+   "name": "Royal Ascot",
+   "start": "2027-06-15",
+   "end": "2027-06-19",
+   "place": "Ascot",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "european-games-istanbul-2027-06-16",
+   "sport": "olympics",
+   "name": "European Games",
+   "start": "2027-06-16",
+   "end": "2027-06-27",
+   "place": "Istanbul",
+   "country": "TR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "us-open-pebble-beach-2027-06-17",
+   "sport": "golf",
+   "name": "US Open",
+   "start": "2027-06-17",
+   "end": "2027-06-20",
+   "place": "Pebble Beach",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "concacaf-gold-cup-north-america-2027-06-17",
+   "sport": "football",
+   "name": "CONCACAF Gold Cup",
+   "start": "2027-06-17",
+   "end": "2027-07-11",
+   "place": "North America",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "portuguese-grand-prix-portimao-2027-06-18",
+   "sport": "formula-1",
+   "name": "Portuguese Grand Prix",
+   "start": "2027-06-18",
+   "end": "2027-06-20",
+   "place": "Portimão",
+   "country": "PT",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "world-lacrosse-championship-men-tokyo-2027-06-18",
+   "sport": "lacrosse",
+   "name": "World Lacrosse Championship, men",
+   "start": "2027-06-18",
+   "end": "2027-06-27",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-ashes-england-2027-06-18",
+   "sport": "cricket",
+   "name": "The Ashes",
+   "start": "2027-06-18",
+   "end": "2027-08-02",
+   "place": "England",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "united-rugby-championship-final-place-to-be-de-2027-06-19",
+   "sport": "rugby-union",
+   "name": "United Rugby Championship Final",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "place": "Place to be decided",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-para-athletics-championships-tashkent-2027-06-19",
+   "sport": "para-sport",
+   "name": "World Para Athletics Championships",
+   "start": "2027-06-19",
+   "end": "2027-06-27",
+   "place": "Tashkent",
+   "country": "UZ",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "africa-cup-of-nations-kenya-tanzania-2027-06-19",
+   "sport": "football",
+   "name": "Africa Cup of Nations",
+   "start": "2027-06-19",
+   "end": "2027-07-17",
+   "place": "Kenya, Tanzania and Uganda",
+   "country": "KE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "fifa-womens-world-cup-brazil-2027-06-24",
+   "sport": "football",
+   "name": "FIFA Women’s World Cup",
+   "start": "2027-06-24",
+   "end": "2027-07-25",
+   "place": "Brazil",
+   "country": "BR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-the-netherlands-assen-2027-06-25",
+   "sport": "motogp",
+   "name": "Grand Prix of the Netherlands",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "place": "Assen",
+   "country": "NL",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "water-polo-at-the-world-aquatics-champio-budapest-2027-06-26",
+   "sport": "water-polo",
+   "name": "Water polo at the World Aquatics Championships",
+   "start": "2027-06-26",
+   "end": "2027-07-09",
+   "place": "Budapest",
+   "country": "HU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-aquatics-championships-budapest-2027-06-26",
+   "sport": "swimming",
+   "name": "World Aquatics Championships",
+   "start": "2027-06-26",
+   "end": "2027-07-18",
+   "place": "Budapest",
+   "country": "HU",
+   "note": "Swimming is from 10 to 18 July.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "top-14-final-paris-2027-06-27",
+   "sport": "rugby-union",
+   "name": "Top 14 Final",
+   "start": "2027-06-27",
+   "end": "2027-06-27",
+   "place": "Paris",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "wimbledon-london-2027-06-28",
+   "sport": "tennis",
+   "name": "Wimbledon",
+   "start": "2027-06-28",
+   "end": "2027-07-11",
+   "place": "London",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "henley-royal-regatta-henley-on-tham-2027-06-29",
+   "sport": "rowing",
+   "name": "Henley Royal Regatta",
+   "start": "2027-06-29",
+   "end": "2027-07-04",
+   "place": "Henley on Thames",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "british-grand-prix-silverstone-2027-07-02",
+   "sport": "formula-1",
+   "name": "British Grand Prix",
+   "start": "2027-07-02",
+   "end": "2027-07-04",
+   "place": "Silverstone",
+   "country": "GB",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "tour-de-france-edinburgh-to-f-2027-07-02",
+   "sport": "road-cycling",
+   "name": "Tour de France",
+   "start": "2027-07-02",
+   "end": "2027-07-25",
+   "place": "Edinburgh to France",
+   "country": "FR",
+   "note": "It starts in Scotland.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-evian-championship-evian-les-bain-2027-07-08",
+   "sport": "golf",
+   "name": "The Evian Championship",
+   "start": "2027-07-08",
+   "end": "2027-07-11",
+   "place": "Évian les Bains",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "austrian-grand-prix-spielberg-2027-07-09",
+   "sport": "formula-1",
+   "name": "Austrian Grand Prix",
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "place": "Spielberg",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "grand-prix-of-germany-sachsenring-2027-07-09",
+   "sport": "motogp",
+   "name": "Grand Prix of Germany",
+   "start": "2027-07-09",
+   "end": "2027-07-11",
+   "place": "Sachsenring",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "americas-cup-match-naples-2027-07-10",
+   "sport": "sailing",
+   "name": "America’s Cup Match",
+   "start": "2027-07-10",
+   "end": "2027-07-18",
+   "place": "Naples",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "july-grand-sumo-tournament-nagoya-2027-07-11",
+   "sport": "sumo",
+   "name": "July Grand Sumo Tournament",
+   "start": "2027-07-11",
+   "end": "2027-07-25",
+   "place": "Nagoya",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "mlb-all-star-game-chicago-2027-07-13",
+   "sport": "baseball",
+   "name": "MLB All Star Game",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "place": "Chicago",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-badminton-championships-mississauga-2027-07-14",
+   "sport": "badminton",
+   "name": "World Badminton Championships",
+   "start": "2027-07-14",
+   "end": "2027-07-25",
+   "place": "Mississauga",
+   "country": "CA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-open-championship-st-andrews-2027-07-15",
+   "sport": "golf",
+   "name": "The Open Championship",
+   "start": "2027-07-15",
+   "end": "2027-07-18",
+   "place": "St Andrews",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-the-czech-republic-brno-2027-07-16",
+   "sport": "motogp",
+   "name": "Grand Prix of the Czech Republic",
+   "start": "2027-07-16",
+   "end": "2027-07-18",
+   "place": "Brno",
+   "country": "CZ",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "esports-world-cup-riyadh-2027-07-16",
+   "sport": "esports",
+   "name": "Esports World Cup",
+   "start": "2027-07-16",
+   "end": "2027-08-01",
+   "place": "Riyadh",
+   "country": "SA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-matchplay-blackpool-2027-07-17",
+   "sport": "darts",
+   "name": "World Matchplay",
+   "start": "2027-07-17",
+   "end": "2027-07-25",
+   "place": "Blackpool",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "all-ireland-hurling-final-croke-park-dub-2027-07-18",
+   "sport": "gaelic-games",
+   "name": "All Ireland Hurling Final",
+   "start": "2027-07-18",
+   "end": "2027-07-18",
+   "place": "Croke Park, Dublin",
+   "country": "IE",
+   "note": "Provisional date.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-fencing-championships-tashkent-2027-07-20",
+   "sport": "fencing",
+   "name": "World Fencing Championships",
+   "start": "2027-07-20",
+   "end": "2027-07-28",
+   "place": "Tashkent",
+   "country": "UZ",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nations-league-finals-women-place-to-be-de-2027-07-21",
+   "sport": "volleyball",
+   "name": "Nations League Finals, women",
+   "start": "2027-07-21",
+   "end": "2027-07-25",
+   "place": "Place to be decided",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-sailing-championships-gdynia-2027-07-22",
+   "sport": "sailing",
+   "name": "World Sailing Championships",
+   "start": "2027-07-22",
+   "end": "2027-08-01",
+   "place": "Gdynia",
+   "country": "PL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "belgian-grand-prix-spa-francorcha-2027-07-23",
+   "sport": "formula-1",
+   "name": "Belgian Grand Prix",
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "place": "Spa Francorchamps",
+   "country": "BE",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "pan-american-games-lima-2027-07-23",
+   "sport": "olympics",
+   "name": "Pan American Games",
+   "start": "2027-07-23",
+   "end": "2027-08-08",
+   "place": "Lima",
+   "country": "PE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "formula-e-season-finale-tokyo-2027-07-24",
+   "sport": "formula-e",
+   "name": "Formula E season finale",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "all-ireland-football-final-croke-park-dub-2027-07-25",
+   "sport": "gaelic-games",
+   "name": "All Ireland Football Final",
+   "start": "2027-07-25",
+   "end": "2027-07-25",
+   "place": "Croke Park, Dublin",
+   "country": "IE",
+   "note": "Provisional date.",
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "nations-league-finals-men-place-to-be-de-2027-07-28",
+   "sport": "volleyball",
+   "name": "Nations League Finals, men",
+   "start": "2027-07-28",
+   "end": "2027-08-01",
+   "place": "Place to be decided",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "womens-open-sandwich-2027-07-29",
+   "sport": "golf",
+   "name": "Women’s Open",
+   "start": "2027-07-29",
+   "end": "2027-08-01",
+   "place": "Sandwich",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "hungarian-grand-prix-budapest-2027-07-30",
+   "sport": "formula-1",
+   "name": "Hungarian Grand Prix",
+   "start": "2027-07-30",
+   "end": "2027-08-01",
+   "place": "Budapest",
+   "country": "HU",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "tour-de-france-femmes-leeds-to-franc-2027-07-30",
+   "sport": "road-cycling",
+   "name": "Tour de France Femmes",
+   "start": "2027-07-30",
+   "end": "2027-08-07",
+   "place": "Leeds to France",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "summer-world-university-games-chungcheong-2027-08-01",
+   "sport": "olympics",
+   "name": "Summer World University Games",
+   "start": "2027-08-01",
+   "end": "2027-08-12",
+   "place": "Chungcheong",
+   "country": "KR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "the-hundred-england-and-wa-2027-08-03",
+   "sport": "cricket",
+   "name": "The Hundred",
+   "start": "2027-08-03",
+   "end": "2027-08-29",
+   "place": "England and Wales",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "uefa-super-cup-amsterdam-2027-08-11",
+   "sport": "football",
+   "name": "UEFA Super Cup",
+   "start": "2027-08-11",
+   "end": "2027-08-11",
+   "place": "Amsterdam",
+   "country": "NL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "cincinnati-open-mason-ohio-2027-08-12",
+   "sport": "tennis",
+   "name": "Cincinnati Open",
+   "start": "2027-08-12",
+   "end": "2027-08-22",
+   "place": "Mason, Ohio",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-great-britain-silverstone-2027-08-13",
+   "sport": "motogp",
+   "name": "Grand Prix of Great Britain",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "place": "Silverstone",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "beach-volleyball-world-championships-netherlands-2027-08-13",
+   "sport": "beach-volleyball",
+   "name": "Beach Volleyball World Championships",
+   "start": "2027-08-13",
+   "end": "2027-08-22",
+   "place": "Netherlands",
+   "country": "NL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "womens-volleyball-world-cup-united-states-2027-08-20",
+   "sport": "volleyball",
+   "name": "Women’s Volleyball World Cup",
+   "start": "2027-08-20",
+   "end": "2027-09-05",
+   "place": "United States and Canada",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-rowing-championships-lucerne-2027-08-23",
+   "sport": "rowing",
+   "name": "World Rowing Championships",
+   "start": "2027-08-23",
+   "end": "2027-08-29",
+   "place": "Lucerne",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "cycling-world-championships-all-discipli-haute-savoie-2027-08-24",
+   "sport": "road-cycling",
+   "name": "Cycling World Championships, all disciplines",
+   "start": "2027-08-24",
+   "end": "2027-09-05",
+   "place": "Haute Savoie",
+   "country": "FR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "diamond-league-final-zurich-2027-08-25",
+   "sport": "athletics",
+   "name": "Diamond League Final",
+   "start": "2027-08-25",
+   "end": "2027-08-26",
+   "place": "Zurich",
+   "country": "CH",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "netball-world-cup-sydney-2027-08-25",
+   "sport": "netball",
+   "name": "Netball World Cup",
+   "start": "2027-08-25",
+   "end": "2027-09-05",
+   "place": "Sydney",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-austria-spielberg-2027-08-27",
+   "sport": "motogp",
+   "name": "Grand Prix of Austria",
+   "start": "2027-08-27",
+   "end": "2027-08-29",
+   "place": "Spielberg",
+   "country": "AT",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "african-games-cairo-2027-08-27",
+   "sport": "olympics",
+   "name": "African Games",
+   "start": "2027-08-27",
+   "end": "2027-09-10",
+   "place": "Cairo",
+   "country": "EG",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "fiba-basketball-world-cup-doha-2027-08-27",
+   "sport": "basketball",
+   "name": "FIBA Basketball World Cup",
+   "start": "2027-08-27",
+   "end": "2027-09-12",
+   "place": "Doha",
+   "country": "QA",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "us-open-new-york-2027-08-29",
+   "sport": "tennis",
+   "name": "US Open",
+   "start": "2027-08-29",
+   "end": "2027-09-12",
+   "place": "New York",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "italian-grand-prix-monza-2027-09-03",
+   "sport": "formula-1",
+   "name": "Italian Grand Prix",
+   "start": "2027-09-03",
+   "end": "2027-09-05",
+   "place": "Monza",
+   "country": "IT",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "vuelta-a-espana-from-santiago-2027-09-04",
+   "sport": "road-cycling",
+   "name": "Vuelta a España",
+   "start": "2027-09-04",
+   "end": "2027-09-26",
+   "place": "From Santiago de Compostela",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "canoe-slalom-world-championships-la-seu-durgell-2027-09-07",
+   "sport": "canoe-kayak",
+   "name": "Canoe Slalom World Championships",
+   "start": "2027-09-07",
+   "end": "2027-09-12",
+   "place": "La Seu d’Urgell",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-triathlon-championship-finals-hamburg-2027-09-08",
+   "sport": "triathlon",
+   "name": "World Triathlon Championship Finals",
+   "start": "2027-09-08",
+   "end": "2027-09-12",
+   "place": "Hamburg",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-san-marino-misano-2027-09-10",
+   "sport": "motogp",
+   "name": "Grand Prix of San Marino",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "place": "Misano",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "spanish-grand-prix-madrid-2027-09-10",
+   "sport": "formula-1",
+   "name": "Spanish Grand Prix",
+   "start": "2027-09-10",
+   "end": "2027-09-12",
+   "place": "Madrid",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "world-athletics-championships-beijing-2027-09-10",
+   "sport": "athletics",
+   "name": "World Athletics Championships",
+   "start": "2027-09-10",
+   "end": "2027-09-19",
+   "place": "Beijing",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "mens-volleyball-world-cup-poland-2027-09-10",
+   "sport": "volleyball",
+   "name": "Men’s Volleyball World Cup",
+   "start": "2027-09-10",
+   "end": "2027-09-26",
+   "place": "Poland",
+   "country": "PL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-wrestling-championships-las-vegas-2027-09-11",
+   "sport": "wrestling",
+   "name": "World Wrestling Championships",
+   "start": "2027-09-11",
+   "end": "2027-09-19",
+   "place": "Las Vegas",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "september-grand-sumo-tournament-tokyo-2027-09-12",
+   "sport": "sumo",
+   "name": "September Grand Sumo Tournament",
+   "start": "2027-09-12",
+   "end": "2027-09-26",
+   "place": "Tokyo",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "valorant-champions-austin-2027-09-16",
+   "sport": "esports",
+   "name": "Valorant Champions",
+   "start": "2027-09-16",
+   "end": "2027-10-10",
+   "place": "Austin",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-aragon-motorland-2027-09-17",
+   "sport": "motogp",
+   "name": "Grand Prix of Aragon",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "place": "MotorLand",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "ryder-cup-adare-manor-2027-09-17",
+   "sport": "golf",
+   "name": "Ryder Cup",
+   "start": "2027-09-17",
+   "end": "2027-09-19",
+   "place": "Adare Manor",
+   "country": "IE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "fifa-u20-world-cup-azerbaijan-and-2027-09-17",
+   "sport": "football",
+   "name": "FIFA U20 World Cup",
+   "start": "2027-09-17",
+   "end": "2027-10-09",
+   "place": "Azerbaijan and Uzbekistan",
+   "country": "AZ",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-archery-championships-medellin-2027-09-20",
+   "sport": "archery",
+   "name": "World Archery Championships",
+   "start": "2027-09-20",
+   "end": "2027-09-27",
+   "place": "Medellín",
+   "country": "CO",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "world-shooting-championship-shotgun-cairo-2027-09-23",
+   "sport": "shooting",
+   "name": "World Shooting Championship, shotgun",
+   "start": "2027-09-23",
+   "end": "2027-10-02",
+   "place": "Cairo",
+   "country": "EG",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "azerbaijan-grand-prix-baku-2027-09-24",
+   "sport": "formula-1",
+   "name": "Azerbaijan Grand Prix",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "place": "Baku",
+   "country": "AZ",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "laver-cup-los-angeles-2027-09-24",
+   "sport": "tennis",
+   "name": "Laver Cup",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
+   "place": "Los Angeles",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "berlin-marathon-berlin-2027-09-26",
+   "sport": "marathon",
+   "name": "Berlin Marathon",
+   "start": "2027-09-26",
+   "end": "2027-09-26",
+   "place": "Berlin",
+   "country": "DE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-portugal-portimao-2027-10-01",
+   "sport": "motogp",
+   "name": "Grand Prix of Portugal",
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "place": "Portimão",
+   "country": "PT",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "turkish-grand-prix-istanbul-2027-10-01",
+   "sport": "formula-1",
+   "name": "Turkish Grand Prix",
+   "start": "2027-10-01",
+   "end": "2027-10-03",
+   "place": "Istanbul",
+   "country": "TR",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "rugby-world-cup-men-australia-2027-10-01",
+   "sport": "rugby-union",
+   "name": "Rugby World Cup, men",
+   "start": "2027-10-01",
+   "end": "2027-11-13",
+   "place": "Australia",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "afl-grand-final-melbourne-2027-10-02",
+   "sport": "australian-football",
+   "name": "AFL Grand Final",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "place": "Melbourne",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "super-league-grand-final-manchester-2027-10-02",
+   "sport": "rugby-league",
+   "name": "Super League Grand Final",
+   "start": "2027-10-02",
+   "end": "2027-10-02",
+   "place": "Manchester",
+   "country": "GB",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "cricket-world-cup-men-south-africa-z-2027-10-02",
+   "sport": "cricket",
+   "name": "Cricket World Cup, men",
+   "start": "2027-10-02",
+   "end": "2027-11-21",
+   "place": "South Africa, Zimbabwe and Namibia",
+   "country": "ZA",
+   "note": "14 teams. The final is in Johannesburg.",
+   "src": {
+    "title": "ICC, World Cup 2027 key details",
+    "url": "https://www.icc-cricket.com/news/when-does-the-2027-cricket-world-cup-start-key-details-ahead-of-tournament"
+   }
+  },
+  {
+   "id": "nrl-grand-final-sydney-2027-10-03",
+   "sport": "rugby-league",
+   "name": "NRL Grand Final",
+   "start": "2027-10-03",
+   "end": "2027-10-03",
+   "place": "Sydney",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "shanghai-masters-shanghai-2027-10-06",
+   "sport": "tennis",
+   "name": "Shanghai Masters",
+   "start": "2027-10-06",
+   "end": "2027-10-17",
+   "place": "Shanghai",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "singapore-grand-prix-singapore-2027-10-08",
+   "sport": "formula-1",
+   "name": "Singapore Grand Prix",
+   "start": "2027-10-08",
+   "end": "2027-10-10",
+   "place": "Singapore",
+   "country": "SG",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "il-lombardia-lombardy-2027-10-09",
+   "sport": "road-cycling",
+   "name": "Il Lombardia",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "place": "Lombardy",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "ironman-world-championship-kailua-kona-ha-2027-10-09",
+   "sport": "triathlon",
+   "name": "Ironman World Championship",
+   "start": "2027-10-09",
+   "end": "2027-10-09",
+   "place": "Kailua Kona, Hawaii",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "chicago-marathon-chicago-2027-10-10",
+   "sport": "marathon",
+   "name": "Chicago Marathon",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "place": "Chicago",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "motocross-of-nations-assen-2027-10-10",
+   "sport": "motocross",
+   "name": "Motocross of Nations",
+   "start": "2027-10-10",
+   "end": "2027-10-10",
+   "place": "Assen",
+   "country": "NL",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-japan-motegi-2027-10-15",
+   "sport": "motogp",
+   "name": "Grand Prix of Japan",
+   "start": "2027-10-15",
+   "end": "2027-10-17",
+   "place": "Motegi",
+   "country": "JP",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "league-of-legends-world-championship-nagoya-suwon-a-2027-10-15",
+   "sport": "esports",
+   "name": "League of Legends World Championship",
+   "start": "2027-10-15",
+   "end": "2027-11-14",
+   "place": "Nagoya, Suwon and Seoul",
+   "country": "KR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-malaysia-sepang-2027-10-22",
+   "sport": "motogp",
+   "name": "Grand Prix of Malaysia",
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "place": "Sepang",
+   "country": "MY",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "united-states-grand-prix-austin-2027-10-22",
+   "sport": "formula-1",
+   "name": "United States Grand Prix",
+   "start": "2027-10-22",
+   "end": "2027-10-24",
+   "place": "Austin",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "world-shooting-championship-rifle-and-pi-daegu-2027-10-28",
+   "sport": "shooting",
+   "name": "World Shooting Championship, rifle and pistol",
+   "start": "2027-10-28",
+   "end": "2027-11-09",
+   "place": "Daegu",
+   "country": "KR",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "breeders-cup-belmont-park-n-2027-10-29",
+   "sport": "horse-racing",
+   "name": "Breeders’ Cup",
+   "start": "2027-10-29",
+   "end": "2027-10-30",
+   "place": "Belmont Park, New York",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-indonesia-mandalika-2027-10-29",
+   "sport": "motogp",
+   "name": "Grand Prix of Indonesia",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "place": "Mandalika",
+   "country": "ID",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "mexico-city-grand-prix-mexico-city-2027-10-29",
+   "sport": "formula-1",
+   "name": "Mexico City Grand Prix",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "place": "Mexico City",
+   "country": "MX",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "melbourne-cup-melbourne-2027-11-02",
+   "sport": "horse-racing",
+   "name": "Melbourne Cup",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "place": "Melbourne",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "sao-paulo-grand-prix-sao-paulo-2027-11-05",
+   "sport": "formula-1",
+   "name": "São Paulo Grand Prix",
+   "start": "2027-11-05",
+   "end": "2027-11-07",
+   "place": "São Paulo",
+   "country": "BR",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "new-york-city-marathon-new-york-2027-11-07",
+   "sport": "marathon",
+   "name": "New York City Marathon",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "place": "New York",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "wta-finals-charlotte-2027-11-10",
+   "sport": "tennis",
+   "name": "WTA Finals",
+   "start": "2027-11-10",
+   "end": "2027-11-14",
+   "place": "Charlotte",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "dp-world-tour-championship-dubai-2027-11-11",
+   "sport": "golf",
+   "name": "DP World Tour Championship",
+   "start": "2027-11-11",
+   "end": "2027-11-14",
+   "place": "Dubai",
+   "country": "AE",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "karate-world-championships-final-phase-milan-and-berg-2027-11-11",
+   "sport": "karate",
+   "name": "Karate World Championships, final phase",
+   "start": "2027-11-11",
+   "end": "2027-11-14",
+   "place": "Milan and Bergamo",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-australia-adelaide-2027-11-12",
+   "sport": "motogp",
+   "name": "Grand Prix of Australia",
+   "start": "2027-11-12",
+   "end": "2027-11-14",
+   "place": "Adelaide",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "nascar-cup-series-the-last-race-homestead-miam-2027-11-14",
+   "sport": "nascar",
+   "name": "NASCAR Cup Series, the last race",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "place": "Homestead, Miami",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "atp-finals-turin-2027-11-14",
+   "sport": "tennis",
+   "name": "ATP Finals",
+   "start": "2027-11-14",
+   "end": "2027-11-21",
+   "place": "Turin",
+   "country": "IT",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "las-vegas-grand-prix-las-vegas-2027-11-18",
+   "sport": "formula-1",
+   "name": "Las Vegas Grand Prix",
+   "start": "2027-11-18",
+   "end": "2027-11-20",
+   "place": "Las Vegas",
+   "country": "US",
+   "note": null,
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "counter-strike-2-major-shanghai-2027-11-22",
+   "sport": "esports",
+   "name": "Counter Strike 2 Major",
+   "start": "2027-11-22",
+   "end": "2027-12-12",
+   "place": "Shanghai",
+   "country": "CN",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "grand-prix-of-valencia-valencia-2027-11-26",
+   "sport": "motogp",
+   "name": "Grand Prix of Valencia",
+   "start": "2027-11-26",
+   "end": "2027-11-28",
+   "place": "Valencia",
+   "country": "ES",
+   "note": null,
+   "src": {
+    "title": "Quotidiano Motori, calendario MotoGP 2027",
+    "url": "https://www.quotidianomotori.com/motogp/motogp-calendario-motogp/"
+   }
+  },
+  {
+   "id": "world-handball-championship-women-hungary-2027-11-30",
+   "sport": "handball",
+   "name": "World Handball Championship, women",
+   "start": "2027-11-30",
+   "end": "2027-12-19",
+   "place": "Hungary",
+   "country": "HU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "bwf-world-tour-finals-place-to-be-de-2027-12-01",
+   "sport": "badminton",
+   "name": "BWF World Tour Finals",
+   "start": "2027-12-01",
+   "end": "2027-12-05",
+   "place": "Place to be decided",
+   "country": null,
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  },
+  {
+   "id": "qatar-grand-prix-lusail-2027-12-03",
+   "sport": "formula-1",
+   "name": "Qatar Grand Prix",
+   "start": "2027-12-03",
+   "end": "2027-12-05",
+   "place": "Lusail",
+   "country": "QA",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "abu-dhabi-grand-prix-yas-marina-2027-12-10",
+   "sport": "formula-1",
+   "name": "Abu Dhabi Grand Prix",
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "place": "Yas Marina",
+   "country": "AE",
+   "note": "With a sprint race on Saturday.",
+   "src": {
+    "title": "Sky Sport, calendario Formula 1 2027",
+    "url": "https://sport.sky.it/formula-1/calendario-f1-2027"
+   }
+  },
+  {
+   "id": "sydney-to-hobart-the-start-sydney-harbour-2027-12-26",
+   "sport": "sailing",
+   "name": "Sydney to Hobart, the start",
+   "start": "2027-12-26",
+   "end": "2027-12-26",
+   "place": "Sydney Harbour",
+   "country": "AU",
+   "note": null,
+   "src": {
+    "title": "Topend Sports, 2027 calendar, updated 11 December 2026",
+    "url": "https://www.topendsports.com/events/calendar-2027.htm"
+   }
+  }
+ ]
+}

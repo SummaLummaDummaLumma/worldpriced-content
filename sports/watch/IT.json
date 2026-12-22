@@ -1,0 +1,480 @@
+{
+ "v": 1,
+ "country": "IT",
+ "asOf": "2026-12-22",
+ "currency": "EUR",
+ "services": [
+  {
+   "id": "rai",
+   "name": "Rai",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free, and on RaiPlay.",
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "id": "mediaset",
+   "name": "Canale 5 and Italia 1",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free, and on Mediaset Infinity.",
+   "src": {
+    "title": "Everyeye Tech, guide to football on television 2026/27",
+    "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
+   }
+  },
+  {
+   "id": "tv8",
+   "name": "TV8",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free. Only some races, live or later.",
+   "src": {
+    "title": "Calcio e Finanza, 6 May 2026",
+    "url": "https://www.calcioefinanza.it/2026/05/06/diritti-tv-formula-1-sky-italia-2032/"
+   }
+  },
+  {
+   "id": "supertennis",
+   "name": "SuperTennis",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free, the channel of the Italian tennis federation.",
+   "src": {
+    "title": "QuiFinanza, 19 January 2026",
+    "url": "https://quifinanza.it/sport-economy/dove-vedere-australian-open-tennis-eurosport/953981/"
+   }
+  },
+  {
+   "id": "dazn-full",
+   "name": "DAZN Full",
+   "free": false,
+   "month": 46.99,
+   "contractMonths": 0,
+   "note": "€36.99 a month with a 12 month contract, or €379 for a year paid at once. New customers paid less in the December offers.",
+   "src": {
+    "title": "TVinApp, 17 August 2026",
+    "url": "https://www.tvinapp.it/serie-a-2026-27-costi-streaming-dazn-sky-now/"
+   }
+  },
+  {
+   "id": "dazn-club",
+   "name": "DAZN MyClubPass",
+   "free": false,
+   "month": 39.99,
+   "contractMonths": 0,
+   "note": "The league matches of one Serie A club. €29.99 a month with a 12 month contract, or €329 for a year paid at once.",
+   "src": {
+    "title": "TVinApp, 17 August 2026",
+    "url": "https://www.tvinapp.it/serie-a-2026-27-costi-streaming-dazn-sky-now/"
+   }
+  },
+  {
+   "id": "dazn-goal",
+   "name": "DAZN Goal",
+   "free": false,
+   "month": 19.99,
+   "contractMonths": 0,
+   "note": "€13.99 a month with a 12 month contract. Not all of Serie A.",
+   "src": {
+    "title": "TVinApp, 17 August 2026",
+    "url": "https://www.tvinapp.it/serie-a-2026-27-costi-streaming-dazn-sky-now/"
+   }
+  },
+  {
+   "id": "dazn-start",
+   "name": "DAZN Start",
+   "free": false,
+   "month": 11.99,
+   "contractMonths": 12,
+   "note": "A yearly plan with Eurosport. €7.99 a month in the December offers.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  },
+  {
+   "id": "sky-sport",
+   "name": "Sky TV and Sky Sport",
+   "free": false,
+   "month": 29.99,
+   "contractMonths": 18,
+   "note": "Price fixed for 18 months. Serie A needs Sky Calcio as well.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  },
+  {
+   "id": "now-sport",
+   "name": "NOW Sport",
+   "free": false,
+   "month": 19.99,
+   "contractMonths": 12,
+   "note": "With a commitment of 12 months.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  },
+  {
+   "id": "prime",
+   "name": "Amazon Prime",
+   "free": false,
+   "month": 4.99,
+   "contractMonths": 0,
+   "note": "Or €49.90 a year.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "dazn-full",
+    "dazn-club",
+    "now-sport"
+   ],
+   "note": "DAZN has all ten matches of a round. Sky and NOW have three of them.",
+   "src": {
+    "title": "TVinApp, 17 August 2026",
+    "url": "https://www.tvinapp.it/serie-a-2026-27-costi-streaming-dazn-sky-now/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "match": [
+    "serie b",
+    "italian serie b"
+   ],
+   "services": [
+    "dazn-full",
+    "dazn-goal"
+   ],
+   "note": "Also on LaB Channel, inside Prime Video.",
+   "src": {
+    "title": "Calcio e Finanza, 20 June 2026",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Coppa Italia and Supercoppa",
+   "match": [
+    "coppa italia",
+    "supercoppa italiana"
+   ],
+   "services": [
+    "mediaset"
+   ],
+   "note": "Free on Canale 5 and Italia 1.",
+   "src": {
+    "title": "Everyeye Tech, guide to football on television 2026/27",
+    "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "prime"
+   ],
+   "note": "Sky and NOW have 185 of the 203 matches. Prime Video has the best match of each Wednesday.",
+   "src": {
+    "title": "Calcio e Finanza, 20 June 2026",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Every match.",
+   "src": {
+    "title": "Calcio e Finanza, 20 June 2026",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Conference League",
+   "match": [
+    "conference league",
+    "uefa conference league",
+    "uefa europa conference league"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Every match.",
+   "src": {
+    "title": "Calcio e Finanza, 20 June 2026",
+    "url": "https://www.calcioefinanza.it/2026/06/20/partite-in-tv-2026-2027-dove-vederle/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Up to seven matches of each round.",
+   "src": {
+    "title": "Everyeye Tech, guide to football on television 2026/27",
+    "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga",
+   "match": [
+    "bundesliga",
+    "german bundesliga"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Up to five matches of each round.",
+   "src": {
+    "title": "Everyeye Tech, guide to football on television 2026/27",
+    "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "dazn-goal",
+    "dazn-full"
+   ],
+   "note": "Mediaset shows six chosen matches of the season free.",
+   "src": {
+    "title": "Everyeye Tech, guide to football on television 2026/27",
+    "url": "https://tech.everyeye.it/articoli/speciale-calcio-tv-stagione-2026-27-canali-non-perderti-partita-italia-67435.html"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "tv8"
+   ],
+   "note": "Every session on Sky and NOW. TV8 shows some races free.",
+   "src": {
+    "title": "Calcio e Finanza, 6 May 2026",
+    "url": "https://www.calcioefinanza.it/2026/05/06/diritti-tv-formula-1-sky-italia-2032/"
+   }
+  },
+  {
+   "sport": "motogp",
+   "competition": "MotoGP",
+   "match": [
+    "motogp"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "tv8"
+   ],
+   "note": "Every race on Sky and NOW through 2027. TV8 shows some races free.",
+   "src": {
+    "title": "Engage, 23 December 2025",
+    "url": "https://www.engage.it/media-industry/diritti-tv-sky-e-motogp-rinnovano-laccordo-fino-al-2027-sky-sport-resta-la-casa-della-motogp.aspx"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Australian Open and French Open",
+   "match": [
+    "australian open",
+    "french open",
+    "roland garros"
+   ],
+   "services": [
+    "dazn-start",
+    "dazn-full"
+   ],
+   "note": "On Eurosport, which DAZN carries. Also on discovery+ and HBO Max.",
+   "src": {
+    "title": "QuiFinanza, 19 January 2026",
+    "url": "https://quifinanza.it/sport-economy/dove-vedere-australian-open-tennis-eurosport/953981/"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Wimbledon and the Italian Open",
+   "match": [
+    "wimbledon",
+    "italian open",
+    "internazionali"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "On Sky and NOW.",
+   "src": {
+    "title": "QuiFinanza, 19 January 2026",
+    "url": "https://quifinanza.it/sport-economy/dove-vedere-australian-open-tennis-eurosport/953981/"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "US Open",
+   "match": [
+    "us open"
+   ],
+   "services": [
+    "supertennis",
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "On Sky, and at the same time on SuperTennis.",
+   "src": {
+    "title": "QuiFinanza, 19 January 2026",
+    "url": "https://quifinanza.it/sport-economy/dove-vedere-australian-open-tennis-eurosport/953981/"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "NBA",
+   "match": [
+    "nba"
+   ],
+   "services": [
+    "prime",
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Prime Video and Sky share the season.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "EuroLeague",
+   "match": [
+    "euroleague"
+   ],
+   "services": [
+    "sky-sport"
+   ],
+   "note": "On Sky.",
+   "src": {
+    "title": "TVinApp, 17 August 2026",
+    "url": "https://www.tvinapp.it/serie-a-2026-27-costi-streaming-dazn-sky-now/"
+   }
+  },
+  {
+   "sport": "alpine-skiing",
+   "competition": "Alpine World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "rai"
+   ],
+   "note": "Free on Rai 2 and Rai Sport. Also on Eurosport.",
+   "src": {
+    "title": "Centro Meteo Italiano, World Cup calendar 2026 to 2027",
+    "url": "https://www.centrometeoitaliano.it/sport-vari/coppa-del-mondo-di-sci-alpino-femminile-e-maschile-calendario-gare-e-dove-vederle-in-tv-184410/"
+   }
+  },
+  {
+   "sport": "road-cycling",
+   "competition": "Giro d’Italia",
+   "match": [
+    "giro d’italia",
+    "giro d italia"
+   ],
+   "services": [
+    "rai"
+   ],
+   "note": "Free on Rai in 2026.",
+   "src": {
+    "title": "Giro d’Italia, official site, 2026 edition",
+    "url": "https://www.giroditalia.it/en/giro-in-tv/"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "dazn-full"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  },
+  {
+   "sport": "mma",
+   "competition": "UFC",
+   "match": [
+    "ufc"
+   ],
+   "services": [
+    "dazn-start",
+    "dazn-full"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "Facile.it, December 2026",
+    "url": "https://www.facile.it/pay-tv/news/abbonamenti-pay-tv-dicembre-2026.html"
+   }
+  }
+ ]
+}
