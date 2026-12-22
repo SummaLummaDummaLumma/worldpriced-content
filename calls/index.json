@@ -1,0 +1,142 @@
+{
+ "v": 1,
+ "calls": [
+  {
+   "id": "milleproroghe-2027-keeps-freeze",
+   "question": "Will the final decree keep the freeze on fines?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-22T15:00:00Z",
+   "settledBy": "The text published in the Gazzetta Ufficiale.",
+   "outcome": null,
+   "storyId": "milleproroghe-2027-fines-id-cards",
+   "headline": "Rome plans to freeze traffic fines again and save the paper identity card",
+   "topic": "politics",
+   "askedAt": "2026-12-22T05:17:00Z"
+  },
+  {
+   "id": "iran-strike-date-2026-12-22",
+   "question": "Will they announce a date for a new strike on Iran?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-22T22:00:00Z",
+   "settledBy": "Statements by either government within 24 hours of the meeting.",
+   "outcome": null,
+   "storyId": "eisenkot-trump-iran-hormuz",
+   "headline": "Missiles over Kuwait and ships on fire, hours before Eisenkot meets Trump",
+   "topic": "energy",
+   "askedAt": "2026-12-21T20:34:00Z"
+  },
+  {
+   "id": "christmas-truce-holds-2026",
+   "question": "Will both armies say the Christmas pause was respected?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-23T22:00:00Z",
+   "settledBy": "Statements by the two armies on 27 December.",
+   "outcome": null,
+   "storyId": "ukraine-christmas-truce-crimea-bridge",
+   "headline": "Days before a Christmas truce, Ukraine goes for the bridge to Crimea",
+   "topic": "global",
+   "askedAt": "2026-12-22T05:17:00Z"
+  },
+  {
+   "id": "it-budget-2027-by-31-dec",
+   "question": "Will the Senate pass the budget by 31 December?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-29T08:00:00Z",
+   "settledBy": "The Senate’s final vote.",
+   "outcome": null,
+   "storyId": "italy-budget-2027-confidence",
+   "headline": "Rome’s budget survives its confidence vote, with ten days left to become law",
+   "topic": "politics",
+   "askedAt": "2026-12-21T20:34:00Z"
+  },
+  {
+   "id": "chip-bill-signed-by-2027-01-03",
+   "question": "Will Donald Trump sign the chip bill by 3 January?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-31T17:00:00Z",
+   "settledBy": "An announcement by the White House, or the record at congress.gov.",
+   "outcome": null,
+   "storyId": "us-chip-export-law-nvidia",
+   "headline": "Congress votes 331 to 0 to lock the best chips away from China",
+   "topic": "trade",
+   "askedAt": "2026-12-22T05:17:00Z"
+  },
+  {
+   "id": "ttf-above-68-on-2027-01-15",
+   "question": "Will gas cost more on 15 January than it does today?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-14T17:00:00Z",
+   "settledBy": "The TTF price shown by Trading Economics, against €68.4 this morning.",
+   "outcome": null,
+   "storyId": "eu-russian-lng-ban-2027",
+   "headline": "Europe shuts out Russian gas ships in ten days, and the price is falling",
+   "topic": "energy",
+   "askedAt": "2026-12-22T05:17:00Z"
+  },
+  {
+   "id": "serbia-baric-cause-by-jan-31",
+   "question": "Will Serbia officially name a cause by the end of January?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-15T12:00:00Z",
+   "settledBy": "A statement by Serbia’s prosecutors or government.",
+   "outcome": null,
+   "storyId": "serbia-baric-blast-russia",
+   "headline": "Serbia’s factory blast and the Russian question",
+   "topic": "politics",
+   "askedAt": "2026-12-21T20:34:00Z"
+  },
+  {
+   "id": "ttf-below-60-by-jan-31",
+   "question": "Will European gas close below €60 a megawatt hour by the end of January?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-29T17:00:00Z",
+   "settledBy": "The front month TTF price shown by Trading Economics.",
+   "outcome": null,
+   "storyId": "europe-gas-falls-bills-rise",
+   "headline": "Gas falls by a quarter in a month, and bills are still heading up",
+   "topic": "energy",
+   "askedAt": "2026-12-21T20:34:00Z"
+  },
+  {
+   "id": "ecb-2027-02-04",
+   "question": "Will the ECB change rates on 4 February?",
+   "options": [
+    "Raise",
+    "Hold",
+    "Cut"
+   ],
+   "closesAt": "2027-02-04T13:00:00Z",
+   "settledBy": "The ECB’s statement at 14:15.",
+   "outcome": null,
+   "storyId": "ecb-lagarde-hernandez-de-cos",
+   "headline": "Lagarde’s last rate decision comes four days before she goes",
+   "topic": "rates",
+   "askedAt": "2026-12-21T20:34:00Z"
+  }
+ ],
+ "updatedAt": "2026-12-22T05:45:00Z"
+}

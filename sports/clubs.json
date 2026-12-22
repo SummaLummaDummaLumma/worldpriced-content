@@ -1,4 +1,4 @@
-{"v": 1, "updatedAt": "2026-12-22T06:20:00Z", "note": "The name people use, three letters and the club colours. Colours only, never a crest. Where we could not confirm the colours, there are none.","clubs":[
+{"v": 1, "updatedAt": "2026-12-22T05:45:00Z", "note": "The name people use, three letters and the club colours. Colours only, never a crest. Where we could not confirm the colours, there are none.","clubs":[
 {"sport":"football","match":["Inter","Inter Milan","Internazionale","FC Internazionale Milano","FC Inter","Internazionale Milano"],"name":"Inter","short":"INT","colours":["#0068A8","#1A1A1A"],"country":"IT"},
 {"sport":"football","match":["Milan","AC Milan"],"name":"Milan","short":"MIL","colours":["#D5001C","#1A1A1A"],"country":"IT"},
 {"sport":"football","match":["Juventus","Juventus FC","Juventus Turin"],"name":"Juventus","short":"JUV","colours":["#FFFFFF","#1A1A1A"],"country":"IT"},
