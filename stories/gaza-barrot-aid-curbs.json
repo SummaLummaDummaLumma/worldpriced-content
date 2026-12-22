@@ -182,7 +182,7 @@
  "facts": [
   {
    "id": "crossings",
-   "text": "{v} is open for aid",
+   "text": "{v} into Gaza is open for aid",
    "v": "One crossing",
    "src": [
     4
@@ -190,7 +190,7 @@
   },
   {
    "id": "held",
-   "text": "Israel holds {v} of the strip",
+   "text": "Israel holds {v} of the Gaza Strip",
    "v": "more than 60%",
    "src": [
     4
@@ -198,7 +198,7 @@
   },
   {
    "id": "unrwa",
-   "text": "At least {v} people were killed in the strike on the UNRWA building",
+   "text": "At least {v} people were killed in the strike on the UNRWA building in Gaza",
    "v": "three",
    "src": [
     3

@@ -193,7 +193,7 @@
  "facts": [
   {
    "id": "drones",
-   "text": "{v} drones and missiles were fired at the bridge on Sunday",
+   "text": "{v} drones and missiles were fired at the Crimean bridge on 20 December",
    "src": [
     2
    ],
@@ -201,7 +201,7 @@
   },
   {
    "id": "truce",
-   "text": "The first pause runs from {v}",
+   "text": "The first Christmas pause in Ukraine runs from {v}",
    "src": [
     3
    ],
@@ -209,7 +209,7 @@
   },
   {
    "id": "road",
-   "text": "The road across the bridge has been cut since {v}",
+   "text": "The road across the Crimean bridge has been cut since {v}",
    "src": [
     1
    ],

@@ -171,7 +171,7 @@
  "facts": [
   {
    "id": "deaths",
-   "text": "At least {v} people were killed",
+   "text": "At least {v} people were killed at the market in Nyala, Sudan",
    "v": "43",
    "src": [
     1
@@ -179,7 +179,7 @@
   },
   {
    "id": "children",
-   "text": "{v} of them were children",
+   "text": "{v} of the dead in Nyala were children",
    "v": "10",
    "src": [
     1
@@ -187,7 +187,7 @@
   },
   {
    "id": "wounded",
-   "text": "More than {v} were wounded",
+   "text": "More than {v} people were wounded in Nyala",
    "v": "150",
    "src": [
     1
@@ -195,7 +195,7 @@
   },
   {
    "id": "blame",
-   "text": "A rights group blames the army, which {v}",
+   "text": "A rights group blames Sudan’s army for Nyala, and the army {v}",
    "v": "has not commented",
    "src": [
     4

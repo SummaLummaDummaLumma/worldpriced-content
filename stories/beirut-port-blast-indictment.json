@@ -218,7 +218,7 @@
  "facts": [
   {
    "id": "dead",
-   "text": "{v} people were killed on 4 August 2020",
+   "text": "{v} people were killed in the Beirut port blast of 4 August 2020",
    "src": [
     1
    ],
@@ -226,7 +226,7 @@
   },
   {
    "id": "nitrate",
-   "text": "{v} of ammonium nitrate were stored in the port",
+   "text": "{v} of ammonium nitrate were stored in Beirut’s port",
    "src": [
     1
    ],
@@ -234,7 +234,7 @@
   },
   {
    "id": "warrants",
-   "text": "Arrest warrants were issued for {v} people",
+   "text": "The Beirut port inquiry issued arrest warrants for {v} people",
    "src": [
     1
    ],
@@ -242,7 +242,7 @@
   },
   {
    "id": "pages",
-   "text": "The indictment runs to {v} pages",
+   "text": "The Beirut port indictment runs to {v} pages",
    "src": [
     2
    ],

@@ -198,7 +198,7 @@
  "facts": [
   {
    "id": "deaths",
-   "text": "At least {v} people were killed",
+   "text": "At least {v} people were killed in the Barič blasts",
    "v": "16",
    "src": [
     1
@@ -206,7 +206,7 @@
   },
   {
    "id": "injured",
-   "text": "More than {v} were injured",
+   "text": "More than {v} people were injured in the Barič blasts",
    "v": "1,700",
    "src": [
     1
@@ -228,7 +228,7 @@
   },
   {
    "id": "cause",
-   "text": "The cause is {v}",
+   "text": "The cause of the Barič blasts is {v}",
    "v": "not known",
    "src": [
     1

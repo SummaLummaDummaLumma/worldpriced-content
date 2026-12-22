@@ -206,7 +206,7 @@
  "facts": [
   {
    "id": "votes",
-   "text": "The Chamber backed the government by {v}",
+   "text": "Italy’s Chamber backed the government by {v}",
    "v": "216 votes to 134",
    "src": [
     1
@@ -214,7 +214,7 @@
   },
   {
    "id": "irpef",
-   "text": "The 33% income tax rate runs to {v} of taxable income",
+   "text": "Italy’s 33% income tax rate runs to {v} of taxable income",
    "v": "€55,000",
    "src": [
     4
@@ -222,7 +222,7 @@
   },
   {
    "id": "senate",
-   "text": "The Senate vote is expected on {v}",
+   "text": "Italy’s Senate is expected to vote on the budget on {v}",
    "v": "29 or 30 December",
    "src": [
     3

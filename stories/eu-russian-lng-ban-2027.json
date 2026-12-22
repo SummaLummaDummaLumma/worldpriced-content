@@ -255,7 +255,7 @@
  "facts": [
   {
    "id": "ban",
-   "text": "The ban covers all Russian liquefied gas from {v}",
+   "text": "The EU’s ban covers all Russian liquefied gas from {v}",
    "src": [
     1,
     2
@@ -264,7 +264,7 @@
   },
   {
    "id": "price",
-   "text": "Gas costs about {v} a megawatt hour",
+   "text": "European gas costs about {v} a megawatt hour",
    "src": [
     3
    ],
@@ -387,10 +387,10 @@
   }
  ],
  "sides": {
-  "question": "Is the middle of winter the right moment?",
+  "question": "Is the middle of winter the right moment to shut out Russian gas?",
   "a": {
    "title": "Yes, now",
-   "text": "Every cargo helps to pay for the war.",
+   "text": "Every cargo of Russian gas helps to pay for the war in Ukraine.",
    "points": [
     "The EU has paid Russia an estimated €10.3bn for this gas in eleven months, €3bn more than in all of 2025, while arming Ukraine.",
     "The price has fallen as the date came near: the market has had almost a year to find replacements.",
@@ -399,9 +399,9 @@
   },
   "b": {
    "title": "Not this winter",
-   "text": "The stores are too empty.",
+   "text": "Europe’s gas stores are too empty.",
    "points": [
-    "On 12 December stores were about 12 points emptier than a year before, and the riskiest weeks are still to come.",
+    "On 12 December Europe’s gas stores were about 12 points emptier than a year before, and the riskiest weeks are still to come.",
     "Replacing Russia means leaning harder on one supplier: America sold the EU about 58% of its liquefied gas in 2025.",
     "Gas stuck in the Arctic is lost to poorer buyers too, who will pay more for the rest."
    ]

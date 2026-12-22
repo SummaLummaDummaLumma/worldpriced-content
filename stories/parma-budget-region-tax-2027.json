@@ -186,7 +186,7 @@
   },
   {
    "id": "size",
-   "text": "The budget of the city is worth {v}",
+   "text": "Parma’s budget is worth {v}",
    "v": "€241m",
    "src": [
     1
@@ -194,7 +194,7 @@
   },
   {
    "id": "rate",
-   "text": "The regional rate on income between €28,000 and €50,000 falls to {v}",
+   "text": "Emilia Romagna’s tax rate on income between €28,000 and €50,000 falls to {v}",
    "v": "2.63%",
    "src": [
     4,
@@ -203,7 +203,7 @@
   },
   {
    "id": "most",
-   "text": "The most anyone saves is {v} a year",
+   "text": "The most anyone saves from Emilia Romagna’s tax cut is {v} a year",
    "v": "€33",
    "src": []
   }
@@ -252,7 +252,7 @@
   }
  ],
  "sides": {
-  "question": "Is a small tax cut the best use of the region’s money?",
+  "question": "Is a small tax cut the best use of Emilia Romagna’s money?",
   "a": {
    "title": "Yes, keep the promise",
    "text": "The majority decided the cut a year ago and has now kept it.",

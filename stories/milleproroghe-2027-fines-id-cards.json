@@ -200,7 +200,7 @@
  "facts": [
   {
    "id": "rise",
-   "text": "Without the freeze fines would rise by {v}",
+   "text": "Without a freeze, Italy’s traffic fines would rise by {v}",
    "src": [
     1
    ],
@@ -208,7 +208,7 @@
   },
   {
    "id": "until",
-   "text": "The next adjustment moves to {v}",
+   "text": "The next rise in Italy’s traffic fines moves to {v}",
    "src": [
     1,
     2
@@ -225,7 +225,7 @@
   },
   {
    "id": "parking",
-   "text": "A parking fine stays at {v}",
+   "text": "A parking fine in Italy stays at {v}",
    "src": [
     1
    ],
@@ -278,7 +278,7 @@
   }
  ],
  "sides": {
-  "question": "Should fines rise with prices?",
+  "question": "Should traffic fines rise with prices?",
   "a": {
    "title": "Yes, every two years",
    "text": "A fine that never moves stops hurting.",

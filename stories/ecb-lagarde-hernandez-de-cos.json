@@ -177,7 +177,7 @@
   },
   {
    "id": "next",
-   "text": "The next decision is on {v}",
+   "text": "The next ECB decision is on {v}",
    "v": "4 February 2027",
    "src": [
     3
@@ -185,7 +185,7 @@
   },
   {
    "id": "president",
-   "text": "{v} becomes president on 8 February",
+   "text": "{v} becomes president of the ECB on 8 February",
    "v": "Pablo Hernández de Cos",
    "src": [
     2

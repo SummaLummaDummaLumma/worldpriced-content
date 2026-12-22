@@ -269,7 +269,7 @@
  "facts": [
   {
    "id": "meeting",
-   "text": "The two leaders meet on {v}",
+   "text": "Gadi Eisenkot and Donald Trump meet on {v}",
    "src": [
     3
    ],
@@ -277,7 +277,7 @@
   },
   {
    "id": "strait",
-   "text": "Traffic through Hormuz is {v} its level before the war",
+   "text": "Ship traffic through the Strait of Hormuz is {v} its level before the war",
    "src": [
     17
    ],
@@ -285,7 +285,7 @@
   },
   {
    "id": "brent",
-   "text": "Brent crude closed at {v} a barrel on Monday",
+   "text": "Brent crude closed at {v} a barrel on 21 December",
    "src": [
     15
    ],
@@ -411,7 +411,7 @@
   }
  ],
  "sides": {
-  "question": "Wait and talk, or strike now?",
+  "question": "Wait and talk, or strike Iran now?",
   "a": {
    "title": "Wait and talk",
    "text": "Mr Trump wants to put off a strike, and Mr Eisenkot’s stated aim is the uranium, not regime change.",
