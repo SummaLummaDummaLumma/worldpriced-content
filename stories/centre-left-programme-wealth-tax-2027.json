@@ -130,11 +130,40 @@
      "src": [
       1
      ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Who would pay? Italy has about 15,400 people with more than $30m, counts Knight Frank, a property consultancy.",
+     "src": [
+      12
+     ]
     },
     {
-     "t": "How much money? The programme does not say.",
+     "t": "On a fortune of €50m the bill would be €300,000 a year if only the part above the threshold counts, and €750,000 if all of it does; the text does not say which.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Nor does it say how much the tax would raise.",
      "src": [
       1
+     ]
+    },
+    {
+     "t": "Spain collected €623m from a similar one in 2023.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Norway put its own up in 2022, and some of those who paid it moved abroad.",
+     "src": [
+      12
      ]
     }
    ]
@@ -223,9 +252,16 @@
      ]
     },
     {
-     "t": "Giorgia Meloni gave her view of such taxes in November 2025: with the right in government, she wrote, they “will never see the light of day”.",
+     "t": "By Tuesday morning the parties in government had not commented on the text.",
      "src": [
-      5
+      12
+     ]
+    },
+    {
+     "t": "Their view of such taxes is known: with the right in government they “will never see the light of day”, Giorgia Meloni wrote in November 2025, and Matteo Salvini has said “we are not even thinking about it”.",
+     "src": [
+      5,
+      12
      ]
     },
     {
@@ -251,6 +287,14 @@
     1
    ],
    "v": "€30m"
+  },
+  {
+   "id": "people",
+   "text": "About {v} people in Italy own more than $30m, by Knight Frank’s count",
+   "src": [
+    12
+   ],
+   "v": "15,400"
   },
   {
    "id": "rate",
@@ -327,14 +371,14 @@
    "points": [
     "Great wealth grows by itself, and a tax on income barely sees it.",
     "Everyone below €30m is spared, and so is capital at work in a business.",
-    "The proceeds would lower the tax on wages, which almost everyone pays."
+    "Spain collected €623m from a similar tax in 2023, and the proceeds here would lower the tax on wages."
    ]
   },
   "b": {
    "title": "No, leave it alone",
    "text": "Money moves faster than a tax office.",
    "points": [
-    "The richest can move their residence abroad, and then the state loses their income tax as well.",
+    "Norway raised its wealth tax in 2022, and some of those who paid it left; when they go, the state loses their income tax as well.",
     "Paintings, land and firms that are not listed have no clear price, so every bill would end in court.",
     "Its authors do not say how much it would raise, so nobody knows what it could pay for."
    ]
@@ -425,9 +469,10 @@
    "q": "Would I pay it?",
    "a": [
     {
-     "t": "Only with net wealth above €30m.",
+     "t": "Only with net wealth above €30m, which about 15,000 people in Italy have.",
      "src": [
-      1
+      1,
+      12
      ]
     },
     {
@@ -655,12 +700,20 @@
    "url": "https://www.cortecostituzionale.it/scheda-pronuncia/1996/73",
    "date": "1996-03-12",
    "official": true
+  },
+  {
+   "n": 12,
+   "outlet": "BlogSicilia",
+   "title": "Tassa sui super ricchi del campo largo: chi la paga",
+   "url": "https://www.blogsicilia.it/oltrelostretto/tassa-super-ricchi-campo-largo-chi-paga-quanto-conti-correnti-esclusi/1351128/",
+   "date": "2026-12-22",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T16:16:00Z",
- "updatedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-22T16:18:00Z",
  "readMinutes": 2,
  "path": "stories/centre-left-programme-wealth-tax-2027.json"
 }
