@@ -1,0 +1,90 @@
+{
+ "v": 1,
+ "updatedAt": "2026-12-22T07:11:00Z",
+ "note": "Who feels a price rise most, for countries where Eurostat has no recent figures by income.",
+ "countries": [
+  {
+   "iso2": "IT",
+   "groups": [
+    {
+     "group": "energy",
+     "title": "Energy as a share of all spending",
+     "when": "OIPE report, December 2026",
+     "rows": [
+      {
+       "who": "Poorest homes",
+       "low": 8,
+       "high": 9,
+       "text": "8 to 9%"
+      },
+      {
+       "who": "Richest homes",
+       "low": 3,
+       "high": 4,
+       "text": "3 to 4%"
+      }
+     ],
+     "line": "In 2025, 2.2 million homes in Italy, 8.1% of all, were in energy poverty: 18.2% in Calabria, 3.6% in the Marche.",
+     "source": {
+      "title": "OIPE, the Italian observatory on energy poverty, via Teleborsa, 16 December 2026",
+      "url": "https://www.teleborsa.it/DettaglioNews/157_2026-12-16_TLB/Nel-2025-22-milioni-famiglie-italiane-in-povert-energetica-81-del-totale.html"
+     }
+    },
+    {
+     "group": "food",
+     "title": "Food as a share of all spending",
+     "when": "2025",
+     "rows": [
+      {
+       "who": "The South",
+       "low": 25.4,
+       "high": 25.4,
+       "text": "25.4%"
+      },
+      {
+       "who": "The North West",
+       "low": 17.7,
+       "high": 17.7,
+       "text": "17.7%"
+      },
+      {
+       "who": "Couples with three or more children",
+       "low": 23.8,
+       "high": 23.8,
+       "text": "23.8%"
+      }
+     ],
+     "line": "29.4% of homes said they cut back on food in 2025, against 31.1% in 2024.",
+     "source": {
+      "title": "Istat: household spending in 2025, published in October 2026",
+      "url": "https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/"
+     }
+    },
+    {
+     "group": "housing",
+     "title": "Housing and energy as a share of all spending",
+     "when": "2025",
+     "rows": [
+      {
+       "who": "People who live alone",
+       "low": 42.0,
+       "high": 42.0,
+       "text": "42.0%"
+      },
+      {
+       "who": "Families of five or more",
+       "low": 29.3,
+       "high": 29.3,
+       "text": "29.3%"
+      }
+     ],
+     "line": "The average home spent €2,782 a month in 2025: €3,087 in the North East, €2,215 in the South.",
+     "source": {
+      "title": "Istat: household spending in 2025, published in October 2026",
+      "url": "https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/"
+     }
+    }
+   ]
+  }
+ ]
+}
