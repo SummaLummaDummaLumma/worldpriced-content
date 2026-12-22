@@ -1,7 +1,7 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T05:21:00Z",
- "note": "Headlines and links only. Papers marked via Google News have no open feed of their own, so their headlines come through a Google News search. State owned or state funded outlets say so.",
+ "updatedAt": "2026-12-22T05:47:00Z",
+ "note": "Headlines and links only. Papers marked via Google News have no open feed of their own, so their headlines come through a Google News search. State owned or state funded outlets say so. Owners are as known in December 2026, and two papers with the same owner count as one voice.",
  "countries": [
   {
    "iso2": "IT",
@@ -20,7 +20,7 @@
      "name": "ANSA",
      "language": "it",
      "feed": "https://www.ansa.it/sito/ansait_rss.xml",
-     "owner": null,
+     "owner": "A cooperative of Italian newspapers",
      "state": false,
      "via": null
     },
@@ -29,7 +29,7 @@
      "name": "Corriere della Sera",
      "language": "it",
      "feed": "https://news.google.com/rss/search?q=site%3Acorriere.it%20when%3A3d&hl=it&gl=IT&ceid=IT%3Ait",
-     "owner": null,
+     "owner": "RCS MediaGroup",
      "state": false,
      "via": "Google News"
     },
@@ -38,7 +38,7 @@
      "name": "la Repubblica",
      "language": "it",
      "feed": "https://www.repubblica.it/rss/homepage/rss2.0.xml",
-     "owner": null,
+     "owner": "Antenna Group",
      "state": false,
      "via": null
     },
@@ -56,7 +56,7 @@
      "name": "Il Sole 24 Ore",
      "language": "it",
      "feed": "https://www.ilsole24ore.com/rss/italia.xml",
-     "owner": null,
+     "owner": "Confindustria, the employers’ association",
      "state": false,
      "via": null
     },
@@ -65,7 +65,7 @@
      "name": "La Stampa",
      "language": "it",
      "feed": "https://www.lastampa.it/rss/copertina.xml",
-     "owner": null,
+     "owner": "SAE Group",
      "state": false,
      "via": null
     },
@@ -74,7 +74,7 @@
      "name": "Il Fatto Quotidiano",
      "language": "it",
      "feed": "https://www.ilfattoquotidiano.it/feed/",
-     "owner": null,
+     "owner": "SEIF, listed in Milan",
      "state": false,
      "via": null
     },
@@ -83,7 +83,7 @@
      "name": "RaiNews",
      "language": "it",
      "feed": "https://www.rainews.it/rss/tutti",
-     "owner": null,
+     "owner": "Rai, the Italian public broadcaster",
      "state": false,
      "via": null
     },
@@ -92,7 +92,7 @@
      "name": "Sky TG24",
      "language": "it",
      "feed": "https://news.google.com/rss/search?q=site%3Atg24.sky.it%20when%3A3d&hl=it&gl=IT&ceid=IT%3Ait",
-     "owner": null,
+     "owner": "Comcast",
      "state": false,
      "via": "Google News"
     },
@@ -110,7 +110,7 @@
      "name": "ParmaToday",
      "language": "it",
      "feed": "https://www.parmatoday.it/rss",
-     "owner": null,
+     "owner": "Citynews",
      "state": false,
      "via": null
     },
@@ -142,7 +142,7 @@
      "name": "BBC News",
      "language": "en",
      "feed": "https://feeds.bbci.co.uk/news/rss.xml",
-     "owner": null,
+     "owner": "BBC, the British public broadcaster",
      "state": false,
      "via": null
     },
@@ -151,7 +151,7 @@
      "name": "The Guardian",
      "language": "en",
      "feed": "https://www.theguardian.com/uk/rss",
-     "owner": null,
+     "owner": "The Scott Trust",
      "state": false,
      "via": null
     },
@@ -160,7 +160,7 @@
      "name": "Sky News",
      "language": "en",
      "feed": "https://feeds.skynews.com/feeds/rss/home.xml",
-     "owner": null,
+     "owner": "Comcast",
      "state": false,
      "via": null
     },
@@ -169,7 +169,7 @@
      "name": "The Independent",
      "language": "en",
      "feed": "https://www.independent.co.uk/rss",
-     "owner": null,
+     "owner": "Independent Digital News and Media",
      "state": false,
      "via": null
     },
@@ -178,7 +178,7 @@
      "name": "Financial Times",
      "language": "en",
      "feed": "https://www.ft.com/rss/home",
-     "owner": null,
+     "owner": "Nikkei",
      "state": false,
      "via": null
     },
@@ -187,7 +187,7 @@
      "name": "The Telegraph",
      "language": "en",
      "feed": "https://www.telegraph.co.uk/rss.xml",
-     "owner": null,
+     "owner": "Axel Springer",
      "state": false,
      "via": null
     },
@@ -196,7 +196,7 @@
      "name": "The Economist",
      "language": "en",
      "feed": "https://www.economist.com/latest/rss.xml",
-     "owner": null,
+     "owner": "The Economist Group",
      "state": false,
      "via": null
     }
@@ -220,7 +220,7 @@
      "name": "RTÉ News",
      "language": "en",
      "feed": "https://www.rte.ie/feeds/rss/?index=/news/",
-     "owner": null,
+     "owner": "RTÉ, the Irish public broadcaster",
      "state": false,
      "via": null
     },
@@ -229,7 +229,7 @@
      "name": "The Irish Times",
      "language": "en",
      "feed": "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?outputType=xml",
-     "owner": null,
+     "owner": "The Irish Times Trust",
      "state": false,
      "via": null
     },
@@ -238,7 +238,7 @@
      "name": "The Journal",
      "language": "en",
      "feed": "https://www.thejournal.ie/feed/",
-     "owner": null,
+     "owner": "Journal Media",
      "state": false,
      "via": null
     }
@@ -261,7 +261,7 @@
      "name": "Le Monde",
      "language": "fr",
      "feed": "https://www.lemonde.fr/rss/une.xml",
-     "owner": null,
+     "owner": "Groupe Le Monde",
      "state": false,
      "via": null
     },
@@ -270,7 +270,7 @@
      "name": "Le Figaro",
      "language": "fr",
      "feed": "https://www.lefigaro.fr/rss/figaro_actualites.xml",
-     "owner": null,
+     "owner": "Groupe Dassault",
      "state": false,
      "via": null
     },
@@ -288,7 +288,7 @@
      "name": "franceinfo",
      "language": "fr",
      "feed": "https://www.francetvinfo.fr/titres.rss",
-     "owner": null,
+     "owner": "French public radio and television",
      "state": false,
      "via": null
     },
@@ -297,7 +297,7 @@
      "name": "France 24",
      "language": "fr",
      "feed": "https://www.france24.com/fr/rss",
-     "owner": null,
+     "owner": "France Médias Monde, French public media",
      "state": false,
      "via": null
     },
@@ -306,7 +306,7 @@
      "name": "RFI",
      "language": "fr",
      "feed": "https://www.rfi.fr/fr/rss",
-     "owner": null,
+     "owner": "France Médias Monde, French public media",
      "state": false,
      "via": null
     },
@@ -315,7 +315,7 @@
      "name": "20 Minutes",
      "language": "fr",
      "feed": "https://www.20minutes.fr/feeds/rss-une.xml",
-     "owner": null,
+     "owner": "Rossel and Ouest-France",
      "state": false,
      "via": null
     }
@@ -338,7 +338,7 @@
      "name": "Tagesschau",
      "language": "de",
      "feed": "https://www.tagesschau.de/index~rss2.xml",
-     "owner": null,
+     "owner": "ARD, German public broadcasters",
      "state": false,
      "via": null
     },
@@ -347,7 +347,7 @@
      "name": "Der Spiegel",
      "language": "de",
      "feed": "https://www.spiegel.de/schlagzeilen/index.rss",
-     "owner": null,
+     "owner": "Its staff, RTL and the Augstein family",
      "state": false,
      "via": null
     },
@@ -356,7 +356,7 @@
      "name": "Die Zeit",
      "language": "de",
      "feed": "https://newsfeed.zeit.de/index",
-     "owner": null,
+     "owner": "The Holtzbrinck family",
      "state": false,
      "via": null
     },
@@ -365,7 +365,7 @@
      "name": "Frankfurter Allgemeine",
      "language": "de",
      "feed": "https://www.faz.net/rss/aktuell/",
-     "owner": null,
+     "owner": "The Fazit foundation",
      "state": false,
      "via": null
     },
@@ -374,7 +374,7 @@
      "name": "Süddeutsche Zeitung",
      "language": "de",
      "feed": "https://rss.sueddeutsche.de/rss/Topthemen",
-     "owner": null,
+     "owner": "Südwestdeutsche Medien Holding",
      "state": false,
      "via": null
     },
@@ -383,7 +383,7 @@
      "name": "n tv",
      "language": "de",
      "feed": "https://www.n-tv.de/rss",
-     "owner": null,
+     "owner": "RTL Deutschland",
      "state": false,
      "via": null
     },
@@ -392,7 +392,7 @@
      "name": "Deutsche Welle",
      "language": "de",
      "feed": "https://rss.dw.com/xml/rss-de-all",
-     "owner": null,
+     "owner": "Deutsche Welle, German public media",
      "state": false,
      "via": null
     }
@@ -415,7 +415,7 @@
      "name": "ORF",
      "language": "de",
      "feed": "https://rss.orf.at/news.xml",
-     "owner": null,
+     "owner": "ORF, the Austrian public broadcaster",
      "state": false,
      "via": null
     },
@@ -433,7 +433,7 @@
      "name": "Die Presse",
      "language": "de",
      "feed": "https://www.diepresse.com/rss/",
-     "owner": null,
+     "owner": "Styria Media Group",
      "state": false,
      "via": null
     }
@@ -458,7 +458,7 @@
      "name": "SRF",
      "language": "de",
      "feed": "https://www.srf.ch/news/bnf/rss/1646",
-     "owner": null,
+     "owner": "SRG SSR, the Swiss public broadcaster",
      "state": false,
      "via": null
     },
@@ -467,7 +467,7 @@
      "name": "Neue Zürcher Zeitung",
      "language": "de",
      "feed": "https://www.nzz.ch/recent.rss",
-     "owner": null,
+     "owner": "NZZ Media Group",
      "state": false,
      "via": null
     },
@@ -476,7 +476,7 @@
      "name": "Le Temps",
      "language": "fr",
      "feed": "https://www.letemps.ch/articles.rss",
-     "owner": null,
+     "owner": "The Aventinus foundation",
      "state": false,
      "via": null
     },
@@ -485,7 +485,7 @@
      "name": "RTS",
      "language": "fr",
      "feed": "https://www.rts.ch/info/?format=rss/news",
-     "owner": null,
+     "owner": "SRG SSR, the Swiss public broadcaster",
      "state": false,
      "via": null
     }
@@ -509,7 +509,7 @@
      "name": "El País",
      "language": "es",
      "feed": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
-     "owner": null,
+     "owner": "PRISA",
      "state": false,
      "via": null
     },
@@ -518,7 +518,7 @@
      "name": "El Mundo",
      "language": "es",
      "feed": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
-     "owner": null,
+     "owner": "RCS MediaGroup",
      "state": false,
      "via": null
     },
@@ -527,7 +527,7 @@
      "name": "ABC",
      "language": "es",
      "feed": "https://www.abc.es/rss/2.0/portada/",
-     "owner": null,
+     "owner": "Vocento",
      "state": false,
      "via": null
     },
@@ -536,7 +536,7 @@
      "name": "La Vanguardia",
      "language": "es",
      "feed": "https://www.lavanguardia.com/rss/home.xml",
-     "owner": null,
+     "owner": "Grupo Godó",
      "state": false,
      "via": null
     },
@@ -554,7 +554,7 @@
      "name": "RTVE",
      "language": "es",
      "feed": "https://news.google.com/rss/search?q=site%3Artve.es%20when%3A3d&hl=es&gl=ES&ceid=ES%3Aes",
-     "owner": null,
+     "owner": "RTVE, the Spanish public broadcaster",
      "state": false,
      "via": "Google News"
     }
@@ -577,7 +577,7 @@
      "name": "Público",
      "language": "pt",
      "feed": "https://feeds.feedburner.com/PublicoRSS",
-     "owner": null,
+     "owner": "Sonae",
      "state": false,
      "via": null
     },
@@ -595,7 +595,7 @@
      "name": "RTP",
      "language": "pt",
      "feed": "https://www.rtp.pt/noticias/rss",
-     "owner": null,
+     "owner": "RTP, the Portuguese public broadcaster",
      "state": false,
      "via": null
     }
@@ -618,7 +618,7 @@
      "name": "NOS",
      "language": "nl",
      "feed": "https://feeds.nos.nl/nosnieuwsalgemeen",
-     "owner": null,
+     "owner": "NOS, Dutch public media",
      "state": false,
      "via": null
     },
@@ -627,7 +627,7 @@
      "name": "NU.nl",
      "language": "nl",
      "feed": "https://www.nu.nl/rss/Algemeen",
-     "owner": null,
+     "owner": "DPG Media",
      "state": false,
      "via": null
     },
@@ -636,7 +636,7 @@
      "name": "NRC",
      "language": "nl",
      "feed": "https://www.nrc.nl/rss/",
-     "owner": null,
+     "owner": "Mediahuis",
      "state": false,
      "via": null
     }
@@ -660,7 +660,7 @@
      "name": "VRT NWS",
      "language": "nl",
      "feed": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
-     "owner": null,
+     "owner": "VRT, Flemish public broadcaster",
      "state": false,
      "via": null
     },
@@ -669,7 +669,7 @@
      "name": "RTBF",
      "language": "fr",
      "feed": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
-     "owner": null,
+     "owner": "RTBF, public broadcaster in French",
      "state": false,
      "via": null
     },
@@ -678,7 +678,7 @@
      "name": "Le Soir",
      "language": "fr",
      "feed": "https://news.google.com/rss/search?q=site%3Alesoir.be%20when%3A3d&hl=fr&gl=BE&ceid=BE%3Afr",
-     "owner": null,
+     "owner": "Rossel",
      "state": false,
      "via": "Google News"
     }
@@ -701,7 +701,7 @@
      "name": "SVT Nyheter",
      "language": "sv",
      "feed": "https://www.svt.se/nyheter/rss.xml",
-     "owner": null,
+     "owner": "SVT, the Swedish public broadcaster",
      "state": false,
      "via": null
     },
@@ -710,7 +710,7 @@
      "name": "Dagens Nyheter",
      "language": "sv",
      "feed": "https://www.dn.se/rss/",
-     "owner": null,
+     "owner": "Bonnier News",
      "state": false,
      "via": null
     },
@@ -719,7 +719,7 @@
      "name": "Aftonbladet",
      "language": "sv",
      "feed": "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/",
-     "owner": null,
+     "owner": "Schibsted Media",
      "state": false,
      "via": null
     }
@@ -742,7 +742,7 @@
      "name": "NRK",
      "language": "no",
      "feed": "https://www.nrk.no/toppsaker.rss",
-     "owner": null,
+     "owner": "NRK, the Norwegian public broadcaster",
      "state": false,
      "via": null
     },
@@ -751,7 +751,7 @@
      "name": "VG",
      "language": "no",
      "feed": "https://www.vg.no/rss/feed/",
-     "owner": null,
+     "owner": "Schibsted Media",
      "state": false,
      "via": null
     },
@@ -760,7 +760,7 @@
      "name": "Aftenposten",
      "language": "no",
      "feed": "https://www.aftenposten.no/rss",
-     "owner": null,
+     "owner": "Schibsted Media",
      "state": false,
      "via": null
     }
@@ -783,7 +783,7 @@
      "name": "DR",
      "language": "da",
      "feed": "https://www.dr.dk/nyheder/service/feeds/senestenyt",
-     "owner": null,
+     "owner": "DR, the Danish public broadcaster",
      "state": false,
      "via": null
     },
@@ -792,7 +792,7 @@
      "name": "Politiken",
      "language": "da",
      "feed": "https://politiken.dk/rss/senestenyt.rss",
-     "owner": null,
+     "owner": "JP/Politikens Hus",
      "state": false,
      "via": null
     }
@@ -816,7 +816,7 @@
      "name": "Yle",
      "language": "fi",
      "feed": "https://yle.fi/rss/uutiset/paauutiset",
-     "owner": null,
+     "owner": "Yle, the Finnish public broadcaster",
      "state": false,
      "via": null
     },
@@ -825,7 +825,7 @@
      "name": "Helsingin Sanomat",
      "language": "fi",
      "feed": "https://www.hs.fi/rss/tuoreimmat.xml",
-     "owner": null,
+     "owner": "Sanoma",
      "state": false,
      "via": null
     }
@@ -848,7 +848,7 @@
      "name": "TVN24",
      "language": "pl",
      "feed": "https://tvn24.pl/najnowsze.xml",
-     "owner": null,
+     "owner": "Warner Bros. Discovery",
      "state": false,
      "via": null
     },
@@ -857,7 +857,7 @@
      "name": "Polsat News",
      "language": "pl",
      "feed": "https://www.polsatnews.pl/rss/wszystkie.xml",
-     "owner": null,
+     "owner": "Polsat Plus Group",
      "state": false,
      "via": null
     },
@@ -866,7 +866,7 @@
      "name": "Notes from Poland",
      "language": "en",
      "feed": "https://notesfrompoland.com/feed/",
-     "owner": null,
+     "owner": "Notes from Poland Foundation",
      "state": false,
      "via": null
     }
@@ -889,7 +889,7 @@
      "name": "iDNES",
      "language": "cs",
      "feed": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
-     "owner": null,
+     "owner": "Mafra",
      "state": false,
      "via": null
     },
@@ -898,7 +898,7 @@
      "name": "ČT24",
      "language": "cs",
      "feed": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
-     "owner": null,
+     "owner": "Czech public television",
      "state": false,
      "via": null
     },
@@ -930,7 +930,7 @@
      "name": "Kathimerini",
      "language": "el",
      "feed": "https://news.google.com/rss/search?q=site%3Akathimerini.gr%20when%3A3d&hl=el&gl=GR&ceid=GR%3Ael",
-     "owner": null,
+     "owner": "The Alafouzos family",
      "state": false,
      "via": "Google News"
     }
@@ -953,7 +953,7 @@
      "name": "Digi24",
      "language": "ro",
      "feed": "https://www.digi24.ro/rss",
-     "owner": null,
+     "owner": "Digi Communications",
      "state": false,
      "via": null
     },
@@ -994,7 +994,7 @@
      "name": "Telex",
      "language": "hu",
      "feed": "https://telex.hu/rss",
-     "owner": null,
+     "owner": "Telex, owned by its staff",
      "state": false,
      "via": null
     },
@@ -1026,7 +1026,7 @@
      "name": "Dnevnik",
      "language": "bg",
      "feed": "https://www.dnevnik.bg/rss/",
-     "owner": null,
+     "owner": "Economedia",
      "state": false,
      "via": null
     },
@@ -1054,7 +1054,7 @@
      "name": "Index",
      "language": "hr",
      "feed": "https://www.index.hr/rss",
-     "owner": null,
+     "owner": "Matija Babić",
      "state": false,
      "via": null
     },
@@ -1063,7 +1063,7 @@
      "name": "N1 Croatia",
      "language": "hr",
      "feed": "https://n1info.hr/feed/",
-     "owner": null,
+     "owner": "Adria News Network",
      "state": false,
      "via": null
     }
@@ -1086,7 +1086,7 @@
      "name": "N1 Serbia",
      "language": "sr",
      "feed": "https://n1info.rs/feed/",
-     "owner": null,
+     "owner": "Adria News Network",
      "state": false,
      "via": null
     },
@@ -1114,7 +1114,7 @@
      "name": "Balkan Insight",
      "language": "en",
      "feed": "https://balkaninsight.com/feed/",
-     "owner": null,
+     "owner": "BIRN, a non profit network",
      "state": false,
      "via": null
     }
@@ -1138,7 +1138,7 @@
      "name": "The Kyiv Independent",
      "language": "en",
      "feed": "https://kyivindependent.com/news-archive/rss/",
-     "owner": null,
+     "owner": "Mostly its own staff",
      "state": false,
      "via": null
     },
@@ -1147,7 +1147,7 @@
      "name": "Ukrainska Pravda",
      "language": "uk",
      "feed": "https://www.pravda.com.ua/rss/",
-     "owner": null,
+     "owner": "Dragon Capital",
      "state": false,
      "via": null
     },
@@ -1220,7 +1220,7 @@
      "name": "Hürriyet Daily News",
      "language": "en",
      "feed": "https://www.hurriyetdailynews.com/rss/news",
-     "owner": null,
+     "owner": "Demirören Group",
      "state": false,
      "via": null
     },
@@ -1229,7 +1229,7 @@
      "name": "Daily Sabah",
      "language": "en",
      "feed": "https://www.dailysabah.com/rssFeed/home_page",
-     "owner": null,
+     "owner": "Turkuvaz Media Group",
      "state": false,
      "via": null
     },
@@ -1238,7 +1238,7 @@
      "name": "Bianet",
      "language": "en",
      "feed": "https://bianet.org/english.rss",
-     "owner": null,
+     "owner": "IPS Communication Foundation",
      "state": false,
      "via": null
     }
@@ -1262,7 +1262,7 @@
      "name": "The New York Times",
      "language": "en",
      "feed": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
-     "owner": null,
+     "owner": "The New York Times Company",
      "state": false,
      "via": null
     },
@@ -1271,7 +1271,7 @@
      "name": "The Washington Post",
      "language": "en",
      "feed": "https://feeds.washingtonpost.com/rss/national",
-     "owner": null,
+     "owner": "Jeff Bezos",
      "state": false,
      "via": null
     },
@@ -1280,7 +1280,7 @@
      "name": "NPR",
      "language": "en",
      "feed": "https://feeds.npr.org/1001/rss.xml",
-     "owner": null,
+     "owner": "NPR, a non profit",
      "state": false,
      "via": null
     },
@@ -1289,7 +1289,7 @@
      "name": "The Wall Street Journal",
      "language": "en",
      "feed": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-     "owner": null,
+     "owner": "News Corp",
      "state": false,
      "via": null
     },
@@ -1298,7 +1298,7 @@
      "name": "CBS News",
      "language": "en",
      "feed": "https://www.cbsnews.com/latest/rss/main",
-     "owner": null,
+     "owner": "Paramount Skydance",
      "state": false,
      "via": null
     },
@@ -1307,7 +1307,7 @@
      "name": "ABC News",
      "language": "en",
      "feed": "https://abcnews.go.com/abcnews/topstories",
-     "owner": null,
+     "owner": "Disney",
      "state": false,
      "via": null
     },
@@ -1316,7 +1316,7 @@
      "name": "Los Angeles Times",
      "language": "en",
      "feed": "https://www.latimes.com/local/rss2.0.xml",
-     "owner": null,
+     "owner": "Patrick Soon-Shiong",
      "state": false,
      "via": null
     },
@@ -1325,7 +1325,7 @@
      "name": "Politico",
      "language": "en",
      "feed": "https://rss.politico.com/politics-news.xml",
-     "owner": null,
+     "owner": "Axel Springer",
      "state": false,
      "via": null
     }
@@ -1349,7 +1349,7 @@
      "name": "CBC News",
      "language": "en",
      "feed": "https://www.cbc.ca/webfeed/rss/rss-topstories",
-     "owner": null,
+     "owner": "CBC and Radio Canada, the Canadian public broadcaster",
      "state": false,
      "via": null
     },
@@ -1358,7 +1358,7 @@
      "name": "The Globe and Mail",
      "language": "en",
      "feed": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
-     "owner": null,
+     "owner": "Woodbridge, the Thomson family",
      "state": false,
      "via": null
     },
@@ -1367,7 +1367,7 @@
      "name": "La Presse",
      "language": "fr",
      "feed": "https://www.lapresse.ca/actualites/rss",
-     "owner": null,
+     "owner": "A trust with no shareholders",
      "state": false,
      "via": null
     },
@@ -1376,7 +1376,7 @@
      "name": "Radio Canada",
      "language": "fr",
      "feed": "https://ici.radio-canada.ca/rss/4159",
-     "owner": null,
+     "owner": "CBC and Radio Canada, the Canadian public broadcaster",
      "state": false,
      "via": null
     }
@@ -1431,7 +1431,7 @@
      "name": "Folha de S.Paulo",
      "language": "pt",
      "feed": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
-     "owner": null,
+     "owner": "Grupo Folha",
      "state": false,
      "via": null
     },
@@ -1440,7 +1440,7 @@
      "name": "G1",
      "language": "pt",
      "feed": "https://g1.globo.com/rss/g1/",
-     "owner": null,
+     "owner": "Grupo Globo",
      "state": false,
      "via": null
     },
@@ -1458,7 +1458,7 @@
      "name": "UOL",
      "language": "pt",
      "feed": "https://news.google.com/rss/search?q=site%3Anoticias.uol.com.br%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-     "owner": null,
+     "owner": "Grupo Folha",
      "state": false,
      "via": "Google News"
     }
@@ -1481,7 +1481,7 @@
      "name": "Clarín",
      "language": "es",
      "feed": "https://www.clarin.com/rss/lo-ultimo/",
-     "owner": null,
+     "owner": "Grupo Clarín",
      "state": false,
      "via": null
     },
@@ -1499,7 +1499,7 @@
      "name": "Página 12",
      "language": "es",
      "feed": "https://www.pagina12.com.ar/arc/outboundfeeds/rss/?outputType=xml",
-     "owner": null,
+     "owner": "Grupo Octubre",
      "state": false,
      "via": null
     },
@@ -1508,7 +1508,7 @@
      "name": "Buenos Aires Times",
      "language": "en",
      "feed": "https://www.batimes.com.ar/feed",
-     "owner": null,
+     "owner": "Editorial Perfil",
      "state": false,
      "via": null
     }
@@ -1554,7 +1554,7 @@
      "name": "El Tiempo",
      "language": "es",
      "feed": "https://www.eltiempo.com/rss/colombia.xml",
-     "owner": null,
+     "owner": "Luis Carlos Sarmiento Angulo",
      "state": false,
      "via": null
     },
@@ -1563,7 +1563,7 @@
      "name": "El Espectador",
      "language": "es",
      "feed": "https://www.elespectador.com/arc/outboundfeeds/discover/",
-     "owner": null,
+     "owner": "Valorem",
      "state": false,
      "via": null
     }
@@ -1586,7 +1586,7 @@
      "name": "RPP",
      "language": "es",
      "feed": "https://rpp.pe/rss",
-     "owner": null,
+     "owner": "Grupo RPP",
      "state": false,
      "via": null
     },
@@ -1595,7 +1595,7 @@
      "name": "El Comercio",
      "language": "es",
      "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-     "owner": null,
+     "owner": "Grupo El Comercio",
      "state": false,
      "via": null
     }
@@ -1619,7 +1619,7 @@
      "name": "Haaretz",
      "language": "en",
      "feed": "https://www.haaretz.com/srv/haaretz-latest-headlines",
-     "owner": null,
+     "owner": "Mostly the Schocken family",
      "state": false,
      "via": null
     },
@@ -1646,7 +1646,7 @@
      "name": "+972 Magazine",
      "language": "en",
      "feed": "https://www.972mag.com/feed/",
-     "owner": null,
+     "owner": "+972 Magazine, a non profit",
      "state": false,
      "via": null
     }
@@ -1675,7 +1675,7 @@
      "name": "Mondoweiss",
      "language": "en",
      "feed": "https://mondoweiss.net/feed/",
-     "owner": null,
+     "owner": "Mondoweiss, a non profit",
      "state": false,
      "via": null
     }
@@ -1724,7 +1724,7 @@
      "name": "Egypt Independent",
      "language": "en",
      "feed": "https://www.egyptindependent.com/feed/",
-     "owner": null,
+     "owner": "Al Masry Al Youm",
      "state": false,
      "via": null
     },
@@ -1733,7 +1733,7 @@
      "name": "Mada Masr",
      "language": "en",
      "feed": "https://www.madamasr.com/en/feed/",
-     "owner": null,
+     "owner": "Mada Masr, owned by its staff",
      "state": false,
      "via": null
     },
@@ -1766,7 +1766,7 @@
      "name": "Arab News",
      "language": "en",
      "feed": "https://www.arabnews.com/rss.xml",
-     "owner": null,
+     "owner": "Saudi Research and Media Group",
      "state": false,
      "via": null
     },
@@ -1775,7 +1775,7 @@
      "name": "Saudi Gazette",
      "language": "en",
      "feed": "https://saudigazette.com.sa/rssFeed/74",
-     "owner": null,
+     "owner": "Okaz Organisation",
      "state": false,
      "via": null
     }
@@ -1799,7 +1799,7 @@
      "name": "The National",
      "language": "en",
      "feed": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
-     "owner": null,
+     "owner": "International Media Investments, Abu Dhabi",
      "state": false,
      "via": null
     }
@@ -1876,7 +1876,7 @@
      "name": "Iran International, from London",
      "language": "en",
      "feed": "https://www.iranintl.com/en/feed",
-     "owner": null,
+     "owner": "Volant Media",
      "state": false,
      "via": null
     }
@@ -2023,7 +2023,7 @@
      "name": "The Standard",
      "language": "en",
      "feed": "https://www.standardmedia.co.ke/rss/headlines.php",
-     "owner": null,
+     "owner": "Standard Group",
      "state": false,
      "via": null
     },
@@ -2055,7 +2055,7 @@
      "name": "News24",
      "language": "en",
      "feed": "https://news.google.com/rss/search?q=site%3Anews24.com%20when%3A3d&hl=en-ZA&gl=ZA&ceid=ZA%3Aen",
-     "owner": null,
+     "owner": "Media24, part of Naspers",
      "state": false,
      "via": "Google News"
     },
@@ -2105,7 +2105,7 @@
      "name": "MyJoyOnline",
      "language": "en",
      "feed": "https://www.myjoyonline.com/feed/",
-     "owner": null,
+     "owner": "Multimedia Group",
      "state": false,
      "via": null
     }
@@ -2214,7 +2214,7 @@
      "name": "The Times of India",
      "language": "en",
      "feed": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
-     "owner": null,
+     "owner": "Bennett Coleman",
      "state": false,
      "via": null
     },
@@ -2223,7 +2223,7 @@
      "name": "The Hindu",
      "language": "en",
      "feed": "https://www.thehindu.com/news/national/feeder/default.rss",
-     "owner": null,
+     "owner": "The Hindu Group",
      "state": false,
      "via": null
     },
@@ -2232,7 +2232,7 @@
      "name": "The Indian Express",
      "language": "en",
      "feed": "https://indianexpress.com/feed/",
-     "owner": null,
+     "owner": "Indian Express Group",
      "state": false,
      "via": null
     },
@@ -2241,7 +2241,7 @@
      "name": "NDTV",
      "language": "en",
      "feed": "https://feeds.feedburner.com/ndtvnews-top-stories",
-     "owner": null,
+     "owner": "Adani Group",
      "state": false,
      "via": null
     }
@@ -2265,7 +2265,7 @@
      "name": "Dawn",
      "language": "en",
      "feed": "https://www.dawn.com/feeds/home",
-     "owner": null,
+     "owner": "Dawn Media Group",
      "state": false,
      "via": null
     },
@@ -2274,7 +2274,7 @@
      "name": "The Express Tribune",
      "language": "en",
      "feed": "https://tribune.com.pk/feed/home",
-     "owner": null,
+     "owner": "Lakson Group",
      "state": false,
      "via": null
     }
@@ -2298,7 +2298,7 @@
      "name": "Prothom Alo in English",
      "language": "en",
      "feed": "https://en.prothomalo.com/feed/",
-     "owner": null,
+     "owner": "Transcom Group",
      "state": false,
      "via": null
     },
@@ -2328,7 +2328,7 @@
      "name": "Daily Mirror",
      "language": "en",
      "feed": "https://news.google.com/rss/search?q=site%3Adailymirror.lk%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-     "owner": null,
+     "owner": "Wijeya Newspapers",
      "state": false,
      "via": "Google News"
     }
@@ -2348,7 +2348,7 @@
      "name": "The Kathmandu Post",
      "language": "en",
      "feed": "https://news.google.com/rss/search?q=site%3Akathmandupost.com%20when%3A3d&hl=en-US&gl=US&ceid=US%3Aen",
-     "owner": null,
+     "owner": "Kantipur Media Group",
      "state": false,
      "via": "Google News"
     }
@@ -2372,7 +2372,7 @@
      "name": "South China Morning Post, Hong Kong",
      "language": "en",
      "feed": "https://www.scmp.com/rss/91/feed",
-     "owner": null,
+     "owner": "Alibaba",
      "state": false,
      "via": null
     }
@@ -2396,7 +2396,7 @@
      "name": "Taipei Times",
      "language": "en",
      "feed": "https://www.taipeitimes.com/xml/index.rss",
-     "owner": null,
+     "owner": "Liberty Times Group",
      "state": false,
      "via": null
     }
@@ -2419,7 +2419,7 @@
      "name": "The Asahi Shimbun",
      "language": "ja",
      "feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
-     "owner": null,
+     "owner": "The Asahi Shimbun Company",
      "state": false,
      "via": null
     },
@@ -2428,7 +2428,7 @@
      "name": "The Japan Times",
      "language": "en",
      "feed": "https://www.japantimes.co.jp/feed/",
-     "owner": null,
+     "owner": "News2u Holdings",
      "state": false,
      "via": null
     },
@@ -2437,7 +2437,7 @@
      "name": "The Mainichi",
      "language": "ja",
      "feed": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
-     "owner": null,
+     "owner": "The Mainichi Newspapers",
      "state": false,
      "via": null
     }
@@ -2460,7 +2460,7 @@
      "name": "Yonhap",
      "language": "en",
      "feed": "https://en.yna.co.kr/RSS/news.xml",
-     "owner": null,
+     "owner": "Yonhap, partly paid by the state",
      "state": false,
      "via": null
     }
@@ -2493,7 +2493,7 @@
      "name": "Philippine Daily Inquirer",
      "language": "en",
      "feed": "https://www.inquirer.net/fullfeed",
-     "owner": null,
+     "owner": "The Prieto family",
      "state": false,
      "via": null
     },
@@ -2502,7 +2502,7 @@
      "name": "The Philippine Star",
      "language": "en",
      "feed": "https://www.philstar.com/rss/headlines",
-     "owner": null,
+     "owner": "MediaQuest",
      "state": false,
      "via": null
     }
@@ -2534,7 +2534,7 @@
      "name": "Tempo",
      "language": "id",
      "feed": "https://rss.tempo.co/",
-     "owner": null,
+     "owner": "Tempo Inti Media",
      "state": false,
      "via": null
     }
@@ -2558,7 +2558,7 @@
      "name": "The Star",
      "language": "en",
      "feed": "https://news.google.com/rss/search?q=site%3Athestar.com.my%20when%3A3d&hl=en-MY&gl=MY&ceid=MY%3Aen",
-     "owner": null,
+     "owner": "Star Media Group",
      "state": false,
      "via": "Google News"
     },
@@ -2600,7 +2600,7 @@
      "name": "CNA",
      "language": "en",
      "feed": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml",
-     "owner": null,
+     "owner": "Mediacorp, owned by the state",
      "state": false,
      "via": null
     },
@@ -2609,7 +2609,7 @@
      "name": "The Straits Times",
      "language": "en",
      "feed": "https://www.straitstimes.com/news/singapore/rss.xml",
-     "owner": null,
+     "owner": "SPH Media Trust",
      "state": false,
      "via": null
     }
@@ -2655,7 +2655,7 @@
      "name": "VnExpress",
      "language": "vi",
      "feed": "https://vnexpress.net/rss/tin-moi-nhat.rss",
-     "owner": null,
+     "owner": "FPT",
      "state": false,
      "via": null
     },
@@ -2664,7 +2664,7 @@
      "name": "VnExpress International",
      "language": "en",
      "feed": "https://e.vnexpress.net/rss/news.rss",
-     "owner": null,
+     "owner": "FPT",
      "state": false,
      "via": null
     }
@@ -2687,7 +2687,7 @@
      "name": "ABC News",
      "language": "en",
      "feed": "https://www.abc.net.au/news/feed/51120/rss.xml",
-     "owner": null,
+     "owner": "ABC, the Australian public broadcaster",
      "state": false,
      "via": null
     },
@@ -2696,7 +2696,7 @@
      "name": "Guardian Australia",
      "language": "en",
      "feed": "https://www.theguardian.com/au/rss",
-     "owner": null,
+     "owner": "The Scott Trust",
      "state": false,
      "via": null
     },
@@ -2705,7 +2705,7 @@
      "name": "The Sydney Morning Herald",
      "language": "en",
      "feed": "https://www.smh.com.au/rss/feed.xml",
-     "owner": null,
+     "owner": "Nine Entertainment",
      "state": false,
      "via": null
     },
@@ -2714,7 +2714,7 @@
      "name": "SBS News",
      "language": "en",
      "feed": "https://www.sbs.com.au/news/topic/latest/feed",
-     "owner": null,
+     "owner": "SBS, Australian public broadcaster",
      "state": false,
      "via": null
     }
@@ -2738,7 +2738,7 @@
      "name": "RNZ",
      "language": "en",
      "feed": "https://www.rnz.co.nz/rss/national.xml",
-     "owner": null,
+     "owner": "RNZ, the New Zealand public broadcaster",
      "state": false,
      "via": null
     },
@@ -2756,7 +2756,7 @@
      "name": "The New Zealand Herald",
      "language": "en",
      "feed": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml",
-     "owner": null,
+     "owner": "NZME",
      "state": false,
      "via": null
     }
@@ -2775,7 +2775,7 @@
      "name": "BBC World",
      "language": "en",
      "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
-     "owner": null,
+     "owner": "BBC, the British public broadcaster",
      "state": false,
      "via": null
     },
@@ -2784,7 +2784,7 @@
      "name": "The Guardian, world",
      "language": "en",
      "feed": "https://www.theguardian.com/world/rss",
-     "owner": null,
+     "owner": "The Scott Trust",
      "state": false,
      "via": null
     },
@@ -2793,7 +2793,7 @@
      "name": "Deutsche Welle",
      "language": "en",
      "feed": "https://rss.dw.com/rdf/rss-en-all",
-     "owner": null,
+     "owner": "Deutsche Welle, German public media",
      "state": false,
      "via": null
     },
@@ -2802,7 +2802,7 @@
      "name": "France 24",
      "language": "en",
      "feed": "https://www.france24.com/en/rss",
-     "owner": null,
+     "owner": "France Médias Monde, French public media",
      "state": false,
      "via": null
     },
@@ -2811,7 +2811,7 @@
      "name": "UN News",
      "language": "en",
      "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-     "owner": null,
+     "owner": "The United Nations",
      "state": false,
      "via": null
     },
@@ -2820,7 +2820,7 @@
      "name": "The New Humanitarian",
      "language": "en",
      "feed": "https://www.thenewhumanitarian.org/rss/all.xml",
-     "owner": null,
+     "owner": "A non profit newsroom, The New Humanitarian",
      "state": false,
      "via": null
     },
@@ -2829,7 +2829,7 @@
      "name": "Rest of World",
      "language": "en",
      "feed": "https://restofworld.org/feed/latest",
-     "owner": null,
+     "owner": "A non profit newsroom, Rest of World",
      "state": false,
      "via": null
     },
@@ -2838,7 +2838,7 @@
      "name": "Global Voices",
      "language": "en",
      "feed": "https://globalvoices.org/feed/",
-     "owner": null,
+     "owner": "A non profit newsroom, Global Voices",
      "state": false,
      "via": null
     }
