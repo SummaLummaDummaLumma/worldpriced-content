@@ -164,7 +164,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "peacock"
+   ]
   },
   {
    "sport": "football",
@@ -180,7 +183,8 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -196,7 +200,8 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -213,7 +218,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "espn-select"
+   ]
   },
   {
    "sport": "football",
@@ -229,7 +237,8 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -245,7 +254,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "fandango"
+   ]
   },
   {
    "sport": "football",
@@ -261,7 +273,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "fanatiz"
+   ]
   },
   {
    "sport": "football",
@@ -278,7 +293,8 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -293,7 +309,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "espn-select"
+   ]
   },
   {
    "sport": "football",
@@ -315,7 +334,10 @@
    "src": {
     "title": "RenderFoot, 1 September 2026",
     "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
-   }
+   },
+   "partial": [
+    "paramount"
+   ]
   },
   {
    "sport": "american-football",
@@ -337,7 +359,16 @@
    "src": {
     "title": "PCWorld, 6 August 2026",
     "url": "https://www.pcworld.com/article/3207289/how-to-watch-the-nfl-without-cable-and-spend-as-little-as-possible.html"
-   }
+   },
+   "partial": [
+    "networks",
+    "espn-unlimited",
+    "prime",
+    "peacock",
+    "paramount",
+    "fox-one",
+    "netflix"
+   ]
   },
   {
    "sport": "basketball",
@@ -355,7 +386,12 @@
    "src": {
     "title": "NBA, how to watch games in 2026-27",
     "url": "https://nba.com/news/how-to-watch-games-2026-27-season"
-   }
+   },
+   "partial": [
+    "espn-unlimited",
+    "peacock",
+    "prime"
+   ]
   },
   {
    "sport": "baseball",
@@ -375,7 +411,13 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United States",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
-   }
+   },
+   "partial": [
+    "espn-unlimited",
+    "peacock",
+    "apple-tv",
+    "netflix"
+   ]
   },
   {
    "sport": "ice-hockey",
@@ -392,7 +434,11 @@
    "src": {
     "title": "The Current, guide to streaming sports rights",
     "url": "https://www.thecurrent.com/guide-us-streaming-sports-rights-ctv"
-   }
+   },
+   "partial": [
+    "espn-unlimited",
+    "hbo-max"
+   ]
   },
   {
    "sport": "formula-1",
@@ -407,7 +453,8 @@
    "src": {
     "title": "Apple, March 2026",
     "url": "https://www.apple.com/newsroom/2026/03/formula-1-begins-this-weekend-exclusively-on-apple-tv-in-the-us/"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "mma",
@@ -422,7 +469,8 @@
    "src": {
     "title": "The Current, guide to streaming sports rights",
     "url": "https://www.thecurrent.com/guide-us-streaming-sports-rights-ctv"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -437,7 +485,8 @@
    "src": {
     "title": "ESPN Press Room, 9 July 2021",
     "url": "https://espnpressroom.com/press-release/espn-aeltc-sign-12-year-agreement-to-extend-exclusive-relationship-for-the-championships-wimbledon-through-2035/"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -452,7 +501,8 @@
    "src": {
     "title": "ESPN, US Open agreement until 2037",
     "url": "https://africa.espn.com/tennis/story/_/id/41030769/espn-inks-12-year-deal-air-us-open-tennis-2037"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -468,7 +518,8 @@
    "src": {
     "title": "ABC News, TNT Sports and the French Open",
     "url": "https://abcnews.go.com/Entertainment/wireStory/tnt-sports-reaches-10-year-deal-carry-french-111017827"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "golf",
@@ -486,7 +537,12 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United States",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
-   }
+   },
+   "partial": [
+    "paramount",
+    "espn-unlimited",
+    "prime"
+   ]
   },
   {
    "sport": "golf",
@@ -502,7 +558,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United States",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
-   }
+   },
+   "partial": [
+    "peacock"
+   ]
   },
   {
    "sport": "nascar",
@@ -521,7 +580,12 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United States",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
-   }
+   },
+   "partial": [
+    "fox-one",
+    "prime",
+    "peacock"
+   ]
   },
   {
    "sport": "road-cycling",
@@ -536,7 +600,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United States",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
-   }
+   },
+   "partial": []
   }
  ]
 }

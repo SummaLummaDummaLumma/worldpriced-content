@@ -89,6 +89,18 @@
    }
   },
   {
+   "id": "dazn-super",
+   "name": "DAZN Super Sports",
+   "free": false,
+   "month": 19.99,
+   "contractMonths": 12,
+   "note": "With a 12 month contract. €24.99 without one.",
+   "src": {
+    "title": "DAZN, seen 22 December 2026",
+    "url": "https://www.dazn.com/de-DE/help/articles/16184063399709"
+   }
+  },
+  {
    "id": "dazn",
    "name": "DAZN Unlimited",
    "free": false,
@@ -166,7 +178,12 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "wow",
+    "dazn",
+    "sat1"
+   ]
   },
   {
    "sport": "football",
@@ -184,7 +201,10 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "rtl"
+   ]
   },
   {
    "sport": "football",
@@ -203,7 +223,11 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "ard-zdf",
+    "rtl"
+   ]
   },
   {
    "sport": "football",
@@ -220,7 +244,11 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "dazn",
+    "prime"
+   ]
   },
   {
    "sport": "football",
@@ -237,7 +265,10 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "rtl"
+   ]
   },
   {
    "sport": "football",
@@ -255,7 +286,91 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "rtl"
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "dazn-super",
+    "dazn"
+   ],
+   "note": "On DAZN, in every plan from Super Sports up.",
+   "src": {
+    "title": "DAZN, seen 22 December 2026",
+    "url": "https://www.dazn.com/de-DE/help/articles/16184063399709"
+   },
+   "partial": [
+    "dazn-super",
+    "dazn"
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "Ligue 1",
+   "match": [
+    "ligue 1",
+    "french ligue 1"
+   ],
+   "services": [
+    "dazn-super",
+    "dazn"
+   ],
+   "note": "On DAZN, in every plan from Super Sports up.",
+   "src": {
+    "title": "DAZN, seen 22 December 2026",
+    "url": "https://www.dazn.com/de-DE/help/articles/16184063399709"
+   },
+   "partial": [
+    "dazn-super",
+    "dazn"
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "FA Cup",
+   "match": [
+    "fa cup"
+   ],
+   "services": [
+    "dazn-super",
+    "dazn"
+   ],
+   "note": "On DAZN, in every plan from Super Sports up.",
+   "src": {
+    "title": "DAZN, seen 22 December 2026",
+    "url": "https://www.dazn.com/de-DE/help/articles/16184063399709"
+   },
+   "partial": [
+    "dazn-super",
+    "dazn"
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "dazn-super",
+    "dazn"
+   ],
+   "note": "On DAZN until 2029, in every plan from Super Sports up.",
+   "src": {
+    "title": "IBC, 25 August 2026",
+    "url": "https://ibc.org/production/news/dazn-renews-serie-a-rights-in-uk-and-ireland-for-2026-27-season/22794"
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -271,7 +386,10 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "wow"
+   ]
   },
   {
    "sport": "formula-1",
@@ -286,7 +404,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "motogp",
@@ -301,7 +420,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -319,7 +439,10 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "eurosport"
+   ]
   },
   {
    "sport": "tennis",
@@ -334,7 +457,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -349,7 +473,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "basketball",
@@ -366,7 +491,11 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "wow",
+    "prime"
+   ]
   },
   {
    "sport": "american-football",
@@ -384,7 +513,12 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "rtl",
+    "rtl-plus",
+    "wow"
+   ]
   },
   {
    "sport": "handball",
@@ -402,7 +536,10 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": [
+    "prosieben"
+   ]
   },
   {
    "sport": "darts",
@@ -420,7 +557,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "biathlon",
@@ -437,7 +575,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "alpine-skiing",
@@ -454,7 +593,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "ski-jumping",
@@ -471,7 +611,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "cross-country",
@@ -488,7 +629,8 @@
    "src": {
     "title": "Netzwelt, 10 December 2026",
     "url": "https://www.netzwelt.de/livestream/sportrechte.html"
-   }
+   },
+   "partial": []
   }
  ]
 }

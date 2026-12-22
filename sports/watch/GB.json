@@ -89,6 +89,42 @@
    }
   },
   {
+   "id": "dazn",
+   "name": "DAZN Serie A",
+   "free": false,
+   "month": 25.99,
+   "contractMonths": 0,
+   "note": "£15.99 a month with a 12 month contract, or £119.99 for a whole year.",
+   "src": {
+    "title": "DAZN, prices of 5 October 2026",
+    "url": "https://www.dazn.com/en-GB/news/other/dazn-united-kingdom-cost-subscription-price-payment-methods-how-to-watch/rfq32edglt11znyl67htguhj"
+   }
+  },
+  {
+   "id": "dazn-nhl",
+   "name": "DAZN NHL",
+   "free": false,
+   "month": 22.99,
+   "contractMonths": 0,
+   "note": "Without a contract.",
+   "src": {
+    "title": "DAZN, prices of 5 October 2026",
+    "url": "https://www.dazn.com/en-GB/news/other/dazn-united-kingdom-cost-subscription-price-payment-methods-how-to-watch/rfq32edglt11znyl67htguhj"
+   }
+  },
+  {
+   "id": "dazn-nfl",
+   "name": "NFL Game Pass on DAZN",
+   "free": false,
+   "month": 18.99,
+   "contractMonths": 12,
+   "note": "Twelve payments, or £179.99 for the season.",
+   "src": {
+    "title": "DAZN, prices of 5 October 2026",
+    "url": "https://www.dazn.com/en-GB/news/other/dazn-united-kingdom-cost-subscription-price-payment-methods-how-to-watch/rfq32edglt11znyl67htguhj"
+   }
+  },
+  {
    "id": "disney",
    "name": "Disney+",
    "free": false,
@@ -118,7 +154,12 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "now-sport",
+    "sky-sport",
+    "tnt"
+   ]
   },
   {
    "sport": "football",
@@ -137,7 +178,11 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "now-sport",
+    "sky-sport"
+   ]
   },
   {
    "sport": "football",
@@ -157,7 +202,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "itv"
+   ]
   },
   {
    "sport": "football",
@@ -173,7 +221,11 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "tnt",
+    "bbc"
+   ]
   },
   {
    "sport": "football",
@@ -190,7 +242,11 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "tnt",
+    "prime"
+   ]
   },
   {
    "sport": "football",
@@ -206,7 +262,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -223,7 +280,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -240,7 +298,11 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "now-sport",
+    "sky-sport"
+   ]
   },
   {
    "sport": "football",
@@ -257,7 +319,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "disney"
+   ]
   },
   {
    "sport": "football",
@@ -267,13 +332,19 @@
     "italian serie a"
    ],
    "services": [
-    "tnt"
+    "dazn",
+    "tnt",
+    "bbc"
    ],
-   "note": "TNT Sports has two matches of each round. DAZN has them all.",
+   "note": "DAZN has all ten matches of each round. TNT Sports shows two of them and the BBC one.",
    "src": {
-    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
-    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+    "title": "Inside World Football, 21 August 2026",
+    "url": "https://www.insideworldfootball.com/2026/08/21/serie-a-renews-with-dazn-for-uk-market/"
+   },
+   "partial": [
+    "tnt",
+    "bbc"
+   ]
   },
   {
    "sport": "formula-1",
@@ -289,7 +360,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "motogp",
@@ -304,7 +376,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -320,7 +393,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "tnt"
+   ]
   },
   {
    "sport": "tennis",
@@ -335,7 +411,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -351,7 +428,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -370,7 +448,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "rugby-union",
@@ -387,7 +466,11 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "itv",
+    "bbc"
+   ]
   },
   {
    "sport": "rugby-union",
@@ -404,7 +487,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "tnt"
+   ]
   },
   {
    "sport": "cricket",
@@ -422,7 +508,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "cricket",
@@ -437,7 +524,10 @@
    "src": {
     "title": "MoneySavingExpert, 13 November 2026",
     "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
-   }
+   },
+   "partial": [
+    "bbc"
+   ]
   },
   {
    "sport": "basketball",
@@ -455,7 +545,12 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "prime",
+    "now-sport",
+    "sky-sport"
+   ]
   },
   {
    "sport": "american-football",
@@ -467,13 +562,36 @@
    "services": [
     "now-sport",
     "sky-sport",
-    "channel5"
+    "channel5",
+    "dazn-nfl"
    ],
-   "note": "Channel 5 shows two matches a week free.",
+   "note": "Channel 5 shows two matches a week free. Game Pass on DAZN has all 272 of the regular season.",
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "now-sport",
+    "sky-sport",
+    "channel5"
+   ]
+  },
+  {
+   "sport": "ice-hockey",
+   "competition": "NHL",
+   "match": [
+    "nhl",
+    "stanley cup"
+   ],
+   "services": [
+    "dazn-nhl"
+   ],
+   "note": "More than 1,300 matches, with the playoffs.",
+   "src": {
+    "title": "DAZN, prices of 5 October 2026",
+    "url": "https://www.dazn.com/en-GB/news/other/dazn-united-kingdom-cost-subscription-price-payment-methods-how-to-watch/rfq32edglt11znyl67htguhj"
+   },
+   "partial": []
   },
   {
    "sport": "road-cycling",
@@ -489,7 +607,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "channel5"
+   ]
   },
   {
    "sport": "golf",
@@ -508,7 +629,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "darts",
@@ -526,7 +648,8 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "snooker",
@@ -544,7 +667,10 @@
    "src": {
     "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
-   }
+   },
+   "partial": [
+    "tnt"
+   ]
   }
  ]
 }

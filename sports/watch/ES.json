@@ -70,7 +70,11 @@
    "src": {
     "title": "Kelisto, 13 September 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
-   }
+   },
+   "partial": [
+    "dazn-futbol",
+    "movistar"
+   ]
   },
   {
    "sport": "football",
@@ -89,7 +93,8 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -105,7 +110,10 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": [
+    "movistar"
+   ]
   },
   {
    "sport": "football",
@@ -122,7 +130,11 @@
    "src": {
     "title": "Xataka Móvil, 24 August 2026",
     "url": "https://www.xatakamovil.com/multimedia/todo-futbol-que-puedes-ver-gratis-temporada-2026-2027"
-   }
+   },
+   "partial": [
+    "rtve",
+    "movistar"
+   ]
   },
   {
    "sport": "football",
@@ -138,7 +150,10 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": [
+    "dazn-futbol"
+   ]
   },
   {
    "sport": "football",
@@ -154,7 +169,10 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": [
+    "dazn-futbol"
+   ]
   },
   {
    "sport": "football",
@@ -170,7 +188,10 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": [
+    "dazn-futbol"
+   ]
   },
   {
    "sport": "football",
@@ -186,7 +207,10 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": [
+    "dazn-futbol"
+   ]
   },
   {
    "sport": "formula-1",
@@ -201,7 +225,8 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "motogp",
@@ -216,7 +241,8 @@
    "src": {
     "title": "AVPasión, 12 August 2026",
     "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "tennis",
@@ -235,7 +261,10 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": [
+    "movistar"
+   ]
   },
   {
    "sport": "tennis",
@@ -250,7 +279,10 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": [
+    "movistar"
+   ]
   },
   {
    "sport": "basketball",
@@ -265,7 +297,10 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": [
+    "movistar"
+   ]
   },
   {
    "sport": "rugby-union",
@@ -281,7 +316,10 @@
    "src": {
     "title": "Kelisto, 23 July 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
-   }
+   },
+   "partial": [
+    "movistar"
+   ]
   },
   {
    "sport": "american-football",
@@ -297,7 +335,10 @@
    "src": {
     "title": "Kelisto, 13 September 2026",
     "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
-   }
+   },
+   "partial": [
+    "dazn-futbol"
+   ]
   },
   {
    "sport": "road-cycling",
@@ -314,7 +355,8 @@
    "src": {
     "title": "Merca2, 22 August 2026",
     "url": "https://www.merca2.es/2026/08/22/la-vuelta-2026-rtve-2440530/"
-   }
+   },
+   "partial": []
   }
  ]
 }

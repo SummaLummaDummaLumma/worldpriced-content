@@ -15,6 +15,18 @@
     "title": "Wego, 17 June 2026",
     "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
    }
+  },
+  {
+   "id": "starzplay",
+   "name": "StarzPlay MAX",
+   "free": false,
+   "month": 11.99,
+   "contractMonths": 0,
+   "note": "The American App Store’s price. Your own store or phone company may charge a different one.",
+   "src": {
+    "title": "App Store, 29 October 2026",
+    "url": "https://apps.apple.com/app/id962284784"
+   }
   }
  ],
  "rights": [
@@ -32,7 +44,8 @@
    "src": {
     "title": "Qatar News Agency, 17 June 2025",
     "url": "https://qna.org.qa/en/News-Area/News/2025-6/17/bein-media-group-extends-exclusive-broadcast-rights-of-the-premier-league-across-mena-until-2028"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -48,7 +61,8 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -64,7 +78,8 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -81,7 +96,8 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -98,7 +114,25 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": []
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "starzplay"
+   ],
+   "note": "On StarzPlay, which holds the rights until 2028.",
+   "src": {
+    "title": "Sportcal, 26 August 2025",
+    "url": "https://www.sportcal.com/news/starzplay-retains-serie-a-rights-exclusively-in-mena-until-2028/"
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -114,7 +148,8 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "football",
@@ -132,7 +167,10 @@
    "src": {
     "title": "beIN Sports, 11 August 2026",
     "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
-   }
+   },
+   "partial": [
+    "tod"
+   ]
   },
   {
    "sport": "formula-1",
@@ -147,7 +185,8 @@
    "src": {
     "title": "Wego, 17 June 2026",
     "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
-   }
+   },
+   "partial": []
   },
   {
    "sport": "american-football",
@@ -163,7 +202,10 @@
    "src": {
     "title": "Wego, 17 June 2026",
     "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
-   }
+   },
+   "partial": [
+    "tod"
+   ]
   }
  ]
 }
