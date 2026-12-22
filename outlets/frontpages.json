@@ -52,16 +52,6 @@
    "state": false
   },
   {
-   "id": "nhk",
-   "name": "NHK",
-   "iso2": "JP",
-   "country": "Japan",
-   "language": "ja",
-   "feed": "https://www3.nhk.or.jp/rss/news/cat0.xml",
-   "owner": "Public broadcaster",
-   "state": false
-  },
-  {
    "id": "yonhap",
    "name": "Yonhap",
    "iso2": "KR",
@@ -92,16 +82,6 @@
    "state": false
   },
   {
-   "id": "chinadaily",
-   "name": "China Daily",
-   "iso2": "CN",
-   "country": "China",
-   "language": "en",
-   "feed": "https://www.chinadaily.com.cn/rss/world_rss.xml",
-   "owner": "The Communist Party of China",
-   "state": true
-  },
-  {
    "id": "tass",
    "name": "TASS",
    "iso2": "RU",
@@ -119,26 +99,6 @@
    "language": "en",
    "feed": "https://kyivindependent.com/news-archive/rss/",
    "owner": "Its founders and readers",
-   "state": false
-  },
-  {
-   "id": "nation",
-   "name": "Nation",
-   "iso2": "KE",
-   "country": "Kenya",
-   "language": "en",
-   "feed": "https://nation.africa/service/rss/kenya/1950946/feed.rss",
-   "owner": "Nation Media Group",
-   "state": false
-  },
-  {
-   "id": "premium",
-   "name": "Premium Times",
-   "iso2": "NG",
-   "country": "Nigeria",
-   "language": "en",
-   "feed": "https://www.premiumtimesng.com/feed",
-   "owner": "Premium Times Services",
    "state": false
   },
   {
@@ -160,6 +120,77 @@
    "feed": "https://www.clarin.com/rss/lo-ultimo/",
    "owner": "Grupo Clarín",
    "state": false
+  },
+  {
+   "id": "asahi",
+   "name": "The Asahi Shimbun",
+   "iso2": "JP",
+   "country": "Japan",
+   "language": "ja",
+   "feed": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+   "owner": "The Asahi Shimbun Company",
+   "state": false
+  },
+  {
+   "id": "scmp",
+   "name": "South China Morning Post",
+   "iso2": "HK",
+   "country": "Hong Kong",
+   "language": "en",
+   "feed": "https://www.scmp.com/rss/91/feed",
+   "owner": "Alibaba Group",
+   "state": false
+  },
+  {
+   "id": "standard",
+   "name": "The Standard",
+   "iso2": "KE",
+   "country": "Kenya",
+   "language": "en",
+   "feed": "https://www.standardmedia.co.ke/rss/headlines.php",
+   "owner": "Standard Group",
+   "state": false
+  },
+  {
+   "id": "bbc",
+   "name": "BBC News",
+   "iso2": "GB",
+   "country": "United Kingdom",
+   "language": "en",
+   "feed": "https://feeds.bbci.co.uk/news/rss.xml",
+   "owner": "Public broadcaster, paid by the licence fee",
+   "state": false
+  },
+  {
+   "id": "nyt",
+   "name": "The New York Times",
+   "iso2": "US",
+   "country": "United States",
+   "language": "en",
+   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml",
+   "owner": "The New York Times Company",
+   "state": false
+  },
+  {
+   "id": "haaretz",
+   "name": "Haaretz",
+   "iso2": "IL",
+   "country": "Israel",
+   "language": "en",
+   "feed": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+   "owner": "Haaretz Group",
+   "state": false
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt Independent",
+   "iso2": "EG",
+   "country": "Egypt",
+   "language": "en",
+   "feed": "https://egyptindependent.com/feed/",
+   "owner": "Al Masry Media",
+   "state": false
   }
- ]
+ ],
+ "note": "The newest headline each newsroom has published, translated on your phone. It is not a ranking of what leads."
 }
