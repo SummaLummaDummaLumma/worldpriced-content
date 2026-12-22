@@ -85,6 +85,14 @@
  ],
  "timeline": [
   {
+   "time": "2026-12-20",
+   "text": "Ukraine attacks the bridge between Russia and Crimea for the second time in three days, with about 200 drones and missiles by the count of the Russian installed governor.",
+   "source": {
+    "outlet": "AFP, via ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+   }
+  },
+  {
    "time": "2026-12-17",
    "text": "The Kremlin says the holiday truces make no mention of the Black Sea.",
    "source": {
@@ -320,5 +328,5 @@
  ],
  "wiki": "Bosporus",
  "versions": [],
- "updatedAt": "2026-12-22T00:22:00Z"
+ "updatedAt": "2026-12-22T05:18:00Z"
 }

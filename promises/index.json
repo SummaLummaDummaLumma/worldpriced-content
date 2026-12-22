@@ -1,7 +1,56 @@
 {
- "updatedAt": "2026-12-22T00:05:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
+  {
+   "id": "ru-ua-christmas-truce-2026",
+   "who": "Russia and Ukraine",
+   "role": "",
+   "what": "Stop shooting for three days over Christmas",
+   "by": "2026-12-26",
+   "byLabel": "24 to 26 December",
+   "status": "open",
+   "altitude": "europe",
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "made": {
+    "date": "2026-12-18",
+    "text": "Volodymyr Zelensky confirmed that three holiday pauses had been agreed.",
+    "src": [
+     1
+    ]
+   },
+   "judge": "What both armies and the towns along the front report on 27 December.",
+   "progress": null,
+   "latest": {
+    "date": "2026-12-21",
+    "text": "Ukraine attacked the bridge to Crimea for the second time in three days.",
+    "src": [
+     2
+    ]
+   },
+   "storyId": "ukraine-christmas-truce-crimea-bridge",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Ukrinform",
+     "title": "Zelensky confirms agreement on ceasefire for Christmas and New Year holidays",
+     "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+     "date": "2026-12-18",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "AFP, via ABC News Australia",
+     "title": "Ukraine carries out further attacks on key Crimean bridge to Russia",
+     "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+     "date": "2026-12-21",
+     "official": false
+    }
+   ]
+  },
   {
    "id": "it-budget-by-30-dec",
    "who": "Italy’s government",
@@ -218,12 +267,12 @@
    "progress": null,
    "latest": {
     "date": "2026-12-18",
-    "text": "The ban stands, although stores were about 57% full in mid December, the lowest for the date since 2011.",
+    "text": "Brussels has ruled out a delay, while imports jumped by about 80% in November as buyers filled up.",
     "src": [
      2
     ]
    },
-   "storyId": "europe-gas-falls-bills-rise",
+   "storyId": "eu-russian-lng-ban-2027",
    "sources": [
     {
      "n": 1,
@@ -235,10 +284,10 @@
     },
     {
      "n": 2,
-     "outlet": "Financial Markets",
-     "title": "Europe loses Russian LNG under long term contracts on Jan. 1, with storage at a record low for December",
-     "url": "https://www.financialmarkets.com/article/europe-loses-russian-lng-under-long-term-contracts-on-jan-1-with-storage-at-a-re",
-     "date": "2026-12-20",
+     "outlet": "Bloomberg, via Energy Connects",
+     "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+     "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+     "date": "2026-12-18",
      "official": false
     }
    ]

@@ -140,7 +140,11 @@
      "tankers": 1.1
     }
    ],
-   "text": "About 4 ships a day, against 56 in the same week a year ago. The count fell when the war with Iran began on 28 February and has not come back."
+   "text": "About 4 ships a day that broadcast their position, against 56 in the same week a year ago. Many now sail with the signal off: the British navy’s monitor confirmed about 25 a day between 10 and 16 December, still about 80% below the level before the war.",
+   "textSource": {
+    "title": "Gulf News, citing UKMTO",
+    "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+   }
   },
   {
    "id": "bosporus",

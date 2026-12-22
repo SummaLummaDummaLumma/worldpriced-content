@@ -1,62 +1,65 @@
 {
  "v": 1,
- "id": "2026-12-21-evening",
- "slot": "evening",
- "date": "2026-12-21",
- "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-22T00:05:00Z",
- "next": {
-  "slot": "morning",
-  "at": "2026-12-22T05:00:00Z"
- },
- "stories": [
-  "eisenkot-trump-iran-hormuz",
-  "italy-budget-2027-confidence",
-  "europe-gas-falls-bills-rise",
-  "serbia-baric-blast-russia",
-  "ecb-lagarde-hernandez-de-cos",
-  "sudan-nyala-market-drone-strike",
-  "gaza-barrot-aid-curbs"
- ],
+ "slot": "morning",
  "altitudes": {
   "home": [
    "eisenkot-trump-iran-hormuz",
-   "italy-budget-2027-confidence",
-   "europe-gas-falls-bills-rise",
-   "serbia-baric-blast-russia"
+   "eu-russian-lng-ban-2027",
+   "milleproroghe-2027-fines-id-cards",
+   "parma-budget-region-tax-2027"
+  ],
+  "city": [
+   "parma-budget-region-tax-2027"
   ],
   "country": [
-   "italy-budget-2027-confidence",
-   "europe-gas-falls-bills-rise"
+   "milleproroghe-2027-fines-id-cards",
+   "eu-russian-lng-ban-2027"
   ],
   "europe": [
-   "serbia-baric-blast-russia",
-   "ecb-lagarde-hernandez-de-cos",
-   "europe-gas-falls-bills-rise"
+   "eu-russian-lng-ban-2027",
+   "ukraine-christmas-truce-crimea-bridge"
   ],
   "world": [
-   "sudan-nyala-market-drone-strike",
-   "serbia-baric-blast-russia",
    "eisenkot-trump-iran-hormuz",
-   "gaza-barrot-aid-curbs"
+   "us-chip-export-law-nvidia",
+   "beirut-port-blast-indictment",
+   "ukraine-christmas-truce-crimea-bridge"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "A heavy day. Two wars, a blast, a budget and a central bank, in seven stories."
+  "text": "A heavy morning. Missiles over Kuwait, a truce two days away, and a vote without a single no."
  },
  "ahead": [
   {
-   "at": "2026-12-22T05:00:00Z",
-   "label": "06:00",
-   "text": "The morning edition is ready.",
+   "at": "2026-12-22T09:00:00Z",
+   "label": "10:00",
+   "text": "Istat publishes what producers charged in November.",
+   "storyId": null
+  },
+  {
+   "at": null,
+   "label": "Today",
+   "text": "Italy’s cabinet is expected to approve the decree on fines and identity cards.",
+   "storyId": "milleproroghe-2027-fines-id-cards"
+  },
+  {
+   "at": "2026-12-22T15:00:00Z",
+   "label": "16:00",
+   "text": "American consumers say how confident they feel. The index stood at 103.3 in November.",
    "storyId": null
   },
   {
    "at": "2026-12-22T18:00:00Z",
    "label": "19:00",
-   "text": "Closing speeches on Italy’s budget, live on television. The Chamber’s final vote follows.",
+   "text": "Closing speeches on Italy’s budget, then the Chamber’s final vote.",
    "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-22T20:00:00Z",
+   "label": "21:00",
+   "text": "Inter and Lazio play for the Italian Super Cup at San Siro, free on Canale 5.",
+   "storyId": null
   },
   {
    "at": "2026-12-22T22:00:00Z",
@@ -66,26 +69,25 @@
   },
   {
    "at": null,
-   "label": "Wednesday",
-   "text": "The ECB’s deposit rate goes to 2.75%.",
-   "storyId": "ecb-lagarde-hernandez-de-cos"
+   "label": "Thursday",
+   "text": "The Christmas truce between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
   }
  ],
- "longread": "2026-12-21-energy-crisis-rate-hike",
+ "longread": "2026-12-22-black-sea-other-strait",
  "better": {
-  "text": "European gas fell by about a quarter in a month. It still costs about 140% more than a year ago.",
-  "asOf": "2026-12-21",
+  "text": "Bhutan is free of malaria. It had almost 40,000 cases in 1994 and has not had one of its own since November 2021.",
+  "asOf": "2026-12-16",
   "source": {
-   "title": "Yeni Şafak: European gas prices plunge over 7% as record LNG supplies arrive",
-   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978"
+   "title": "World Health Organization: Bhutan certified malaria free",
+   "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
   }
  },
  "table": {
-  "question": "Should the state cap energy bills with borrowed money, or let prices fall on their own?",
-  "storyId": "europe-gas-falls-bills-rise"
+  "question": "Would you pay more for heating if it meant buying nothing from Russia?",
+  "storyId": "eu-russian-lng-ban-2027"
  },
- "chair": "ecb-2027-02-04",
- "game": null,
+ "chair": "gr-2015-07-13",
  "lines": [
   {
    "good": "gas",
@@ -97,6 +99,35 @@
     "title": "ChemAnalyst: QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover (17 December 2026)",
     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989"
    }
+  },
+  {
+   "good": "gas",
+   "status": "watch",
+   "origin": "RU",
+   "text": "Russian liquefied gas is banned in the EU from 1 January. Italy got less than 2% of its gas from Russia in the first half of 2026.",
+   "storyId": "eu-russian-lng-ban-2027",
+   "source": {
+    "title": "Transizione Energetica: Gas russo, l’addio per legge",
+    "url": "https://www.transizioneenergetica.eu/gas-russo-stop-europa-date-2027-chi-sostituisce/"
+   }
   }
- ]
+ ],
+ "date": "2026-12-22",
+ "id": "2026-12-22-morning",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "stories": [
+  "eisenkot-trump-iran-hormuz",
+  "eu-russian-lng-ban-2027",
+  "milleproroghe-2027-fines-id-cards",
+  "parma-budget-region-tax-2027",
+  "ukraine-christmas-truce-crimea-bridge",
+  "us-chip-export-law-nvidia",
+  "beirut-port-blast-indictment"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-22T17:30:00Z"
+ },
+ "game": "games/2026-12-22.json"
 }

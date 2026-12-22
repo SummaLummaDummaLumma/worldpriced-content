@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:00:00Z",
+ "updated": "2026-12-22",
  "books": [
   {
    "id": "the-prize",
@@ -391,6 +391,31 @@
     "Montreux",
     "Constantinople"
    ]
+  },
+  {
+   "id": "modern-lebanon",
+   "title": "A History of Modern Lebanon",
+   "author": "Fawwaz Traboulsi",
+   "year": 2012,
+   "topics": [
+    "global",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "How a small country came to share out power between its communities, from the Ottomans to our own time.",
+   "keywords": [
+    "Lebanon",
+    "Beirut",
+    "Hezbollah",
+    "civil war",
+    "Middle East",
+    "Ottoman"
+   ],
+   "free": {
+    "url": "https://library.oapen.org/handle/20.500.12657/30809",
+    "licence": "CC BY NC ND 4.0",
+    "note": "Second edition, free to read by permission of the publisher"
+   }
   }
  ]
 }

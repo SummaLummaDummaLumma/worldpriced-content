@@ -1,0 +1,725 @@
+{
+ "id": "eu-russian-lng-ban-2027",
+ "kicker": "Russian gas",
+ "altitude": "europe",
+ "topic": "energy",
+ "countries": [
+  "RU",
+  "FR",
+  "BE",
+  "DE",
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "energy-bills"
+ },
+ "place": {
+  "name": "Zeebrugge, Belgium",
+  "country": "BE",
+  "lat": 51.35,
+  "lng": 3.2,
+  "tz": "Europe/Brussels"
+ },
+ "headline": "Europe shuts out Russian gas ships in ten days, and the price is falling",
+ "dek": "From 1 January no tanker of Russian liquefied gas may unload in the EU. Stores are far emptier than a year ago, yet gas has just touched a four month low.",
+ "certainty": {
+  "level": "clear",
+  "label": "The ban is law, confirmed by 4 outlets",
+  "confirmedBy": [
+   "EU External Action Service",
+   "Bloomberg",
+   "Euronews",
+   "Transizione Energetica"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether a hard cold spell would lead Brussels to use its emergency clause.",
+   "How much Russian gas will find ships and buyers in Asia this winter."
+  ],
+  "settledBy": "Ship arrivals and storage levels in January and February."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No measured cost yet. The ban takes away gas worth about 7% of what the EU needs, but gas for January has become almost a quarter cheaper in a month. If the ban does move the price, this label will show by how much."
+ },
+ "gist": [
+  {
+   "t": "An EU ban on all Russian liquefied gas, long contracts included, starts on 1 January.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Russia is still the bloc’s second largest supplier by ship and covers about 7% of the gas it needs.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Even so, gas cost about €68 a megawatt hour on Tuesday morning, almost a quarter less than a month ago, as record American cargoes arrived and the weather stayed mild.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "One tanker of Russian gas reaches the European Union every other day.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "From 1 January none may unload.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Short contracts ended in April; the exception for long ones, which kept the trade alive this year, now ends too.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Gas that comes by pipe follows on 30 September.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Buyers have been filling up until the last minute.",
+     "src": []
+    },
+    {
+     "t": "Imports of Russian liquefied gas jumped by about 80% in November against October, led by Spain and France.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In eleven months the EU has paid an estimated €10.3bn for gas from Yamal, in the Russian Arctic, about €3bn more than in all of 2025.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "France took 43% of it.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On paper the timing looks reckless.",
+     "src": []
+    },
+    {
+     "t": "European stores are less than 55.5% full, and Germany’s about 44%.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "On 12 December they stood at 57.7% and 45.2%; on the same day last year, at 70% and 63.5%.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Traders are calm all the same.",
+     "src": []
+    },
+    {
+     "t": "America is exporting more gas than ever, buyers in Asia are holding back, and forecasters expect a mild end to December.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What could still go wrong"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Russia’s tankers cannot simply turn round.",
+     "src": []
+    },
+    {
+     "t": "The way east from Yamal freezes in winter and suitable ships are scarce, so Energy Aspects, a consultancy, expects its exports to fall by about 46% in the first quarter.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Gas that finds no ship is lost to everyone, and Europe will have to outbid Asia for what replaces it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Laurent Nery, who studies markets for Engie, a French utility, sees the greatest risk at the end of winter, in February and March.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The law has an emergency exit.",
+     "src": []
+    },
+    {
+     "t": "If supply is seriously threatened in a member state, the Commission may suspend the ban for up to four weeks.",
+     "src": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "For now Brussels sees no immediate risk and has ruled out a delay.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A company that breaks the rules faces a maximum fine of at least €40m, or 3.5% of its worldwide turnover.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Italy is exposed to the price, not the cargoes"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Russian gas was less than 2% of what Italy used in the first half of 2026; five years ago Russia was its largest supplier.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Its stores were 76% full on 12 December, far above the European average.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "But Italian prices follow European ones.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "A cold February in Germany would show up on an Italian bill as well.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ban",
+   "text": "The ban covers all Russian liquefied gas from {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "1 January 2027"
+  },
+  {
+   "id": "price",
+   "text": "Gas costs about {v} a megawatt hour",
+   "src": [
+    3
+   ],
+   "v": "€68"
+  },
+  {
+   "id": "stores",
+   "text": "European gas stores are {v} full",
+   "src": [
+    3
+   ],
+   "v": "less than 55.5%"
+  },
+  {
+   "id": "share",
+   "text": "Russian liquefied gas covers {v} of the EU’s needs",
+   "src": [
+    1
+   ],
+   "v": "about 7%"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Russia’s Arctic gas loses its best customer: EU ports took about 80% of what Yamal delivered between January and November.",
+   "src": [
+    5
+   ]
+  },
+  "europe": {
+   "text": "About 7% of the gas the EU needs has to come from somewhere else.",
+   "src": [
+    1
+   ]
+  },
+  "country": {
+   "text": "Russian gas is less than 2% of what Italy uses, but Italian prices follow Europe’s.",
+   "src": [
+    4
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "Your bill moves only if the European price does, and so far it has moved down.",
+   "src": [
+    3
+   ]
+  }
+ },
+ "rippleStart": "2027-01-01",
+ "ripple": [
+  {
+   "text": "Russian tankers stop unloading in the EU",
+   "lagMonths": 0,
+   "confidence": "high"
+  },
+  {
+   "text": "Europe buys more American gas and bids against Asia",
+   "lagMonths": 0,
+   "confidence": "medium"
+  },
+  {
+   "text": "Wholesale prices rise if February turns cold",
+   "lagMonths": 1,
+   "confidence": "low"
+  },
+  {
+   "text": "Household tariffs follow the wholesale price",
+   "lagMonths": 3,
+   "confidence": "medium"
+  },
+  {
+   "text": "Stores are refilled in spring, at whatever gas costs then",
+   "lagMonths": 4,
+   "confidence": "medium"
+  }
+ ],
+ "whoDecides": [
+  {
+   "name": "European Commission",
+   "role": "Can suspend the ban for up to four weeks",
+   "wants": "To start on time; it sees no immediate risk",
+   "date": "2027-01-01",
+   "dateLabel": "1 Jan",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Novatek",
+   "role": "Produces the gas at Yamal",
+   "wants": "New buyers in Vietnam, Turkey and China",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    5
+   ]
+  },
+  {
+   "name": "TotalEnergies",
+   "role": "French energy company",
+   "wants": "To keep trading some Russian gas outside Europe",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "SEFE",
+   "role": "German state owned gas company",
+   "wants": "Is preparing for a complete halt",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Is the middle of winter the right moment?",
+  "a": {
+   "title": "Yes, now",
+   "text": "Every cargo helps to pay for the war.",
+   "points": [
+    "The EU has paid Russia an estimated €10.3bn for this gas in eleven months, €3bn more than in all of 2025, while arming Ukraine.",
+    "The price has fallen as the date came near: the market has had almost a year to find replacements.",
+    "A law put off whenever it is cold is not a law."
+   ]
+  },
+  "b": {
+   "title": "Not this winter",
+   "text": "The stores are too empty.",
+   "points": [
+    "On 12 December stores were about 12 points emptier than a year before, and the riskiest weeks are still to come.",
+    "Replacing Russia means leaning harder on one supplier: America sold the EU about 58% of its liquefied gas in 2025.",
+    "Gas stuck in the Arctic is lost to poorer buyers too, who will pay more for the rest."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Bloomberg",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+   "date": "2026-12-18"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "EU’s Russian LNG bill hits €10bn as import ban looms",
+   "url": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms",
+   "date": "2026-12-02"
+  },
+  {
+   "outlet": "Riparte l’Italia",
+   "title": "Gas, il nostro inverno appeso al clima",
+   "url": "https://www.ripartelitalia.it/gas-inverno-clima-descalzi-gnl-russo-stoccaggi/",
+   "date": "2026-11-25"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-01-01",
+   "text": "Ukraine stops letting Russian gas through its pipelines",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "2026-01-26",
+   "text": "The 27 governments adopt the ban as law",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "text": "Short contracts for Russian liquefied gas end",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Russian deliveries jump by about 80% in a month",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 2022",
+  "title": "The ban on Russian oil",
+  "text": [
+   {
+    "t": "The EU stopped buying Russian crude that comes by sea on 5 December 2022.",
+    "src": [
+     8
+    ]
+   },
+   {
+    "t": "Russia’s exports fell by 35% in the first weeks, then recovered as cargoes went to India, China and Turkey.",
+    "src": [
+     8
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "World oil prices fell by about 9% instead of rising.",
+    "src": [
+     8
+    ]
+   },
+   {
+    "t": "Gas is harder to redirect, because it needs special ships.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Will I run out of gas at home?",
+   "a": [
+    {
+     "t": "Nobody official expects it: the Commission sees no immediate risk to supply.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The risk is the price, and it is highest in February and March.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Where does the gas come from instead?",
+   "a": [
+    {
+     "t": "Mostly from America, which sold the EU about 58% of its liquefied gas in 2025.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "By pipe, Norway is the largest supplier, with 89.3bn cubic metres that year.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Can Russian gas still come in under another flag?",
+   "a": [
+    {
+     "t": "Every country must check where the gas was produced before it lets a cargo in.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Campaigners say gaps remain: a tanker taken off the EU’s sanctions list was renamed and carried Yamal gas to China in November.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Russia sells Europe gas that travels by ship.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "From 1 January Europe will stop buying it, because the money helps to pay for the war in Ukraine.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Europe has to buy more from others, and hopes the winter stays mild.",
+   "src": []
+  }
+ ],
+ "call": {
+  "id": "ttf-above-68-on-2027-01-15",
+  "question": "Will gas cost more on 15 January than it does today?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-01-14T17:00:00Z",
+  "settledBy": "The TTF price shown by Trading Economics, against €68.4 this morning.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "See how full the stores are",
+   "detail": "Daily figures from Europe’s storage operators",
+   "url": "https://agsi.gie.eu"
+  },
+  "books": [
+   {
+    "bookId": "the-new-map",
+    "why": "How pipelines and tankers became instruments of power, with Russia and its gas near the centre."
+   },
+   {
+    "bookId": "disorder",
+    "why": "Why Europe’s need for imported energy shaped its politics long before this war."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "If Europe paid Russia €10.3bn for this gas in eleven months of war, does the ban come too late, or too early for a winter that starts with half empty stores?",
+ "scale": [
+  {
+   "t": "About 20bn cubic metres a year will have to come from elsewhere.",
+   "src": [
+    9
+   ]
+  },
+  {
+   "t": "That is slightly more than everything Italy had underground in mid November.",
+   "src": [
+    9
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "American gas exporters",
+    "how": "Record cargoes go to Europe, and a rival leaves the market.",
+    "src": [
+     1,
+     3
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Russia",
+    "how": "Loses a customer that paid it an estimated €10.3bn in eleven months.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "who": "European buyers",
+    "how": "Must bid gas away from Asia if it turns cold.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "russian lng",
+  "yamal",
+  "novatek",
+  "zeebrugge",
+  "russian gas",
+  "gas storage",
+  "repowereu",
+  "lng",
+  "ttf",
+  "stoccaggi gas"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Bloomberg, via Energy Connects",
+   "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "EU External Action Service",
+   "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+   "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en?s=232",
+   "date": "2026-01-26",
+   "official": true
+  },
+  {
+   "n": 3,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Transizione Energetica",
+   "title": "Gas russo, l’addio per legge: cosa arriva ancora, le date dello stop e chi lo sostituisce",
+   "url": "https://www.transizioneenergetica.eu/gas-russo-stop-europa-date-2027-chi-sostituisce/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Euronews, on Kpler data analysed by Urgewald",
+   "title": "EU’s Russian LNG bill hits €10bn as import ban looms",
+   "url": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms",
+   "date": "2026-12-02",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Il Politico Web, on AGSI data",
+   "title": "Stoccaggi gas Ue al 57,7%: Germania al 45%, Italia al 76%",
+   "url": "https://www.ilpoliticoweb.it/stoccaggi-gas-ue-dicembre-germania-italia/",
+   "date": "2026-12-12",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Aktiencheck",
+   "title": "Gas Price: Kushner Advocates for Russian Gas, TTF at 66 Euros",
+   "url": "https://aktiencheck.de/en/artikel/gaspreis-kushner-russisches-gas-ukraine-ttf-21-12-2026",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "European Central Bank",
+   "title": "Economic Bulletin 2/2023: the embargo on Russian crude",
+   "url": "https://www.ecb.europa.eu/press/economic-bulletin/focus/2023/html/ecb.ebbox202302_02~59c965249a.en.html",
+   "date": "2023-03-30",
+   "official": true
+  },
+  {
+   "n": 9,
+   "outlet": "Riparte l’Italia",
+   "title": "Gas, il nostro inverno appeso al clima",
+   "url": "https://www.ripartelitalia.it/gas-inverno-clima-descalzi-gnl-russo-stoccaggi/",
+   "date": "2026-11-25",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "readMinutes": 2,
+ "path": "stories/eu-russian-lng-ban-2027.json"
+}

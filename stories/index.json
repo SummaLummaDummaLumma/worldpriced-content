@@ -1,6 +1,242 @@
 {
- "updatedAt": "2026-12-22T00:47:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
  "stories": [
+  {
+   "id": "milleproroghe-2027-fines-id-cards",
+   "kicker": "Italy, the small print",
+   "headline": "Rome plans to freeze traffic fines again and save the paper identity card",
+   "dek": "The cabinet is expected to approve its yearly decree of postponements today. Without it, fines would rise by about 6.2% on 1 January and paper cards would expire at the end of that month.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Palazzo Chigi, Rome",
+    "country": "IT",
+    "lat": 41.901,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "A draft: the cabinet still has to approve it",
+    "unknown": [
+     "Whether the final text keeps everything that is in the draft."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T05:17:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "milleproroghe",
+    "multe",
+    "carta d identità",
+    "codice della strada",
+    "scudo penale",
+    "traffic fines",
+    "identity card",
+    "consiglio dei ministri"
+   ],
+   "path": "stories/milleproroghe-2027-fines-id-cards.json"
+  },
+  {
+   "id": "beirut-port-blast-indictment",
+   "kicker": "Lebanon",
+   "headline": "Six years on, the explosion in the port of Beirut is going to trial",
+   "dek": "Judge Tarek Bitar has indicted senior former officials and had a former army chief arrested. He calls the blast of 2020 an accumulation of mistakes, not a plot.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "LB"
+   ],
+   "place": {
+    "name": "The port of Beirut",
+    "country": "LB",
+    "lat": 33.901,
+    "lng": 35.519,
+    "tz": "Asia/Beirut"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Announced by the judge, confirmed by 2 outlets",
+    "unknown": [
+     "Every name in the indictment: it has not been published."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T05:17:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "beirut port",
+    "tarek bitar",
+    "beirut blast",
+    "jean kahwaji",
+    "hassan diab",
+    "abbas ibrahim",
+    "ammonium nitrate",
+    "beirut",
+    "lebanon"
+   ],
+   "path": "stories/beirut-port-blast-indictment.json"
+  },
+  {
+   "id": "ukraine-christmas-truce-crimea-bridge",
+   "kicker": "Ukraine",
+   "headline": "Days before a Christmas truce, Ukraine goes for the bridge to Crimea",
+   "dek": "About 200 drones and missiles were fired at Russia’s link to the peninsula on Sunday. The guns are due to fall silent on Thursday, for the first of three short pauses.",
+   "altitude": "europe",
+   "topic": "global",
+   "countries": [
+    "UA",
+    "RU"
+   ],
+   "place": {
+    "name": "Kerch Strait",
+    "country": "UA",
+    "lat": 45.3,
+    "lng": 36.51,
+    "tz": "Europe/Simferopol"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "Both sides confirm the attack, not the damage",
+    "unknown": [
+     "How badly the railway is damaged."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T05:17:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
+   "readMinutes": 1,
+   "room": "black-sea-shipping",
+   "keywords": [
+    "crimea bridge",
+    "kerch",
+    "christmas truce",
+    "ceasefire",
+    "sloviansk",
+    "zaporizhzhia",
+    "witkoff",
+    "zelensky",
+    "crimea",
+    "ukraine",
+    "russia"
+   ],
+   "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
+  },
+  {
+   "id": "us-chip-export-law-nvidia",
+   "kicker": "America and chips",
+   "headline": "Congress votes 331 to 0 to lock the best chips away from China",
+   "dek": "The bill turns the limits on Nvidia’s top chips into law and leans on allies to stop selling China the machines that make them. Donald Trump has not said whether he will sign.",
+   "altitude": "world",
+   "topic": "trade",
+   "countries": [
+    "US",
+    "CN",
+    "NL",
+    "JP"
+   ],
+   "place": {
+    "name": "The Capitol, Washington",
+    "country": "US",
+    "lat": 38.89,
+    "lng": -77.009,
+    "tz": "America/New_York"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Both votes are recorded; the signature is open",
+    "unknown": [
+     "Whether Donald Trump will sign, veto or wait."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T05:17:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "nvidia",
+    "asml",
+    "chip export",
+    "export control",
+    "megaspeed",
+    "match act",
+    "jensen huang",
+    "jetten",
+    "semiconductor",
+    "chips"
+   ],
+   "path": "stories/us-chip-export-law-nvidia.json"
+  },
+  {
+   "id": "eu-russian-lng-ban-2027",
+   "kicker": "Russian gas",
+   "headline": "Europe shuts out Russian gas ships in ten days, and the price is falling",
+   "dek": "From 1 January no tanker of Russian liquefied gas may unload in the EU. Stores are far emptier than a year ago, yet gas has just touched a four month low.",
+   "altitude": "europe",
+   "topic": "energy",
+   "countries": [
+    "RU",
+    "FR",
+    "BE",
+    "DE",
+    "IT"
+   ],
+   "place": {
+    "name": "Zeebrugge, Belgium",
+    "country": "BE",
+    "lat": 51.35,
+    "lng": 3.2,
+    "tz": "Europe/Brussels"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The ban is law, confirmed by 4 outlets",
+    "unknown": [
+     "Whether a hard cold spell would lead Brussels to use its emergency clause."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-22T05:17:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "russian lng",
+    "yamal",
+    "novatek",
+    "zeebrugge",
+    "russian gas",
+    "gas storage",
+    "repowereu",
+    "lng",
+    "ttf",
+    "stoccaggi gas"
+   ],
+   "path": "stories/eu-russian-lng-ban-2027.json"
+  },
   {
    "id": "parma-budget-region-tax-2027",
    "kicker": "Parma",
@@ -56,15 +292,16 @@
   {
    "id": "eisenkot-trump-iran-hormuz",
    "kicker": "Iran and Hormuz",
-   "headline": "Eisenkot takes Iran to Trump, and Europe’s energy bill waits on the answer",
-   "dek": "Israel’s new prime minister meets Donald Trump in Florida on Tuesday. A deal that reopens the Strait of Hormuz would be the largest relief on offer.",
+   "headline": "Missiles over Kuwait and ships on fire, hours before Eisenkot meets Trump",
+   "dek": "Iran’s Revolutionary Guards say they fired at an American battery in Kuwait. Three ships were hit in and near the Strait of Hormuz in two days. The two leaders meet tonight at 23:00 Rome time.",
    "altitude": "world",
    "topic": "energy",
    "countries": [
+    "IR",
     "US",
     "IL",
-    "IR",
-    "QA"
+    "KW",
+    "IQ"
    ],
    "place": {
     "name": "Palm Beach, Florida",
@@ -74,10 +311,10 @@
     "tz": "America/New_York"
    },
    "certainty": {
-    "level": "clear",
-    "label": "Confirmed by 4 outlets and Istat",
+    "level": "disputed",
+    "label": "The attacks are confirmed; who hit what is not",
     "unknown": [
-     "Whether the two leaders will set a date or a condition for new strikes on Iran."
+     "Whether the American battery in Kuwait was hit."
     ]
    },
    "price": {
@@ -96,18 +333,21 @@
     "on": "on your energy bill"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-21T20:34:00Z",
+   "updatedAt": "2026-12-22T05:18:00Z",
    "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [
-    "eisenkot",
     "hormuz",
+    "eisenkot",
+    "ali al salem",
+    "kuwait",
     "iran",
     "trump",
     "netanyahu",
-    "israel",
-    "qatar",
     "blockade",
+    "revolutionary guards",
+    "qatar",
+    "brent",
     "oil",
     "gas"
    ],

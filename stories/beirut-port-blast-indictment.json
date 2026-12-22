@@ -1,0 +1,494 @@
+{
+ "id": "beirut-port-blast-indictment",
+ "kicker": "Lebanon",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "LB"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "lebanon"
+ },
+ "place": {
+  "name": "The port of Beirut",
+  "country": "LB",
+  "lat": 33.901,
+  "lng": 35.519,
+  "tz": "Asia/Beirut"
+ },
+ "headline": "Six years on, the explosion in the port of Beirut is going to trial",
+ "dek": "Judge Tarek Bitar has indicted senior former officials and had a former army chief arrested. He calls the blast of 2020 an accumulation of mistakes, not a plot.",
+ "certainty": {
+  "level": "clear",
+  "label": "Announced by the judge, confirmed by 2 outlets",
+  "confirmedBy": [
+   "Judge Tarek Bitar",
+   "Reuters",
+   "L’Orient Today"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Every name in the indictment: it has not been published.",
+   "When the trial will start."
+  ],
+  "settledBy": "The first hearing before the Judicial Council."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This story is about justice for the dead, so it carries no price."
+ },
+ "gist": [
+  {
+   "t": "Judge Tarek Bitar on Monday indicted senior former officials over the explosion that killed more than 220 people in Beirut on 4 August 2020.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "He issued warrants for at least ten people; Jean Kahwaji, a former army chief, was detained at once.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The case now goes to the Judicial Council, the court that will try it.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Rima Zahed’s brother Amin died in the port.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On Monday she told Lebanese television that the arrests should have come six years ago, and that she was “shaking and laughing and crying”.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Bitar closes his investigation with a document of more than 1,000 pages.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It describes an “accumulation of mistakes”, not a conspiracy.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Some 2,750 tonnes of ammonium nitrate, unloaded from an abandoned ship, had lain in a hangar for years, near fireworks, kerosene and tyres.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A spark from repair work started the fire, he found; there was no missile, and none of the chemical had been stolen.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "He recommends charges of neglect “with possible intent” for officials who knew what was in the hangar and had the power to act.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The indictment itself is not public.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Abbas Ibrahim, who ran the General Security agency, was put under guard in hospital, where he is recovering from an operation.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "He denies responsibility, and Mr Kahwaji says he had recommended moving the chemical years earlier.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On Hassan Diab, prime minister at the time, accounts differ: Lebanese media told of a warrant, while L’Orient Today says he is abroad and no measure has been announced.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "He too denies responsibility.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it took six years"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The inquiry was blocked again and again.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In 2023 Ghassan Oueidat, then the country’s top prosecutor, charged Mr Bitar with exceeding his powers and had the detainees released, which froze the case for almost two years.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It restarted in early 2025, after a new president and a new prime minister had promised accountability.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Now there is a warrant for Mr Oueidat himself.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The next obstacle is political.",
+     "src": []
+    },
+    {
+     "t": "The file on Michel Aoun, president at the time, has gone to parliament, which decides how a head of state can be tried.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Its speaker, Nabih Berri, calls the charges “arbitrary”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Adel Nassar, the justice minister, praises the judges’ courage and adds that an indictment is not a verdict.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "dead",
+   "text": "{v} people were killed on 4 August 2020",
+   "src": [
+    1
+   ],
+   "v": "More than 220"
+  },
+  {
+   "id": "nitrate",
+   "text": "{v} of ammonium nitrate were stored in the port",
+   "src": [
+    1
+   ],
+   "v": "2,750 tonnes"
+  },
+  {
+   "id": "warrants",
+   "text": "Arrest warrants were issued for {v} people",
+   "src": [
+    1
+   ],
+   "v": "at least ten"
+  },
+  {
+   "id": "pages",
+   "text": "The indictment runs to {v} pages",
+   "src": [
+    2
+   ],
+   "v": "more than 1,000"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Lebanon will try men who once ran the state, over one of the deadliest failures in its history.",
+   "src": []
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "The Judicial Council",
+   "role": "The court that will try the case",
+   "wants": "No hearing is scheduled yet",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Lebanon’s parliament",
+   "role": "Decides how a former president can be tried",
+   "wants": "Its speaker calls the charges “arbitrary”",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Nawaf Salam",
+   "role": "Prime minister of Lebanon",
+   "wants": "Says he will pursue justice to the very end",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "outlets": [
+  {
+   "outlet": "Reuters, via The Spokesman Review",
+   "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+   "url": "https://www.spokesman.com/stories/2026/dec/21/lebanese-judge-indicts-former-officials-over-deadl/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "L’Orient Today",
+   "title": "Bitar publishes his indictment after issuing a series of arrest warrants against former political and security officials",
+   "url": "https://today.lorientlejour.com/article/1558431/aug-4-blast-arrest-warrants-issued-for-former-army-chief-jean-kahwaji-ex-military-intelligence-chief-hassan-diab-fails-to-appear-live.html",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "UPI",
+   "title": "Indictment issued in Beirut port blast, ex-officials’ arrests ordered",
+   "url": "https://www.upi.com/Top_News/World-News/2026/12/21/lebanon-indictment-Beirut-port-explosion/1801797880978",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2020-08-04",
+   "text": "The ammonium nitrate in the port explodes",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2023-01-25",
+   "text": "The top prosecutor charges Mr Bitar and frees the detainees",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The indictment is issued and arrests begin",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2005 to 2023",
+  "title": "The Hariri tribunal",
+  "text": [
+   {
+    "t": "After Rafik Hariri, a former prime minister, was murdered in 2005, the UN set up a special court near The Hague.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "It convicted three men between 2020 and 2022, all in their absence.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "It closed on 31 December 2023 with all three still at large.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Was it an attack?",
+   "a": [
+    {
+     "t": "The judge says no: no missile and no strike, but years of mistakes.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Are the people arrested guilty?",
+   "a": [
+    {
+     "t": "Not until a court says so.",
+     "src": []
+    },
+    {
+     "t": "Everyone sent to trial is presumed innocent, and the hearings have not been scheduled.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Could the case be blocked again?",
+   "a": [
+    {
+     "t": "It has been before, for almost two years.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Some of those named are members of parliament or once held the presidency, and there the next step depends on parliament.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In 2020 a huge explosion destroyed part of Beirut and killed more than 220 people.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "A judge says it happened because people in charge knew about a dangerous chemical and left it there.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Now a court will decide who is responsible.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "call": null,
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "modern-lebanon",
+    "why": "How Lebanon shared out power between its communities, and why that makes it so hard to hold anyone to account."
+   }
+  ],
+  "longread": null
+ },
+ "question": "When justice arrives six years late, what would make it enough: the truth, the convictions, or a state in which families no longer have to ask?",
+ "scale": [
+  {
+   "t": "At 25 tonnes a lorry, the chemical left in that hangar would have filled 110 lorries.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "keywords": [
+  "beirut port",
+  "tarek bitar",
+  "beirut blast",
+  "jean kahwaji",
+  "hassan diab",
+  "abbas ibrahim",
+  "ammonium nitrate",
+  "beirut",
+  "lebanon"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, via The Spokesman Review",
+   "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+   "url": "https://www.spokesman.com/stories/2026/dec/21/lebanese-judge-indicts-former-officials-over-deadl/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "L’Orient Today",
+   "title": "Bitar publishes his indictment after issuing a series of arrest warrants against former political and security officials",
+   "url": "https://today.lorientlejour.com/article/1558431/aug-4-blast-arrest-warrants-issued-for-former-army-chief-jean-kahwaji-ex-military-intelligence-chief-hassan-diab-fails-to-appear-live.html",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "UN News",
+   "title": "Justice served: Lebanon’s Special Tribunal closes",
+   "url": "https://news.un.org/en/story/2023/12/1145217",
+   "date": "2023-12-31",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "readMinutes": 1,
+ "path": "stories/beirut-port-blast-indictment.json"
+}

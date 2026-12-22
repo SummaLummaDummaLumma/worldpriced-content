@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-22",
+ "questions": [
+  {
+   "prompt": "Which costs a driver in Italy more?",
+   "a": {
+    "label": "Driving into a restricted zone",
+    "value": 83,
+    "unit": "€"
+   },
+   "b": {
+    "label": "Parking in a space for disabled people",
+    "value": 168,
+    "unit": "€"
+   },
+   "source": "BlogSicilia: Multe, niente aumenti nel 2027",
+   "sourceUrl": "https://www.blogsicilia.it/oltrelostretto/multe-stradali-niente-aumenti-2027-milleproroghe-inflazione/1350934/",
+   "explain": "Taking the space costs about twice as much. Both fines would have risen by about 6.2% in January."
+  },
+  {
+   "prompt": "Whose gas stores were fuller on 12 December?",
+   "a": {
+    "label": "Germany",
+    "value": 45.2,
+    "unit": "% full"
+   },
+   "b": {
+    "label": "Italy",
+    "value": 76,
+    "unit": "% full"
+   },
+   "source": "Il Politico Web, on AGSI data",
+   "sourceUrl": "https://www.ilpoliticoweb.it/stoccaggi-gas-ue-dicembre-germania-italia/",
+   "explain": "Italy went into the winter with far more gas underground. The EU average was 57.7%."
+  },
+  {
+   "prompt": "When did the EU pay more for gas from Yamal?",
+   "a": {
+    "label": "All of 2025",
+    "value": 7.3,
+    "unit": "€bn"
+   },
+   "b": {
+    "label": "January to November 2026",
+    "value": 10.3,
+    "unit": "€bn"
+   },
+   "source": "Euronews: EU’s Russian LNG bill hits €10bn as import ban looms",
+   "sourceUrl": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms",
+   "explain": "About €3bn more, in one month less. The trade ends on 1 January."
+  },
+  {
+   "prompt": "How much of its machine sales did ASML make in China?",
+   "a": {
+    "label": "Summer of 2025",
+    "value": 42,
+    "unit": "% of sales"
+   },
+   "b": {
+    "label": "Summer of 2026",
+    "value": 23,
+    "unit": "% of sales"
+   },
+   "source": "TechWire Asia, on ASML’s results",
+   "sourceUrl": "https://techwireasia.com/2026/10/asml-china-sales-q3-2026/",
+   "explain": "China’s share has almost halved in a year, before the new American law."
+  },
+  {
+   "prompt": "How much oil passed through Hormuz each day?",
+   "a": {
+    "label": "End of 2025",
+    "value": 21.6,
+    "unit": "m barrels"
+   },
+   "b": {
+    "label": "Summer of 2026",
+    "value": 9.1,
+    "unit": "m barrels"
+   },
+   "source": "Discovery Alert, on EIA data",
+   "sourceUrl": "https://discoveryalert.com/analysis/hormuz-oil-supply-recovery-claim-december-2026/",
+   "explain": "Less than half. In spring it had fallen to 5.1m barrels a day."
+  }
+ ]
+}

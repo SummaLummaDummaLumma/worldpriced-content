@@ -1,0 +1,604 @@
+{
+ "id": "us-chip-export-law-nvidia",
+ "kicker": "America and chips",
+ "altitude": "world",
+ "topic": "trade",
+ "countries": [
+  "US",
+  "CN",
+  "NL",
+  "JP"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "chips"
+ },
+ "place": {
+  "name": "The Capitol, Washington",
+  "country": "US",
+  "lat": 38.89,
+  "lng": -77.009,
+  "tz": "America/New_York"
+ },
+ "headline": "Congress votes 331 to 0 to lock the best chips away from China",
+ "dek": "The bill turns the limits on Nvidia’s top chips into law and leans on allies to stop selling China the machines that make them. Donald Trump has not said whether he will sign.",
+ "certainty": {
+  "level": "clear",
+  "label": "Both votes are recorded; the signature is open",
+  "confirmedBy": [
+   "Reuters",
+   "The Next Web",
+   "Chip Dispatch"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether Donald Trump will sign, veto or wait.",
+   "By when allies would have to fall in line."
+  ],
+  "settledBy": "A signature or a veto from the White House."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No measurable effect on a household yet. The bill reaches laboratories and factories first. If chips become dearer because of it, we will price it then."
+ },
+ "gist": [
+  {
+   "t": "America’s House of Representatives passed a package of chip export rules by 331 votes to 0 on Monday, a day after the Senate approved it unanimously.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It writes the limits on Nvidia’s best chips into law and pushes allies to stop selling China the machines it cannot buy from America.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The White House has not said whether Donald Trump will sign.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "American politicians agree on very little, which makes the number striking.",
+     "src": []
+    },
+    {
+     "t": "The House passed the package through a fast procedure that needs two thirds, and nobody voted against.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The Senate had done the same on Sunday.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A new Congress, controlled by the Democrats, starts in January.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The bill does three things.",
+     "src": []
+    },
+    {
+     "t": "It writes the existing limits on Nvidia’s most powerful chips into law, and makes the Commerce Department warn Congress at least 15 days before it approves certain sales to China.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Within a year, some chips sold abroad would have to pass checks on where they are.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "And it wants allies to match America’s rules on chipmaking machines, so that China cannot buy elsewhere what it cannot buy in America.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Hearings about smuggling gave it speed.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "One firm, Megaspeed, acquired billions of dollars of advanced Nvidia chips and is suspected of links to Chinese intelligence.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Jensen Huang, Nvidia’s chief executive, was questioned by both parties; the company did not immediately answer Reuters.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The longest arm reaches the Netherlands"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The part on machines is aimed at one European firm above all.",
+     "src": []
+    },
+    {
+     "t": "ASML, the continent’s most valuable company, expects China to provide about 20% of its €44bn to €45bn of sales this year.",
+     "src": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Analysts at JPMorgan reckoned in November that the rule would cut its revenue by about 10%.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Rob Jetten, the Dutch prime minister, called it a “bad, bad bill”.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The EU “regrets” the vote and says rules that reach beyond America’s borders are no way to treat close partners.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "China promised “resolute measures” to protect its companies.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The man with the pen"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Trump has opposed limits of this kind.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "His officials say the rule on machines could hurt Japan and the Netherlands, and that the tracking of chips goes too far.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A veto is possible, but it would have to survive two chambers that have just voted without a single no.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "vote",
+   "text": "The House voted {v}",
+   "src": [
+    1
+   ],
+   "v": "331 to 0"
+  },
+  {
+   "id": "china",
+   "text": "China provides {v} of ASML’s sales this year",
+   "src": [
+    4
+   ],
+   "v": "about 20%"
+  },
+  {
+   "id": "cut",
+   "text": "The rule on machines could cost ASML {v} of its revenue",
+   "src": [
+    1
+   ],
+   "v": "about 10%"
+  },
+  {
+   "id": "notice",
+   "text": "Congress would get {v} of notice before some sales",
+   "src": [
+    1
+   ],
+   "v": "15 days"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Limits that a president could loosen with a signature would become a law that only Congress can change.",
+   "src": []
+  },
+  "europe": {
+   "text": "ASML, Europe’s most valuable company, could lose about 10% of its revenue, by JPMorgan’s estimate.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Has not said whether he will sign or veto",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Rob Jetten",
+   "role": "Prime minister of the Netherlands",
+   "wants": "Was told America would work with his country if the bill passed",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "China’s government",
+   "role": "",
+   "wants": "Promises “resolute measures” in reply",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "US Commerce Department",
+   "role": "Would write and enforce the rules",
+   "wants": "Its officials find parts of the bill excessive",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should a chip have borders?",
+  "a": {
+   "title": "Lock it down",
+   "text": "The best chips are a weapon as much as a product.",
+   "points": [
+    "Both parties agree, which is rare: 331 votes to 0.",
+    "Chips have already gone astray: one firm suspected of links to Chinese intelligence acquired billions of dollars of them.",
+    "A rule written in law cannot be traded away in the next deal."
+   ]
+  },
+  "b": {
+   "title": "It will backfire",
+   "text": "Allies pay the price, and China learns to do without.",
+   "points": [
+    "A law made in Washington would decide what a Dutch company may sell and repair in China.",
+    "China is about 20% of ASML’s sales, money that also pays for research.",
+    "The harder it is to buy, the stronger China’s reason to build its own."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Reuters, via Investing.com",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+   "date": "2026-12-20"
+  },
+  {
+   "outlet": "The Next Web",
+   "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "ABC News",
+   "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "The Washington Post",
+   "title": "Senate passes chip export control bill in wake of Nvidia controversy",
+   "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
+   "date": "2026-12-20"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-10-14",
+   "text": "ASML reports that China took 23% of its machine sales over the summer, against 42% a year earlier",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "The Senate passes the package unanimously",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The House follows, 331 to 0",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "1987",
+  "title": "The Toshiba affair",
+  "text": [
+   {
+    "t": "A Toshiba subsidiary had sold the Soviet Union machine tools that were used to make its submarines quieter.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "When it came out, America banned imports of Toshiba products and members of Congress smashed Toshiba radios with hammers.",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Toshiba’s two top men resigned, and the company spent years lobbying to have the sanctions eased.",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "What is an export control?",
+   "a": [
+    {
+     "t": "A rule that says which goods may leave a country, and for whom.",
+     "src": []
+    },
+    {
+     "t": "America already uses them to keep Nvidia’s top chips from China; the bill would turn that practice into law.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Can America tell a Dutch company what to sell?",
+   "a": [
+    {
+     "t": "Not directly, but it has means of pressure: allies that refuse could find it harder to import American chips.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The EU calls that kind of reach inappropriate between close partners.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Does it touch the phone in my pocket?",
+   "a": [
+    {
+     "t": "Not soon.",
+     "src": []
+    },
+    {
+     "t": "The bill is about the most powerful chips, the ones used for artificial intelligence, and about the machines that make chips.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The best computer chips in the world are designed in America.",
+   "src": []
+  },
+  {
+   "t": "The American Congress has voted that they may not be sold to China, and wants friendly countries to say no as well.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The president still has to decide whether to sign.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "call": {
+  "id": "chip-bill-signed-by-2027-01-03",
+  "question": "Will Donald Trump sign the chip bill by 3 January?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-31T17:00:00Z",
+  "settledBy": "An announcement by the White House, or the record at congress.gov.",
+  "outcome": null
+ },
+ "further": {
+  "action": {
+   "title": "Follow the bill",
+   "detail": "The official record of Congress",
+   "url": "https://www.congress.gov"
+  },
+  "books": [
+   {
+    "bookId": "chip-war",
+    "why": "How the machines of one Dutch company became the narrowest strait in the world economy."
+   }
+  ],
+  "longread": null
+ },
+ "question": "If allies have to choose between a customer and a protector, who should pay for the choice: the company, its government or America?",
+ "scale": [
+  {
+   "t": "China’s share of ASML’s sales this year is worth about €9bn.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Chinese toolmakers",
+    "how": "A closed door abroad sends their customers home to them.",
+    "src": []
+   }
+  ],
+  "pays": [
+   {
+    "who": "ASML",
+    "how": "About 10% of its revenue, by JPMorgan’s estimate.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "who": "Nvidia",
+    "how": "Its best chips would stay barred from China by law.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "nvidia",
+  "asml",
+  "chip export",
+  "export control",
+  "megaspeed",
+  "match act",
+  "jensen huang",
+  "jetten",
+  "semiconductor",
+  "chips"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The Next Web",
+   "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Reuters, via Investing.com",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Chip Dispatch",
+   "title": "House Passes Unified US Chip Export Bill",
+   "url": "https://chipdispatch.com/articles/us-house-passes-unified-chip-export-bill-trump-sign-still-uncertain",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "TechWire Asia, on ASML’s results",
+   "title": "ASML China sales more than double in Q3, but China’s share is down from a year ago",
+   "url": "https://techwireasia.com/2026/10/asml-china-sales-q3-2026/",
+   "date": "2026-10-14",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia",
+   "title": "Toshiba–Kongsberg scandal",
+   "url": "https://en.wikipedia.org/wiki/Toshiba%E2%80%93Kongsberg_scandal",
+   "date": "2026-11-30",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "readMinutes": 1,
+ "path": "stories/us-chip-export-law-nvidia.json"
+}

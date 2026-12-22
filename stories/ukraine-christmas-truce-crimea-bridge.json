@@ -1,0 +1,518 @@
+{
+ "id": "ukraine-christmas-truce-crimea-bridge",
+ "kicker": "Ukraine",
+ "altitude": "europe",
+ "topic": "global",
+ "countries": [
+  "UA",
+  "RU"
+ ],
+ "room": "black-sea-shipping",
+ "follow": {
+  "topic": "ukraine"
+ },
+ "place": {
+  "name": "Kerch Strait",
+  "country": "UA",
+  "lat": 45.3,
+  "lng": 36.51,
+  "tz": "Europe/Simferopol"
+ },
+ "headline": "Days before a Christmas truce, Ukraine goes for the bridge to Crimea",
+ "dek": "About 200 drones and missiles were fired at Russia’s link to the peninsula on Sunday. The guns are due to fall silent on Thursday, for the first of three short pauses.",
+ "certainty": {
+  "level": "partly",
+  "label": "Both sides confirm the attack, not the damage",
+  "confirmedBy": [
+   "Ukraine’s army",
+   "The Russian installed governor of Crimea",
+   "AFP",
+   "Bloomberg"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How badly the railway is damaged.",
+   "Whether the truces cover the Black Sea."
+  ],
+  "settledBy": "Satellite pictures of the bridge, and what happens on Thursday."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no measurable effect on household prices. The story is here because a truce between these two armies matters to everyone who lives near them."
+ },
+ "gist": [
+  {
+   "t": "Ukraine attacked the bridge between Russia and Crimea on Sunday for the second time in three days, with about 200 drones and missiles by the count of the governor Moscow installed.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Both sides have agreed to stop fighting from Thursday to Saturday, again at New Year and again for Orthodox Christmas.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Moscow says the terms do not mention the Black Sea; Kyiv says they should cover it.",
+   "src": [
+    3,
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Ukraine says it hit the arch of the bridge, a support and a joint, and the railway track.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "AFP could not check the damage, and Russia restricts pictures of Ukrainian strikes.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Traffic is suspended.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The target explains the effort.",
+     "src": []
+    },
+    {
+     "t": "The bridge is 19km long, the longest in Europe, and was opened by Vladimir Putin in 2018 to tie the peninsula Russia had annexed in 2014 to its new owner.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Strikes in November brought down the main span of the road, so only trains were still crossing.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A Ukrainian arms maker says satellite pictures show Russia lifting one of the two railway lines to build a way round for cars.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Ukrainians are paying as well.",
+     "src": []
+    },
+    {
+     "t": "Russian strikes on Zaporizhzhia killed four people in a day, wounded 65 and cut the power of about 40,000 families, according to the local authorities and Volodymyr Zelensky.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Much of the land Russia occupies went dark on Sunday too.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What the truce says, and what it leaves out"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Three pauses are agreed: from 24 to 26 December, from 31 December to 2 January, and from 6 to 8 January.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Mr Zelensky wants a single one, from 24 December to 8 January, and says Steve Witkoff, the American envoy, would put it to Moscow; by 18 December there was no answer.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "He also wants the sea included.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "The Kremlin says the terms do not mention it.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Sloviansk, near the front, the mayor is telling families with children to use the pause to leave: he sees only one safe window, on 24 December.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Just under 20,000 people are left, of more than 100,000 before 2014.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "drones",
+   "text": "{v} drones and missiles were fired at the bridge on Sunday",
+   "src": [
+    2
+   ],
+   "v": "About 200"
+  },
+  {
+   "id": "truce",
+   "text": "The first pause runs from {v}",
+   "src": [
+    3
+   ],
+   "v": "24 to 26 December"
+  },
+  {
+   "id": "road",
+   "text": "The road across the bridge has been cut since {v}",
+   "src": [
+    1
+   ],
+   "v": "November"
+  },
+  {
+   "id": "sloviansk",
+   "text": "{v} people are left in Sloviansk",
+   "src": [
+    1
+   ],
+   "v": "Just under 20,000"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The pauses were agreed in talks led by America, as the war nears its fifth year.",
+   "src": [
+    1
+   ]
+  },
+  "europe": {
+   "text": "Europe’s largest war is due to fall silent three times in little more than two weeks, for two or three days each.",
+   "src": [
+    3
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Volodymyr Zelensky",
+   "role": "President of Ukraine",
+   "wants": "One pause without a break until 8 January, at sea as well",
+   "date": "2026-12-24",
+   "dateLabel": "24 Dec",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Vladimir Putin",
+   "role": "President of Russia",
+   "wants": "Promised “much more painful” answers to the strikes on the bridge",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Steve Witkoff",
+   "role": "American envoy",
+   "wants": "Carries Kyiv’s proposal to Moscow",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3,
+    4
+   ]
+  }
+ ],
+ "outlets": [
+  {
+   "outlet": "ABC News, Australia",
+   "title": "Ukraine carries out further attacks on key Crimean bridge to Russia",
+   "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Bloomberg, via The Columbian",
+   "title": "Ukraine attacks key Crimean bridge for second time in days",
+   "url": "https://www.columbian.com/news/2026/dec/21/ukraine-attacks-key-crimean-bridge-for-second-time-in-days/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Foreign Policy",
+   "title": "Ukraine Takes Down Putin’s Bridge to Crimea With Missiles",
+   "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2014-03-18",
+   "text": "Russia annexes Crimea",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2018-05-15",
+   "text": "Mr Putin opens the bridge",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Ukraine hits the bridge and stops the trains for several hours",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "The second attack in three days",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "April 2026",
+  "title": "The Easter truce",
+  "text": [
+   {
+    "t": "The Kremlin declared a pause of 32 hours for Orthodox Easter.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "By Sunday morning Ukraine had counted 2,299 Russian violations, and Russia reported 1,971 by Ukraine.",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "It ran out that night, and the war went on.",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is a truce the same as peace?",
+   "a": [
+    {
+     "t": "No.",
+     "src": []
+    },
+    {
+     "t": "It stops the shooting for an agreed time and settles nothing: each of these lasts two or three days.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why does the bridge matter so much?",
+   "a": [
+    {
+     "t": "It is Russia’s road and rail link to Crimea and the symbol of its hold on the peninsula.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "With the road cut since November, the railway is what is left.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Will ships in the Black Sea be safe during the truce?",
+   "a": [
+    {
+     "t": "Not for certain.",
+     "src": []
+    },
+    {
+     "t": "The Kremlin says the terms do not mention the sea, and Kyiv says it should be covered.",
+     "src": [
+      3,
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Russia built a long bridge to Crimea, a part of Ukraine that it took.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Ukraine has attacked the bridge again.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "From Thursday both armies have promised to stop shooting for three days, for Christmas.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "call": {
+  "id": "christmas-truce-holds-2026",
+  "question": "Will both armies say the Christmas pause was respected?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-23T22:00:00Z",
+  "settledBy": "Statements by the two armies on 27 December.",
+  "outcome": null
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "black-sea-king",
+    "why": "Why every power on this sea has wanted Crimea, told from the water rather than from any one shore."
+   }
+  ],
+  "longread": "2026-12-22-black-sea-other-strait"
+ },
+ "question": "If both armies strike hardest in the days before a truce, is a pause of three days a first step, or time to reload?",
+ "scale": null,
+ "money": null,
+ "keywords": [
+  "crimea bridge",
+  "kerch",
+  "christmas truce",
+  "ceasefire",
+  "sloviansk",
+  "zaporizhzhia",
+  "witkoff",
+  "zelensky",
+  "crimea",
+  "ukraine",
+  "russia"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "AFP, via ABC News Australia",
+   "title": "Ukraine carries out further attacks on key Crimean bridge to Russia",
+   "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Bloomberg, via The Columbian",
+   "title": "Ukraine attacks key Crimean bridge for second time in days",
+   "url": "https://www.columbian.com/news/2026/dec/21/ukraine-attacks-key-crimean-bridge-for-second-time-in-days/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Meduza",
+   "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
+   "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Ukrinform",
+   "title": "Zelensky confirms agreement on ceasefire for Christmas and New Year holidays",
+   "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "PBS NewsHour",
+   "title": "Russia and Ukraine accuse each other of Easter ceasefire violations",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-easter-ceasefire-violations",
+   "date": "2026-04-12",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "readMinutes": 1,
+ "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
+}

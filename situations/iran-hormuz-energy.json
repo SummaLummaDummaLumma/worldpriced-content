@@ -4,8 +4,8 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-21T19:10:03Z",
- "summary": "The Strait of Hormuz has been largely shut since the Iran war began in late February, and Iran says it stays closed until America lifts its naval blockade and pays reparations. The closure keeps European gas at more than twice its prewar price and drives Italy’s energy bills.",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
    "name": "Strait of Hormuz"
@@ -22,11 +22,27 @@
  ],
  "whatWeKnow": [
   {
-   "text": "Traffic through the Strait of Hormuz has been heavily disrupted since late February, affecting about a fifth of world oil supply.",
+   "text": "Shipping through the Strait of Hormuz has been far below normal since the war began in late February; the strait used to carry about a fifth of the world’s oil.",
    "confirmed": true,
    "source": {
     "outlet": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "text": "The British navy’s shipping monitor puts traffic about 80% below its level before the war. Marco Rubio, America’s secretary of state, says it is back to about 80% of normal.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+   }
+  },
+  {
+   "text": "Iran’s Revolutionary Guards say they fired missiles at an American Patriot battery in Kuwait on 21 December. Kuwait confirms an attack, not who launched it or what it hit.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
    }
   },
   {
@@ -63,6 +79,38 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22",
+   "text": "Kuwait’s air defences answer hostile missiles and drones. Iran’s Revolutionary Guards say they fired at an American battery at Ali Al Salem air base.",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062"
+   }
+  },
+  {
+   "time": "2026-12-21",
+   "text": "A car is hit on a motorway in southern Iraq: four dead, three of them Iranians according to Iran’s consul in Basra. An American official tells Axios that America did it.",
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+   }
+  },
+  {
+   "time": "2026-12-21T09:55:00Z",
+   "text": "A tanker is struck by a projectile 8 nautical miles north of Sohar, Oman. The crew is safe.",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+   }
+  },
+  {
+   "time": "2026-12-20",
+   "text": "A tanker and a bulk carrier catch fire in the strait after being hit. No one is reported hurt.",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+   }
+  },
   {
    "time": "2026-12-21T16:08:03Z",
    "text": "Netanyahu says Israel must strike Iran with or without the US.",
@@ -147,13 +195,34 @@
  "keyNumbers": [
   {
    "label": "Wholesale gas in Europe",
-   "value": 70,
+   "value": 68,
    "unit": "€ per MWh",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-22",
    "before": 30,
    "source": {
-    "title": "Tradingpedia: EU gas hovers near lows amid tight stocks, LNG inflows",
-    "url": "https://www.tradingpedia.com/2026/12/15/eu-gas-hovers-near-lows-amid-tight-stocks-lng-inflows/"
+    "title": "Trading Economics: EU Natural Gas",
+    "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
+   }
+  },
+  {
+   "label": "Brent crude",
+   "value": 90.61,
+   "unit": "$ a barrel",
+   "asOf": "2026-12-21",
+   "before": 109,
+   "source": {
+    "title": "Global Oil Shock: Brent Crude Price, $90.61 Close, Tanker Hit Off Oman",
+    "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
+   }
+  },
+  {
+   "label": "Ships confirmed in the strait, 10 to 16 December",
+   "value": 174,
+   "unit": "crossings in a week",
+   "asOf": "2026-12-16",
+   "source": {
+    "title": "Gulf News, citing UKMTO: Strait of Hormuz Shipping Faces Severe Threat Amid Ongoing IRGC Activity",
+    "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
    }
   },
   {
@@ -175,17 +244,6 @@
    "source": {
     "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
     "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
-   }
-  },
-  {
-   "label": "Brent crude, September high",
-   "value": 109,
-   "unit": "$ a barrel",
-   "asOf": "2026-09-10",
-   "before": 70,
-   "source": {
-    "title": "Wikipedia: 2026 Iran war fuel crisis",
-    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
    }
   },
   {

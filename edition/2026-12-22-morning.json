@@ -1,0 +1,133 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "eisenkot-trump-iran-hormuz",
+   "eu-russian-lng-ban-2027",
+   "milleproroghe-2027-fines-id-cards",
+   "parma-budget-region-tax-2027"
+  ],
+  "city": [
+   "parma-budget-region-tax-2027"
+  ],
+  "country": [
+   "milleproroghe-2027-fines-id-cards",
+   "eu-russian-lng-ban-2027"
+  ],
+  "europe": [
+   "eu-russian-lng-ban-2027",
+   "ukraine-christmas-truce-crimea-bridge"
+  ],
+  "world": [
+   "eisenkot-trump-iran-hormuz",
+   "us-chip-export-law-nvidia",
+   "beirut-port-blast-indictment",
+   "ukraine-christmas-truce-crimea-bridge"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "A heavy morning. Missiles over Kuwait, a truce two days away, and a vote without a single no."
+ },
+ "ahead": [
+  {
+   "at": "2026-12-22T09:00:00Z",
+   "label": "10:00",
+   "text": "Istat publishes what producers charged in November.",
+   "storyId": null
+  },
+  {
+   "at": null,
+   "label": "Today",
+   "text": "Italy’s cabinet is expected to approve the decree on fines and identity cards.",
+   "storyId": "milleproroghe-2027-fines-id-cards"
+  },
+  {
+   "at": "2026-12-22T15:00:00Z",
+   "label": "16:00",
+   "text": "American consumers say how confident they feel. The index stood at 103.3 in November.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-22T18:00:00Z",
+   "label": "19:00",
+   "text": "Closing speeches on Italy’s budget, then the Chamber’s final vote.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-22T20:00:00Z",
+   "label": "21:00",
+   "text": "Inter and Lazio play for the Italian Super Cup at San Siro, free on Canale 5.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-22T22:00:00Z",
+   "label": "23:00",
+   "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, behind closed doors.",
+   "storyId": "eisenkot-trump-iran-hormuz"
+  },
+  {
+   "at": null,
+   "label": "Thursday",
+   "text": "The Christmas truce between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  }
+ ],
+ "longread": "2026-12-22-black-sea-other-strait",
+ "better": {
+  "text": "Bhutan is free of malaria. It had almost 40,000 cases in 1994 and has not had one of its own since November 2021.",
+  "asOf": "2026-12-16",
+  "source": {
+   "title": "World Health Organization: Bhutan certified malaria free",
+   "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who"
+  }
+ },
+ "table": {
+  "question": "Would you pay more for heating if it meant buying nothing from Russia?",
+  "storyId": "eu-russian-lng-ban-2027"
+ },
+ "chair": "gr-2015-07-13",
+ "lines": [
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. Cargoes stopped in March; one was expected in December and another in early January.",
+   "storyId": "europe-gas-falls-bills-rise",
+   "source": {
+    "title": "ChemAnalyst: QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover (17 December 2026)",
+    "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "watch",
+   "origin": "RU",
+   "text": "Russian liquefied gas is banned in the EU from 1 January. Italy got less than 2% of its gas from Russia in the first half of 2026.",
+   "storyId": "eu-russian-lng-ban-2027",
+   "source": {
+    "title": "Transizione Energetica: Gas russo, l’addio per legge",
+    "url": "https://www.transizioneenergetica.eu/gas-russo-stop-europa-date-2027-chi-sostituisce/"
+   }
+  }
+ ],
+ "date": "2026-12-22",
+ "id": "2026-12-22-morning",
+ "publishedAt": "2026-12-22T05:17:00Z",
+ "updatedAt": "2026-12-22T05:18:00Z",
+ "stories": [
+  "eisenkot-trump-iran-hormuz",
+  "eu-russian-lng-ban-2027",
+  "milleproroghe-2027-fines-id-cards",
+  "parma-budget-region-tax-2027",
+  "ukraine-christmas-truce-crimea-bridge",
+  "us-chip-export-law-nvidia",
+  "beirut-port-blast-indictment"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-22T17:30:00Z"
+ },
+ "game": "games/2026-12-22.json"
+}
