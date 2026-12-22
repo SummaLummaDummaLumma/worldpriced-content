@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T05:47:00Z",
+ "updatedAt": "2026-12-22T10:06:00Z",
  "note": "Headlines and links only. Papers marked via Google News have no open feed of their own, so their headlines come through a Google News search. State owned or state funded outlets say so. Owners are as known in December 2026, and two papers with the same owner count as one voice.",
  "countries": [
   {
@@ -19,7 +19,7 @@
      "id": "ansa",
      "name": "ANSA",
      "language": "it",
-     "feed": "https://www.ansa.it/sito/ansait_rss.xml",
+     "feed": "https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml",
      "owner": "A cooperative of Italian newspapers",
      "state": false,
      "via": null
