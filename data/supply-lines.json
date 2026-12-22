@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T00:23:00Z",
+ "updatedAt": "2026-12-22T07:14:00Z",
  "note": "Where the things in your home come from. Shares are yearly and official; the status is World Priced’s reading of the latest news.",
  "goods": [
   {
@@ -223,6 +223,15 @@
    "source": {
     "title": "Italia a Tavola: durum wheat imports by country in 2025 (3 August 2026)",
     "url": "https://www.italiaatavola.net/alimenti-bevande/2026/8/3/dietro-il-successo-della-pasta-italiana-c-e-anche-il-grano-straniero/120641/"
+   },
+   "match": {
+    "ingredients": [
+     "en:durum"
+    ],
+    "categories": [
+     "en:pastas",
+     "en:durum-wheat-pasta"
+    ]
    }
   },
   {
@@ -280,6 +289,14 @@
    "source": {
     "title": "Cyprus Mail, on data from Eurostat: EU coffee imports in 2025",
     "url": "https://cyprus-mail.com/2026/10/03/eu-coffee-imports-surged-in-value-to-e18-7-billion-last-year"
+   },
+   "match": {
+    "ingredients": [
+     "en:coffee"
+    ],
+    "categories": [
+     "en:coffees"
+    ]
    }
   },
   {
@@ -360,6 +377,15 @@
    "source": {
     "title": "Il Fatto Alimentare, on Istat data worked out by Crea (6 April 2022)",
     "url": "https://ilfattoalimentare.it/olio-di-girasole-ucraina-import.html"
+   },
+   "match": {
+    "ingredients": [
+     "en:sunflower-oil",
+     "en:sunflower-fat"
+    ],
+    "categories": [
+     "en:sunflower-oils"
+    ]
    }
   },
   {
@@ -392,6 +418,175 @@
    "source": {
     "title": "CBI, on data from Eurostat and Trade Map: cocoa trade statistics",
     "url": "https://www.cbi.eu/market-information/cocoa/trade-statistics"
+   },
+   "match": {
+    "ingredients": [
+     "en:cocoa",
+     "en:fat-reduced-cocoa",
+     "en:chocolate",
+     "en:dark-chocolate",
+     "en:milk-chocolate"
+    ],
+    "categories": [
+     "en:chocolates",
+     "en:cocoa-and-its-products"
+    ]
+   }
+  },
+  {
+   "id": "bananas",
+   "title": "The bananas in your bowl",
+   "unit": "% of imports by weight",
+   "scope": "European Union",
+   "year": 2025,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Ecuador",
+     "iso2": "EC",
+     "lat": -2.2,
+     "lng": -79.9,
+     "share": 25,
+     "how": "by ship"
+    },
+    {
+     "name": "Colombia",
+     "iso2": "CO",
+     "lat": 11.24,
+     "lng": -74.2,
+     "share": 23,
+     "how": "by ship"
+    },
+    {
+     "name": "Costa Rica",
+     "iso2": "CR",
+     "lat": 9.99,
+     "lng": -83.03,
+     "share": 15,
+     "how": "by ship"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 37
+    }
+   ],
+   "note": "EU countries bought 8.5m tonnes in 2025, counting plantains and trade among themselves.",
+   "source": {
+    "title": "FreshPlaza, on data from TradeMap: banana trade in 2025 (4 November 2026)",
+    "url": "https://www.freshplaza.com/europe/article/9889104/the-banana-powerhouse-discovers-dragon-fruit/"
+   },
+   "match": {
+    "ingredients": [
+     "en:banana"
+    ],
+    "categories": [
+     "en:bananas"
+    ]
+   }
+  },
+  {
+   "id": "palmoil",
+   "title": "The palm oil in your biscuits",
+   "unit": "% of imports by weight",
+   "scope": "European Union",
+   "year": 2025,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Indonesia",
+     "iso2": "ID",
+     "lat": 1.68,
+     "lng": 101.45,
+     "share": 31,
+     "how": "by ship"
+    },
+    {
+     "name": "Malaysia",
+     "iso2": "MY",
+     "lat": 3.0,
+     "lng": 101.4,
+     "share": 25,
+     "how": "by ship"
+    },
+    {
+     "name": "Guatemala",
+     "iso2": "GT",
+     "lat": 15.73,
+     "lng": -88.6,
+     "share": 15,
+     "how": "by ship"
+    },
+    {
+     "name": "Papua New Guinea",
+     "iso2": "PG",
+     "lat": -5.55,
+     "lng": 150.15,
+     "share": 7,
+     "how": "by ship"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 22
+    }
+   ],
+   "note": "Worked out by World Priced from the tonnes that reached the EU between 1 July 2025 and 3 March 2026, about 1.9m in all.",
+   "source": {
+    "title": "OFI Magazine, on data from the European Commission and UFOP (23 March 2026)",
+    "url": "https://www.ofimagazine.com/news/eu-demand-for-palm-oil-continues-to-decline"
+   },
+   "match": {
+    "ingredients": [
+     "en:palm"
+    ],
+    "categories": [
+     "en:palm-oils"
+    ]
+   }
+  },
+  {
+   "id": "hazelnuts",
+   "title": "The hazelnuts in your spread",
+   "unit": "% of imports by weight",
+   "scope": "Italy",
+   "year": 2022,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Turkey",
+     "iso2": "TR",
+     "lat": 40.91,
+     "lng": 38.39,
+     "share": 50,
+     "how": "by ship"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 50,
+     "note": "Chile, Georgia and Azerbaijan come next, a long way behind"
+    }
+   ],
+   "note": "Italy bought 75,000 tonnes abroad in 2022, about half of it from Turkey. We found no newer split by country.",
+   "source": {
+    "title": "Il Sole 24 Ore, on data from Istat: hazelnut imports in 2022 (12 April 2023)",
+    "url": "https://en.ilsole24ore.com/art/nocciole-l-italia-importa-meta-fabbisogno-turchia-resta-lontana-AExr0EED"
+   },
+   "match": {
+    "ingredients": [
+     "en:hazelnut"
+    ],
+    "categories": [
+     "en:hazelnuts",
+     "en:hazelnut-spreads"
+    ]
    }
   }
  ]
