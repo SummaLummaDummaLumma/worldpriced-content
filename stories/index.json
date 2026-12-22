@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-22T00:23:00Z",
+ "updatedAt": "2026-12-22T00:47:00Z",
  "stories": [
+  {
+   "id": "parma-budget-region-tax-2027",
+   "kicker": "Parma",
+   "headline": "Parma passes its budget, and the region takes a little off your income tax",
+   "dek": "The city council passed a budget of €241m after five hours of debate. On the same day Emilia Romagna confirmed a tax cut worth at most €33 a year.",
+   "altitude": "city",
+   "city": "Parma",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Parma",
+    "country": "IT",
+    "lat": 44.801,
+    "lng": 10.328,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Both votes were held on Monday",
+    "unknown": [
+     "Which of the postponed public works will start in 2027."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "average",
+     "value": -2.75,
+     "unit": "EUR per month",
+     "note": "The most anyone saves: the regional rate falls by 0.15 points on income between €28,000 and €50,000.",
+     "confidence": "high",
+     "startsInMonths": 0,
+     "durationMonths": 12
+    },
+    "on": "at most, on the regional income tax"
+   },
+   "publishedAt": "2026-12-22T00:47:00Z",
+   "updatedAt": "2026-12-22T00:47:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "parma",
+    "comune di parma",
+    "michele guerra",
+    "emilia romagna",
+    "addizionale irpef",
+    "bollo auto",
+    "bilancio comunale"
+   ],
+   "path": "stories/parma-budget-region-tax-2027.json"
+  },
   {
    "id": "eisenkot-trump-iran-hormuz",
    "kicker": "Iran and Hormuz",

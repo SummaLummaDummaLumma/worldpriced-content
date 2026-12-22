@@ -1,0 +1,483 @@
+{
+ "id": "parma-budget-region-tax-2027",
+ "kicker": "Parma",
+ "altitude": "city",
+ "city": "Parma",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "place": {
+  "name": "Parma",
+  "country": "IT",
+  "lat": 44.801,
+  "lng": 10.328,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Parma passes its budget, and the region takes a little off your income tax",
+ "dek": "The city council passed a budget of €241m after five hours of debate. On the same day Emilia Romagna confirmed a tax cut worth at most €33 a year.",
+ "certainty": {
+  "level": "clear",
+  "label": "Both votes were held on Monday",
+  "confirmedBy": [
+   "Gazzetta di Parma, via Agenzia Opinione",
+   "Parma2000"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Which of the postponed public works will start in 2027."
+  ],
+  "settledBy": "Both votes have been held."
+ },
+ "price": {
+  "impact": {
+   "kind": "average",
+   "value": -2.75,
+   "unit": "EUR per month",
+   "note": "The most anyone saves: the regional rate falls by 0.15 points on income between €28,000 and €50,000.",
+   "confidence": "high",
+   "startsInMonths": 0,
+   "durationMonths": 12
+  },
+  "on": "at most, on the regional income tax",
+  "how": "The regional rate on the part of income between €28,000 and €50,000 falls from 2.78% to 2.63%. On €35,000 that is about €10 a year, on €50,000 or more it is €33. Below €28,000 nothing changes."
+ },
+ "gist": [
+  {
+   "t": "Parma’s council approved the city’s €241m budget on Monday by 19 votes to 8, with 2 abstentions.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The plan runs from 2027 to 2029, and the city says its tax rates stay where they are.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "In Bologna the regional assembly passed its own budget, which lowers income tax a little for incomes between €28,000 and €50,000.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It took about five hours.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Mayor Michele Guerra calls the city’s accounts solid and says welfare comes first.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "More than €100m goes to schools and social services, the Gazzetta di Parma reported when the plan was presented.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The opposition says that public works have been put off and that security has been forgotten.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The city executive has confirmed a tender for 18 cameras.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The change you will find on a payslip comes from Bologna.",
+     "src": []
+    },
+    {
+     "t": "The region decided a year ago to lower the extra it charges on the middle band of income in two steps: from 1.70% to 1.55% in 2026, and to 1.40% in 2027.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The budget passed on Monday keeps the second step.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Add the 1.23% that applies everywhere in Italy, and the full rate goes from 2.78% to 2.63%.",
+     "src": [
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It is a small cut.",
+     "src": []
+    },
+    {
+     "t": "Only the part of income between €28,000 and €50,000 counts, so the most anyone can save is €33 a year.",
+     "src": []
+    },
+    {
+     "t": "Pietro Vignali of Forza Italia says that is far too little after the tax rises of 2025.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Marta Evangelisti of Fratelli d’Italia adds that the region’s car tax has gone up by 10%.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The majority answers that the money goes to health, public transport and housing, with €10m for help with rents.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Rome plays a part in this too.",
+     "src": []
+    },
+    {
+     "t": "Paolo Calvano of the Democratic Party says cuts asked of the regions take €100m out of this budget.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "vote",
+   "text": "Parma’s council approved the budget by {v}",
+   "v": "19 votes to 8",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "size",
+   "text": "The budget of the city is worth {v}",
+   "v": "€241m",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "rate",
+   "text": "The regional rate on income between €28,000 and €50,000 falls to {v}",
+   "v": "2.63%",
+   "src": [
+    4,
+    6
+   ]
+  },
+  {
+   "id": "most",
+   "text": "The most anyone saves is {v} a year",
+   "v": "€33",
+   "src": []
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "The national budget, still before parliament, does something similar higher up: up to €500 a year for incomes above €50,000.",
+   "src": [
+    5
+   ]
+  },
+  "city": {
+   "text": "City tax rates stay the same in 2027, and more than €100m goes to schools and social services.",
+   "src": [
+    2
+   ]
+  },
+  "home": {
+   "auto": "price"
+  }
+ },
+ "rippleStart": null,
+ "ripple": null,
+ "whoDecides": [
+  {
+   "name": "Parma city council",
+   "role": "",
+   "wants": "Has approved the budget for 2027 to 2029",
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Emilia Romagna's assembly",
+   "role": "Sets the surcharge, the car tax and health spending",
+   "wants": "Has kept the second step of the tax cut",
+   "date": "2026-12-21",
+   "dateLabel": "21 Dec",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Is a small tax cut the best use of the region’s money?",
+  "a": {
+   "title": "Yes, keep the promise",
+   "text": "The majority decided the cut a year ago and has now kept it.",
+   "points": [
+    "It goes to the middle of the income scale, where the national cut does not reach.",
+    "Health, transport and housing keep their money, the majority says."
+   ]
+  },
+  "b": {
+   "title": "No, it changes nothing",
+   "text": "The opposition says the cut is far too small.",
+   "points": [
+    "At €33 a year at most, few people will notice it.",
+    "It comes after the tax rises of 2025, and with a car tax the opposition says is 10% higher."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Gazzetta di Parma, via Agenzia Opinione",
+   "title": "Il Consiglio approva il previsionale da 241 milioni",
+   "url": "https://www.agenziagiornalisticaopinione.it/rassegnastampa/la-gazzetta-di-parma-rassegna-stampa-in-edicola-oggi-22-12-2026-comune-il-consiglio-approva-il-previsionale-da-241-milioni-arriva-il-via-libera-al-bilancio-piu-welfare-e-conti/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Parma2000",
+   "title": "Emilia-Romagna. L'Assemblea legislativa approva il bilancio 2027",
+   "url": "https://www.parma2000.it/2026/12/21/emilia-romagna-lassemblea-legislativa-approva-il-bilancio-2027/",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-12-23",
+   "text": "The region approves the tax cut in two steps, for 2026 and 2027",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "text": "The city presents its budget, with tax rates frozen",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The city council and the regional assembly vote on the same day",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "How much is it for me?",
+   "a": [
+    {
+     "t": "Take the part of your yearly income between €28,000 and €50,000 and multiply it by 0.15%.",
+     "src": []
+    },
+    {
+     "t": "On €35,000 that makes about €10 a year, on €50,000 or more it makes €33.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "What is the regional income tax?",
+   "a": [
+    {
+     "t": "A slice of income tax that goes to the region, on top of the national tax.",
+     "src": []
+    },
+    {
+     "t": "Of this, 1.23% is the same everywhere and the rest is each region’s choice.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Parma has decided how it will spend its money next year.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The taxes that go to the city stay the same.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "A tax that goes to the region goes down a tiny bit for people with a middle income.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "€33 a year is about 63 cents a week.",
+   "src": []
+  },
+  {
+   "t": "The national cut, for higher incomes, is worth up to 15 times as much.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Incomes above €28,000",
+    "how": "Up to €33 a year less on the regional surcharge.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "who": "Schools and social services",
+    "how": "More than €100m of the city budget.",
+    "src": [
+     2
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Car owners",
+    "how": "The opposition says the regional car tax has gone up by 10%.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "who": "Incomes below €28,000",
+    "how": "The cut brings them nothing.",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ "call": null,
+ "further": {
+  "action": {
+   "title": "Read the city’s own notices",
+   "detail": "Comune di Parma, official site",
+   "url": "https://www.comune.parma.it/it/novita"
+  },
+  "books": [],
+  "longread": null
+ },
+ "question": "Would you rather have €33 a year back, or see it spent on buses and school meals?",
+ "keywords": [
+  "parma",
+  "comune di parma",
+  "michele guerra",
+  "emilia romagna",
+  "addizionale irpef",
+  "bollo auto",
+  "bilancio comunale"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Gazzetta di Parma, via Agenzia Opinione",
+   "title": "Rassegna stampa, 22 dicembre 2026: il Consiglio approva il previsionale da 241 milioni",
+   "url": "https://www.agenziagiornalisticaopinione.it/rassegnastampa/la-gazzetta-di-parma-rassegna-stampa-in-edicola-oggi-22-12-2026-comune-il-consiglio-approva-il-previsionale-da-241-milioni-arriva-il-via-libera-al-bilancio-piu-welfare-e-conti/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Gazzetta di Parma (headline)",
+   "title": "Bilancio di previsione 2027, oltre 100 milioni a favore di scuola e sociale. Aliquote «congelate»",
+   "url": "https://www.gazzettadiparma.it/home/2026/12/01/news/bilancio-di-previsione-2027-oltre-100-milioni-a-favore-di-scuola-e-sociale-aliquote-congelate-984819/",
+   "date": "2026-12-01",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Parma2000",
+   "title": "Emilia-Romagna. L'Assemblea legislativa approva il bilancio 2027",
+   "url": "https://www.parma2000.it/2026/12/21/emilia-romagna-lassemblea-legislativa-approva-il-bilancio-2027/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Reggionline",
+   "title": "Disco verde al bilancio della Regione Emilia-Romagna",
+   "url": "https://www.reggionline.com/disco-verde-al-bilancio-della-regione-emilia-romagna-video/",
+   "date": "2025-12-24",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "TiConsiglio",
+   "title": "Legge di Bilancio 2027",
+   "url": "https://www.ticonsiglio.com/legge-di-bilancio-2027/",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Money.it",
+   "title": "Addizionale regionale Irpef 2026: le aliquote Regione per Regione e dove si paga di più",
+   "url": "https://www.money.it/addizionale-regionale-irpef-aliquote-regioni",
+   "date": "2026-11-30",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-22T00:47:00Z",
+ "updatedAt": "2026-12-22T00:47:00Z",
+ "readMinutes": 1,
+ "path": "stories/parma-budget-region-tax-2027.json"
+}
