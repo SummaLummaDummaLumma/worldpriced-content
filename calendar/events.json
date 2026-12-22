@@ -13,7 +13,9 @@
    "whatToWatch": "Passed on Tuesday evening by 210 votes to 139. The Senate must now pass the same text, word for word, by 31 December.",
    "walletLink": "taxes",
    "callIt": null,
-   "outcome": null,
+   "outcome": {
+    "text": "Passed by 210 votes to 139."
+   },
    "sources": [
     {
      "title": "L'Unione Sarda: La Camera approva la Manovra con 210 sì",

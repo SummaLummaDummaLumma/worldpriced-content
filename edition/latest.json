@@ -35,7 +35,7 @@
  "ahead": [
   {
    "at": "2026-12-22T22:00:00Z",
-   "label": "23:00",
+   "label": "Tonight, 23:00",
    "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, first alone, then with their advisers.",
    "storyId": "eisenkot-trump-iran-hormuz"
   },
@@ -97,9 +97,14 @@
   }
  ],
  "date": "2026-12-22",
+ "next": {
+  "slot": "morning",
+  "at": "2026-12-23T05:00:00Z"
+ },
+ "game": "games/2026-12-22.json",
  "id": "2026-12-22-evening",
  "publishedAt": "2026-12-22T16:16:00Z",
- "updatedAt": "2026-12-22T21:06:00Z",
+ "updatedAt": "2026-12-22T22:04:00Z",
  "stories": [
   "houthi-saudi-gas-plant-oil-93",
   "italy-budget-2027-confidence",
@@ -111,10 +116,5 @@
   "eisenkot-trump-iran-hormuz",
   "congo-sange-uvira-kabila-rebels",
   "us-consumer-confidence-december-2026"
- ],
- "next": {
-  "slot": "morning",
-  "at": "2026-12-23T05:00:00Z"
- },
- "game": "games/2026-12-22.json"
+ ]
 }
