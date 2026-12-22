@@ -198,7 +198,7 @@
    "value": 68,
    "unit": "€ per MWh",
    "asOf": "2026-12-22",
-   "before": 30,
+   "before": "€30 a year ago",
    "source": {
     "title": "Trading Economics: EU Natural Gas",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
@@ -209,7 +209,7 @@
    "value": 90.61,
    "unit": "$ a barrel",
    "asOf": "2026-12-21",
-   "before": 109,
+   "before": "$109 in September",
    "source": {
     "title": "Global Oil Shock: Brent Crude Price, $90.61 Close, Tanker Hit Off Oman",
     "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/"
@@ -230,7 +230,7 @@
    "value": 2.75,
    "unit": "%",
    "asOf": "2026-12-17",
-   "before": 2.0,
+   "before": "2.00% in January",
    "source": {
     "title": "European Central Bank: Monetary policy decisions, 17 December 2026",
     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
