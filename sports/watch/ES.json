@@ -1,0 +1,320 @@
+{
+ "v": 1,
+ "country": "ES",
+ "asOf": "2026-12-22",
+ "currency": "EUR",
+ "services": [
+  {
+   "id": "rtve",
+   "name": "RTVE",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free, and on RTVE Play.",
+   "src": {
+    "title": "Xataka Móvil, 24 August 2026",
+    "url": "https://www.xatakamovil.com/multimedia/todo-futbol-que-puedes-ver-gratis-temporada-2026-2027"
+   }
+  },
+  {
+   "id": "movistar",
+   "name": "Movistar Plus+",
+   "free": false,
+   "month": 9.99,
+   "contractMonths": 0,
+   "note": "Or €99.90 a year. It has one match of each round, not all of them.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "id": "dazn-futbol",
+   "name": "DAZN Fútbol",
+   "free": false,
+   "month": 19.99,
+   "contractMonths": 12,
+   "note": "With a yearly plan, €14.99 a month in the first year. €29.99 without a contract.",
+   "src": {
+    "title": "Kelisto, 13 September 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
+   }
+  },
+  {
+   "id": "dazn-premium",
+   "name": "DAZN Premium",
+   "free": false,
+   "month": 31.99,
+   "contractMonths": 12,
+   "note": "With a yearly plan, €25.99 for new customers. €44.99 without a contract.",
+   "src": {
+    "title": "Kelisto, 13 September 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "dazn-futbol",
+    "movistar"
+   ],
+   "note": "Five of the ten matches of a round on DAZN, and one of them free with a sign up. Movistar has the others, one of them in its €9.99 plan.",
+   "src": {
+    "title": "Kelisto, 13 September 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga Hypermotion",
+   "match": [
+    "segunda división",
+    "laliga 2",
+    "la liga 2",
+    "spanish segunda división"
+   ],
+   "services": [
+    "movistar",
+    "dazn-futbol"
+   ],
+   "note": "All of it on Movistar Plus+, and on DAZN.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "movistar"
+   ],
+   "note": "One match of each round for €9.99. The rest need Movistar’s football package. The final is free on RTVE.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Copa del Rey",
+   "match": [
+    "copa del rey",
+    "spanish cup"
+   ],
+   "services": [
+    "rtve",
+    "movistar"
+   ],
+   "note": "The main matches of each round, the semi finals and the final are free on RTVE.",
+   "src": {
+    "title": "Xataka Móvil, 24 August 2026",
+    "url": "https://www.xatakamovil.com/multimedia/todo-futbol-que-puedes-ver-gratis-temporada-2026-2027"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "dazn-futbol"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "dazn-futbol"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga",
+   "match": [
+    "bundesliga",
+    "german bundesliga"
+   ],
+   "services": [
+    "dazn-futbol"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Ligue 1",
+   "match": [
+    "ligue 1",
+    "french ligue 1"
+   ],
+   "services": [
+    "dazn-futbol"
+   ],
+   "note": "On DAZN.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "dazn-premium"
+   ],
+   "note": "On DAZN, in the plan with motor sport.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "motogp",
+   "competition": "MotoGP",
+   "match": [
+    "motogp"
+   ],
+   "services": [
+    "dazn-premium"
+   ],
+   "note": "On DAZN, in the plan with motor sport.",
+   "src": {
+    "title": "AVPasión, 12 August 2026",
+    "url": "https://www.avpasion.com/estas-son-opciones-futbol-2026-27-desde-14-euros/"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "The four Grand Slams",
+   "match": [
+    "australian open",
+    "french open",
+    "roland garros",
+    "wimbledon",
+    "us open"
+   ],
+   "services": [
+    "movistar"
+   ],
+   "note": "One match a day for €9.99.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Davis Cup",
+   "match": [
+    "davis cup"
+   ],
+   "services": [
+    "movistar"
+   ],
+   "note": "Spain’s matches.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "EuroLeague",
+   "match": [
+    "euroleague"
+   ],
+   "services": [
+    "movistar"
+   ],
+   "note": "Two matches of each round for €9.99.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "rugby-union",
+   "competition": "Six Nations",
+   "match": [
+    "six nations",
+    "six nations championship"
+   ],
+   "services": [
+    "movistar"
+   ],
+   "note": "One match of each round for €9.99.",
+   "src": {
+    "title": "Kelisto, 23 July 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/movistar-plus-ofertas-programacion-y-precio-6624"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "dazn-futbol"
+   ],
+   "note": "Five matches a week and the Super Bowl.",
+   "src": {
+    "title": "Kelisto, 13 September 2026",
+    "url": "https://www.kelisto.es/internet/consejos-y-analisis/futbol-dazn"
+   }
+  },
+  {
+   "sport": "road-cycling",
+   "competition": "Vuelta a España",
+   "match": [
+    "vuelta a españa",
+    "la vuelta",
+    "vuelta"
+   ],
+   "services": [
+    "rtve"
+   ],
+   "note": "Free on RTVE in 2026.",
+   "src": {
+    "title": "Merca2, 22 August 2026",
+    "url": "https://www.merca2.es/2026/08/22/la-vuelta-2026-rtve-2440530/"
+   }
+  }
+ ]
+}

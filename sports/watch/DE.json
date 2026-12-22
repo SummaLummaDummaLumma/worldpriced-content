@@ -1,0 +1,494 @@
+{
+ "v": 1,
+ "country": "DE",
+ "asOf": "2026-12-22",
+ "currency": "EUR",
+ "services": [
+  {
+   "id": "ard-zdf",
+   "name": "ARD and ZDF",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "rtl",
+   "name": "RTL",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "sat1",
+   "name": "Sat.1, Joyn",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "prosieben",
+   "name": "ProSieben, Joyn",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "eurosport",
+   "name": "Eurosport 1",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "sport1",
+   "name": "Sport1",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "wow",
+   "name": "WOW",
+   "free": false,
+   "month": 29.99,
+   "contractMonths": 12,
+   "note": "Sky’s streaming service, with a 12 month contract. €44.99 without one.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "dazn",
+   "name": "DAZN Unlimited",
+   "free": false,
+   "month": 34.99,
+   "contractMonths": 12,
+   "note": "With a 12 month contract. €44.99 without one.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "rtl-plus",
+   "name": "RTL+",
+   "free": false,
+   "month": 9.99,
+   "contractMonths": 0,
+   "note": "The premium plan.",
+   "src": {
+    "title": "t3n, 8 September 2026",
+    "url": "https://t3n.de/news/bundesliga-champions-league-livestream-kosten-rechte-1751005"
+   }
+  },
+  {
+   "id": "prime",
+   "name": "Amazon Prime",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "Or €89.90 a year.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "hbo-max",
+   "name": "HBO Max with Sport",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "The basic plan and the sport option. From 1 January 2027 it costs €9.99.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "id": "dyn",
+   "name": "Dyn",
+   "free": false,
+   "month": 24.5,
+   "contractMonths": 12,
+   "note": "With a 12 month contract. €29.50 without one.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Bundesliga",
+   "match": [
+    "bundesliga",
+    "german bundesliga"
+   ],
+   "services": [
+    "wow",
+    "dazn",
+    "sat1"
+   ],
+   "note": "Sky and WOW have Friday and the single matches of Saturday, DAZN the Saturday conference and Sunday. Sat.1 shows nine matches free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "2. Bundesliga",
+   "match": [
+    "2. bundesliga",
+    "2 bundesliga",
+    "german 2. bundesliga"
+   ],
+   "services": [
+    "wow",
+    "rtl"
+   ],
+   "note": "Every match on Sky and WOW. RTL shows the main one of Saturday evening free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "DFB Pokal",
+   "match": [
+    "dfb pokal",
+    "dfb-pokal",
+    "german cup"
+   ],
+   "services": [
+    "wow",
+    "ard-zdf",
+    "rtl"
+   ],
+   "note": "All 63 matches on Sky and WOW, 15 of them free on ARD, ZDF and RTL.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "dazn",
+    "prime"
+   ],
+   "note": "Most matches on DAZN, the best one of each Tuesday on Prime Video. ZDF shows the final free.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "rtl-plus",
+    "rtl"
+   ],
+   "note": "Every match on RTL+. One of each round is free on RTL or Nitro.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Conference League",
+   "match": [
+    "conference league",
+    "uefa conference league",
+    "uefa europa conference league"
+   ],
+   "services": [
+    "rtl-plus",
+    "rtl"
+   ],
+   "note": "Every match on RTL+. One of each round is free on RTL or Nitro.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "wow"
+   ],
+   "note": "On Sky and WOW.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "wow"
+   ],
+   "note": "On Sky and WOW. RTL has not said yet which races it shows free in 2027.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "motogp",
+   "competition": "MotoGP",
+   "match": [
+    "motogp"
+   ],
+   "services": [
+    "wow"
+   ],
+   "note": "On Sky and WOW from 2027.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Australian Open and French Open",
+   "match": [
+    "australian open",
+    "french open",
+    "roland garros"
+   ],
+   "services": [
+    "hbo-max",
+    "eurosport"
+   ],
+   "note": "In full on HBO Max, in part free on Eurosport 1 and Joyn.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Wimbledon",
+   "match": [
+    "wimbledon"
+   ],
+   "services": [
+    "prime"
+   ],
+   "note": "On Prime Video.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "US Open",
+   "match": [
+    "us open"
+   ],
+   "services": [
+    "wow"
+   ],
+   "note": "On Sky, and on Sporteurope.TV.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "NBA",
+   "match": [
+    "nba",
+    "national basketball association"
+   ],
+   "services": [
+    "wow",
+    "prime"
+   ],
+   "note": "More than 100 matches and the Finals on Sky, 67 on Prime Video.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "rtl",
+    "rtl-plus",
+    "wow"
+   ],
+   "note": "Free on RTL on Sundays at 19:00 and 22:00, with the Super Bowl. Sky adds two matches and the RedZone.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "handball",
+   "competition": "World Championship",
+   "match": [
+    "world championship",
+    "world men’s handball championship",
+    "ihf world championship"
+   ],
+   "services": [
+    "prosieben",
+    "dyn"
+   ],
+   "note": "Every German match is free on ProSieben. Dyn has all 112.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "darts",
+   "competition": "World Championship",
+   "match": [
+    "world championship",
+    "pdc world championship",
+    "world darts championship"
+   ],
+   "services": [
+    "sport1",
+    "dazn"
+   ],
+   "note": "Free on Sport1 until the final on 3 January.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "biathlon",
+   "competition": "Biathlon World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "ard-zdf",
+    "eurosport",
+    "hbo-max"
+   ],
+   "note": "Free on ARD, ZDF and Eurosport.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "alpine-skiing",
+   "competition": "Alpine World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "ard-zdf",
+    "eurosport",
+    "hbo-max"
+   ],
+   "note": "Free on ARD, ZDF and Eurosport.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "ski-jumping",
+   "competition": "Ski Jumping World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "ard-zdf",
+    "eurosport",
+    "hbo-max"
+   ],
+   "note": "Free on ARD, ZDF and Eurosport.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  },
+  {
+   "sport": "cross-country",
+   "competition": "Cross Country World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "ard-zdf",
+    "eurosport",
+    "hbo-max"
+   ],
+   "note": "Free on ARD, ZDF and Eurosport.",
+   "src": {
+    "title": "Netzwelt, 10 December 2026",
+    "url": "https://www.netzwelt.de/livestream/sportrechte.html"
+   }
+  }
+ ]
+}

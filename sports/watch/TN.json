@@ -1,0 +1,169 @@
+{
+ "v": 1,
+ "country": "TN",
+ "asOf": "2026-12-22",
+ "currency": "USD",
+ "services": [
+  {
+   "id": "tod",
+   "name": "TOD, beIN’s streaming service",
+   "free": false,
+   "month": 35,
+   "contractMonths": 12,
+   "note": "$419.99 for a year, by the prices of June 2026. beIN’s own boxes and local offers can cost less.",
+   "src": {
+    "title": "Wego, 17 June 2026",
+    "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports until 2028, with commentary in Arabic, English and French.",
+   "src": {
+    "title": "Qatar News Agency, 17 June 2025",
+    "url": "https://qna.org.qa/en/News-Area/News/2025-6/17/bein-media-group-extends-exclusive-broadcast-rights-of-the-premier-league-across-mena-until-2028"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Conference League",
+   "match": [
+    "conference league",
+    "uefa conference league",
+    "uefa europa conference league"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Ligue 1",
+   "match": [
+    "ligue 1",
+    "french ligue 1"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Süper Lig",
+   "match": [
+    "super lig",
+    "süper lig",
+    "turkish super league",
+    "turkish super lig"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "The main matches, on beIN Sports.",
+   "src": {
+    "title": "beIN Sports, 11 August 2026",
+    "url": "https://www.beinsports.com/en-mena/football/articles-video/european-football-returns-to-bein-sports-for-the-2026-27-season-2026-08-11"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "Wego, 17 June 2026",
+    "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "tod"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "Wego, 17 June 2026",
+    "url": "https://blog.wego.com/bein-sports-world-cup-2026/"
+   }
+  }
+ ]
+}

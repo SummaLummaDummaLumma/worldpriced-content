@@ -1,0 +1,550 @@
+{
+ "v": 1,
+ "country": "GB",
+ "asOf": "2026-12-22",
+ "currency": "GBP",
+ "services": [
+  {
+   "id": "bbc",
+   "name": "BBC",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "No subscription, but you need a TV licence. Also on iPlayer.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "itv",
+   "name": "ITV",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "No subscription, but you need a TV licence. Also on ITVX.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "channel5",
+   "name": "Channel 5",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "No subscription, but you need a TV licence.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "now-sport",
+   "name": "NOW Sports",
+   "free": false,
+   "month": 34.99,
+   "contractMonths": 0,
+   "note": "£27.99 a month with a 12 month contract, or £14.99 for a single day.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "sky-sport",
+   "name": "Sky TV and Sky Sports",
+   "free": false,
+   "month": 35,
+   "contractMonths": 24,
+   "note": "With a contract of 24 months.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "tnt",
+   "name": "TNT Sports on HBO Max",
+   "free": false,
+   "month": 30.99,
+   "contractMonths": 0,
+   "note": "£25.99 a month with a 12 month contract.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "prime",
+   "name": "Amazon Prime",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "Or £95 a year.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "id": "disney",
+   "name": "Disney+",
+   "free": false,
+   "month": 5.99,
+   "contractMonths": 0,
+   "note": "With adverts.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "tnt"
+   ],
+   "note": "Sky and NOW have most of the live matches, TNT Sports the rest of them. Highlights are free on the BBC.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "match": [
+    "championship",
+    "efl championship",
+    "english championship",
+    "english football league championship"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "ITV shows ten matches a season free.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Carabao Cup",
+   "match": [
+    "efl cup",
+    "carabao cup",
+    "league cup",
+    "english league cup"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "itv"
+   ],
+   "note": "Every match on Sky and NOW. ITV shows ten free, the final among them.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "FA Cup",
+   "match": [
+    "fa cup"
+   ],
+   "services": [
+    "tnt",
+    "bbc"
+   ],
+   "note": "At least 40 matches on TNT Sports. The BBC shows 14 free, the final among them.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "tnt",
+    "prime"
+   ],
+   "note": "TNT Sports has 186 matches and Prime Video 17, on Tuesdays.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "On TNT Sports.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Conference League",
+   "match": [
+    "conference league",
+    "uefa conference league",
+    "uefa europa conference league"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "On TNT Sports.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "match": [
+    "scottish premiership",
+    "premiership"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Sky has 60 matches a season, Premier Sports 22.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "disney"
+   ],
+   "note": "Premier Sports has 340 matches a season. Disney+ has one every Saturday evening.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "TNT Sports has two matches of each round. DAZN has them all.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Every race live on Sky and NOW.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "motogp",
+   "competition": "MotoGP",
+   "match": [
+    "motogp"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "Every race and every qualifying session.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Wimbledon",
+   "match": [
+    "wimbledon"
+   ],
+   "services": [
+    "bbc",
+    "tnt"
+   ],
+   "note": "Free on the BBC until 2033. TNT Sports has the singles finals too.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Australian Open",
+   "match": [
+    "australian open"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "On TNT Sports until 2031.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "US Open",
+   "match": [
+    "us open"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "On Sky and NOW until 2027.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Tour",
+   "match": [
+    "atp",
+    "atp tour",
+    "atp masters 1000",
+    "atp finals"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "On Sky and NOW until 2028.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "rugby-union",
+   "competition": "Six Nations",
+   "match": [
+    "six nations",
+    "six nations championship"
+   ],
+   "services": [
+    "itv",
+    "bbc"
+   ],
+   "note": "All free: ten matches on ITV, with every one of England’s, and five on the BBC.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "rugby-union",
+   "competition": "Premiership Rugby",
+   "match": [
+    "premiership rugby",
+    "gallagher premiership",
+    "premiership"
+   ],
+   "services": [
+    "tnt"
+   ],
+   "note": "Three or four matches of each round.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "cricket",
+   "competition": "England at home",
+   "match": [
+    "england home",
+    "test series",
+    "the ashes"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Every home match on Sky and NOW until 2028. The BBC has free highlights of the Tests.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "cricket",
+   "competition": "The Hundred",
+   "match": [
+    "the hundred"
+   ],
+   "services": [
+    "bbc"
+   ],
+   "note": "The BBC shows matches free in July and August 2027.",
+   "src": {
+    "title": "MoneySavingExpert, 13 November 2026",
+    "url": "https://www.moneysavingexpert.com/broadband-and-tv/where-to-watch-sport"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "NBA",
+   "match": [
+    "nba",
+    "national basketball association"
+   ],
+   "services": [
+    "prime",
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Prime Video and Sky share the season.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport",
+    "channel5"
+   ],
+   "note": "Channel 5 shows two matches a week free.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "road-cycling",
+   "competition": "Tour de France",
+   "match": [
+    "tour de france"
+   ],
+   "services": [
+    "tnt",
+    "channel5"
+   ],
+   "note": "Live on TNT Sports until 2030. Channel 5 has free highlights every day.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "golf",
+   "competition": "The Open and the Masters",
+   "match": [
+    "the open championship",
+    "the open",
+    "the masters",
+    "masters tournament"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "Live on Sky and NOW.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "darts",
+   "competition": "World Championship",
+   "match": [
+    "world championship",
+    "pdc world championship",
+    "world darts championship"
+   ],
+   "services": [
+    "now-sport",
+    "sky-sport"
+   ],
+   "note": "On Sky and NOW until 2030.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  },
+  {
+   "sport": "snooker",
+   "competition": "World Championship, UK Championship and Masters",
+   "match": [
+    "world championship",
+    "uk championship",
+    "masters"
+   ],
+   "services": [
+    "bbc",
+    "tnt"
+   ],
+   "note": "Free on the BBC until 2032.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United Kingdom",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_Kingdom"
+   }
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "v": 1,
+ "country": "FR",
+ "asOf": "2026-12-22",
+ "currency": "EUR",
+ "services": [
+  {
+   "id": "france-tv",
+   "name": "France Télévisions",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free, and on france.tv.",
+   "src": {
+    "title": "Clubic, Six Nations 2027",
+    "url": "https://clubic.com/actualite-644329-tournoi-des-six-nations-2027-fini-le-partage-avec-tf1-france-televisions-diffusera-tous-les-matchs.html"
+   }
+  },
+  {
+   "id": "lequipe",
+   "name": "L’Équipe",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "id": "ligue1plus",
+   "name": "Ligue 1+",
+   "free": false,
+   "month": 19.99,
+   "contractMonths": 12,
+   "note": "With a 12 month contract. €24.99 without one.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "canal-sport",
+   "name": "Canal+ Sport",
+   "free": false,
+   "month": 39.99,
+   "contractMonths": 24,
+   "note": "€29.99 a month in the first year. It includes beIN Sports and Eurosport.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "bein",
+   "name": "beIN Sports",
+   "free": false,
+   "month": 15,
+   "contractMonths": 0,
+   "note": "No contract.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "id": "dazn",
+   "name": "DAZN",
+   "free": false,
+   "month": 10.99,
+   "contractMonths": 12,
+   "note": "With a 12 month contract.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "disney",
+   "name": "Disney+",
+   "free": false,
+   "month": 6.99,
+   "contractMonths": 0,
+   "note": "With adverts.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "prime",
+   "name": "Amazon Prime",
+   "free": false,
+   "month": 6.99,
+   "contractMonths": 0,
+   "note": "Or €69.90 a year.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "hbo-max",
+   "name": "HBO Max with Sport",
+   "free": false,
+   "month": 11.99,
+   "contractMonths": 0,
+   "note": "The basic plan at €6.99 and the sport option at €5. It carries Eurosport.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "id": "rmc-sport",
+   "name": "RMC Sport",
+   "free": false,
+   "month": 15,
+   "contractMonths": 12,
+   "note": "With a 12 month contract. €25 without one.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Ligue 1",
+   "match": [
+    "ligue 1",
+    "french ligue 1"
+   ],
+   "services": [
+    "ligue1plus"
+   ],
+   "note": "All 306 matches.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Ligue 2 and Coupe de France",
+   "match": [
+    "ligue 2",
+    "french ligue 2",
+    "coupe de france"
+   ],
+   "services": [
+    "bein",
+    "canal-sport"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "Every match. The basic Canal+ plan has the two best of each round.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "Every match.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Conference League",
+   "match": [
+    "conference league",
+    "uefa conference league",
+    "uefa europa conference league"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "Every match.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "On Canal+ Sport.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "bein",
+    "disney"
+   ],
+   "note": "beIN Sports and Disney+ both show it.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga",
+   "match": [
+    "bundesliga",
+    "german bundesliga"
+   ],
+   "services": [
+    "bein",
+    "canal-sport"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "dazn"
+   ],
+   "note": "On DAZN, with the Coppa Italia.",
+   "src": {
+    "title": "JeChange, 6 September 2026",
+    "url": "https://www.jechange.fr/telecom/internet/news/prix-abonnements-foot-saison-2026-2027-addition-complete"
+   }
+  },
+  {
+   "sport": "rugby-union",
+   "competition": "Six Nations",
+   "match": [
+    "six nations",
+    "six nations championship"
+   ],
+   "services": [
+    "france-tv"
+   ],
+   "note": "All 15 matches are free.",
+   "src": {
+    "title": "Clubic, Six Nations 2027",
+    "url": "https://clubic.com/actualite-644329-tournoi-des-six-nations-2027-fini-le-partage-avec-tf1-france-televisions-diffusera-tous-les-matchs.html"
+   }
+  },
+  {
+   "sport": "rugby-union",
+   "competition": "Top 14",
+   "match": [
+    "top 14"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "On Canal+ until 2032.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "French Open",
+   "match": [
+    "french open",
+    "roland garros"
+   ],
+   "services": [
+    "france-tv",
+    "prime"
+   ],
+   "note": "Free by day. Prime Video has the night match.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Wimbledon",
+   "match": [
+    "wimbledon"
+   ],
+   "services": [
+    "bein",
+    "canal-sport"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "US Open and Australian Open",
+   "match": [
+    "us open",
+    "australian open"
+   ],
+   "services": [
+    "hbo-max",
+    "canal-sport"
+   ],
+   "note": "On Eurosport, which HBO Max and Canal+ Sport carry.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "Every race on Canal+.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "sport": "motogp",
+   "competition": "MotoGP",
+   "match": [
+    "motogp"
+   ],
+   "services": [
+    "canal-sport"
+   ],
+   "note": "On Canal+ Sport.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "NBA",
+   "match": [
+    "nba",
+    "national basketball association"
+   ],
+   "services": [
+    "bein",
+    "prime"
+   ],
+   "note": "beIN Sports and Prime Video show a choice of matches.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "Super Bowl",
+   "match": [
+    "super bowl"
+   ],
+   "services": [
+    "lequipe"
+   ],
+   "note": "Free on L’Équipe.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "road-cycling",
+   "competition": "Tour de France",
+   "match": [
+    "tour de france"
+   ],
+   "services": [
+    "france-tv",
+    "hbo-max"
+   ],
+   "note": "Free on France Télévisions.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "biathlon",
+   "competition": "Biathlon World Cup",
+   "match": [
+    "world cup"
+   ],
+   "services": [
+    "lequipe",
+    "hbo-max"
+   ],
+   "note": "On L’Équipe and Eurosport.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "handball",
+   "competition": "Starligue",
+   "match": [
+    "starligue",
+    "lnh starligue"
+   ],
+   "services": [
+    "bein",
+    "canal-sport"
+   ],
+   "note": "On beIN Sports.",
+   "src": {
+    "title": "Échos du Net, sport on television",
+    "url": "https://www.echosdunet.net/tv/sport"
+   }
+  },
+  {
+   "sport": "mma",
+   "competition": "UFC",
+   "match": [
+    "ufc"
+   ],
+   "services": [
+    "rmc-sport"
+   ],
+   "note": "On RMC Sport.",
+   "src": {
+    "title": "Ariase, 3 December 2026",
+    "url": "https://www.ariase.com/streaming/dossiers/quel-abonnement-choisir-pour-regarder-du-sport-en-streaming"
+   }
+  }
+ ]
+}

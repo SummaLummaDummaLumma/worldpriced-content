@@ -1,0 +1,542 @@
+{
+ "v": 1,
+ "country": "US",
+ "asOf": "2026-12-22",
+ "currency": "USD",
+ "services": [
+  {
+   "id": "networks",
+   "name": "CBS, Fox, NBC, ABC",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free with an antenna, where the signal reaches you.",
+   "src": {
+    "title": "PCWorld, 6 August 2026",
+    "url": "https://www.pcworld.com/article/3207289/how-to-watch-the-nfl-without-cable-and-spend-as-little-as-possible.html"
+   }
+  },
+  {
+   "id": "fandango",
+   "name": "Fandango",
+   "free": true,
+   "month": 0,
+   "contractMonths": 0,
+   "note": "Free.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "id": "peacock",
+   "name": "Peacock Premium",
+   "free": false,
+   "month": 12.99,
+   "contractMonths": 0,
+   "note": "With adverts.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "paramount",
+   "name": "Paramount+",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "The cheapest plan, with adverts.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "espn-unlimited",
+   "name": "ESPN Unlimited",
+   "free": false,
+   "month": 31.99,
+   "contractMonths": 0,
+   "note": "Or $319.99 a year.",
+   "src": {
+    "title": "NewscastStudio, 24 August 2026",
+    "url": "https://www.newscaststudio.com/2026/08/24/espn-dtc-streaming-price-hike-826/"
+   }
+  },
+  {
+   "id": "espn-select",
+   "name": "ESPN Select",
+   "free": false,
+   "month": 13.99,
+   "contractMonths": 0,
+   "note": "Or $139.99 a year.",
+   "src": {
+    "title": "NewscastStudio, 24 August 2026",
+    "url": "https://www.newscaststudio.com/2026/08/24/espn-dtc-streaming-price-hike-826/"
+   }
+  },
+  {
+   "id": "fox-one",
+   "name": "Fox One",
+   "free": false,
+   "month": 20,
+   "contractMonths": 0,
+   "note": "About $20 a month.",
+   "src": {
+    "title": "PCWorld, 6 August 2026",
+    "url": "https://www.pcworld.com/article/3207289/how-to-watch-the-nfl-without-cable-and-spend-as-little-as-possible.html"
+   }
+  },
+  {
+   "id": "prime",
+   "name": "Prime Video",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "On its own, with adverts.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "apple-tv",
+   "name": "Apple TV",
+   "free": false,
+   "month": 14.99,
+   "contractMonths": 0,
+   "note": "One plan, without adverts.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "hbo-max",
+   "name": "HBO Max",
+   "free": false,
+   "month": 18.49,
+   "contractMonths": 0,
+   "note": "The standard plan.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "free": false,
+   "month": 8.99,
+   "contractMonths": 0,
+   "note": "With adverts.",
+   "src": {
+    "title": "Fortune, 9 September 2026",
+    "url": "https://fortune.com/2026/09/09/streaming-service-prices-2026-cord-cutting-cable/"
+   }
+  },
+  {
+   "id": "fanatiz",
+   "name": "Fanatiz",
+   "free": false,
+   "month": 9.99,
+   "contractMonths": 0,
+   "note": "From $9.99 a month, with beIN Sports.",
+   "src": {
+    "title": "Goal, 29 May 2026",
+    "url": "https://www.goal.com/en-us/lists/best-streaming-services-sports/blt8aeb1c0aa08e8ca6"
+   }
+  }
+ ],
+ "rights": [
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "match": [
+    "premier league",
+    "english premier league"
+   ],
+   "services": [
+    "peacock"
+   ],
+   "note": "On Peacock, with some matches on NBC and USA Network.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Champions League",
+   "match": [
+    "champions league",
+    "uefa champions league"
+   ],
+   "services": [
+    "paramount"
+   ],
+   "note": "On Paramount+, with some matches on CBS.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Europa League",
+   "match": [
+    "europa league",
+    "uefa europa league"
+   ],
+   "services": [
+    "paramount"
+   ],
+   "note": "On Paramount+, with some matches on CBS.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "LaLiga",
+   "match": [
+    "laliga",
+    "la liga",
+    "spanish la liga"
+   ],
+   "services": [
+    "espn-select"
+   ],
+   "note": "On ESPN’s streaming plan, with some matches on ESPN and ABC.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie A",
+   "match": [
+    "serie a",
+    "italian serie a"
+   ],
+   "services": [
+    "paramount"
+   ],
+   "note": "On Paramount+, with some matches on CBS.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga",
+   "match": [
+    "bundesliga",
+    "german bundesliga"
+   ],
+   "services": [
+    "fandango"
+   ],
+   "note": "Free on Fandango. USA Network has more than 30 matches.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Ligue 1",
+   "match": [
+    "ligue 1",
+    "french ligue 1"
+   ],
+   "services": [
+    "fanatiz"
+   ],
+   "note": "On beIN Sports, which Fanatiz carries.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "MLS",
+   "match": [
+    "mls",
+    "major league soccer",
+    "united states major league soccer"
+   ],
+   "services": [
+    "apple-tv"
+   ],
+   "note": "On Apple TV. Fox shows a few.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "FA Cup",
+   "match": [
+    "fa cup"
+   ],
+   "services": [
+    "espn-select"
+   ],
+   "note": "On ESPN’s streaming plan.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Carabao Cup and Championship",
+   "match": [
+    "efl cup",
+    "carabao cup",
+    "league cup",
+    "english league cup",
+    "championship",
+    "efl championship",
+    "english championship",
+    "english football league championship"
+   ],
+   "services": [
+    "paramount"
+   ],
+   "note": "On Paramount+.",
+   "src": {
+    "title": "RenderFoot, 1 September 2026",
+    "url": "https://www.renderfoot.com/blog/where-to-watch-soccer-in-usa"
+   }
+  },
+  {
+   "sport": "american-football",
+   "competition": "NFL",
+   "match": [
+    "nfl",
+    "super bowl"
+   ],
+   "services": [
+    "networks",
+    "espn-unlimited",
+    "prime",
+    "peacock",
+    "paramount",
+    "fox-one",
+    "netflix"
+   ],
+   "note": "Local Sunday matches are free with an antenna. ESPN has Monday nights, Prime Video Thursdays, Netflix a few.",
+   "src": {
+    "title": "PCWorld, 6 August 2026",
+    "url": "https://www.pcworld.com/article/3207289/how-to-watch-the-nfl-without-cable-and-spend-as-little-as-possible.html"
+   }
+  },
+  {
+   "sport": "basketball",
+   "competition": "NBA",
+   "match": [
+    "nba",
+    "national basketball association"
+   ],
+   "services": [
+    "espn-unlimited",
+    "peacock",
+    "prime"
+   ],
+   "note": "Peacock on Mondays and Tuesdays, ESPN on Wednesdays, Prime Video on Thursdays and Fridays. ABC has the Finals.",
+   "src": {
+    "title": "NBA, how to watch games in 2026-27",
+    "url": "https://nba.com/news/how-to-watch-games-2026-27-season"
+   }
+  },
+  {
+   "sport": "baseball",
+   "competition": "MLB",
+   "match": [
+    "mlb",
+    "major league baseball",
+    "world series"
+   ],
+   "services": [
+    "espn-unlimited",
+    "peacock",
+    "apple-tv",
+    "netflix"
+   ],
+   "note": "The season is split between Fox, TBS, NBC, ESPN, Apple TV and Netflix.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United States",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
+   }
+  },
+  {
+   "sport": "ice-hockey",
+   "competition": "NHL",
+   "match": [
+    "nhl",
+    "stanley cup"
+   ],
+   "services": [
+    "espn-unlimited",
+    "hbo-max"
+   ],
+   "note": "ESPN and TNT share it until 2028. TNT’s matches are on HBO Max.",
+   "src": {
+    "title": "The Current, guide to streaming sports rights",
+    "url": "https://www.thecurrent.com/guide-us-streaming-sports-rights-ctv"
+   }
+  },
+  {
+   "sport": "formula-1",
+   "competition": "Formula 1",
+   "match": [
+    "formula 1"
+   ],
+   "services": [
+    "apple-tv"
+   ],
+   "note": "Every session, only on Apple TV.",
+   "src": {
+    "title": "Apple, March 2026",
+    "url": "https://www.apple.com/newsroom/2026/03/formula-1-begins-this-weekend-exclusively-on-apple-tv-in-the-us/"
+   }
+  },
+  {
+   "sport": "mma",
+   "competition": "UFC",
+   "match": [
+    "ufc"
+   ],
+   "services": [
+    "paramount"
+   ],
+   "note": "Only on Paramount+ since 2026.",
+   "src": {
+    "title": "The Current, guide to streaming sports rights",
+    "url": "https://www.thecurrent.com/guide-us-streaming-sports-rights-ctv"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Wimbledon",
+   "match": [
+    "wimbledon"
+   ],
+   "services": [
+    "espn-unlimited"
+   ],
+   "note": "On ESPN until 2035.",
+   "src": {
+    "title": "ESPN Press Room, 9 July 2021",
+    "url": "https://espnpressroom.com/press-release/espn-aeltc-sign-12-year-agreement-to-extend-exclusive-relationship-for-the-championships-wimbledon-through-2035/"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "US Open",
+   "match": [
+    "us open"
+   ],
+   "services": [
+    "espn-unlimited"
+   ],
+   "note": "On ESPN until 2037.",
+   "src": {
+    "title": "ESPN, US Open agreement until 2037",
+    "url": "https://africa.espn.com/tennis/story/_/id/41030769/espn-inks-12-year-deal-air-us-open-tennis-2037"
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "French Open",
+   "match": [
+    "french open",
+    "roland garros"
+   ],
+   "services": [
+    "hbo-max"
+   ],
+   "note": "With TNT Sports, under a ten year deal that began in 2025.",
+   "src": {
+    "title": "ABC News, TNT Sports and the French Open",
+    "url": "https://abcnews.go.com/Entertainment/wireStory/tnt-sports-reaches-10-year-deal-carry-french-111017827"
+   }
+  },
+  {
+   "sport": "golf",
+   "competition": "The Masters",
+   "match": [
+    "the masters",
+    "masters tournament"
+   ],
+   "services": [
+    "paramount",
+    "espn-unlimited",
+    "prime"
+   ],
+   "note": "On CBS and Paramount+, with some hours on ESPN and Prime Video.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United States",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
+   }
+  },
+  {
+   "sport": "golf",
+   "competition": "The Open",
+   "match": [
+    "the open championship",
+    "the open"
+   ],
+   "services": [
+    "peacock"
+   ],
+   "note": "On NBC until 2028.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United States",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
+   }
+  },
+  {
+   "sport": "nascar",
+   "competition": "NASCAR Cup",
+   "match": [
+    "nascar cup series",
+    "cup series",
+    "nascar"
+   ],
+   "services": [
+    "fox-one",
+    "prime",
+    "peacock"
+   ],
+   "note": "Fox, NBC, Prime Video and TNT share the season until 2031.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United States",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
+   }
+  },
+  {
+   "sport": "road-cycling",
+   "competition": "Tour de France",
+   "match": [
+    "tour de france"
+   ],
+   "services": [
+    "peacock"
+   ],
+   "note": "On Peacock until 2029.",
+   "src": {
+    "title": "Wikipedia, sports broadcasting contracts in the United States",
+    "url": "https://en.wikipedia.org/wiki/Sports_broadcasting_contracts_in_the_United_States"
+   }
+  }
+ ]
+}
