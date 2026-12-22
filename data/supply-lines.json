@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-22T00:23:00Z",
  "note": "Where the things in your home come from. Shares are yearly and official; the status is World Priced’s reading of the latest news.",
  "goods": [
   {
@@ -316,6 +316,85 @@
    "source": {
     "title": "The Daily Star, on data from Eurostat: EU clothing imports in 2025",
     "url": "https://www.thedailystar.net/business/economy/news/bangladeshs-rmg-market-share-eu-rises-2157-4117266"
+   }
+  },
+  {
+   "id": "sunflower",
+   "title": "The sunflower oil in your pan",
+   "unit": "% of imports",
+   "scope": "Italy",
+   "year": 2021,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "Ukraine",
+     "iso2": "UA",
+     "lat": 46.48,
+     "lng": 30.72,
+     "share": 46,
+     "how": "by ship and rail",
+     "note": "The war has cut this line more than once"
+    },
+    {
+     "name": "Hungary",
+     "iso2": "HU",
+     "lat": 47.16,
+     "lng": 19.5,
+     "share": 21,
+     "how": "overland"
+    },
+    {
+     "name": "Bulgaria",
+     "iso2": "BG",
+     "lat": 43.2,
+     "lng": 27.91,
+     "share": 19,
+     "how": "overland"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 14
+    }
+   ],
+   "note": "The last year before the war in Ukraine. We found no newer split by country, so read it as what Italy used to depend on.",
+   "source": {
+    "title": "Il Fatto Alimentare, on Istat data worked out by Crea (6 April 2022)",
+    "url": "https://ilfattoalimentare.it/olio-di-girasole-ucraina-import.html"
+   }
+  },
+  {
+   "id": "chocolate",
+   "title": "The chocolate in your cupboard",
+   "unit": "% of cocoa bean imports",
+   "scope": "Europe",
+   "year": 2023,
+   "impactKind": "prices",
+   "origins": [
+    {
+     "name": "West Africa",
+     "iso2": "CI",
+     "lat": 5.36,
+     "lng": -4.01,
+     "share": 83,
+     "how": "by ship",
+     "note": "Ivory Coast, Ghana, Cameroon and Nigeria together"
+    },
+    {
+     "name": "Others",
+     "iso2": null,
+     "lat": null,
+     "lng": null,
+     "share": 17,
+     "note": "Ecuador and Guinea are growing fastest"
+    }
+   ],
+   "note": "Shares of the cocoa beans that Europe imports. The chocolate itself is mostly made in Europe.",
+   "source": {
+    "title": "CBI, on data from Eurostat and Trade Map: cocoa trade statistics",
+    "url": "https://www.cbi.eu/market-information/cocoa/trade-statistics"
    }
   }
  ]
