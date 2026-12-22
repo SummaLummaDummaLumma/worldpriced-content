@@ -1,0 +1,336 @@
+{
+ "id": "ukraine-war",
+ "title": "The war in Ukraine: the front, the talks and the truce",
+ "status": "active",
+ "region": "europe",
+ "startedAt": "2022-02-24",
+ "summary": "Russia and Ukraine have agreed to stop shooting for three short holidays, the first from 24 to 26 December, while a deal to end the war stays far off. The front has barely moved in 2026, yet the year has been the deadliest for civilians since 2022.",
+ "places": [
+  {
+   "name": "Kyiv",
+   "lat": 50.45,
+   "lng": 30.52
+  },
+  {
+   "name": "Kharkiv",
+   "lat": 49.99,
+   "lng": 36.23
+  },
+  {
+   "name": "Sloviansk",
+   "lat": 48.85,
+   "lng": 37.61
+  },
+  {
+   "name": "Zaporizhzhia",
+   "lat": 47.84,
+   "lng": 35.14
+  },
+  {
+   "name": "Crimean bridge",
+   "lat": 45.31,
+   "lng": 36.51
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "Both sides have agreed to three pauses: 24 to 26 December, 31 December to 2 January, and 6 to 8 January.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Ukrinform",
+    "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
+   }
+  },
+  {
+   "text": "The terms do not mention the Black Sea, says the Kremlin. Kyiv wants it covered.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Meduza",
+    "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+   }
+  },
+  {
+   "text": "There is no deal to end the war, and the two sides remain far apart.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Associated Press, on OPB",
+    "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"
+   }
+  },
+  {
+   "text": "Almost 18,000 civilians had been killed since February 2022 and almost 58,000 injured, by the UN’s count in November.",
+   "confirmed": true,
+   "source": {
+    "outlet": "United Nations",
+    "url": "https://news.un.org/en/story/2026/11/1168828"
+   }
+  },
+  {
+   "text": "More civilians died in the first ten months of 2026 than in all of 2025, says the UN.",
+   "confirmed": true,
+   "source": {
+    "outlet": "United Nations",
+    "url": "https://news.un.org/en/story/2026/11/1168828"
+   }
+  },
+  {
+   "text": "Vladimir Putin says Russia will take the rest of the Donetsk and Zaporizhzhia regions. Analysts think Ukraine still holds about 20% of the first and 25% of the second.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
+   }
+  },
+  {
+   "text": "How much land Russia took this year is disputed: Mr Putin says more than 8,100 square kilometres, the Institute for the Study of War in Washington counts 83.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+   }
+  },
+  {
+   "text": "John Ratcliffe, the head of the CIA, says there is “virtually a strategic stalemate”.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+   }
+  },
+  {
+   "text": "The two armies swapped 2,004 prisoners on 15 and 16 December, the biggest exchange of the war.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Anadolu",
+    "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-20",
+   "text": "Ukraine attacks the bridge to Crimea for the second time in three days.",
+   "source": {
+    "outlet": "AFP, via ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+   }
+  },
+  {
+   "time": "2026-12-18",
+   "text": "Volodymyr Zelensky asks for one truce from 24 December to 8 January instead of three short ones.",
+   "source": {
+    "outlet": "Meduza",
+    "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+   }
+  },
+  {
+   "time": "2026-12-16",
+   "text": "The biggest prisoner swap of the war ends at the border with Belarus, watched by Steve Witkoff and Jared Kushner.",
+   "source": {
+    "outlet": "Associated Press, on OPB",
+    "url": "https://opb.org/article/2026/12/16/russia-and-ukraine-swap-hundreds-more-prisoners-in-biggest-release-overseen-by-us-envoys"
+   }
+  },
+  {
+   "time": "2026-12-14",
+   "text": "Russia adds a pause for 24 to 26 December, which Donald Trump had asked for.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+   }
+  },
+  {
+   "time": "2026-12-12",
+   "text": "The dead from strikes on two buses in the city of Zaporizhzhia rise to 27, five of them children, says Ukraine’s interior ministry.",
+   "source": {
+    "outlet": "Institute for the Study of War",
+    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
+   }
+  },
+  {
+   "time": "2026-12-11",
+   "text": "Mr Trump says Mr Putin has agreed to pauses at New Year and at Orthodox Christmas.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+   }
+  },
+  {
+   "time": "2026-12-09",
+   "text": "The UN reports 2,087 civilians killed from June to November on the land Ukraine controls.",
+   "source": {
+    "outlet": "Kyiv Independent",
+    "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
+   }
+  },
+  {
+   "time": "2026-12-09",
+   "text": "Mr Putin says Russia will take all of the Donetsk and Zaporizhzhia regions.",
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
+   }
+  },
+  {
+   "time": "2026-11-02",
+   "text": "A glide bomb hits a school used for aid in Komyshuvakha and kills 72 people.",
+   "source": {
+    "outlet": "United Nations",
+    "url": "https://news.un.org/en/story/2026/11/1168828"
+   }
+  },
+  {
+   "time": "2026-07-31",
+   "text": "July ends with more civilian casualties than any month since March 2022.",
+   "source": {
+    "outlet": "Kyiv Independent",
+    "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
+   }
+  },
+  {
+   "time": "2022-02-24",
+   "text": "Russia launches its full invasion of Ukraine.",
+   "source": {
+    "outlet": "United Nations",
+    "url": "https://ukraine.un.org/en/node/319320"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Civilians killed since February 2022, UN count",
+   "value": "18,000",
+   "unit": "people, nearly",
+   "asOf": "2026-11-17",
+   "before": "16,431 by the end of June",
+   "source": {
+    "title": "UN News: Ukraine, 17 November 2026",
+    "url": "https://news.un.org/en/story/2026/11/1168828"
+   }
+  },
+  {
+   "label": "Civilians killed from June to November",
+   "value": "2,087",
+   "unit": "people, on land Ukraine controls",
+   "asOf": "2026-11-30",
+   "source": {
+    "title": "UN human rights office, in the Kyiv Independent",
+    "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
+   }
+  },
+  {
+   "label": "Land taken by Russia, January to November",
+   "value": "562",
+   "unit": "square kilometres",
+   "asOf": "2026-11-30",
+   "before": "4,200 in the same months of 2025",
+   "source": {
+    "title": "Black Bird Group, in TT and TV4, 12 December 2026",
+    "url": "https://www.tv4.se/artikel/tt-261212-ukrainaanalys1-7d49106f/sa-lite-har-ryssland-avancerat-i-ukraina"
+   }
+  },
+  {
+   "label": "Share of the Donetsk region Ukraine still holds",
+   "value": 20,
+   "unit": "%, by analysts’ estimates",
+   "asOf": "2026-12-09",
+   "source": {
+    "title": "Reuters, in the Cyprus Mail: Putin vows to take two Ukrainian regions",
+    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
+   }
+  },
+  {
+   "label": "Prisoners swapped on 15 and 16 December",
+   "value": "2,004",
+   "unit": "people, 1,002 from each side",
+   "asOf": "2026-12-16",
+   "source": {
+    "title": "Anadolu: Russia, Ukraine complete large prisoner exchange",
+    "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
+   }
+  },
+  {
+   "label": "Ukrainians under temporary protection in the EU",
+   "value": "4.37m",
+   "unit": "people",
+   "asOf": "2026-09-30",
+   "before": "4.43m at the end of August",
+   "source": {
+    "title": "The Brussels Times, on Eurostat data",
+    "url": "https://www.brusselstimes.com/2401558/eu-records-drop-in-ukrainian-protection-scheme-as-poland-sees-sharp-decline"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Volodymyr Zelensky",
+   "role": "President of Ukraine"
+  },
+  {
+   "name": "Vladimir Putin",
+   "role": "President of Russia"
+  },
+  {
+   "name": "Steve Witkoff",
+   "role": "Envoy of Donald Trump"
+  },
+  {
+   "name": "Jared Kushner",
+   "role": "Envoy of Donald Trump"
+  },
+  {
+   "name": "Mykhailo Drapatyi",
+   "role": "Commander of Ukraine’s armed forces"
+  },
+  {
+   "name": "Valery Gerasimov",
+   "role": "Chief of Russia’s general staff"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Russia",
+   "says": "It wants all of the Donetsk and Zaporizhzhia regions, and calls taking the rest of Donetsk a priority.",
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
+   }
+  },
+  {
+   "name": "Ukraine",
+   "says": "It backs the pauses, and says a settlement needs guarantees that stop another invasion.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+   }
+  },
+  {
+   "name": "United States",
+   "says": "Considerable work is left. Europe should lead, and carry more of the money and the military burden.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+   }
+  }
+ ],
+ "wallet": null,
+ "keywords": [
+  "ukraine",
+  "zaporizhzhia",
+  "donetsk",
+  "christmas truce",
+  "crimean bridge",
+  "kyiv",
+  "zelensky",
+  "witkoff",
+  "kushner",
+  "putin",
+  "kremlin",
+  "russia"
+ ],
+ "wiki": "Russo-Ukrainian_war_(2022–present)",
+ "versions": [
+  "ukraine-christmas-truce-crimea-bridge"
+ ],
+ "updatedAt": "2026-12-22T12:27:00Z"
+}

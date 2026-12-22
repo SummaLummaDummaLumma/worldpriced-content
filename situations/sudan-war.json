@@ -1,0 +1,341 @@
+{
+ "id": "sudan-war",
+ "title": "Sudan: the war, the hunger and the displaced",
+ "status": "active",
+ "region": "africa",
+ "startedAt": "2023-04-15",
+ "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and both now fight with drones. The UN counts 11.4 million people driven from their homes, about 19.5 million are short of food, and every truce so far has failed.",
+ "places": [
+  {
+   "name": "Khartoum",
+   "lat": 15.5,
+   "lng": 32.56
+  },
+  {
+   "name": "El Obeid",
+   "lat": 13.18,
+   "lng": 30.22
+  },
+  {
+   "name": "El Fasher",
+   "lat": 13.63,
+   "lng": 25.35
+  },
+  {
+   "name": "Nyala",
+   "lat": 12.05,
+   "lng": 24.88
+  },
+  {
+   "name": "Adre",
+   "lat": 13.47,
+   "lng": 22.2
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "The war has driven 11.4 million people from their homes: 6.4 million inside Sudan and 4.7 million across its borders. The UN’s refugee agency lowered its count on 18 December; earlier ones were near 14 million.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Sudan Tribune, on UN data",
+    "url": "https://sudantribune.com/article/322491"
+   }
+  },
+  {
+   "text": "About 19.5 million people, 41% of the population, face acute hunger, about 5 million of them in an emergency.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Sudan Tribune, on IPC data",
+    "url": "https://sudantribune.com/article/322064"
+   }
+  },
+  {
+   "text": "Fourteen areas of Darfur and South Kordofan are at risk of famine.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Sudan Tribune, on IPC data",
+    "url": "https://sudantribune.com/article/322064"
+   }
+  },
+  {
+   "text": "A drone killed at least 43 people at a market and a football pitch in Nyala on 19 December, 10 of them children.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Médecins Sans Frontières",
+    "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+   }
+  },
+  {
+   "text": "Nobody has claimed the strike on Nyala. A Sudanese rights group blames the army.",
+   "confirmed": false,
+   "source": {
+    "outlet": "The New Arab, with AFP",
+    "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"
+   }
+  },
+  {
+   "text": "The paramilitaries held Darfur and much of Kordofan in April, and the army the capital, the north, the centre and the east.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/4/16/after-three-years-of-war-sudan-army-and-rsf-locked-in-military-impasse"
+   }
+  },
+  {
+   "text": "The United Arab Emirates left the Quad, the four countries trying to end the war, on 2 December. America, Saudi Arabia and Egypt remain.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+   }
+  },
+  {
+   "text": "Sudan’s government accuses the Emirates of supporting the paramilitaries. The Emirates deny it.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/3/what-does-the-uaes-quad-withdrawal-mean-for-sudans-peace-process"
+   }
+  },
+  {
+   "text": "The crossing at Adre, from Chad, is open for aid until 31 December 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "allAfrica",
+    "url": "https://allafrica.com/stories/202610010081.html"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-19",
+   "text": "A drone hits a market and a football pitch in Nyala and kills at least 43 people.",
+   "source": {
+    "outlet": "Médecins Sans Frontières",
+    "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+   }
+  },
+  {
+   "time": "2026-12-18",
+   "text": "The UN’s refugee agency lowers its count of the displaced to 11.4 million.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322491"
+   }
+  },
+  {
+   "time": "2026-12-12",
+   "text": "A coalition of Sudanese civilians asks both armies to stop at once, so that food can reach the hungry.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322293"
+   }
+  },
+  {
+   "time": "2026-12-08",
+   "text": "Raids by the Rapid Support Forces on villages in South Kordofan are reported to have killed at least 14 civilians.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+   }
+  },
+  {
+   "time": "2026-12-07",
+   "text": "Abdel Fattah Burhan, the head of the army, says its advance towards Darfur and Kordofan continues.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+   }
+  },
+  {
+   "time": "2026-12-02",
+   "text": "The Emirates leave the Quad, and America asks for a ceasefire.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/02/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+   }
+  },
+  {
+   "time": "2026-10-12",
+   "text": "Hunger experts find malnutrition above the famine threshold in two camps in South Darfur.",
+   "source": {
+    "outlet": "UN News",
+    "url": "https://news.un.org/en/story/2026/10/1168577"
+   }
+  },
+  {
+   "time": "2026-09-30",
+   "text": "Sudan keeps the Adre crossing open for aid for three more months.",
+   "source": {
+    "outlet": "allAfrica",
+    "url": "https://allafrica.com/stories/202610010081.html"
+   }
+  },
+  {
+   "time": "2025-10-26",
+   "text": "The Rapid Support Forces take El Fasher, the last big city in Darfur that the army held.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/4/16/after-three-years-of-war-sudan-army-and-rsf-locked-in-military-impasse"
+   }
+  },
+  {
+   "time": "2025-05-20",
+   "text": "The army takes back the whole state of Khartoum.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/4/16/after-three-years-of-war-sudan-army-and-rsf-locked-in-military-impasse"
+   }
+  },
+  {
+   "time": "2023-04-15",
+   "text": "Fighting breaks out between the army and the Rapid Support Forces.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322491"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "People driven from their homes since April 2023",
+   "value": "11.4m",
+   "unit": "people",
+   "asOf": "2026-12-18",
+   "source": {
+    "title": "UN refugee agency, in the Sudan Tribune",
+    "url": "https://sudantribune.com/article/322491"
+   }
+  },
+  {
+   "label": "Refugees and asylum seekers in neighbouring countries",
+   "value": "3.7m",
+   "unit": "people",
+   "asOf": "2026-12-18",
+   "source": {
+    "title": "UN refugee agency, in the Sudan Tribune",
+    "url": "https://sudantribune.com/article/322491"
+   }
+  },
+  {
+   "label": "People facing acute hunger",
+   "value": "19.5m",
+   "unit": "41% of the population",
+   "asOf": "2026-05",
+   "source": {
+    "title": "IPC, in the Sudan Tribune",
+    "url": "https://sudantribune.com/article/322064"
+   }
+  },
+  {
+   "label": "Areas at risk of famine",
+   "value": 14,
+   "unit": "areas",
+   "asOf": "2026-12-06",
+   "source": {
+    "title": "IPC, in the Sudan Tribune",
+    "url": "https://sudantribune.com/article/322064"
+   }
+  },
+  {
+   "label": "Killed at the market in Nyala",
+   "value": "43",
+   "unit": "people or more",
+   "asOf": "2026-12-21",
+   "source": {
+    "title": "Médecins Sans Frontières: Sudan, drone attack in Nyala",
+    "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+   }
+  },
+  {
+   "label": "Killed by drones in the first half of 2026",
+   "value": "1,100",
+   "unit": "people or more",
+   "asOf": "2026-06-30",
+   "source": {
+    "title": "UN estimate, in The New Arab with AFP",
+    "url": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Abdel Fattah Burhan",
+   "role": "Head of the army"
+  },
+  {
+   "name": "Mohamed Hamdan Dagalo",
+   "role": "Head of the Rapid Support Forces, known as Hemedti"
+  },
+  {
+   "name": "Rapid Support Forces",
+   "role": "Paramilitary force, once an ally of the army"
+  },
+  {
+   "name": "Massad Boulos",
+   "role": "Adviser to Donald Trump on Africa"
+  },
+  {
+   "name": "The Quad",
+   "role": "America, Saudi Arabia and Egypt, and until 2 December the United Arab Emirates"
+  },
+  {
+   "name": "Emergency Response Rooms",
+   "role": "Sudanese volunteers who run kitchens and clinics where aid agencies cannot go"
+  }
+ ],
+ "sides": [
+  {
+   "name": "The army",
+   "says": "Its forces and their allies are still advancing towards Darfur and Kordofan.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+   }
+  },
+  {
+   "name": "Rapid Support Forces",
+   "says": "They claimed a major victory over the army west of El Obeid in September.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/9/21/why-do-sudans-humanitarian-truces-keep-failing-and-who-is-to-blame"
+   }
+  },
+  {
+   "name": "United States",
+   "says": "There is no military solution. A truce of 90 days would let aid in.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/9/21/why-do-sudans-humanitarian-truces-keep-failing-and-who-is-to-blame"
+   }
+  },
+  {
+   "name": "Sudanese civilians",
+   "says": "Both armies should stop at once, without waiting for each other and without tying food to politics.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322293"
+   }
+  }
+ ],
+ "wallet": null,
+ "keywords": [
+  "sudan",
+  "darfur",
+  "kordofan",
+  "rapid support forces",
+  "el fasher",
+  "nyala",
+  "khartoum",
+  "burhan",
+  "hemedti",
+  "rsf",
+  "famine",
+  "drone"
+ ],
+ "wiki": "Sudanese_civil_war_(2023–present)",
+ "versions": [
+  "sudan-nyala-market-drone-strike"
+ ],
+ "updatedAt": "2026-12-22T12:27:00Z"
+}

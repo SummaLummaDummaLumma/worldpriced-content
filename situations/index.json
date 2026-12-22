@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T05:18:00Z",
+ "updatedAt": "2026-12-22T12:27:00Z",
  "situations": [
   {
    "id": "iran-hormuz-energy",
@@ -12,6 +12,36 @@
    "path": "situations/iran-hormuz-energy.json"
   },
   {
+   "id": "ukraine-war",
+   "title": "The war in Ukraine: the front, the talks and the truce",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2022-02-24",
+   "updatedAt": "2026-12-22T12:27:00Z",
+   "summary": "Russia and Ukraine have agreed to stop shooting for three short holidays, the first from 24 to 26 December, while a deal to end the war stays far off. The front has barely moved in 2026, yet the year has been the deadliest for civilians since 2022.",
+   "path": "situations/ukraine-war.json"
+  },
+  {
+   "id": "gaza-aid-ceasefire",
+   "title": "Gaza: the ceasefire, the aid and Israel’s new government",
+   "status": "active",
+   "region": "middle-east",
+   "startedAt": "2023-10-07",
+   "updatedAt": "2026-12-22T12:27:00Z",
+   "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts 1,783 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
+   "path": "situations/gaza-aid-ceasefire.json"
+  },
+  {
+   "id": "sudan-war",
+   "title": "Sudan: the war, the hunger and the displaced",
+   "status": "active",
+   "region": "africa",
+   "startedAt": "2023-04-15",
+   "updatedAt": "2026-12-22T12:27:00Z",
+   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and both now fight with drones. The UN counts 11.4 million people driven from their homes, about 19.5 million are short of food, and every truce so far has failed.",
+   "path": "situations/sudan-war.json"
+  },
+  {
    "id": "black-sea-shipping",
    "title": "The Black Sea: merchant ships under fire",
    "status": "active",
@@ -22,14 +52,14 @@
    "path": "situations/black-sea-shipping.json"
   },
   {
-   "id": "gaza-aid-ceasefire",
-   "title": "Gaza: the ceasefire, the aid and Israel’s new government",
+   "id": "italy-votes-2027",
+   "title": "Italy votes in 2027",
    "status": "active",
-   "region": "middle-east",
-   "startedAt": "2023-10-07",
-   "updatedAt": "2026-12-21T19:10:03Z",
-   "summary": "Hostilities continue despite a ceasefire, Israel still holds more than 60% of the strip, and aid enters through a single crossing. Aid groups say little has changed since Gadi Eisenkot’s government took office on 10 December.",
-   "path": "situations/gaza-aid-ceasefire.json"
+   "region": "europe",
+   "startedAt": "2026-10-08",
+   "updatedAt": "2026-12-22T00:05:00Z",
+   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
+   "path": "situations/italy-votes-2027.json"
   },
   {
    "id": "serbia-baric-blast",
@@ -40,16 +70,6 @@
    "updatedAt": "2026-12-21T19:10:03Z",
    "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and investigators have not yet named a cause.",
    "path": "situations/serbia-baric-blast.json"
-  },
-  {
-   "id": "italy-votes-2027",
-   "title": "Italy votes in 2027",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-10-08",
-   "updatedAt": "2026-12-22T00:05:00Z",
-   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
-   "path": "situations/italy-votes-2027.json"
   }
  ]
 }

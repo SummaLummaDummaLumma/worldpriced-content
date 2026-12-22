@@ -4,27 +4,97 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2023-10-07",
- "updatedAt": "2026-12-21T19:10:03Z",
- "summary": "Hostilities continue despite a ceasefire, Israel still holds more than 60% of the strip, and aid enters through a single crossing. Aid groups say little has changed since Gadi Eisenkot’s government took office on 10 December.",
+ "updatedAt": "2026-12-22T12:27:00Z",
+ "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts 1,783 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
  "places": [
   {
-   "name": "Gaza"
+   "name": "Gaza City",
+   "lat": 31.52,
+   "lng": 34.45
   },
   {
-   "name": "Kerem Shalom"
+   "name": "Khan Younis",
+   "lat": 31.34,
+   "lng": 34.3
+  },
+  {
+   "name": "Rafah",
+   "lat": 31.29,
+   "lng": 34.25
+  },
+  {
+   "name": "Kerem Shalom",
+   "lat": 31.23,
+   "lng": 34.28
   }
  ],
  "whatWeKnow": [
   {
-   "text": "Only one crossing, Kerem Shalom in the south, is open for aid, according to aid groups.",
-   "confirmed": false,
+   "text": "Gaza’s health ministry counts 74,903 people killed since October 2023, and 1,783 since the ceasefire of 10 October 2025. The UN publishes both figures.",
+   "confirmed": true,
    "source": {
-    "outlet": "Reuters via Internazionale",
-    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+    "outlet": "UN humanitarian office, 17 December",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
    }
   },
   {
-   "text": "Israel holds more than 60% of Gaza behind the Yellow Line drawn after the ceasefire.",
+   "text": "More than 1,200 people were killed in Israel in the attack of 7 October 2023 and just after it, foreigners among them.",
+   "confirmed": true,
+   "source": {
+    "outlet": "UN humanitarian office, 16 December",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
+  },
+  {
+   "text": "Hamas took 251 people hostage that day. The remains of the last of them, the police officer Ran Gvili, came home in January 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/01/26/g-s1-107340/israel-gaza-hostage-remains-hamas"
+   }
+  },
+  {
+   "text": "Israel controls or restricts about 65% of Gaza, against 53% when the truce began, by the UN’s count.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera, citing the UN",
+    "url": "https://aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
+   }
+  },
+  {
+   "text": "Nearly 1.4 million people, 65% of the population, live in tents and makeshift shelters.",
+   "confirmed": true,
+   "source": {
+    "outlet": "UN humanitarian office, 17 December",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "text": "The IPC, the body that grades hunger, expected 67% of people in Gaza to face a food crisis or worse in the second half of 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "UN humanitarian office, 16 December",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
+  },
+  {
+   "text": "The first foreign soldiers, up to 500, are to enter Rafah within 60 days of 3 December, says their American commander. Morocco, Kosovo and Albania will contribute.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, in Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+   }
+  },
+  {
+   "text": "Gadi Eisenkot says the army’s presence in Gaza “will last a very long time”.",
+   "confirmed": true,
+   "source": {
+    "outlet": "AFP, in Geo News",
+    "url": "https://www.geo.tv/latest/695629-eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future"
+   }
+  },
+  {
+   "text": "Only one crossing, Kerem Shalom in the south, is open for aid, according to aid groups.",
    "confirmed": false,
    "source": {
     "outlet": "Reuters via Internazionale",
@@ -37,14 +107,6 @@
    "source": {
     "outlet": "Reuters via Internazionale",
     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
-   }
-  },
-  {
-   "text": "France’s foreign minister entered Gaza on 21 December with a convoy of seven aid trucks.",
-   "confirmed": false,
-   "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza"
    }
   },
   {
@@ -74,6 +136,22 @@
    }
   },
   {
+   "time": "2026-12-19",
+   "text": "Israeli forces kill 11 people in a day, say the authorities in Gaza. The army says it struck a member of Hamas.",
+   "source": {
+    "outlet": "AFP, in Al-Monitor",
+    "url": "https://al-monitor.com/originals/2026/12/israeli-forces-kill-11-hamas-accuses-eisenkot-blatant-disregard-gaza-ceasefire"
+   }
+  },
+  {
+   "time": "2026-12-18",
+   "text": "Mr Eisenkot tours the border and rules out leaving Gaza in the foreseeable future.",
+   "source": {
+    "outlet": "AFP, in Geo News",
+    "url": "https://www.geo.tv/latest/695629-eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future"
+   }
+  },
+  {
    "time": "2026-12-18",
    "text": "Six UN agencies and aid groups tell Reuters that aid curbs persist under the new government.",
    "source": {
@@ -88,17 +166,176 @@
     "outlet": "The Times of Israel",
     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
    }
+  },
+  {
+   "time": "2026-12-03",
+   "text": "The commander of the international force says its first soldiers will enter Rafah within 60 days.",
+   "source": {
+    "outlet": "Reuters, in Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+   }
+  },
+  {
+   "time": "2026-11-29",
+   "text": "Israel clears a first, small entry of the international force, with one task: disarming Hamas.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+   }
+  },
+  {
+   "time": "2026-07-30",
+   "text": "Donald Trump announces a deal to disarm Hamas in stages while Israel withdraws. Israel does not say whether it accepts.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/7/31/gaza-board-of-peace-announces-hamas-disarmament-agreement-what-we-know"
+   }
+  },
+  {
+   "time": "2026-06-17",
+   "text": "Deaths since the ceasefire pass 1,000.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/6/17/death-toll-in-gaza-since-ceasefire-with-israel-goes-past-1000"
+   }
+  },
+  {
+   "time": "2026-01-26",
+   "text": "Israel recovers the remains of the last hostage, Ran Gvili.",
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/01/26/g-s1-107340/israel-gaza-hostage-remains-hamas"
+   }
+  },
+  {
+   "time": "2025-11-17",
+   "text": "The UN Security Council authorises an international force until the end of 2027: 13 votes for, none against, with China and Russia abstaining.",
+   "source": {
+    "outlet": "United Nations",
+    "url": "https://press.un.org/en/2025/sc16225.doc.htm"
+   }
+  },
+  {
+   "time": "2025-10-10",
+   "text": "The ceasefire takes effect. Israel pulls back to the Yellow Line and keeps 53% of the strip.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
+   }
+  },
+  {
+   "time": "2023-10-07",
+   "text": "Hamas attacks Israel, kills more than 1,200 people and takes 251 hostages. The war begins.",
+   "source": {
+    "outlet": "UN humanitarian office",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
   }
  ],
  "keyNumbers": [
   {
-   "label": "Share of Gaza held by Israel",
-   "value": 60,
-   "unit": "% or more",
-   "asOf": "2026-12-18",
+   "label": "Killed since October 2023, health ministry",
+   "value": "74,903",
+   "unit": "people",
+   "asOf": "2026-12-14",
    "source": {
-    "title": "Reuters via Internazionale: Aid groups say Gaza aid curbs persist under new Israeli government",
-    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/aid-groups-say-gaza-aid-curbs-persist-under-new-israeli-government"
+    "title": "UN humanitarian office: Situation report, 17 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "label": "Killed since the ceasefire, health ministry",
+   "value": "1,783",
+   "unit": "people",
+   "asOf": "2026-12-14",
+   "before": "1,000 in mid June",
+   "source": {
+    "title": "UN humanitarian office: Situation report, 17 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "label": "Killed in Israel on 7 October 2023 and just after",
+   "value": "1,200",
+   "unit": "people or more",
+   "asOf": "2026-12-16",
+   "source": {
+    "title": "UN humanitarian office: Gaza snapshot, 16 December 2026",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
+  },
+  {
+   "label": "Share of Gaza held by Israel",
+   "value": 65,
+   "unit": "%",
+   "asOf": "2026-12-13",
+   "before": "53% in October 2025",
+   "source": {
+    "title": "Al Jazeera, citing the UN: Eisenkot takes over",
+    "url": "https://aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill"
+   }
+  },
+  {
+   "label": "People in tents and makeshift shelters",
+   "value": "1.4m",
+   "unit": "65% of the population",
+   "asOf": "2026-12-17",
+   "source": {
+    "title": "UN humanitarian office: Situation report, 17 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "label": "People facing a food crisis or worse",
+   "value": 67,
+   "unit": "% of the population",
+   "asOf": "2026-12",
+   "before": "59% from April to June",
+   "source": {
+    "title": "IPC, in the UN snapshot of 16 December 2026",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
+  },
+  {
+   "label": "Aid lorries unloaded at Kerem Shalom",
+   "value": "394",
+   "unit": "from 1 to 7 December",
+   "asOf": "2026-12-07",
+   "before": "290 the week before",
+   "source": {
+    "title": "UN humanitarian office: Situation report, 10 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  },
+  {
+   "label": "Commercial lorries let in",
+   "value": "3,441",
+   "unit": "in November",
+   "asOf": "2026-11",
+   "before": "1,849 in October",
+   "source": {
+    "title": "World Food Programme, in the UN report of 17 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+   }
+  },
+  {
+   "label": "Homes destroyed or damaged",
+   "value": 76.6,
+   "unit": "%",
+   "asOf": "2025-10",
+   "source": {
+    "title": "UN, EU and World Bank, in the UN snapshot of 16 December 2026",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+   }
+  },
+  {
+   "label": "Aid workers killed since October 2023",
+   "value": "602",
+   "unit": "people, 397 of them from UNRWA",
+   "asOf": "2026-12-16",
+   "source": {
+    "title": "UN humanitarian office: Gaza snapshot, 16 December 2026",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
    }
   },
   {
@@ -145,15 +382,27 @@
  "whoIsWho": [
   {
    "name": "Gadi Eisenkot",
-   "role": "Prime minister of Israel"
+   "role": "Prime minister of Israel since 10 December"
   },
   {
-   "name": "Yair Lapid",
-   "role": "Foreign minister of Israel"
+   "name": "Avigdor Lieberman",
+   "role": "Defence minister of Israel"
   },
   {
-   "name": "Jean-Noël Barrot",
-   "role": "Foreign minister of France"
+   "name": "Hamas",
+   "role": "The armed group that has ruled Gaza since 2007"
+  },
+  {
+   "name": "Board of Peace",
+   "role": "The body led by Donald Trump that oversees the plan for Gaza, authorised by the UN until the end of 2027"
+  },
+  {
+   "name": "Nickolay Mladenov",
+   "role": "Director general of the Board of Peace"
+  },
+  {
+   "name": "Jasper Jeffers",
+   "role": "American general who commands the international force"
   },
   {
    "name": "COGAT",
@@ -165,6 +414,30 @@
   }
  ],
  "sides": [
+  {
+   "name": "Israel's government",
+   "says": "Hamas must be disarmed first. Until then there will be no withdrawal and no rebuilding.",
+   "source": {
+    "outlet": "Reuters, in Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+   }
+  },
+  {
+   "name": "Hamas",
+   "says": "It has agreed to disarm under the plan, and accuses Israel of breaking it by moving past the truce line and carrying on its attacks.",
+   "source": {
+    "outlet": "Reuters, in Al-Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/us-backed-peacekeeping-force-enter-gaza-within-60-days-commander-says"
+   }
+  },
+  {
+   "name": "Board of Peace",
+   "says": "Hamas gives up its weapons in stages, the heavy ones first, while Israel withdraws step by step.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/amp/news/2026/7/31/gaza-board-of-peace-announces-hamas-disarmament-agreement-what-we-know"
+   }
+  },
   {
    "name": "Aid agencies",
    "says": "Little has changed on the ground; a single crossing and dual use rules keep shelter and medical supplies waiting.",
@@ -192,18 +465,20 @@
  ],
  "keywords": [
   "gaza",
-  "israel",
-  "unrwa",
+  "rafah",
   "kerem shalom",
+  "yellow line",
+  "unrwa",
   "cogat",
-  "aid",
+  "hamas",
+  "board of peace",
+  "khan younis",
   "ceasefire",
   "eisenkot",
-  "lapid",
-  "france",
-  "hamas"
+  "israel"
  ],
  "versions": [
   "gaza-barrot-aid-curbs"
- ]
+ ],
+ "wiki": "Gaza_war"
 }

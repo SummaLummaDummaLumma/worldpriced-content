@@ -100,7 +100,7 @@
       "UA",
       "RU"
      ],
-     "room": null,
+     "room": "ukraine-war",
      "feeds": [
       {
        "type": "rss",
@@ -214,7 +214,7 @@
       "SD",
       "TD"
      ],
-     "room": null,
+     "room": "sudan-war",
      "feeds": [
       {
        "type": "rss",
