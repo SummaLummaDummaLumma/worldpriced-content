@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T00:05:00Z",
- "note": "Names, positions and demonyms from mledoze/countries, made available under the Open Database License (ODbL). Population from World Bank data in datasets/population. Aliases by World Priced; this file is available under the same licence.",
+ "updatedAt": "2026-12-22T06:04:00Z",
+ "note": "Names, positions, areas and demonyms from mledoze/countries, made available under the Open Database License (ODbL). Population from World Bank data in datasets/population. Aliases by World Priced; this file is available under the same licence.",
  "sources": [
   {
    "title": "mledoze/countries (ODbL)",
@@ -27,7 +27,8 @@
     "Delhi",
     "Modi",
     "Mumbai"
-   ]
+   ],
+   "areaKm2": 3287590
   },
   {
    "iso2": "CN",
@@ -45,7 +46,8 @@
     "Pechino",
     "Xi Jinping"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 9706961
   },
   {
    "iso2": "US",
@@ -74,7 +76,8 @@
     "Casa Bianca",
     "Trump"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 9372610
   },
   {
    "iso2": "ID",
@@ -88,7 +91,8 @@
     "Indonesia",
     "Indonesian",
     "Jakarta"
-   ]
+   ],
+   "areaKm2": 1904569
   },
   {
    "iso2": "PK",
@@ -103,7 +107,8 @@
     "Pakistani",
     "Islamabad",
     "Karachi"
-   ]
+   ],
+   "areaKm2": 881912
   },
   {
    "iso2": "NG",
@@ -117,7 +122,8 @@
     "Nigeria",
     "Nigerian",
     "Abuja"
-   ]
+   ],
+   "areaKm2": 923768
   },
   {
    "iso2": "BR",
@@ -132,7 +138,8 @@
     "Brasile",
     "Brazilian",
     "Brasília"
-   ]
+   ],
+   "areaKm2": 8515767
   },
   {
    "iso2": "BD",
@@ -146,7 +153,8 @@
     "Bangladesh",
     "Bangladeshi",
     "Dhaka"
-   ]
+   ],
+   "areaKm2": 147570
   },
   {
    "iso2": "RU",
@@ -164,7 +172,8 @@
     "Putin",
     "Mosca",
     "Cremlino"
-   ]
+   ],
+   "areaKm2": 17098242
   },
   {
    "iso2": "ET",
@@ -179,7 +188,8 @@
     "Etiopia",
     "Ethiopian",
     "Addis Ababa"
-   ]
+   ],
+   "areaKm2": 1104300
   },
   {
    "iso2": "MX",
@@ -197,7 +207,8 @@
    ],
    "notWhen": [
     "New Mexico"
-   ]
+   ],
+   "areaKm2": 1964375
   },
   {
    "iso2": "JP",
@@ -212,7 +223,8 @@
     "Giappone",
     "Japanese",
     "Tokyo"
-   ]
+   ],
+   "areaKm2": 377930
   },
   {
    "iso2": "EG",
@@ -227,7 +239,8 @@
     "Egitto",
     "Egyptian",
     "Cairo"
-   ]
+   ],
+   "areaKm2": 1002450
   },
   {
    "iso2": "PH",
@@ -244,7 +257,8 @@
     "Manila",
     "Filipinos",
     "Philippine"
-   ]
+   ],
+   "areaKm2": 342353
   },
   {
    "iso2": "CD",
@@ -261,7 +275,8 @@
     "Kinshasa",
     "DRC",
     "Democratic Republic of Congo"
-   ]
+   ],
+   "areaKm2": 2344858
   },
   {
    "iso2": "VN",
@@ -275,7 +290,8 @@
     "Vietnam",
     "Vietnamese",
     "Hanoi"
-   ]
+   ],
+   "areaKm2": 331212
   },
   {
    "iso2": "IR",
@@ -294,7 +310,8 @@
     "iraniano",
     "iraniani",
     "Hormuz"
-   ]
+   ],
+   "areaKm2": 1648195
   },
   {
    "iso2": "TR",
@@ -321,7 +338,8 @@
     "roast",
     "stuffing",
     "Christmas dinner"
-   ]
+   ],
+   "areaKm2": 783562
   },
   {
    "iso2": "DE",
@@ -341,7 +359,8 @@
     "Berlino",
     "tedesco",
     "tedeschi"
-   ]
+   ],
+   "areaKm2": 357114
   },
   {
    "iso2": "TH",
@@ -356,7 +375,8 @@
     "Tailandia",
     "Thai",
     "Bangkok"
-   ]
+   ],
+   "areaKm2": 513120
   },
   {
    "iso2": "TZ",
@@ -370,7 +390,8 @@
     "Tanzania",
     "Tanzanian",
     "Dodoma"
-   ]
+   ],
+   "areaKm2": 945087
   },
   {
    "iso2": "GB",
@@ -398,7 +419,8 @@
     "britannico",
     "britannica",
     "Londra"
-   ]
+   ],
+   "areaKm2": 242900
   },
   {
    "iso2": "FR",
@@ -418,7 +440,8 @@
     "francese",
     "francesi",
     "Elysee"
-   ]
+   ],
+   "areaKm2": 551695
   },
   {
    "iso2": "ZA",
@@ -435,7 +458,8 @@
     "Pretoria",
     "Bloemfontein",
     "Cape Town"
-   ]
+   ],
+   "areaKm2": 1221037
   },
   {
    "iso2": "IT",
@@ -459,7 +483,8 @@
     "Milan",
     "Milano"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 301336
   },
   {
    "iso2": "KE",
@@ -473,7 +498,8 @@
     "Kenya",
     "Kenyan",
     "Nairobi"
-   ]
+   ],
+   "areaKm2": 580367
   },
   {
    "iso2": "MM",
@@ -489,7 +515,8 @@
     "Burmese",
     "Naypyidaw",
     "Burma"
-   ]
+   ],
+   "areaKm2": 676578
   },
   {
    "iso2": "CO",
@@ -503,7 +530,8 @@
     "Colombia",
     "Colombian",
     "Bogotá"
-   ]
+   ],
+   "areaKm2": 1141748
   },
   {
    "iso2": "KR",
@@ -518,7 +546,8 @@
     "Corea del Sud",
     "South Korean",
     "Seoul"
-   ]
+   ],
+   "areaKm2": 100210
   },
   {
    "iso2": "SD",
@@ -537,7 +566,8 @@
    "notWhen": [
     "South Sudan",
     "Sud Sudan"
-   ]
+   ],
+   "areaKm2": 1886068
   },
   {
    "iso2": "UG",
@@ -551,7 +581,8 @@
     "Uganda",
     "Ugandan",
     "Kampala"
-   ]
+   ],
+   "areaKm2": 241550
   },
   {
    "iso2": "ES",
@@ -570,7 +601,8 @@
     "Barcelona",
     "Sanchez",
     "Sánchez"
-   ]
+   ],
+   "areaKm2": 505992
   },
   {
    "iso2": "DZ",
@@ -584,7 +616,8 @@
     "Algeria",
     "Algerian",
     "Algiers"
-   ]
+   ],
+   "areaKm2": 2381741
   },
   {
    "iso2": "IQ",
@@ -598,7 +631,8 @@
     "Iraq",
     "Iraqi",
     "Baghdad"
-   ]
+   ],
+   "areaKm2": 438317
   },
   {
    "iso2": "AR",
@@ -612,7 +646,8 @@
     "Argentina",
     "Argentine",
     "Buenos Aires"
-   ]
+   ],
+   "areaKm2": 2780400
   },
   {
    "iso2": "AF",
@@ -628,7 +663,8 @@
     "Kabul",
     "Taliban",
     "Afghans"
-   ]
+   ],
+   "areaKm2": 652230
   },
   {
    "iso2": "YE",
@@ -645,7 +681,8 @@
     "Houthi",
     "Houthis",
     "Sanaa"
-   ]
+   ],
+   "areaKm2": 527968
   },
   {
    "iso2": "CA",
@@ -659,7 +696,8 @@
     "Canada",
     "Canadian",
     "Ottawa"
-   ]
+   ],
+   "areaKm2": 9984670
   },
   {
    "iso2": "AO",
@@ -673,7 +711,8 @@
     "Angola",
     "Angolan",
     "Luanda"
-   ]
+   ],
+   "areaKm2": 1246700
   },
   {
    "iso2": "UA",
@@ -691,7 +730,8 @@
     "Kiev",
     "Zelensky",
     "Zelenskyy"
-   ]
+   ],
+   "areaKm2": 603500
   },
   {
    "iso2": "MA",
@@ -706,7 +746,8 @@
     "Marocco",
     "Moroccan",
     "Rabat"
-   ]
+   ],
+   "areaKm2": 446550
   },
   {
    "iso2": "UZ",
@@ -720,7 +761,8 @@
     "Uzbekistan",
     "Uzbekistani",
     "Tashkent"
-   ]
+   ],
+   "areaKm2": 447400
   },
   {
    "iso2": "SA",
@@ -737,7 +779,8 @@
     "Riyadh",
     "Saudi",
     "Saudis"
-   ]
+   ],
+   "areaKm2": 2149690
   },
   {
    "iso2": "PL",
@@ -753,7 +796,8 @@
     "Polish",
     "Warsaw"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 312679
   },
   {
    "iso2": "MY",
@@ -768,7 +812,8 @@
     "Malesia",
     "Malaysian",
     "Kuala Lumpur"
-   ]
+   ],
+   "areaKm2": 330803
   },
   {
    "iso2": "MZ",
@@ -783,7 +828,8 @@
     "Mozambico",
     "Mozambican",
     "Maputo"
-   ]
+   ],
+   "areaKm2": 801590
   },
   {
    "iso2": "GH",
@@ -797,7 +843,8 @@
     "Ghana",
     "Ghanaian",
     "Accra"
-   ]
+   ],
+   "areaKm2": 238533
   },
   {
    "iso2": "PE",
@@ -812,7 +859,8 @@
     "Perù",
     "Peruvian"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 1285216
   },
   {
    "iso2": "MG",
@@ -826,7 +874,8 @@
     "Madagascar",
     "Malagasy",
     "Antananarivo"
-   ]
+   ],
+   "areaKm2": 587041
   },
   {
    "iso2": "CI",
@@ -842,7 +891,8 @@
     "Ivorian",
     "Yamoussoukro",
     "Côte d'Ivoire"
-   ]
+   ],
+   "areaKm2": 322463
   },
   {
    "iso2": "CM",
@@ -857,7 +907,8 @@
     "Camerun",
     "Cameroonian",
     "Yaoundé"
-   ]
+   ],
+   "areaKm2": 475442
   },
   {
    "iso2": "NP",
@@ -871,7 +922,8 @@
     "Nepal",
     "Nepalese",
     "Kathmandu"
-   ]
+   ],
+   "areaKm2": 147181
   },
   {
    "iso2": "VE",
@@ -886,7 +938,8 @@
     "Venezuelan",
     "Caracas",
     "Maduro"
-   ]
+   ],
+   "areaKm2": 916445
   },
   {
    "iso2": "NE",
@@ -904,7 +957,8 @@
    "notWhen": [
     "Nigeria",
     "Nigerian"
-   ]
+   ],
+   "areaKm2": 1267000
   },
   {
    "iso2": "AU",
@@ -918,7 +972,8 @@
     "Australia",
     "Australian",
     "Canberra"
-   ]
+   ],
+   "areaKm2": 7692024
   },
   {
    "iso2": "KP",
@@ -933,7 +988,8 @@
     "Corea del Nord",
     "North Korean",
     "Pyongyang"
-   ]
+   ],
+   "areaKm2": 120538
   },
   {
    "iso2": "SY",
@@ -949,7 +1005,8 @@
     "Syrian",
     "Damascus",
     "Syrians"
-   ]
+   ],
+   "areaKm2": 185180
   },
   {
    "iso2": "ML",
@@ -964,7 +1021,8 @@
     "Malian",
     "Bamako"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 1240192
   },
   {
    "iso2": "BF",
@@ -978,7 +1036,8 @@
     "Burkina Faso",
     "Burkinabe",
     "Ouagadougou"
-   ]
+   ],
+   "areaKm2": 272967
   },
   {
    "iso2": "TW",
@@ -993,7 +1052,8 @@
     "Taiwanese",
     "Taipei"
    ],
-   "populationNote": "Rounded; Taiwan is not in the World Bank series."
+   "populationNote": "Rounded; Taiwan is not in the World Bank series.",
+   "areaKm2": 36193
   },
   {
    "iso2": "MW",
@@ -1007,7 +1067,8 @@
     "Malawi",
     "Malawian",
     "Lilongwe"
-   ]
+   ],
+   "areaKm2": 118484
   },
   {
    "iso2": "ZM",
@@ -1021,7 +1082,8 @@
     "Zambia",
     "Zambian",
     "Lusaka"
-   ]
+   ],
+   "areaKm2": 752612
   },
   {
    "iso2": "LK",
@@ -1035,7 +1097,8 @@
     "Sri Lanka",
     "Sri Lankan",
     "Colombo"
-   ]
+   ],
+   "areaKm2": 65610
   },
   {
    "iso2": "TD",
@@ -1055,7 +1118,8 @@
    "notWhen": [
     "Chad Bianco",
     "Chad Wolf"
-   ]
+   ],
+   "areaKm2": 1284000
   },
   {
    "iso2": "KZ",
@@ -1070,7 +1134,8 @@
     "Kazakistan",
     "Kazakhstani",
     "Astana"
-   ]
+   ],
+   "areaKm2": 2724900
   },
   {
    "iso2": "CL",
@@ -1084,7 +1149,8 @@
     "Chile",
     "Cile",
     "Chilean"
-   ]
+   ],
+   "areaKm2": 756102
   },
   {
    "iso2": "SO",
@@ -1098,7 +1164,8 @@
     "Somalia",
     "Somali",
     "Mogadishu"
-   ]
+   ],
+   "areaKm2": 637657
   },
   {
    "iso2": "RO",
@@ -1112,7 +1179,8 @@
     "Romania",
     "Romanian",
     "Bucharest"
-   ]
+   ],
+   "areaKm2": 238391
   },
   {
    "iso2": "SN",
@@ -1126,7 +1194,8 @@
     "Senegal",
     "Senegalese",
     "Dakar"
-   ]
+   ],
+   "areaKm2": 196722
   },
   {
    "iso2": "GT",
@@ -1140,7 +1209,8 @@
     "Guatemala",
     "Guatemalan",
     "Guatemala City"
-   ]
+   ],
+   "areaKm2": 108889
   },
   {
    "iso2": "EC",
@@ -1154,7 +1224,8 @@
     "Ecuador",
     "Ecuadorean",
     "Quito"
-   ]
+   ],
+   "areaKm2": 276841
   },
   {
    "iso2": "NL",
@@ -1172,7 +1243,8 @@
     "The Hague",
     "Olanda",
     "olandese"
-   ]
+   ],
+   "areaKm2": 41850
   },
   {
    "iso2": "KH",
@@ -1187,7 +1259,8 @@
     "Cambogia",
     "Cambodian",
     "Phnom Penh"
-   ]
+   ],
+   "areaKm2": 181035
   },
   {
    "iso2": "ZW",
@@ -1201,7 +1274,8 @@
     "Zimbabwe",
     "Zimbabwean",
     "Harare"
-   ]
+   ],
+   "areaKm2": 390757
   },
   {
    "iso2": "GN",
@@ -1223,7 +1297,8 @@
     "Guinea Bissau",
     "Guinea-Bissau",
     "guinea pig"
-   ]
+   ],
+   "areaKm2": 245857
   },
   {
    "iso2": "BJ",
@@ -1237,7 +1312,8 @@
     "Benin",
     "Beninese",
     "Porto-Novo"
-   ]
+   ],
+   "areaKm2": 112622
   },
   {
    "iso2": "RW",
@@ -1252,7 +1328,8 @@
     "Ruanda",
     "Rwandan",
     "Kigali"
-   ]
+   ],
+   "areaKm2": 26338
   },
   {
    "iso2": "BI",
@@ -1266,7 +1343,8 @@
     "Burundi",
     "Burundian",
     "Gitega"
-   ]
+   ],
+   "areaKm2": 27834
   },
   {
    "iso2": "BO",
@@ -1280,7 +1358,8 @@
     "Bolivia",
     "Bolivian",
     "Sucre"
-   ]
+   ],
+   "areaKm2": 1098581
   },
   {
    "iso2": "TN",
@@ -1294,7 +1373,8 @@
     "Tunisia",
     "Tunisian",
     "Tunis"
-   ]
+   ],
+   "areaKm2": 163610
   },
   {
    "iso2": "SS",
@@ -1309,7 +1389,8 @@
     "Sudan del sud",
     "South Sudanese",
     "Juba"
-   ]
+   ],
+   "areaKm2": 619745
   },
   {
    "iso2": "BE",
@@ -1325,7 +1406,8 @@
     "Belgian",
     "Brussels",
     "Belgians"
-   ]
+   ],
+   "areaKm2": 30528
   },
   {
    "iso2": "HT",
@@ -1339,7 +1421,8 @@
     "Haiti",
     "Haitian",
     "Port-au-Prince"
-   ]
+   ],
+   "areaKm2": 27750
   },
   {
    "iso2": "JO",
@@ -1363,7 +1446,8 @@
     "Jim Jordan",
     "Jordan Peterson",
     "Air Jordan"
-   ]
+   ],
+   "areaKm2": 89342
   },
   {
    "iso2": "DO",
@@ -1378,7 +1462,8 @@
     "Repubblica Dominicana",
     "Dominican",
     "Santo Domingo"
-   ]
+   ],
+   "areaKm2": 48671
   },
   {
    "iso2": "AE",
@@ -1396,7 +1481,8 @@
     "UAE",
     "Emirates",
     "Dubai"
-   ]
+   ],
+   "areaKm2": 83600
   },
   {
    "iso2": "HN",
@@ -1410,7 +1496,8 @@
     "Honduras",
     "Honduran",
     "Tegucigalpa"
-   ]
+   ],
+   "areaKm2": 112492
   },
   {
    "iso2": "CU",
@@ -1425,7 +1512,8 @@
     "Cuban",
     "Havana"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 109884
   },
   {
    "iso2": "CZ",
@@ -1441,7 +1529,8 @@
     "Cechia",
     "Czech",
     "Prague"
-   ]
+   ],
+   "areaKm2": 78865
   },
   {
    "iso2": "PT",
@@ -1456,7 +1545,8 @@
     "Portogallo",
     "Portuguese",
     "Lisbon"
-   ]
+   ],
+   "areaKm2": 92090
   },
   {
    "iso2": "TJ",
@@ -1471,7 +1561,8 @@
     "Tagikistan",
     "Tadzhik",
     "Dushanbe"
-   ]
+   ],
+   "areaKm2": 143100
   },
   {
    "iso2": "PG",
@@ -1486,7 +1577,8 @@
     "Papua Nuova Guinea",
     "Papua New Guinean",
     "Port Moresby"
-   ]
+   ],
+   "areaKm2": 462840
   },
   {
    "iso2": "SE",
@@ -1501,7 +1593,8 @@
     "Svezia",
     "Swedish",
     "Stockholm"
-   ]
+   ],
+   "areaKm2": 450295
   },
   {
    "iso2": "GR",
@@ -1516,7 +1609,8 @@
     "Grecia",
     "Greek",
     "Athens"
-   ]
+   ],
+   "areaKm2": 131990
   },
   {
    "iso2": "AZ",
@@ -1530,7 +1624,8 @@
     "Azerbaijan",
     "Azerbaijani",
     "Baku"
-   ]
+   ],
+   "areaKm2": 86600
   },
   {
    "iso2": "IL",
@@ -1551,7 +1646,8 @@
     "Netanyahu",
     "israeliano",
     "israeliani"
-   ]
+   ],
+   "areaKm2": 20770
   },
   {
    "iso2": "HU",
@@ -1566,7 +1662,8 @@
     "Ungheria",
     "Hungarian",
     "Budapest"
-   ]
+   ],
+   "areaKm2": 93028
   },
   {
    "iso2": "AT",
@@ -1580,7 +1677,8 @@
     "Austria",
     "Austrian",
     "Vienna"
-   ]
+   ],
+   "areaKm2": 83871
   },
   {
    "iso2": "CH",
@@ -1598,7 +1696,8 @@
     "Zurich",
     "Geneva"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 41284
   },
   {
    "iso2": "BY",
@@ -1613,7 +1712,8 @@
     "Bielorussia",
     "Belarusian",
     "Minsk"
-   ]
+   ],
+   "areaKm2": 207600
   },
   {
    "iso2": "SL",
@@ -1627,7 +1727,8 @@
     "Sierra Leone",
     "Sierra Leonean",
     "Freetown"
-   ]
+   ],
+   "areaKm2": 71740
   },
   {
    "iso2": "TG",
@@ -1641,7 +1742,8 @@
     "Togo",
     "Togolese",
     "Lomé"
-   ]
+   ],
+   "areaKm2": 56785
   },
   {
    "iso2": "LA",
@@ -1656,7 +1758,8 @@
     "Laotian",
     "Vientiane"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 236800
   },
   {
    "iso2": "TM",
@@ -1670,7 +1773,8 @@
     "Turkmenistan",
     "Turkmen",
     "Ashgabat"
-   ]
+   ],
+   "areaKm2": 488100
   },
   {
    "iso2": "HK",
@@ -1684,7 +1788,8 @@
     "Hong Kong",
     "Hong Konger",
     "City of Victoria"
-   ]
+   ],
+   "areaKm2": 1104
   },
   {
    "iso2": "LY",
@@ -1699,7 +1804,8 @@
     "Libia",
     "Libyan",
     "Tripoli"
-   ]
+   ],
+   "areaKm2": 1759540
   },
   {
    "iso2": "KG",
@@ -1714,7 +1820,8 @@
     "Kirghizistan",
     "Kirghiz",
     "Bishkek"
-   ]
+   ],
+   "areaKm2": 199951
   },
   {
    "iso2": "PY",
@@ -1728,7 +1835,8 @@
     "Paraguay",
     "Paraguayan",
     "Asunción"
-   ]
+   ],
+   "areaKm2": 406752
   },
   {
    "iso2": "NI",
@@ -1742,7 +1850,8 @@
     "Nicaragua",
     "Nicaraguan",
     "Managua"
-   ]
+   ],
+   "areaKm2": 130373
   },
   {
    "iso2": "RS",
@@ -1758,7 +1867,8 @@
     "Belgrade",
     "Serb",
     "Serbs"
-   ]
+   ],
+   "areaKm2": 88361
   },
   {
    "iso2": "CG",
@@ -1777,7 +1887,8 @@
     "DR Congo",
     "DRC",
     "Democratic Republic"
-   ]
+   ],
+   "areaKm2": 342000
   },
   {
    "iso2": "BG",
@@ -1791,7 +1902,8 @@
     "Bulgaria",
     "Bulgarian",
     "Sofia"
-   ]
+   ],
+   "areaKm2": 110879
   },
   {
    "iso2": "SV",
@@ -1805,7 +1917,8 @@
     "El Salvador",
     "Salvadoran",
     "San Salvador"
-   ]
+   ],
+   "areaKm2": 21041
   },
   {
    "iso2": "SG",
@@ -1818,7 +1931,8 @@
    "aliases": [
     "Singapore",
     "Singaporean"
-   ]
+   ],
+   "areaKm2": 710
   },
   {
    "iso2": "DK",
@@ -1835,7 +1949,8 @@
     "Copenhagen",
     "Danes"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 43094
   },
   {
    "iso2": "LB",
@@ -1854,7 +1969,8 @@
    ],
    "notWhen": [
     "Lebanon, Pennsylvania"
-   ]
+   ],
+   "areaKm2": 10452
   },
   {
    "iso2": "LR",
@@ -1868,7 +1984,8 @@
     "Liberia",
     "Liberian",
     "Monrovia"
-   ]
+   ],
+   "areaKm2": 111369
   },
   {
    "iso2": "FI",
@@ -1884,7 +2001,8 @@
     "Finnish",
     "Helsinki"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 338424
   },
   {
    "iso2": "NO",
@@ -1899,7 +2017,8 @@
     "Norvegia",
     "Norwegian",
     "Oslo"
-   ]
+   ],
+   "areaKm2": 323802
   },
   {
    "iso2": "CF",
@@ -1914,7 +2033,8 @@
     "Repubblica Centrafricana",
     "Central African",
     "Bangui"
-   ]
+   ],
+   "areaKm2": 622984
   },
   {
    "iso2": "OM",
@@ -1930,7 +2050,8 @@
     "Omani",
     "Muscat"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 309500
   },
   {
    "iso2": "IE",
@@ -1949,7 +2070,8 @@
    "notWhen": [
     "Northern Ireland",
     "Irlanda del Nord"
-   ]
+   ],
+   "areaKm2": 70273
   },
   {
    "iso2": "SK",
@@ -1964,7 +2086,8 @@
     "Slovacchia",
     "Slovak",
     "Bratislava"
-   ]
+   ],
+   "areaKm2": 49037
   },
   {
    "iso2": "PS",
@@ -1986,7 +2109,8 @@
     "Cisgiordania",
     "palestinese",
     "palestinesi"
-   ]
+   ],
+   "areaKm2": 6220
   },
   {
    "iso2": "NZ",
@@ -2002,7 +2126,8 @@
     "New Zealander",
     "Wellington",
     "New Zealanders"
-   ]
+   ],
+   "areaKm2": 270467
   },
   {
    "iso2": "MR",
@@ -2016,7 +2141,8 @@
     "Mauritania",
     "Mauritanian",
     "Nouakchott"
-   ]
+   ],
+   "areaKm2": 1030700
   },
   {
    "iso2": "CR",
@@ -2029,7 +2155,8 @@
    "aliases": [
     "Costa Rica",
     "Costa Rican"
-   ]
+   ],
+   "areaKm2": 51100
   },
   {
    "iso2": "KW",
@@ -2043,7 +2170,8 @@
     "Kuwait",
     "Kuwaiti",
     "Kuwait City"
-   ]
+   ],
+   "areaKm2": 17818
   },
   {
    "iso2": "PA",
@@ -2060,7 +2188,8 @@
    ],
    "notWhen": [
     "Panama hat"
-   ]
+   ],
+   "areaKm2": 75417
   },
   {
    "iso2": "GE",
@@ -2083,7 +2212,8 @@
     "Georgia Tech",
     "Georgia Senate",
     "Marjorie Taylor"
-   ]
+   ],
+   "areaKm2": 69700
   },
   {
    "iso2": "HR",
@@ -2098,7 +2228,8 @@
     "Croazia",
     "Croatian",
     "Zagreb"
-   ]
+   ],
+   "areaKm2": 56594
   },
   {
    "iso2": "ER",
@@ -2112,7 +2243,8 @@
     "Eritrea",
     "Eritrean",
     "Asmara"
-   ]
+   ],
+   "areaKm2": 117600
   },
   {
    "iso2": "MN",
@@ -2126,7 +2258,8 @@
     "Mongolia",
     "Mongolian",
     "Ulan Bator"
-   ]
+   ],
+   "areaKm2": 1564110
   },
   {
    "iso2": "UY",
@@ -2140,7 +2273,8 @@
     "Uruguay",
     "Uruguayan",
     "Montevideo"
-   ]
+   ],
+   "areaKm2": 181034
   },
   {
    "iso2": "PR",
@@ -2155,7 +2289,8 @@
     "Porto Rico",
     "Puerto Rican",
     "San Juan"
-   ]
+   ],
+   "areaKm2": 8870
   },
   {
    "iso2": "BA",
@@ -2171,7 +2306,8 @@
     "Bosnian",
     "Herzegovinian",
     "Sarajevo"
-   ]
+   ],
+   "areaKm2": 51209
   },
   {
    "iso2": "NA",
@@ -2185,7 +2321,8 @@
     "Namibia",
     "Namibian",
     "Windhoek"
-   ]
+   ],
+   "areaKm2": 825615
   },
   {
    "iso2": "AM",
@@ -2199,7 +2336,8 @@
     "Armenia",
     "Armenian",
     "Yerevan"
-   ]
+   ],
+   "areaKm2": 29743
   },
   {
    "iso2": "QA",
@@ -2213,7 +2351,8 @@
     "Qatar",
     "Qatari",
     "Doha"
-   ]
+   ],
+   "areaKm2": 11586
   },
   {
    "iso2": "LT",
@@ -2228,7 +2367,8 @@
     "Lituania",
     "Lithuanian",
     "Vilnius"
-   ]
+   ],
+   "areaKm2": 65300
   },
   {
    "iso2": "JM",
@@ -2242,7 +2382,8 @@
     "Jamaica",
     "Giamaica",
     "Jamaican"
-   ]
+   ],
+   "areaKm2": 10991
   },
   {
    "iso2": "GM",
@@ -2255,7 +2396,8 @@
    "aliases": [
     "Gambia",
     "Gambian"
-   ]
+   ],
+   "areaKm2": 10689
   },
   {
    "iso2": "GA",
@@ -2269,7 +2411,8 @@
     "Gabon",
     "Gabonese",
     "Libreville"
-   ]
+   ],
+   "areaKm2": 267668
   },
   {
    "iso2": "BW",
@@ -2283,7 +2426,8 @@
     "Botswana",
     "Motswana",
     "Gaborone"
-   ]
+   ],
+   "areaKm2": 582000
   },
   {
    "iso2": "LS",
@@ -2297,7 +2441,8 @@
     "Lesotho",
     "Mosotho",
     "Maseru"
-   ]
+   ],
+   "areaKm2": 30355
   },
   {
    "iso2": "MD",
@@ -2312,7 +2457,8 @@
     "Moldavia",
     "Moldovan",
     "Chișinău"
-   ]
+   ],
+   "areaKm2": 33846
   },
   {
    "iso2": "AL",
@@ -2326,7 +2472,8 @@
     "Albania",
     "Albanian",
     "Tirana"
-   ]
+   ],
+   "areaKm2": 28748
   },
   {
    "iso2": "GW",
@@ -2340,7 +2487,8 @@
     "Guinea-Bissau",
     "Guinea-Bissauan",
     "Bissau"
-   ]
+   ],
+   "areaKm2": 36125
   },
   {
    "iso2": "SI",
@@ -2354,7 +2502,8 @@
     "Slovenia",
     "Slovene",
     "Ljubljana"
-   ]
+   ],
+   "areaKm2": 20273
   },
   {
    "iso2": "GQ",
@@ -2369,7 +2518,8 @@
     "Guinea Equatoriale",
     "Equatorial Guinean",
     "Malabo"
-   ]
+   ],
+   "areaKm2": 28051
   },
   {
    "iso2": "LV",
@@ -2384,7 +2534,8 @@
     "Lettonia",
     "Latvian",
     "Riga"
-   ]
+   ],
+   "areaKm2": 64559
   },
   {
    "iso2": "MK",
@@ -2399,7 +2550,8 @@
     "Macedonia del Nord",
     "Macedonian",
     "Skopje"
-   ]
+   ],
+   "areaKm2": 25713
   },
   {
    "iso2": "BH",
@@ -2414,7 +2566,8 @@
     "Bahrein",
     "Bahraini",
     "Manama"
-   ]
+   ],
+   "areaKm2": 765
   },
   {
    "iso2": "XK",
@@ -2428,7 +2581,8 @@
     "Kosovo",
     "Kosovar",
     "Pristina"
-   ]
+   ],
+   "areaKm2": 10908
   },
   {
    "iso2": "TL",
@@ -2444,7 +2598,8 @@
     "Timor Est",
     "East Timorese",
     "Dili"
-   ]
+   ],
+   "areaKm2": 14874
   },
   {
    "iso2": "CY",
@@ -2459,7 +2614,8 @@
     "Cipro",
     "Cypriot",
     "Nicosia"
-   ]
+   ],
+   "areaKm2": 9251
   },
   {
    "iso2": "TT",
@@ -2474,7 +2630,8 @@
     "Trinidad e Tobago",
     "Trinidadian",
     "Port of Spain"
-   ]
+   ],
+   "areaKm2": 5130
   },
   {
    "iso2": "EE",
@@ -2488,7 +2645,8 @@
     "Estonia",
     "Estonian",
     "Tallinn"
-   ]
+   ],
+   "areaKm2": 45227
   },
   {
    "iso2": "SZ",
@@ -2503,7 +2661,8 @@
     "Swaziland",
     "Swazi",
     "Lobamba"
-   ]
+   ],
+   "areaKm2": 17364
   },
   {
    "iso2": "MU",
@@ -2516,7 +2675,8 @@
    "aliases": [
     "Mauritius",
     "Mauritian"
-   ]
+   ],
+   "areaKm2": 2040
   },
   {
    "iso2": "DJ",
@@ -2529,7 +2689,8 @@
    "aliases": [
     "Djibouti",
     "Gibuti"
-   ]
+   ],
+   "areaKm2": 23200
   },
   {
    "iso2": "FJ",
@@ -2543,7 +2704,8 @@
     "Fiji",
     "Figi",
     "Fijian"
-   ]
+   ],
+   "areaKm2": 18272
   },
   {
    "iso2": "KM",
@@ -2557,7 +2719,8 @@
     "Comoros",
     "Comore",
     "Comoran"
-   ]
+   ],
+   "areaKm2": 1862
   },
   {
    "iso2": "SB",
@@ -2572,7 +2735,8 @@
     "Isole Salomone",
     "Solomon Islander",
     "Honiara"
-   ]
+   ],
+   "areaKm2": 28896
   },
   {
    "iso2": "GY",
@@ -2585,7 +2749,8 @@
    "aliases": [
     "Guyana",
     "Guyanese"
-   ]
+   ],
+   "areaKm2": 214969
   },
   {
    "iso2": "BT",
@@ -2599,7 +2764,8 @@
     "Bhutan",
     "Bhutanese",
     "Thimphu"
-   ]
+   ],
+   "areaKm2": 38394
   },
   {
    "iso2": "LU",
@@ -2613,7 +2779,8 @@
     "Luxembourg",
     "Lussemburgo",
     "Luxembourger"
-   ]
+   ],
+   "areaKm2": 2586
   },
   {
    "iso2": "MO",
@@ -2627,7 +2794,8 @@
     "Macau",
     "Macao",
     "Macanese"
-   ]
+   ],
+   "areaKm2": 30
   },
   {
    "iso2": "SR",
@@ -2641,7 +2809,8 @@
     "Suriname",
     "Surinamer",
     "Paramaribo"
-   ]
+   ],
+   "areaKm2": 163820
   },
   {
    "iso2": "ME",
@@ -2655,7 +2824,8 @@
     "Montenegro",
     "Montenegrin",
     "Podgorica"
-   ]
+   ],
+   "areaKm2": 13812
   },
   {
    "iso2": "MT",
@@ -2668,7 +2838,8 @@
    "aliases": [
     "Malta",
     "Maltese"
-   ]
+   ],
+   "areaKm2": 316
   },
   {
    "iso2": "MV",
@@ -2683,7 +2854,8 @@
     "Maldive",
     "Maldivan",
     "Malé"
-   ]
+   ],
+   "areaKm2": 300
   },
   {
    "iso2": "CV",
@@ -2697,7 +2869,8 @@
     "Cape Verde",
     "Capo Verde",
     "Cape Verdian"
-   ]
+   ],
+   "areaKm2": 4033
   },
   {
    "iso2": "BN",
@@ -2711,7 +2884,8 @@
     "Brunei",
     "Bruneian",
     "Bandar Seri Begawan"
-   ]
+   ],
+   "areaKm2": 5765
   },
   {
    "iso2": "BZ",
@@ -2725,7 +2899,8 @@
     "Belize",
     "Belizean",
     "Belmopan"
-   ]
+   ],
+   "areaKm2": 22966
   },
   {
    "iso2": "BS",
@@ -2738,7 +2913,8 @@
    "aliases": [
     "Bahamas",
     "Bahamian"
-   ]
+   ],
+   "areaKm2": 13943
   },
   {
    "iso2": "IS",
@@ -2753,7 +2929,8 @@
     "Islanda",
     "Icelander",
     "Reykjavik"
-   ]
+   ],
+   "areaKm2": 103000
   },
   {
    "iso2": "VU",
@@ -2767,7 +2944,8 @@
     "Vanuatu",
     "Ni-Vanuatu",
     "Port Vila"
-   ]
+   ],
+   "areaKm2": 12189
   },
   {
    "iso2": "NC",
@@ -2782,7 +2960,8 @@
     "Nuova Caledonia",
     "New Caledonian",
     "Nouméa"
-   ]
+   ],
+   "areaKm2": 18575
   },
   {
    "iso2": "BB",
@@ -2796,7 +2975,8 @@
     "Barbados",
     "Barbadian",
     "Bridgetown"
-   ]
+   ],
+   "areaKm2": 430
   },
   {
    "iso2": "PF",
@@ -2811,7 +2991,8 @@
     "Polinesia Francese",
     "French Polynesian",
     "Papeetē"
-   ]
+   ],
+   "areaKm2": 4167
   },
   {
    "iso2": "ST",
@@ -2826,7 +3007,8 @@
     "São Tomé e Príncipe",
     "Sao Tomean",
     "São Tomé"
-   ]
+   ],
+   "areaKm2": 964
   },
   {
    "iso2": "WS",
@@ -2842,7 +3024,8 @@
    ],
    "notWhen": [
     "American Samoa"
-   ]
+   ],
+   "areaKm2": 2842
   },
   {
    "iso2": "LC",
@@ -2856,7 +3039,8 @@
     "Saint Lucia",
     "Santa Lucia",
     "Saint Lucian"
-   ]
+   ],
+   "areaKm2": 616
   },
   {
    "iso2": "GU",
@@ -2870,7 +3054,8 @@
     "Guam",
     "Guamanian",
     "Hagåtña"
-   ]
+   ],
+   "areaKm2": 549
   },
   {
    "iso2": "CW",
@@ -2884,7 +3069,8 @@
     "Curaçao",
     "Curaçaoan",
     "Willemstad"
-   ]
+   ],
+   "areaKm2": 444
   },
   {
    "iso2": "KI",
@@ -2898,7 +3084,8 @@
     "Kiribati",
     "I-Kiribati",
     "South Tarawa"
-   ]
+   ],
+   "areaKm2": 811
   },
   {
    "iso2": "SC",
@@ -2911,7 +3098,8 @@
    "aliases": [
     "Seychelles",
     "Seychellois"
-   ]
+   ],
+   "areaKm2": 452
   },
   {
    "iso2": "GD",
@@ -2924,7 +3112,8 @@
    "aliases": [
     "Grenada",
     "Grenadian"
-   ]
+   ],
+   "areaKm2": 344
   },
   {
    "iso2": "FM",
@@ -2938,7 +3127,8 @@
     "Micronesia",
     "Micronesian",
     "Palikir"
-   ]
+   ],
+   "areaKm2": 702
   },
   {
    "iso2": "AW",
@@ -2952,7 +3142,8 @@
     "Aruba",
     "Aruban",
     "Oranjestad"
-   ]
+   ],
+   "areaKm2": 180
   },
   {
    "iso2": "VI",
@@ -2966,7 +3157,8 @@
     "United States Virgin Islands",
     "Isole Vergini americane",
     "Charlotte Amalie"
-   ]
+   ],
+   "areaKm2": 347
   },
   {
    "iso2": "TO",
@@ -2981,7 +3173,8 @@
     "Tongan",
     "Nuku'alofa"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 747
   },
   {
    "iso2": "VC",
@@ -2996,7 +3189,8 @@
     "Saint Vincent e Grenadine",
     "Saint Vincentian",
     "Kingstown"
-   ]
+   ],
+   "areaKm2": 389
   },
   {
    "iso2": "AG",
@@ -3012,7 +3206,8 @@
     "Antiguan",
     "Barbudan",
     "Saint John's"
-   ]
+   ],
+   "areaKm2": 442
   },
   {
    "iso2": "IM",
@@ -3026,7 +3221,8 @@
     "Isle of Man",
     "Isola di Man",
     "Manx"
-   ]
+   ],
+   "areaKm2": 572
   },
   {
    "iso2": "AD",
@@ -3040,7 +3236,8 @@
     "Andorra",
     "Andorran",
     "Andorra la Vella"
-   ]
+   ],
+   "areaKm2": 468
   },
   {
    "iso2": "KY",
@@ -3055,7 +3252,8 @@
     "Isole Cayman",
     "Caymanian",
     "George Town"
-   ]
+   ],
+   "areaKm2": 264
   },
   {
    "iso2": "DM",
@@ -3072,7 +3270,8 @@
    "notWhen": [
     "Dominican Republic",
     "Repubblica Dominicana"
-   ]
+   ],
+   "areaKm2": 751
   },
   {
    "iso2": "BM",
@@ -3085,7 +3284,8 @@
    "aliases": [
     "Bermuda",
     "Bermudian"
-   ]
+   ],
+   "areaKm2": 54
   },
   {
    "iso2": "GL",
@@ -3100,7 +3300,8 @@
     "Groenlandia",
     "Greenlandic",
     "Nuuk"
-   ]
+   ],
+   "areaKm2": 2166086
   },
   {
    "iso2": "FO",
@@ -3115,7 +3316,8 @@
     "Isole Far Oer",
     "Faroese",
     "Tórshavn"
-   ]
+   ],
+   "areaKm2": 1393
   },
   {
    "iso2": "KN",
@@ -3131,7 +3333,8 @@
     "Kittitian",
     "Nevisian",
     "Basseterre"
-   ]
+   ],
+   "areaKm2": 261
   },
   {
    "iso2": "TC",
@@ -3146,7 +3349,8 @@
     "Isole Turks e Caicos",
     "Turks and Caicos Islander",
     "Cockburn Town"
-   ]
+   ],
+   "areaKm2": 948
   },
   {
    "iso2": "AS",
@@ -3160,7 +3364,8 @@
     "American Samoa",
     "Samoa Americane",
     "Pago Pago"
-   ]
+   ],
+   "areaKm2": 199
   },
   {
    "iso2": "SX",
@@ -3174,7 +3379,8 @@
     "Sint Maarten",
     "St. Maartener",
     "Philipsburg"
-   ]
+   ],
+   "areaKm2": 34
   },
   {
    "iso2": "MP",
@@ -3188,7 +3394,8 @@
     "Northern Mariana Islands",
     "Isole Marianne Settentrionali",
     "Saipan"
-   ]
+   ],
+   "areaKm2": 464
   },
   {
    "iso2": "LI",
@@ -3202,7 +3409,8 @@
     "Liechtenstein",
     "Liechtensteiner",
     "Vaduz"
-   ]
+   ],
+   "areaKm2": 160
   },
   {
    "iso2": "GI",
@@ -3215,7 +3423,8 @@
    "aliases": [
     "Gibraltar",
     "Gibilterra"
-   ]
+   ],
+   "areaKm2": 6
   },
   {
    "iso2": "VG",
@@ -3230,7 +3439,8 @@
     "Isole Vergini Britanniche",
     "Virgin Islander",
     "Road Town"
-   ]
+   ],
+   "areaKm2": 151
   },
   {
    "iso2": "MC",
@@ -3245,7 +3455,8 @@
     "Principato di Monaco",
     "Monegasque"
    ],
-   "caseSensitive": true
+   "caseSensitive": true,
+   "areaKm2": 2
   },
   {
    "iso2": "MH",
@@ -3260,7 +3471,8 @@
     "Isole Marshall",
     "Marshallese",
     "Majuro"
-   ]
+   ],
+   "areaKm2": 181
   },
   {
    "iso2": "SM",
@@ -3274,7 +3486,8 @@
     "San Marino",
     "Sammarinese",
     "City of San Marino"
-   ]
+   ],
+   "areaKm2": 61
   },
   {
    "iso2": "MF",
@@ -3287,7 +3500,8 @@
    "aliases": [
     "Saint Martin",
     "Marigot"
-   ]
+   ],
+   "areaKm2": 53
   },
   {
    "iso2": "PW",
@@ -3301,7 +3515,8 @@
     "Palau",
     "Palauan",
     "Ngerulmud"
-   ]
+   ],
+   "areaKm2": 459
   },
   {
    "iso2": "NR",
@@ -3315,7 +3530,8 @@
     "Nauru",
     "Nauruan",
     "Yaren"
-   ]
+   ],
+   "areaKm2": 21
   },
   {
    "iso2": "TV",
@@ -3329,7 +3545,8 @@
     "Tuvalu",
     "Tuvaluan",
     "Funafuti"
-   ]
+   ],
+   "areaKm2": 26
   },
   {
    "iso2": "VA",
@@ -3347,7 +3564,8 @@
     "Vaticano",
     "Papa Leone",
     "Holy See"
-   ]
+   ],
+   "areaKm2": 0.44
   }
  ]
 }

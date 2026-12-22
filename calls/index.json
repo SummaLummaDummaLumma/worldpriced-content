@@ -3,7 +3,7 @@
  "calls": [
   {
    "id": "milleproroghe-2027-keeps-freeze",
-   "question": "Will the final decree keep the freeze on fines?",
+   "question": "Will Italy’s final decree keep the freeze on traffic fines?",
    "options": [
     "Yes",
     "No"
@@ -18,7 +18,7 @@
   },
   {
    "id": "iran-strike-date-2026-12-22",
-   "question": "Will they announce a date for a new strike on Iran?",
+   "question": "Will Donald Trump and Gadi Eisenkot announce a date for a new strike on Iran?",
    "options": [
     "Yes",
     "No"
@@ -33,7 +33,7 @@
   },
   {
    "id": "christmas-truce-holds-2026",
-   "question": "Will both armies say the Christmas pause was respected?",
+   "question": "Will Russia and Ukraine both say the Christmas pause was respected?",
    "options": [
     "Yes",
     "No"
@@ -48,7 +48,7 @@
   },
   {
    "id": "it-budget-2027-by-31-dec",
-   "question": "Will the Senate pass the budget by 31 December?",
+   "question": "Will Italy’s Senate pass the budget by 31 December?",
    "options": [
     "Yes",
     "No"
@@ -63,7 +63,7 @@
   },
   {
    "id": "chip-bill-signed-by-2027-01-03",
-   "question": "Will Donald Trump sign the chip bill by 3 January?",
+   "question": "Will Donald Trump sign the chip export bill by 3 January?",
    "options": [
     "Yes",
     "No"
@@ -78,7 +78,7 @@
   },
   {
    "id": "ttf-above-68-on-2027-01-15",
-   "question": "Will gas cost more on 15 January than it does today?",
+   "question": "Will European gas cost more on 15 January than the €68.4 of 22 December?",
    "options": [
     "Yes",
     "No"
@@ -93,7 +93,7 @@
   },
   {
    "id": "serbia-baric-cause-by-jan-31",
-   "question": "Will Serbia officially name a cause by the end of January?",
+   "question": "Will Serbia officially name a cause for the Barič blast by the end of January?",
    "options": [
     "Yes",
     "No"
@@ -138,5 +138,5 @@
    "askedAt": "2026-12-21T20:34:00Z"
   }
  ],
- "updatedAt": "2026-12-22T05:45:00Z"
+ "updatedAt": "2026-12-22T06:04:00Z"
 }
