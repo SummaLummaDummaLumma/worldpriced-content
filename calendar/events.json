@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-22T10:20:00Z",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -66,6 +66,25 @@
     {
      "title": "InvestireOggi: la manovra 2027 allarga il secondo scaglione a 55.000 euro",
      "url": "https://www.investireoggi.it/taglio-irpef-la-manovra-2027-allarga-il-secondo-scaglione-a-55000-euro/"
+    }
+   ]
+  },
+  {
+   "id": "eu-russian-lng-ban-2027-01-01",
+   "date": "2027-01-01",
+   "time": null,
+   "tz": "Europe/Brussels",
+   "kind": "energy",
+   "title": "The EU’s ban on Russian liquefied gas takes effect",
+   "place": "Brussels",
+   "whatToWatch": "Whether tankers still reach Zeebrugge, Dunkirk and Bilbao in January, and how fast the stores empty. The Commission may suspend the ban for up to four weeks if supply is seriously threatened.",
+   "walletLink": null,
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en?s=232"
     }
    ]
   },
@@ -397,6 +416,25 @@
     {
      "title": "Federal Reserve: 2027 FOMC meeting schedule (12 November 2026)",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+    }
+   ]
+  },
+  {
+   "id": "it-parliament-ends-2027-10-13",
+   "date": "2027-10-13",
+   "time": null,
+   "tz": "Europe/Rome",
+   "kind": "election",
+   "title": "Italy’s parliament reaches the end of its five years",
+   "place": "Rome",
+   "whatToWatch": "A new one must be elected within 70 days, so by 22 December 2027. The president can dissolve parliament earlier, and a spring vote is being discussed.",
+   "walletLink": null,
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "Pagella Politica: Non è ancora chiaro quando si voterà alle prossime elezioni politiche (8 September 2026)",
+     "url": "https://pagellapolitica.it/articoli/data-incerta-elezioni-politiche-2027"
     }
    ]
   },
