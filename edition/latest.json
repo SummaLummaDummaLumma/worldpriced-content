@@ -1,87 +1,89 @@
 {
  "v": 1,
- "slot": "evening",
+ "slot": "morning",
  "altitudes": {
   "home": [
-   "houthi-saudi-gas-plant-oil-93",
-   "italy-budget-2027-confidence",
-   "istat-producer-prices-november-2026",
+   "eisenkot-trump-iran-hormuz",
+   "nvidia-rating-cut-sp-december-2026",
    "centre-left-programme-wealth-tax-2027",
-   "parma-wizz-air-chisinau-2027"
+   "parma-vicofertile-railway-156-million"
   ],
   "city": [
-   "parma-wizz-air-chisinau-2027"
+   "parma-vicofertile-railway-156-million"
   ],
   "country": [
-   "italy-budget-2027-confidence",
-   "centre-left-programme-wealth-tax-2027",
-   "istat-producer-prices-november-2026",
-   "milleproroghe-2027-fines-id-cards"
+   "italy-eurofighters-ukraine-denial",
+   "centre-left-programme-wealth-tax-2027"
   ],
   "europe": [
-   "eu-ukraine-loan-9-8-billion"
+   "us-ukraine-guarantee-europe-russia-deal"
   ],
   "world": [
-   "houthi-saudi-gas-plant-oil-93",
    "eisenkot-trump-iran-hormuz",
-   "congo-sange-uvira-kabila-rebels",
-   "us-consumer-confidence-december-2026"
+   "nvidia-rating-cut-sp-december-2026",
+   "clint-eastwood-dies-96"
   ]
  },
  "weather": {
-  "level": "heavy",
-  "text": "A heavy evening. Missiles on both sides of Arabia, and a meeting in Florida that starts at bedtime."
+  "level": "normal",
+  "text": "Calmer than feared. No strike on Iran for now, and a quarrel with America over who protects Ukraine."
  },
  "ahead": [
   {
-   "at": "2026-12-22T22:00:00Z",
-   "label": "Tonight, 23:00",
-   "text": "Gadi Eisenkot and Donald Trump meet at Mar a Lago, first alone, then with their advisers.",
-   "storyId": "eisenkot-trump-iran-hormuz"
-  },
-  {
    "at": null,
-   "label": "Wednesday",
+   "label": "Today",
    "text": "The ECB’s new deposit rate, 2.75%, takes effect.",
    "storyId": "ecb-lagarde-hernandez-de-cos"
   },
   {
+   "at": "2026-12-23T09:00:00Z",
+   "label": "10:00",
+   "text": "Istat publishes Italy’s trade with countries outside the EU in November.",
+   "storyId": null
+  },
+  {
    "at": "2026-12-23T11:00:00Z",
-   "label": "Wednesday, 12:00",
+   "label": "12:00",
    "text": "Parma’s permit office closes early. Permits to drive and park in the centre must be renewed by 31 December.",
    "storyId": null
   },
   {
+   "at": "2026-12-23T15:30:00Z",
+   "label": "16:30",
+   "text": "America publishes its weekly oil stocks, the next number that can move the price of oil.",
+   "storyId": "eisenkot-trump-iran-hormuz"
+  },
+  {
    "at": null,
    "label": "Thursday",
-   "text": "The first Christmas pause between Russia and Ukraine is due to begin.",
+   "text": "The first of three holiday pauses between Russia and Ukraine is due to begin.",
    "storyId": "ukraine-christmas-truce-crimea-bridge"
   }
  ],
- "longread": "2026-12-22-black-sea-other-strait",
+ "longread": "2026-12-23-nvidia-guarantees-the-rent",
  "better": {
-  "text": "Eight more countries got rid of trachoma in 2026, an infection that can blind. Chile became the first country in the Americas to be free of leprosy.",
+  "text": "Russia and Ukraine swapped 2,004 prisoners on 15 and 16 December, the biggest exchange of the war. Each side got 1,002 people back before the holidays.",
   "asOf": "2026-12-16",
   "source": {
-   "title": "World Health Organization, in Xinhua and The Star",
-   "url": "https://www.thestar.com.my/news/world/2026/12/17/who-reports-strong-2026-health-gains-despite-persistent-crises"
+   "title": "Anadolu",
+   "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
   }
  },
  "table": {
-  "question": "If petrol rose by 10 cents tomorrow, what would we give up first?",
-  "storyId": "houthi-saudi-gas-plant-oil-93"
+  "question": "With €156m to spend on Parma, what would we do first?",
+  "storyId": "parma-vicofertile-railway-156-million"
  },
- "chair": "it-1992-07-10",
+ "chair": "ecb-2008-07-03",
  "lines": [
   {
    "good": "petrol",
    "status": "watch",
-   "origin": "SA",
-   "text": "Saudi Arabia sold Italy 5.8% of its crude in 2025. The Houthis claim new strikes on its oil and gas sites; exports from the Gulf have held up so far.",
-   "storyId": "houthi-saudi-gas-plant-oil-93",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. A tanker was hit at Basra this week, and nobody was hurt.",
+   "storyId": "eisenkot-trump-iran-hormuz",
    "source": {
-    "title": "Reuters, in The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-919017"
+    "title": "Global Oil Shock, 22 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
    }
   },
   {
@@ -96,25 +98,22 @@
    }
   }
  ],
- "date": "2026-12-22",
- "next": {
-  "slot": "morning",
-  "at": "2026-12-23T05:00:00Z"
- },
- "game": "games/2026-12-22.json",
- "id": "2026-12-22-evening",
- "publishedAt": "2026-12-22T16:16:00Z",
- "updatedAt": "2026-12-22T22:04:00Z",
+ "date": "2026-12-23",
+ "id": "2026-12-23-morning",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "stories": [
-  "houthi-saudi-gas-plant-oil-93",
-  "italy-budget-2027-confidence",
-  "istat-producer-prices-november-2026",
-  "centre-left-programme-wealth-tax-2027",
-  "parma-wizz-air-chisinau-2027",
-  "milleproroghe-2027-fines-id-cards",
-  "eu-ukraine-loan-9-8-billion",
   "eisenkot-trump-iran-hormuz",
-  "congo-sange-uvira-kabila-rebels",
-  "us-consumer-confidence-december-2026"
- ]
+  "nvidia-rating-cut-sp-december-2026",
+  "centre-left-programme-wealth-tax-2027",
+  "parma-vicofertile-railway-156-million",
+  "italy-eurofighters-ukraine-denial",
+  "us-ukraine-guarantee-europe-russia-deal",
+  "clint-eastwood-dies-96"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-23T17:30:00Z"
+ },
+ "game": "games/2026-12-23.json"
 }

@@ -1,0 +1,595 @@
+{
+ "id": "us-ukraine-guarantee-europe-russia-deal",
+ "kicker": "Ukraine",
+ "altitude": "europe",
+ "topic": "politics",
+ "countries": [
+  "UA",
+  "RU",
+  "US",
+  "LT",
+  "SE"
+ ],
+ "room": "ukraine-war",
+ "place": {
+  "name": "Brussels",
+  "country": "BE",
+  "lat": 50.846,
+  "lng": 4.352,
+  "tz": "Europe/Brussels"
+ },
+ "headline": "No American guarantee for Ukraine before Europe settles with Russia",
+ "dek": "Jared Kushner says Washington cannot commit itself “in a vacuum”. Many in Europe want it the other way round: first the shooting stops, then the continent is discussed.",
+ "certainty": {
+  "level": "clear",
+  "label": "Mr Kushner’s own words, in writing to Politico",
+  "confirmedBy": [
+   "Kyiv Post",
+   "Meduza",
+   "CBS News"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "What kind of agreement between Europe and Russia would be enough for Washington.",
+   "When the two sides meet again: no date is set.",
+   "Whether Vladimir Putin would accept Europeans at the table."
+  ],
+  "settledBy": "The next round of talks, which has no date yet."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No measurable effect on a household today. What Europe spends on its own defence depends on the answer; we will price it when a budget names a figure."
+ },
+ "gist": [
+  {
+   "t": "Jared Kushner, America’s envoy, says Washington will weigh a guarantee for Ukraine only after Europe and Russia agree on a new framework for the continent’s security.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "He was answering officials from Lithuania and Sweden, who say that cannot be discussed while Russia goes on fighting.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "The first of three holiday pauses begins on Thursday, and the next round of talks has no date.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The quarrel is about the order of things.",
+     "src": []
+    },
+    {
+     "t": "Many European governments want the shooting to stop first and the future of the continent to be discussed afterwards.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Jared Kushner, Donald Trump’s son in law and envoy, wants the discussion first.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Until Europe and Russia agree on a new framework for security, he wrote to Politico, America cannot decide whether to protect Ukraine after the war.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "“A United States security guarantee is a significant and consequential commitment,” he says.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Before weighing one, Washington wants to know what Ukraine and Europe would commit to, and what can be agreed with Russia to calm things down and prevent another war.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "It is ready to take on a commitment, but not “in a vacuum”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Politico read this as an ultimatum; Mr Kushner says the pieces should be worked on in parallel, which is softer.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why one word weighs so much"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Ukraine has held a promise of this kind before.",
+     "src": []
+    },
+    {
+     "t": "In 1994 it agreed to give up the Soviet nuclear weapons on its soil, the third largest stockpile in the world.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "In return America, Britain and Russia signed “assurances”.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "America’s lawyers had chosen that word with care: a “guarantee” could have meant sending soldiers.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Twenty years later Russia took Crimea, and no soldiers came.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The version under discussion now would borrow from Article 5 of NATO’s treaty, European officials say, the clause on collective defence.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What Europe hears"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Many officials fear that a negotiation on Europe’s order would reward Moscow, which wants NATO’s presence in the east rolled back.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Russia “should not dictate anything for us at all”, says Anna Tenje, Sweden’s minister for European affairs.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Nerijus Aleksiejūnas, Lithuania’s envoy to the EU, wants to talk about “a ceasefire and how to stop this war”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The European Commission says talks on Europe’s security can start only once there is a ceasefire, though some officials would accept parallel talks if Moscow showed that it was serious.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Europe is not at the table yet.",
+     "src": []
+    },
+    {
+     "t": "Its team, with the EU, NATO, France, Germany, Britain, Poland and Italy, said on 4 December that it was ready to join “as soon as possible”.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Vladimir Putin has not agreed.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "What is certain is Thursday, when the first of three pauses is due to begin.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A pause is not a ceasefire, and a ceasefire is not a peace.",
+     "src": []
+    },
+    {
+     "t": "This week the two sides of the Atlantic disagree even on which of them comes first.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "order",
+   "text": "America will weigh a guarantee for Ukraine only after {v}",
+   "v": "Europe and Russia agree on security",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "team",
+   "text": "Europe’s team for the talks on Ukraine has {v} members: the EU, NATO and five countries, Italy among them",
+   "v": "seven",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "pauses",
+   "text": "Russia and Ukraine planned {v} pauses in the fighting for the holidays at the end of 2026",
+   "v": "three",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "budapest",
+   "text": "Ukraine gave up the Soviet nuclear weapons on its soil in return for “assurances” signed in {v}",
+   "v": "December 1994",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "America would decide on a guarantee for Ukraine only after Europe and Russia agree on a new framework.",
+   "src": [
+    1
+   ]
+  },
+  "europe": {
+   "text": "The European Commission says talks on the continent’s security can start only once there is a ceasefire.",
+   "src": [
+    1
+   ]
+  },
+  "country": {
+   "text": "Italy is one of the five countries in Europe’s team for the talks.",
+   "src": [
+    1
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Jared Kushner",
+   "role": "America’s envoy",
+   "wants": "A framework between Europe and Russia before any guarantee",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Vladimir Putin",
+   "role": "President of Russia",
+   "wants": "Has not agreed to have Europeans in the talks",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "European Commission",
+   "role": "Speaks for the EU",
+   "wants": "A ceasefire first, then talks on Europe’s security",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Europe discuss its security with Russia before the war in Ukraine stops?",
+  "a": {
+   "title": "Yes, talk now",
+   "text": "A promise is worth little if nobody knows what it would protect.",
+   "points": [
+    "America says it cannot commit itself without knowing the rules it would have to defend.",
+    "Talks held in parallel could shorten the war in Ukraine instead of waiting for it to end.",
+    "If Europe stays away, others may settle its future without it."
+   ]
+  },
+  "b": {
+   "title": "No, ceasefire first",
+   "text": "Nobody redraws a continent under fire.",
+   "points": [
+    "Talking while Russia attacks Ukraine would reward the attack.",
+    "Moscow wants NATO out of the east, so its first demand would be the safety of others.",
+    "Russia broke the rules that already existed, many European officials say; new ones need a silence that holds."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Kyiv Post",
+   "title": "US Will Weigh a Ukraine Security Guarantee Only After Europe and Russia Agree New Framework, Kushner Says",
+   "url": "https://www.kyivpost.com/post/93637",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "CBS News",
+   "title": "Jared Kushner says Europe and Kyiv must make security compromise with Russia, or U.S. won’t guarantee Ukraine’s security",
+   "url": "https://www.cbsnews.com/news/us-ukraine-russia-jared-kushner-europe-kyiv-security/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Meduza",
+   "title": "U.S. tells Europe to reach a new security agreement with Russia or Washington won’t give Ukraine postwar security guarantees, Politico reports",
+   "url": "https://meduza.io/en/news/2026/12/22/u-s-tells-europe-to-reach-a-new-security-agreement-with-russia-or-washington-won-t-give-ukraine-postwar-security-guarantees-politico-reports",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "1994-12-05",
+   "text": "Ukraine signs the Budapest Memorandum and gives up its nuclear weapons",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Europe’s team says it is ready to join the talks",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Mr Kushner watches a large exchange of prisoners in Gomel, Belarus",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "His written answer appears in Politico",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "5 December 1994",
+  "title": "The Budapest Memorandum",
+  "text": [
+   {
+    "t": "Ukraine agreed to give up the third largest stockpile of nuclear weapons in the world.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "t": "America, Britain and Russia promised not to use force against its borders, and called that an assurance.",
+    "src": [
+     4
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Russia annexed Crimea in 2014 and invaded the rest of the country in 2022.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "t": "In 2014 America and Britain answered with aid and sanctions, and ruled out sending troops.",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is a guarantee the same as joining NATO?",
+   "a": [
+    {
+     "t": "No.",
+     "src": []
+    },
+    {
+     "t": "The version under discussion borrows the idea of Article 5, not the membership.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Will the war stop on Thursday?",
+   "a": [
+    {
+     "t": "Only for a few days, if the pause holds.",
+     "src": []
+    },
+    {
+     "t": "It is the first of three, around the holidays.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is Italy at the table?",
+   "a": [
+    {
+     "t": "It is in Europe’s team, with France, Germany, Britain, Poland, the EU and NATO.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Russia has not agreed to let that team in.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Ukraine wants America to promise help if Russia ever attacks again.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "America says Europe and Russia must first agree on how to live side by side.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Many people in Europe say the fighting has to stop before anyone talks about that.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "Seven names are on Europe’s team for the talks.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "On the other side of the table one man, Vladimir Putin, has not agreed to let them sit down.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "question": "Is a promise that waits for the enemy’s consent still a promise?",
+ "follow": {
+  "topic": "ukraine"
+ },
+ "keywords": [
+  "kushner",
+  "security guarantee",
+  "ukraine",
+  "article 5",
+  "tenje",
+  "aleksiejūnas",
+  "budapest memorandum",
+  "witkoff",
+  "kallas",
+  "ceasefire",
+  "nato",
+  "putin"
+ ],
+ "wiki": "Jared_Kushner",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Kyiv Post",
+   "title": "US Will Weigh a Ukraine Security Guarantee Only After Europe and Russia Agree New Framework, Kushner Says",
+   "url": "https://www.kyivpost.com/post/93637",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Meduza, on Politico’s report",
+   "title": "U.S. tells Europe to reach a new security agreement with Russia or Washington won’t give Ukraine postwar security guarantees",
+   "url": "https://meduza.io/en/news/2026/12/22/u-s-tells-europe-to-reach-a-new-security-agreement-with-russia-or-washington-won-t-give-ukraine-postwar-security-guarantees-politico-reports",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "CBS News",
+   "title": "Jared Kushner says Europe and Kyiv must make security compromise with Russia, or U.S. won’t guarantee Ukraine’s security",
+   "url": "https://www.cbsnews.com/news/us-ukraine-russia-jared-kushner-europe-kyiv-security/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Wikipedia",
+   "title": "Budapest Memorandum",
+   "url": "https://en.wikipedia.org/wiki/Budapest_Memorandum",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "readMinutes": 2,
+ "path": "stories/us-ukraine-guarantee-europe-russia-deal.json"
+}

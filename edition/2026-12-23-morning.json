@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "eisenkot-trump-iran-hormuz",
+   "nvidia-rating-cut-sp-december-2026",
+   "centre-left-programme-wealth-tax-2027",
+   "parma-vicofertile-railway-156-million"
+  ],
+  "city": [
+   "parma-vicofertile-railway-156-million"
+  ],
+  "country": [
+   "italy-eurofighters-ukraine-denial",
+   "centre-left-programme-wealth-tax-2027"
+  ],
+  "europe": [
+   "us-ukraine-guarantee-europe-russia-deal"
+  ],
+  "world": [
+   "eisenkot-trump-iran-hormuz",
+   "nvidia-rating-cut-sp-december-2026",
+   "clint-eastwood-dies-96"
+  ]
+ },
+ "weather": {
+  "level": "normal",
+  "text": "Calmer than feared. No strike on Iran for now, and a quarrel with America over who protects Ukraine."
+ },
+ "ahead": [
+  {
+   "at": null,
+   "label": "Today",
+   "text": "The ECB’s new deposit rate, 2.75%, takes effect.",
+   "storyId": "ecb-lagarde-hernandez-de-cos"
+  },
+  {
+   "at": "2026-12-23T09:00:00Z",
+   "label": "10:00",
+   "text": "Istat publishes Italy’s trade with countries outside the EU in November.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-23T11:00:00Z",
+   "label": "12:00",
+   "text": "Parma’s permit office closes early. Permits to drive and park in the centre must be renewed by 31 December.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-23T15:30:00Z",
+   "label": "16:30",
+   "text": "America publishes its weekly oil stocks, the next number that can move the price of oil.",
+   "storyId": "eisenkot-trump-iran-hormuz"
+  },
+  {
+   "at": null,
+   "label": "Thursday",
+   "text": "The first of three holiday pauses between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  }
+ ],
+ "longread": "2026-12-23-nvidia-guarantees-the-rent",
+ "better": {
+  "text": "Russia and Ukraine swapped 2,004 prisoners on 15 and 16 December, the biggest exchange of the war. Each side got 1,002 people back before the holidays.",
+  "asOf": "2026-12-16",
+  "source": {
+   "title": "Anadolu",
+   "url": "https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549"
+  }
+ },
+ "table": {
+  "question": "With €156m to spend on Parma, what would we do first?",
+  "storyId": "parma-vicofertile-railway-156-million"
+ },
+ "chair": "ecb-2008-07-03",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. A tanker was hit at Basra this week, and nobody was hurt.",
+   "storyId": "eisenkot-trump-iran-hormuz",
+   "source": {
+    "title": "Global Oil Shock, 22 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. Cargoes stopped in March; one was expected in December and another in early January.",
+   "storyId": "europe-gas-falls-bills-rise",
+   "source": {
+    "title": "ChemAnalyst: QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover (17 December 2026)",
+    "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989"
+   }
+  }
+ ],
+ "date": "2026-12-23",
+ "id": "2026-12-23-morning",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "stories": [
+  "eisenkot-trump-iran-hormuz",
+  "nvidia-rating-cut-sp-december-2026",
+  "centre-left-programme-wealth-tax-2027",
+  "parma-vicofertile-railway-156-million",
+  "italy-eurofighters-ukraine-denial",
+  "us-ukraine-guarantee-europe-russia-deal",
+  "clint-eastwood-dies-96"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-23T17:30:00Z"
+ },
+ "game": "games/2026-12-23.json"
+}

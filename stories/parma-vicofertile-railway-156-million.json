@@ -1,0 +1,505 @@
+{
+ "id": "parma-vicofertile-railway-156-million",
+ "kicker": "Parma",
+ "altitude": "city",
+ "city": "Parma",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "place": {
+  "name": "Parma station",
+  "country": "IT",
+  "lat": 44.81,
+  "lng": 10.328,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Parma’s second track is refused a fourth time, and now lacks €156m",
+ "dek": "The majority in Rome turned down money to double the railway between Parma and Vicofertile. The plans are ready. The missing sum was €113m two years ago.",
+ "certainty": {
+  "level": "partly",
+  "label": "Told by the opposition; the reports carry no reply from the government",
+  "confirmedBy": [
+   "The Democratic Party, in Rome and in Parma",
+   "ParmaDaily",
+   "Città della Spezia"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Why the majority said no.",
+   "When the work could start: the state railway’s page leaves the date blank."
+  ],
+  "settledBy": "The next decree on infrastructure, where the request will be made again."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No ticket changes today. The cost is a railway that stays as it is, and a project that gets dearer while it waits."
+ },
+ "gist": [
+  {
+   "t": "The majority in Rome rejected an amendment to the 2027 budget that asked for €156m to double the railway between Parma and Vicofertile.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It is the fourth refusal in a row, says the Democratic Party, which will ask again in the next decree on infrastructure.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "In August 2024 the missing sum was €113m.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The stretch is about 8km long, and it has everything except the money.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The region approved the final plans in 2024 and the permits are complete.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "What is missing is €156m, and the majority in Rome has turned the request down again.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The price of waiting"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In the summer of 2024 the work was to cost about €486m, and €113m were missing.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "A year ago the project’s commissioner put the cost at €516m, the Democrats of La Spezia said.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The hole has grown by €43m in a little over two years, or 38%.",
+     "src": []
+    },
+    {
+     "t": "The rest of the line is another matter: finishing the second track all the way to La Spezia would take €5.8bn, says the state railway.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who says what"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "“Yet another slap from the government,” says Sandro Campanini, who leads the Democrats in Parma’s council; he asks Parma’s members of parliament and the local centre right for “fewer words and more results”.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Valentina Ghio, who wrote the amendment, says the present majority “has not put in a euro”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The reports give no answer from the government or from Edoardo Rixi, whom the opposition blames.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What a second track is for"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Goods, first of all.",
+     "src": []
+    },
+    {
+     "t": "The line ties Parma and its freight hub to the ports of the Tyrrhenian Sea, and leads on towards Verona and the Brenner.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The state railway also promises shorter journeys, fewer delays and better regional trains.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "About 5km would follow a new route, 2 of them in a tunnel, and the old track would be closed.",
+     "src": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Since March the head of RFI, the company that runs the network, has been in charge of the project.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "On its page the dates for the tender, the work and the opening are blank.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "missing",
+   "text": "The second railway track between Parma and Vicofertile lacks {v}",
+   "v": "€156m",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "before",
+   "text": "In August 2024 the second track between Parma and Vicofertile lacked {v}",
+   "v": "€113m",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "length",
+   "text": "The stretch of railway to be doubled between Parma and Vicofertile is {v} long",
+   "v": "about 8km",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "whole",
+   "text": "Finishing the second track from Parma to La Spezia would cost {v}, says the state railway",
+   "v": "€5.8bn",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "The line is part of a way for goods from the Tyrrhenian ports to the Brenner.",
+   "src": [
+    1
+   ]
+  },
+  "country": null,
+  "city": {
+   "text": "The plans for the stretch at Parma are ready, and €156m is missing.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Italy’s government",
+   "role": "Holds the money",
+   "wants": "Has turned the request down four times, says the opposition",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Valentina Ghio",
+   "role": "Member of parliament, Democratic Party",
+   "wants": "Will ask again in the next infrastructure decree",
+   "date": null,
+   "dateLabel": "Next decree",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "RFI",
+   "role": "Runs the network; its head is in charge of the project",
+   "wants": "Gives no date for the tender or the work",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Rome pay for the second track at Parma before the rest of the line has its money?",
+  "a": {
+   "title": "Yes, finish what is ready",
+   "text": "The plans are approved, and the hole only grows.",
+   "points": [
+    "Waiting has cost money: €113m were missing in 2024, and €156m now.",
+    "Goods that travel by train do not queue on the motorway.",
+    "Parma’s freight hub would get a better way to the sea and to the Brenner."
+   ]
+  },
+  "b": {
+   "title": "No, not piece by piece",
+   "text": "Eight kilometres do not make a line.",
+   "points": [
+    "Between Parma and La Spezia other stretches would still have one track, and trains would wait there instead.",
+    "The whole line needs €5.8bn, and nobody has said where that would come from."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "ParmaDaily",
+   "title": "Raddoppio Pontremolese, Campanini: “Ennesimo schiaffo del Governo, ma non demorderemo”",
+   "url": "https://www.parmadaily.it/raddoppio-pontremolese-campanini-ennesimo-schiaffo-del-governo-ma-non-demorderemo/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Città della Spezia",
+   "title": "Pontremolese, Ghio: “Governo dice ancora no a 156 milioni per raddoppio”. Orlando e Natale: “Rixi alza bandiera bianca”",
+   "url": "https://www.cittadellaspezia.com/2026/12/21/pontremolese-ghio-governo-dice-ancora-no-a-156-milioni-per-raddoppio-orlando-e-natale-rixi-alza-bandiera-bianca-687119",
+   "date": "2026-12-21"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2024-08-01",
+   "text": "The work lacks €113m, reports La Nazione",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2025-12-21",
+   "text": "The cost has risen to €516m, says the opposition in La Spezia, quoting the commissioner",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "text": "A decree puts the head of RFI in charge",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The Democrats say their request for €156m has been rejected again",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "When would it open?",
+   "a": [
+    {
+     "t": "Nobody says.",
+     "src": []
+    },
+    {
+     "t": "The state railway’s page leaves the dates of the tender, the work and the opening blank.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Would Parma have to pay?",
+   "a": [
+    {
+     "t": "The request was for the state’s money, in the budget for 2027.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Near Parma, trains to the sea share one track.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "A second one is planned, but €156m is missing.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The government has said no to the money for the fourth time, says the opposition.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "€156m is about €780 for each of Parma’s 199,000 residents.",
+   "src": [
+    1,
+    6
+   ]
+  },
+  {
+   "t": "For 8km of track it is almost €20m a kilometre, on top of the money already found.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": [
+   {
+    "who": "Parma’s freight hub",
+    "how": "Waits longer for a better way to the ports.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "Read the project’s own page",
+   "detail": "FS Italiane, the state railway, in English",
+   "url": "https://www.fsitaliane.it/en/strategic-projects/completion-of-the-pontremolese-track-doubling.html"
+  },
+  "books": [],
+  "longread": null
+ },
+ "question": "How long can a project wait before the waiting costs more than the work?",
+ "follow": {
+  "topic": null,
+  "place": "Parma",
+  "country": "IT"
+ },
+ "keywords": [
+  "pontremolese",
+  "vicofertile",
+  "raddoppio",
+  "campanini",
+  "valentina ghio",
+  "interporto",
+  "rfi",
+  "la spezia",
+  "ferrovia",
+  "parma"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "ParmaDaily",
+   "title": "Raddoppio Pontremolese, Campanini: “Ennesimo schiaffo del Governo, ma non demorderemo”",
+   "url": "https://www.parmadaily.it/raddoppio-pontremolese-campanini-ennesimo-schiaffo-del-governo-ma-non-demorderemo/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Città della Spezia",
+   "title": "Pontremolese, Ghio: “Governo dice ancora no a 156 milioni per raddoppio”. Orlando e Natale: “Rixi alza bandiera bianca”",
+   "url": "https://www.cittadellaspezia.com/2026/12/21/pontremolese-ghio-governo-dice-ancora-no-a-156-milioni-per-raddoppio-orlando-e-natale-rixi-alza-bandiera-bianca-687119",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "La Nazione",
+   "title": "Lavori alla Pontremolese: “Nessuno stanziamento da parte del Governo”",
+   "url": "https://www.lanazione.it/massa-carrara/cronaca/lavori-alla-pontremolese-nessuno-stanziamento-da-parte-del-governo-0f300d75",
+   "date": "2024-08-01",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "FS Italiane",
+   "title": "Completion of the Pontremolese track doubling",
+   "url": "https://www.fsitaliane.it/en/strategic-projects/completion-of-the-pontremolese-track-doubling.html",
+   "date": "2026-12-23",
+   "official": true
+  },
+  {
+   "n": 5,
+   "outlet": "La Nazione",
+   "title": "“Pontremolese. Il centrodestra non fa nulla”",
+   "url": "https://www.lanazione.it/la-spezia/cronaca/pontremolese-il-centrodestra-non-fa-7cb5b76a",
+   "date": "2025-12-21",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Tuttitalia, on Istat estimates",
+   "title": "Parma, population on 1 January 2026",
+   "url": "https://www.tuttitalia.it/emilia-romagna/34-parma/",
+   "date": "2026-01-01",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "readMinutes": 1,
+ "path": "stories/parma-vicofertile-railway-156-million.json"
+}

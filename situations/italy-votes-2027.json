@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-10-08",
- "updatedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
  "places": [
   {
@@ -63,6 +63,14 @@
    }
   },
   {
+   "text": "Più Europa, one of the partners, calls the part on Ukraine unacceptable. It will decide after the primaries where to stand in the election.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Avvenire",
+    "url": "https://www.avvenire.it/politica/campo-largo-la-tassa-sui-super-ricchi-per-blindare-lintesa_117499"
+   }
+  },
+  {
    "text": "It still has no leader. Giuseppe Conte says he will run in primaries, which a senior Democrat places in February; the rules are not agreed.",
    "confirmed": true,
    "source": {
@@ -80,6 +88,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22T11:00:00Z",
+   "text": "Più Europa says it could not join an alliance that campaigns on “no more weapons for Kyiv”.",
+   "source": {
+    "outlet": "Avvenire",
+    "url": "https://www.avvenire.it/politica/campo-largo-la-tassa-sui-super-ricchi-per-blindare-lintesa_117499"
+   }
+  },
   {
    "time": "2026-12-21T21:30:00Z",
    "text": "The centre left agrees on a common programme after about six hours of talks, nine days after the parties fell out over Ukraine.",

@@ -1,7 +1,12 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22T22:04:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "games": [
+  {
+   "date": "2026-12-23",
+   "path": "games/2026-12-23.json",
+   "questions": 5
+  },
   {
    "date": "2026-12-22",
    "path": "games/2026-12-22.json",

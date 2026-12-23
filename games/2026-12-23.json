@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-23",
+ "questions": [
+  {
+   "prompt": "Which weighs more in a world fund?",
+   "a": {
+    "label": "Nvidia",
+    "value": 4.04,
+    "unit": "% of the MSCI World"
+   },
+   "b": {
+    "label": "Apple",
+    "value": 5.99,
+    "unit": "% of the MSCI World"
+   },
+   "source": "MSCI World Index, 30 November 2026",
+   "sourceUrl": "https://www.msci.com/indexes/index/990100/msci-world-index",
+   "explain": "Seven technology firms make up almost a quarter of an index with 1,249 names."
+  },
+  {
+   "prompt": "What brought Clint Eastwood more money?",
+   "a": {
+    "label": "His first film with Sergio Leone",
+    "value": 15000,
+    "unit": "$"
+   },
+   "b": {
+    "label": "Two years as mayor of Carmel",
+    "value": 4800,
+    "unit": "$"
+   },
+   "source": "Wikipedia: Clint Eastwood",
+   "sourceUrl": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "explain": "A mayor of Carmel earned $200 a month, and he gave it to the youth centre. The film came with a Mercedes as well."
+  },
+  {
+   "prompt": "When was more money missing for Parma’s second railway track?",
+   "a": {
+    "label": "August 2024",
+    "value": 113,
+    "unit": "€m"
+   },
+   "b": {
+    "label": "December 2026",
+    "value": 156,
+    "unit": "€m"
+   },
+   "source": "ParmaDaily, and La Nazione for 2024",
+   "sourceUrl": "https://www.parmadaily.it/raddoppio-pontremolese-campanini-ennesimo-schiaffo-del-governo-ma-non-demorderemo/",
+   "explain": "The hole has grown by 38% while the project waited."
+  },
+  {
+   "prompt": "Which is larger at Nvidia?",
+   "a": {
+    "label": "Its promises for other companies",
+    "value": 118,
+    "unit": "$bn"
+   },
+   "b": {
+    "label": "Its cash and debt securities",
+    "value": 53.5,
+    "unit": "$bn"
+   },
+   "source": "The Motley Fool, on Nvidia’s quarterly report",
+   "sourceUrl": "https://www.fool.com/investing/2026/12/17/nvidia-s-usd118-billion-backstop-says-a-lot-about-who-s-really-paying-for-ai/",
+   "explain": "More than twice as large. In its last quarter alone, though, it made a profit of $65.3bn."
+  },
+  {
+   "prompt": "When did a barrel of Brent cost more?",
+   "a": {
+    "label": "At Tuesday’s close",
+    "value": 93.9,
+    "unit": "$"
+   },
+   "b": {
+    "label": "At its peak in September",
+    "value": 109,
+    "unit": "$"
+   },
+   "source": "Global Oil Shock, and Wikipedia for September",
+   "sourceUrl": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
+   "explain": "Five rises in a row have not taken it back to September. In July it cost about $70."
+  }
+ ]
+}

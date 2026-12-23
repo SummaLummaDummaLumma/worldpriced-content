@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -46,11 +46,19 @@
    }
   },
   {
-   "text": "Yemen’s Houthis claimed strikes on a gas plant, a port and an Aramco site in Saudi Arabia on 22 December. Riyadh has not confirmed them.",
+   "text": "At least four other tankers were hit off the Emirates and Iraq in the same days. Nobody has claimed it.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, on KFGO",
+    "url": "https://kfgo.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/"
+   }
+  },
+  {
+   "text": "Yemen’s Houthis claimed strikes on a gas plant, a port and an Aramco site in Saudi Arabia on 22 December. The Saudi led coalition says it stopped one ballistic missile and three drones, and mentions no damage.",
    "confirmed": false,
    "source": {
-    "outlet": "Reuters, in The Jerusalem Post",
-    "url": "https://www.jpost.com/middle-east/article-919017"
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
    }
   },
   {
@@ -70,11 +78,11 @@
    }
   },
   {
-   "text": "Donald Trump wants to defer a decision on another major offensive against Iran until after the new year.",
+   "text": "Donald Trump has “no immediate plan” to strike Iran and will decide on the next step in January. He says he would act if Iran does not “virtually surrender”.",
    "confirmed": true,
    "source": {
-    "outlet": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
    }
   },
   {
@@ -95,6 +103,22 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-22T23:30:00Z",
+   "text": "After two hours with Gadi Eisenkot in Florida, Donald Trump says he has “no immediate plan” to strike Iran.",
+   "source": {
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+   }
+  },
+  {
+   "time": "2026-12-22T21:00:00Z",
+   "text": "Brent closes at $93.90, up 3.6% and for the fifth day running.",
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+   }
+  },
   {
    "time": "2026-12-22T13:29:00Z",
    "text": "Brent reaches $93.35 a barrel, 3% more than on Monday and close to its highest in three weeks.",
@@ -246,13 +270,13 @@
   },
   {
    "label": "Brent crude",
-   "value": 93.35,
+   "value": 93.9,
    "unit": "$ a barrel",
    "asOf": "2026-12-22",
    "before": "$90.61 on 21 December",
    "source": {
-    "title": "Reuters, in Business Recorder: Oil prices jump more than 3%",
-    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+    "title": "Global Oil Shock: Brent closes at $93.90",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
    }
   },
   {
@@ -330,18 +354,18 @@
   },
   {
    "name": "United States",
-   "says": "Sanctions and a naval blockade are meant to make Iran reopen the strait and curb its nuclear programme; Iran will not be allowed a nuclear weapon.",
+   "says": "No strike is planned for now. Sanctions and a naval blockade are meant to make Iran reopen the strait and curb its nuclear programme, and the next step will be decided in January.",
    "source": {
-    "outlet": "Al-Monitor",
-    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
    }
   },
   {
    "name": "Israeli government",
-   "says": "Mr Eisenkot calls Iran’s stockpile of highly enriched uranium the gravest threat and accuses Mr Netanyahu of wanting to restart the war to stay in power.",
+   "says": "Mr Eisenkot sees no imminent threat, and denies having cancelled a strike that Mr Netanyahu says he had planned. He calls Iran’s highly enriched uranium the gravest threat.",
    "source": {
-    "outlet": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
    }
   },
   {

@@ -1,0 +1,419 @@
+{
+ "id": "clint-eastwood-dies-96",
+ "kicker": "Clint Eastwood",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "US",
+  "IT"
+ ],
+ "room": null,
+ "place": {
+  "name": "Carmel, California",
+  "country": "US",
+  "lat": 36.555,
+  "lng": -121.923,
+  "tz": "America/Los_Angeles"
+ },
+ "headline": "Clint Eastwood, whom an Italian made famous, dies at 96",
+ "dek": "Sergio Leone hired him in 1964 for $15,000 and a Mercedes. He went on to direct films until he was 94, and won four Oscars for two of them.",
+ "certainty": {
+  "level": "clear",
+  "label": "Confirmed by his family",
+  "confirmedBy": [
+   "Susie Arons, the family’s spokeswoman",
+   "The New York Times",
+   "Open"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "When and where the farewell will be."
+  ],
+  "settledBy": "An announcement by the family."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This story has no price."
+ },
+ "gist": [
+  {
+   "t": "Clint Eastwood died on Tuesday at his ranch in Carmel, California, of natural causes, his family said.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "He was 96, and had directed his last film, Juror No. 2, at 94.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Three westerns by Sergio Leone made him famous; Unforgiven and Million Dollar Baby, which he directed, won him four Oscars.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In 1964 an Italian director, Sergio Leone, hired an actor from American television for $15,000 and a Mercedes.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The film was A Fistful of Dollars, and two more followed in 1965 and 1966.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The man who hardly spoke became one of the best known faces in cinema.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Clint Eastwood died on Tuesday at his ranch in Carmel, California, aged 96.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "He was born in San Francisco on 31 May 1930.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "His family says the cause was natural.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The other side of the camera"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Many stars direct a film.",
+     "src": []
+    },
+    {
+     "t": "He directed more than 30, beginning with Play Misty for Me in 1971, the year in which he also first played Inspector Harry Callaghan.",
+     "src": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Unforgiven and Million Dollar Baby each won the Oscars for best film and best director.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "He never won one as an actor.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "American Sniper took more than $547m, about twice as much as Gran Torino.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The last, Juror No. 2, came out in 2024.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "He also tried power, on a small scale.",
+     "src": []
+    },
+    {
+     "t": "From 1986 to 1988 he was mayor of Carmel, a town by the sea, for $200 a month, and gave the pay to its youth centre.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What they say of him"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Morgan Freeman, whom he directed in three films, said goodbye to a friend as well as to a filmmaker.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Arnold Schwarzenegger wrote that there was no other like him.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Warner Bros. says he left a lasting mark on the studio and on American cinema.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "He once put it more simply himself: he hoped to be remembered as someone who “did the best he could”.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "age",
+   "text": "Clint Eastwood was {v} when he died on 22 December 2026",
+   "v": "96",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "fee",
+   "text": "Clint Eastwood was paid {v} and a Mercedes for A Fistful of Dollars in 1964",
+   "v": "$15,000",
+   "src": [
+    3
+   ]
+  },
+  {
+   "id": "oscars",
+   "text": "Clint Eastwood won {v} Oscars, for two films he directed",
+   "v": "four",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "mayor",
+   "text": "Clint Eastwood earned {v} a month as mayor of Carmel, California, and gave it away",
+   "v": "$200",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "One of the best known faces in cinema is gone, six decades after the films that made him famous.",
+   "src": [
+    1
+   ]
+  },
+  "europe": null,
+  "country": {
+   "text": "It was an Italian director, Sergio Leone, who made him a star.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [],
+ "outlets": [
+  {
+   "outlet": "Open",
+   "title": "Cowboy, ispettore, regista: gli Usa e l’Italia piangono Clint Eastwood",
+   "url": "https://www.open.online/2026/12/23/clint-eastwood-morto/",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Yahoo Entertainment",
+   "title": "Legendary Actor Clint Eastwood Dead at 96",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/legendary-actor-clint-eastwood-dead-015248615.html",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "1930-05-31",
+   "text": "Clint Eastwood is born in San Francisco",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "1986-04",
+   "text": "He becomes mayor of Carmel",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "He dies at his ranch in Carmel",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "Which of his films should I start with?",
+   "a": [
+    {
+     "t": "Perhaps with the two that won him his Oscars, Unforgiven and Million Dollar Baby.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What did Italy have to do with it?",
+   "a": [
+    {
+     "t": "The start.",
+     "src": []
+    },
+    {
+     "t": "He was known on American television before Leone’s three westerns, and all over the world after them.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Clint Eastwood was a famous actor and film director.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "He played cowboys, and then made his own films until he was 94.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "He died at home when he was 96.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "American Sniper took more than $547m.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "That is over 36,000 times what he was paid for his first film with Leone.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "question": "Which will last longer: the films that made him famous, or the later ones in which he questioned them?",
+ "follow": {
+  "topic": "film-tv"
+ },
+ "keywords": [
+  "clint eastwood",
+  "eastwood",
+  "sergio leone",
+  "western",
+  "unforgiven",
+  "million dollar baby",
+  "carmel",
+  "cinema",
+  "oscar",
+  "hollywood"
+ ],
+ "wiki": "Clint_Eastwood",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Open",
+   "title": "Cowboy, ispettore, regista: gli Usa e l’Italia piangono Clint Eastwood",
+   "url": "https://www.open.online/2026/12/23/clint-eastwood-morto/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Yahoo Entertainment",
+   "title": "Legendary Actor Clint Eastwood Dead at 96",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/legendary-actor-clint-eastwood-dead-015248615.html",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Wikipedia",
+   "title": "Clint Eastwood",
+   "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+   "date": "2026-12-23",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "readMinutes": 1,
+ "path": "stories/clint-eastwood-dies-96.json"
+}

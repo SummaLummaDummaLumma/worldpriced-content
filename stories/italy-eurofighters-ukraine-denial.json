@@ -1,0 +1,586 @@
+{
+ "id": "italy-eurofighters-ukraine-denial",
+ "kicker": "Italy and Ukraine",
+ "altitude": "country",
+ "topic": "politics",
+ "countries": [
+  "IT",
+  "UA"
+ ],
+ "room": "ukraine-war",
+ "place": {
+  "name": "Ministry of Defence, Rome",
+  "country": "IT",
+  "lat": 41.905,
+  "lng": 12.494,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Rome denies promising Ukraine 12 fighter jets, and keeps the list secret",
+ "dek": "Bloomberg says Italy’s newest aid package is worth up to €2bn and includes 12 old Eurofighters. The defence ministry denies the jets and leaves the rest unanswered. The permission to send arms ends with the year.",
+ "certainty": {
+  "level": "disputed",
+  "label": "Bloomberg and the defence ministry contradict each other",
+  "confirmedBy": [
+   "Several newspapers, for the package itself, approved in November"
+  ],
+  "disputedBy": [
+   {
+    "who": "Bloomberg, citing people it does not name",
+    "says": "The package includes 12 older Eurofighters, not for immediate delivery."
+   },
+   {
+    "who": "Italy’s defence ministry",
+    "says": "“Categorically” denies that the jets are in it."
+   }
+  ],
+  "unknown": [
+   "What the package contains: the list is classified.",
+   "Whether €2bn is right: the ministry did not address the figure."
+  ],
+  "settledBy": "What reaches Ukraine. The list itself is shown only to parliament’s security committee."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "Nothing is added to a bill. The aid comes from the state’s stores and budget, and its value is not public."
+ },
+ "gist": [
+  {
+   "t": "Bloomberg reported on Tuesday that Italy’s thirteenth aid package for Ukraine is worth up to €2bn and includes 12 older Eurofighter jets.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The defence ministry “categorically” denies the jets, and says that classified papers are protected by law.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Italy’s permission to send military aid runs out on 31 December, and the coalition is still arguing about the next one.",
+   "src": [
+    2,
+    7
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Two statements cannot both be true, and the paper that would settle it is secret.",
+     "src": []
+    },
+    {
+     "t": "Bloomberg, citing people it does not name, says Italy has set aside 12 Eurofighters that it is preparing to retire, at Kyiv’s request and not for immediate delivery.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The defence ministry denies it “categorically”.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "It adds that whoever reveals classified papers may have to answer for it, even in a criminal court.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The denial is narrow.",
+     "src": []
+    },
+    {
+     "t": "It covers the jets, and says nothing about the value of the package or about munitions for air defence.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Bloomberg puts those munitions at about €1bn, half of the total, and says they are what Italy wants to send first.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What is known"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The package is the thirteenth since the invasion of 2022, and the only one that Giorgia Meloni’s government has approved this year.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Guido Crosetto, the defence minister, presented it on 10 November to Copasir, the committee of parliament that watches over national security.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "A member of the opposition, Lorenzo Guerini, chairs it, and its sessions are secret.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The first eleven packages were worth more than €3bn together, Italy’s chief of defence said a year ago.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "If Bloomberg’s figure is right, this one alone is worth about two thirds of that.",
+     "src": []
+    },
+    {
+     "t": "The jets would not be missed for long: in December 2024 Italy ordered up to 24 new Eurofighters to replace its oldest ones.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The date that matters"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Without a new decree Italy can send no more military aid after 31 December.",
+     "src": [
+      3,
+      7
+     ]
+    },
+    {
+     "t": "Mr Crosetto wants the permission extended to the end of 2027.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The League, a partner in the government, has said it will oppose it.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The cabinet may decide on 28 December.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Ms Meloni does not mean to let it lapse, writes Domani, because her standing abroad depends on it.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Whether or not the jets are real, the decision that keeps any aid moving has a date, and it is five days away.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "value",
+   "text": "Italy’s thirteenth aid package for Ukraine is worth up to {v}, says Bloomberg",
+   "v": "€2bn",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "jets",
+   "text": "Bloomberg says that package includes {v} Eurofighters; Italy’s defence ministry denies it",
+   "v": "12",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "earlier",
+   "text": "Italy’s first eleven aid packages for Ukraine were worth more than {v}",
+   "v": "€3bn",
+   "src": [
+    1
+   ]
+  },
+  {
+   "id": "expiry",
+   "text": "Italy’s permission to send Ukraine military aid runs out on {v}",
+   "v": "31 December 2026",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "Kyiv had asked for the jets, says Bloomberg; munitions for air defence come first.",
+   "src": [
+    1
+   ]
+  },
+  "country": {
+   "text": "Without a new decree, Italy’s military aid to Ukraine stops at the end of the year.",
+   "src": [
+    3,
+    7
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Italy’s cabinet",
+   "role": "Must approve a decree for 2027",
+   "wants": "May decide on 28 December",
+   "date": "2026-12-28",
+   "dateLabel": "28 Dec",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Guido Crosetto",
+   "role": "Defence minister",
+   "wants": "The permission extended to the end of 2027",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "The League",
+   "role": "Partner in the government",
+   "wants": "Has said it will oppose a new decree",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Italy tell its citizens which weapons it gives to Ukraine?",
+  "a": {
+   "title": "Yes, tell them",
+   "text": "It is their money, and their army.",
+   "points": [
+    "A package worth up to €2bn is a public choice, and voters cannot judge what they are not shown.",
+    "Secrecy leaves the field to rumours: for a whole day the only details came from people without a name."
+   ]
+  },
+  "b": {
+   "title": "No, keep it secret",
+   "text": "A list for the public is also a list for Moscow.",
+   "points": [
+    "Russia would learn what to expect, and could prepare for it.",
+    "Somebody does check: a committee of parliament sees the list, and a member of the opposition chairs it."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "United24 Media, a Ukrainian state outlet",
+   "title": "Italy Denies Report That 12 Eurofighter Jets Are Part of Its New Ukraine Aid Package",
+   "url": "https://united24media.com/war-in-ukraine/ukraine-could-get-its-first-eurofighters-as-italy-adds-12-jets-to-eur2-billion-aid-package-25469",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Juorno",
+   "title": "Ucraina, la Difesa smentisce Bloomberg: «Nessun Eurofighter nel tredicesimo pacchetto di aiuti»",
+   "url": "https://www.juorno.it/ucraina-eurofighter-difesa-smentisce-bloomberg-aiuti-militari/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Il Post",
+   "title": "Il problema vero sull’Ucraina, per Meloni, sarà nel 2027",
+   "url": "https://www.ilpost.it/2026/11/12/invio-armi-ucraina-copasir-borghi-lega-crosetto-giorgetti/",
+   "date": "2026-11-12"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2024-12-23",
+   "text": "Italy orders up to 24 new Eurofighters to replace the oldest",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "2025-12-29",
+   "text": "The cabinet extends military aid to Ukraine for 2026",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "text": "Mr Crosetto shows the thirteenth package to parliament’s security committee",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "He proposes to extend the permission to the end of 2027",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Bloomberg reports 12 jets, and the ministry denies them",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "29 December 2025",
+  "title": "The same decree, a year ago",
+  "text": [
+   {
+    "t": "The cabinet extended the permission to send military material in the last days of the year.",
+    "src": [
+     7
+    ]
+   },
+   {
+    "t": "Matteo Salvini was not there, for “personal reasons” according to people close to his party, and a senator of the League objected to the word “military” in the title.",
+    "src": [
+     7
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The decree passed, with priority for medical, civilian and protective aid, and the League said its suggestions had been heard.",
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Can parliament see the list?",
+   "a": [
+    {
+     "t": "Its security committee can: the minister presents every package there, behind closed doors.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What happens on 1 January without a decree?",
+   "a": [
+    {
+     "t": "Italy would have no permission to send new military material.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "Some aid already approved has not been delivered yet, Mr Crosetto said on 16 December.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What is a Eurofighter?",
+   "a": [
+    {
+     "t": "A fighter jet used by Italy, whose oldest ones have flown since the early 2000s.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "A news agency says Italy will give Ukraine 12 old fighter jets.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Italy’s defence ministry says that is not true, and that the list is secret.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Before the end of the year the government has to decide whether to go on helping.",
+   "src": [
+    3,
+    7
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "Bloomberg’s figure for this package is up to €2bn.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The first eleven together came to more than €3bn.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": {
+  "id": "italy-ukraine-aid-decree-by-2026-12-31",
+  "question": "Will Italy’s government approve a decree to keep sending military aid to Ukraine by 31 December?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-28T08:00:00Z",
+  "settledBy": "The communiqué of Italy’s Council of Ministers.",
+  "outcome": null
+ },
+ "question": "When a government may only say “not true” or “no comment”, what should count as an answer?",
+ "follow": {
+  "topic": "ukraine"
+ },
+ "keywords": [
+  "eurofighter",
+  "crosetto",
+  "aiuti militari",
+  "tredicesimo pacchetto",
+  "copasir",
+  "bloomberg",
+  "decreto ucraina",
+  "lega",
+  "salvini",
+  "meloni",
+  "ukraine"
+ ],
+ "wiki": "Eurofighter_Typhoon",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "United24 Media, a Ukrainian state outlet, on Bloomberg’s report",
+   "title": "Italy Denies Report That 12 Eurofighter Jets Are Part of Its New Ukraine Aid Package",
+   "url": "https://united24media.com/war-in-ukraine/ukraine-could-get-its-first-eurofighters-as-italy-adds-12-jets-to-eur2-billion-aid-package-25469",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Juorno",
+   "title": "Ucraina, la Difesa smentisce Bloomberg: «Nessun Eurofighter nel tredicesimo pacchetto di aiuti»",
+   "url": "https://www.juorno.it/ucraina-eurofighter-difesa-smentisce-bloomberg-aiuti-militari/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Il Post",
+   "title": "Il problema vero sull’Ucraina, per Meloni, sarà nel 2027",
+   "url": "https://www.ilpost.it/2026/11/12/invio-armi-ucraina-copasir-borghi-lega-crosetto-giorgetti/",
+   "date": "2026-11-12",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Domani",
+   "title": "Armi a Kiev e voto anticipato: le incognite assillano Meloni",
+   "url": "https://editorialedomani.it/politica/italia/armi-kiev-eurofighter-voto-anticipato-incognite-meloni-s54dtqqn",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Quotidiano Nazionale",
+   "title": "Via libera alla manovra: 210 sì e 139 contrari, il testo ora passa al Senato. Il Cdm approva il decreto Milleproroghe",
+   "url": "https://www.quotidiano.net/politica/via-libera-al-decreto-milleproroghe-lh7vekng",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "The Aviationist",
+   "title": "Italy Orders New Eurofighter Typhoons",
+   "url": "https://theaviationist.com/2024/12/23/italy-orders-new-eurofighter-typhoons/",
+   "date": "2024-12-23",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Sky TG24",
+   "title": "Decreto aiuti all’Ucraina, via libera del Cdm. Assente Salvini",
+   "url": "https://tg24.sky.it/politica/2025/12/29/decreto-aiuti-ucraina-cdm",
+   "date": "2025-12-29",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "readMinutes": 1,
+ "path": "stories/italy-eurofighters-ukraine-denial.json"
+}

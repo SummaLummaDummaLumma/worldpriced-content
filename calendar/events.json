@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -34,11 +34,32 @@
    "whatToWatch": "The rise decided on 17 December takes effect. Variable mortgages follow Euribor, not this day.",
    "walletLink": "rates",
    "callIt": null,
-   "outcome": null,
+   "outcome": {
+    "text": "The deposit rate has been 2.75% since 23 December, up from 2.00% in January."
+   },
    "sources": [
     {
      "title": "European Central Bank: monetary policy decisions, 17 December 2026",
      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+    }
+   ]
+  },
+  {
+   "id": "it-cabinet-ukraine-aid-2026-12-28",
+   "date": "2026-12-28",
+   "time": null,
+   "tz": "Europe/Rome",
+   "kind": "budget",
+   "title": "Italy’s cabinet may decide on military aid to Ukraine for 2027",
+   "place": "Rome",
+   "whatToWatch": "The present permission ends on 31 December. The League has said it will oppose a new one.",
+   "walletLink": null,
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "Quotidiano Nazionale, 22 December 2026",
+     "url": "https://www.quotidiano.net/politica/via-libera-al-decreto-milleproroghe-lh7vekng"
     }
    ]
   },

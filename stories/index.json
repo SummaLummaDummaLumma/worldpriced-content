@@ -1,6 +1,247 @@
 {
- "updatedAt": "2026-12-22T22:04:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "stories": [
+  {
+   "id": "us-ukraine-guarantee-europe-russia-deal",
+   "kicker": "Ukraine",
+   "headline": "No American guarantee for Ukraine before Europe settles with Russia",
+   "dek": "Jared Kushner says Washington cannot commit itself “in a vacuum”. Many in Europe want it the other way round: first the shooting stops, then the continent is discussed.",
+   "altitude": "europe",
+   "topic": "politics",
+   "countries": [
+    "UA",
+    "RU",
+    "US",
+    "LT",
+    "SE"
+   ],
+   "place": {
+    "name": "Brussels",
+    "country": "BE",
+    "lat": 50.846,
+    "lng": 4.352,
+    "tz": "Europe/Brussels"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Mr Kushner’s own words, in writing to Politico",
+    "unknown": [
+     "What kind of agreement between Europe and Russia would be enough for Washington."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
+   "readMinutes": 2,
+   "room": "ukraine-war",
+   "keywords": [
+    "kushner",
+    "security guarantee",
+    "ukraine",
+    "article 5",
+    "tenje",
+    "aleksiejūnas",
+    "budapest memorandum",
+    "witkoff",
+    "kallas",
+    "ceasefire",
+    "nato",
+    "putin"
+   ],
+   "path": "stories/us-ukraine-guarantee-europe-russia-deal.json"
+  },
+  {
+   "id": "nvidia-rating-cut-sp-december-2026",
+   "kicker": "Nvidia",
+   "headline": "S&P cuts Nvidia’s rating over weak controls, and world funds feel it",
+   "dek": "One notch down, from AA to AA minus, with a warning that more may follow. S&P does not doubt the money, it doubts who is watching. A world fund of €10,000 holds about €400 of Nvidia.",
+   "altitude": "world",
+   "topic": "trade",
+   "countries": [
+    "US",
+    "TW",
+    "CN"
+   ],
+   "place": {
+    "name": "Santa Clara, California",
+    "country": "US",
+    "lat": 37.371,
+    "lng": -121.964,
+    "tz": "America/Los_Angeles"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Announced by S&P and reported by two newsrooms",
+    "unknown": [
+     "Whether the investigations will find a violation: none has been established so far."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "nvidia",
+    "s&p global",
+    "credit rating",
+    "jensen huang",
+    "msci world",
+    "tone at the top",
+    "export control",
+    "chips",
+    "artificial intelligence"
+   ],
+   "path": "stories/nvidia-rating-cut-sp-december-2026.json"
+  },
+  {
+   "id": "clint-eastwood-dies-96",
+   "kicker": "Clint Eastwood",
+   "headline": "Clint Eastwood, whom an Italian made famous, dies at 96",
+   "dek": "Sergio Leone hired him in 1964 for $15,000 and a Mercedes. He went on to direct films until he was 94, and won four Oscars for two of them.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "US",
+    "IT"
+   ],
+   "place": {
+    "name": "Carmel, California",
+    "country": "US",
+    "lat": 36.555,
+    "lng": -121.923,
+    "tz": "America/Los_Angeles"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Confirmed by his family",
+    "unknown": [
+     "When and where the farewell will be."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "clint eastwood",
+    "eastwood",
+    "sergio leone",
+    "western",
+    "unforgiven",
+    "million dollar baby",
+    "carmel",
+    "cinema",
+    "oscar",
+    "hollywood"
+   ],
+   "path": "stories/clint-eastwood-dies-96.json"
+  },
+  {
+   "id": "italy-eurofighters-ukraine-denial",
+   "kicker": "Italy and Ukraine",
+   "headline": "Rome denies promising Ukraine 12 fighter jets, and keeps the list secret",
+   "dek": "Bloomberg says Italy’s newest aid package is worth up to €2bn and includes 12 old Eurofighters. The defence ministry denies the jets and leaves the rest unanswered. The permission to send arms ends with the year.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT",
+    "UA"
+   ],
+   "place": {
+    "name": "Ministry of Defence, Rome",
+    "country": "IT",
+    "lat": 41.905,
+    "lng": 12.494,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "disputed",
+    "label": "Bloomberg and the defence ministry contradict each other",
+    "unknown": [
+     "What the package contains: the list is classified."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
+   "readMinutes": 1,
+   "room": "ukraine-war",
+   "keywords": [
+    "eurofighter",
+    "crosetto",
+    "aiuti militari",
+    "tredicesimo pacchetto",
+    "copasir",
+    "bloomberg",
+    "decreto ucraina",
+    "lega",
+    "salvini",
+    "meloni",
+    "ukraine"
+   ],
+   "path": "stories/italy-eurofighters-ukraine-denial.json"
+  },
+  {
+   "id": "parma-vicofertile-railway-156-million",
+   "kicker": "Parma",
+   "headline": "Parma’s second track is refused a fourth time, and now lacks €156m",
+   "dek": "The majority in Rome turned down money to double the railway between Parma and Vicofertile. The plans are ready. The missing sum was €113m two years ago.",
+   "altitude": "city",
+   "city": "Parma",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Parma station",
+    "country": "IT",
+    "lat": 44.81,
+    "lng": 10.328,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "Told by the opposition; the reports carry no reply from the government",
+    "unknown": [
+     "Why the majority said no."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "pontremolese",
+    "vicofertile",
+    "raddoppio",
+    "campanini",
+    "valentina ghio",
+    "interporto",
+    "rfi",
+    "la spezia",
+    "ferrovia",
+    "parma"
+   ],
+   "path": "stories/parma-vicofertile-railway-156-million.json"
+  },
   {
    "id": "congo-sange-uvira-kabila-rebels",
    "kicker": "DR Congo",
@@ -245,8 +486,8 @@
   {
    "id": "centre-left-programme-wealth-tax-2027",
    "kicker": "Italy votes in 2027",
-   "headline": "Italy’s centre left agrees on a wealth tax, and leaves Ukraine for later",
-   "dek": "Seven parties and movements have a common programme at last. It would tax fortunes above €30m and does not mention weapons for Kyiv. Primaries, expected in February, should pick the leader.",
+   "headline": "Italy’s centre left has a wealth tax, and a partner that may leave over Ukraine",
+   "dek": "Seven parties and movements agreed on a programme that taxes fortunes above €30m. One of them, Più Europa, calls the part on Ukraine unacceptable and will decide after the primaries where it stands.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -261,9 +502,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "The deal is official; the full text is not public yet",
+    "label": "The deal is official; one partner has doubts, and the full text is not public",
     "unknown": [
-     "How much money the tax would raise."
+     "Whether Più Europa stays in the alliance."
     ]
    },
    "price": {
@@ -271,18 +512,19 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T16:16:00Z",
-   "updatedAt": "2026-12-22T16:18:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
    "readMinutes": 2,
    "room": "italy-votes-2027",
    "keywords": [
     "campo largo",
+    "più europa",
     "schlein",
     "patrimoniale",
     "wealth tax",
     "centre left",
     "giuseppe conte",
+    "magi",
     "primaries",
-    "più europa",
     "bonelli",
     "fratoianni",
     "ultra ricchi",
@@ -693,8 +935,8 @@
   {
    "id": "eisenkot-trump-iran-hormuz",
    "kicker": "Iran and Hormuz",
-   "headline": "Iran says four tankers are burning in Hormuz as Eisenkot lands to see Trump",
-   "dek": "Two of them hit mines, says Iranian state media. Kuwait reports no damage from last night’s missiles. The two leaders meet at 23:00 Rome time.",
+   "headline": "Trump has “no immediate plan” to strike Iran, and oil slips",
+   "dek": "After two hours with Gadi Eisenkot in Florida he left the next step for January. At sea nothing was put off: at least four more tankers have been hit this week off the Emirates and Iraq.",
    "altitude": "world",
    "topic": "energy",
    "countries": [
@@ -712,10 +954,10 @@
     "tz": "America/New_York"
    },
    "certainty": {
-    "level": "disputed",
-    "label": "Iran’s claims are only partly confirmed",
+    "level": "clear",
+    "label": "Said in public, and reported by four newsrooms",
     "unknown": [
-     "How many tankers are really on fire in the strait."
+     "What Mr Trump would accept as Iran giving in."
     ]
    },
    "price": {
@@ -734,20 +976,20 @@
     "on": "on your energy bill"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-22T16:16:00Z",
+   "updatedAt": "2026-12-23T05:02:00Z",
    "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [
     "hormuz",
     "eisenkot",
-    "ali al salem",
-    "kuwait",
-    "iran",
     "trump",
+    "iran",
     "netanyahu",
+    "no immediate plan",
+    "ophelia1",
+    "khor fakkan",
+    "basra",
     "blockade",
-    "revolutionary guards",
-    "qatar",
     "brent",
     "oil",
     "gas"

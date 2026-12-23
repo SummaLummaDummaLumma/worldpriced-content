@@ -58,6 +58,14 @@
    }
   },
   {
+   "text": "America will weigh a guarantee for Ukraine only after Europe and Russia agree on a new framework for the continent’s security, says its envoy Jared Kushner. The European Commission wants a ceasefire first.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/93637"
+   }
+  },
+  {
    "text": "Almost 18,000 civilians had been killed since February 2022 and almost 58,000 injured, by the UN’s count in November.",
    "confirmed": true,
    "source": {
@@ -121,6 +129,14 @@
    "source": {
     "outlet": "Kyiv Independent",
     "url": "https://kyivindependent.com/ukraine-gets-99-5-of-2026-eu-loans-but-remaining-0-5-points-to-reform-challenges-ahead/"
+   }
+  },
+  {
+   "time": "2026-12-21",
+   "text": "Jared Kushner writes to Politico that America will not decide on a guarantee for Ukraine before Europe and Russia agree on security.",
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/93637"
    }
   },
   {
@@ -330,10 +346,18 @@
   },
   {
    "name": "United States",
-   "says": "Considerable work is left. Europe should lead, and carry more of the money and the military burden.",
+   "says": "A guarantee for Ukraine is a “significant and consequential commitment”, to be weighed only once Europe and Russia have agreed on a new framework for security.",
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/93637"
+   }
+  },
+  {
+   "name": "European Union",
+   "says": "Talks on Europe’s security can start only once there is a ceasefire. Its team is ready to join the talks, and Russia has not agreed.",
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/93637"
    }
   }
  ],
@@ -356,5 +380,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-22T16:16:00Z"
+ "updatedAt": "2026-12-23T05:02:00Z"
 }

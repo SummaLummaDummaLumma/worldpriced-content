@@ -1,0 +1,310 @@
+{
+ "id": "2026-12-23-nvidia-guarantees-the-rent",
+ "date": "2026-12-23",
+ "title": "The seller that guarantees its buyers’ rent",
+ "dek": "Nvidia has promised up to $118bn in case its own customers cannot pay. It has paid nothing so far. A quarter of a century ago another seller of the future’s machines made promises that weighed as much, and it did not end well.",
+ "byline": "World Priced",
+ "topic": "trade",
+ "region": "world",
+ "hero": {
+  "symbol": "cpu.fill",
+  "color": "orange"
+ },
+ "argument": "When a seller vouches for its buyers, its sales stop telling you how much demand there is. Nvidia can afford its promises today. The danger is the day on which the customers, the guarantee and the share price weaken together, because that day would reach every savings plan that copies the world’s stock markets.",
+ "keyPoints": [
+  "Nvidia’s guarantees for other companies reached $118bn on 25 October, up from $108.5bn three months earlier.",
+  "The largest, $105bn, stands behind leases of 20 years on a campus in Ohio, taken by an affiliate of OpenAI.",
+  "That is more than twice its cash and debt securities, and less than two quarters of its profit.",
+  "In 2000 Lucent had promised its customers $8.1bn. In the next two years it set aside $3.5bn for bad debts, and its sales ended 69% below their peak.",
+  "Six firms at the centre of the boom made up 17.75% of the MSCI World index at the end of November."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "In Pike County, in southern Ohio, a campus is planned whose computers alone will need 4.25 gigawatts. [1] A company called SB Energy will let the buildings. The tenant, for 20 years, is an affiliate of OpenAI, the maker of ChatGPT, and the first space is not expected before 2028. [1][2] A landlord with a young tenant asks the obvious question: who pays if they cannot? The answer came from neither of the two. It came from the shop that hopes to fill the buildings. Nvidia, which sells the chips, has promised to stand behind the leases for up to $105bn. [1]"
+  },
+  {
+   "type": "p",
+   "text": "It is the largest of a family of promises. On 25 October Nvidia’s guarantees for other companies came to $118bn, up from $108.5bn three months before. [2] Some $9.5bn covers power and equipment for two companies set up for the purpose, and $3.5bn covers land and buildings for small cloud firms, which have put $712m aside as security. [1] So far Nvidia has paid nothing. [1] It may never have to: a guarantee costs its giver money only when somebody else fails."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "What Nvidia has promised for others, against what it has",
+    "unit": "$bn",
+    "source": "Nvidia’s report for the quarter to 25 October 2026, in Trend & Ticker, Yahoo Finance and The Motley Fool.",
+    "series": [
+     {
+      "label": "Billions of dollars",
+      "points": [
+       {
+        "x": "Guarantees for others",
+        "y": 118.0
+       },
+       {
+        "x": "Profit, last quarter",
+        "y": 65.3
+       },
+       {
+        "x": "Cash and debt securities",
+        "y": 53.5
+       },
+       {
+        "x": "Long term debt",
+        "y": 32.4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The number is large even for a company as rich as this one. It is more than twice what Nvidia holds in cash and debt securities, $53.5bn. [3] It is also less than two quarters of its profit, which was $65.3bn in the three months to October. [1] Both sentences are true. The quarrel about Nvidia is a quarrel about which of the two to read first."
+  },
+  {
+   "type": "h2",
+   "text": "Why a seller does this"
+  },
+  {
+   "type": "p",
+   "text": "The case for it is strong, so it should come first. Nvidia’s sales to data centres reached $107.6bn in the quarter, against $51.2bn a year earlier. [1] Every building that is finished is a place for more chips. A young firm without a good credit rating pays dearly for a long lease, or does not get one. With Nvidia’s signature under it the landlord can sleep, and so can the landlord’s bank. The promise even has a way out: it ends when OpenAI earns a satisfactory rating of its own. [1] Nvidia lends its good name, which costs little today, and sells its chips, which bring in money today."
+  },
+  {
+   "type": "p",
+   "text": "The promises also show where the next sales are meant to come from. In August Colette Kress, the finance chief, said that the laboratories Nvidia backs would bring “roughly a quarter of our business next year”. [2] In November she put the largest laboratories at about 15% of this year’s sales to data centres. [2] The customers who need a guarantee are therefore not a detail at the edge of the business. They are the part that is supposed to grow."
+  },
+  {
+   "type": "p",
+   "text": "And the one that matters most has slowed down. OpenAI’s yearly revenue has stalled at about $50bn, nearly 20% below its own target, by the account of the Wall Street Journal. [2] Markets know how to join the two. On 4 December Nvidia’s shares lost 7.8% in a day. CoreWeave, a cloud firm that leans on a promise of $6.3bn from Nvidia, lost 12.2%. [2]"
+  },
+  {
+   "type": "h2",
+   "text": "A central bank without a parliament"
+  },
+  {
+   "type": "p",
+   "text": "Mark Warner, a Democratic senator from Virginia, has called Nvidia “the central bank of AI finance”. [2] The comparison exaggerates, and it is useful. Nvidia sells to the builders of artificial intelligence, owns $109.7bn of stakes in other companies, has agreed to buy $28bn of cloud services, and now vouches for leases. [1][2] Money leaves it as an investment or a promise, and comes back as an order for chips. Critics call this circular finance. Mr Warner says it “needs more disclosure”, and points to a bill backed by both parties on promises that do not show in a balance sheet. [2]"
+  },
+  {
+   "type": "p",
+   "text": "A real central bank differs in two ways. It can create the money it promises, while Nvidia has to earn it. And it answers to a parliament, while a company answers to its board. That is why the news of 22 December matters more than it seems. S&P cut Nvidia’s credit rating by one notch, to AA minus, and warned that it could cut again. [4] It did not doubt the money. It doubted the watching: weak internal controls, concerns that never reached the right executives, investigations into exports. [4][5] Nvidia’s own report admits that its senior managers failed to set the right “tone at the top”. [1] In November its chief executive, Jensen Huang, resigned; the board brought him back 11 days later, and told a senator that it had found nobody more suitable. [6]"
+  },
+  {
+   "type": "p",
+   "text": "Economists have a name for what can follow when somebody else carries the risk: moral hazard. A landlord with a guarantee has less reason to ask how the tenant earns a living. A bank with Nvidia’s signature in the drawer has less reason to read the tenant’s accounts. The guarantee does not make the risk smaller. It moves it to the one company that also decides how much it would like to sell."
+  },
+  {
+   "type": "h2",
+   "text": "The last time a seller lent to its buyers"
+  },
+  {
+   "type": "p",
+   "text": "There is a precedent, and it is not a happy one. At the end of the 1990s Lucent sold the equipment on which the internet was being built, much of it to young telephone companies that burned money faster than they made it. [8] To win their orders it lent to them. On 30 September 2000 it had promised customers up to $6.7bn of credit, of which $1.3bn had been drawn, and had given guarantees of $1.4bn. [7] Nortel had promised $3.1bn and Cisco $2.4bn. [8]"
+  },
+  {
+   "type": "p",
+   "text": "Then the young companies began to fail. Winstar went bankrupt after Lucent refused it a last loan of $90m, and Lucent wrote off $700m. [8] In 2001 and 2002 it set aside $3.5bn for bad debts. [8] Its sales fell from $37.9bn in 1999 to $11.8bn in 2002, a drop of 69%. [8] The loans did not cause the collapse on their own. They had made demand look larger than it was; when it went, the seller lost the order, the customer and the loan at the same time."
+  },
+  {
+   "type": "callout",
+   "title": "The same weight",
+   "text": "Lucent’s promises came to $8.1bn, between a fifth and a quarter of a year’s sales, depending on which of its revenue figures one takes. [8] At the pace of its last quarter Nvidia sells about $463bn a year, so its guarantees are about a quarter of that. [1] The second sum is our own. It says that the two sets of promises weigh about the same. It does not say that they will end the same way."
+  },
+  {
+   "type": "h2",
+   "text": "What is different"
+  },
+  {
+   "type": "p",
+   "text": "A great deal. Nvidia is rich in a way that Lucent never was: it brought in $113.7bn of free cash in nine months. [2] Lucent had dressed up its sales, and the regulator charged it for that. [8] Nvidia says that its weak controls have led to no error in its accounts. [4] Each lease is covered only once its building is ready, and the payments are spread over 20 years. [2] Its customers, moreover, include some of the richest companies there are: the four largest brought in $451bn of cash from their business in 2024. [8]"
+  },
+  {
+   "type": "p",
+   "text": "This last comfort is thinner than it was. New debt was worth 9% of what the big cloud companies invested in 2024. By the middle of 2026 it was worth 32%. [3] Alphabet, which owns Google, sold $84.75bn of shares in June. [3] AMD, a rival of Nvidia, has given about $8.5bn of guarantees of its own. [3] And $118bn is not the whole of what Nvidia has promised: Bank of America counts $230bn once share purchases already agreed and other commitments are added. [3]"
+  },
+  {
+   "type": "h2",
+   "text": "Why Frankfurt reads these accounts"
+  },
+  {
+   "type": "p",
+   "text": "The European Central Bank has taken note. “Current valuations rely on ambitious earnings expectations which could yet be challenged by financing concerns,” it said in November with its review of financial stability, and investment in the infrastructure of AI “is increasingly funded through debt”. [9] A change of mood, it warns, could carry losses from shares into bonds. [9] Banks in the euro area, it adds, are in a good position to absorb a shock. [9]"
+  },
+  {
+   "type": "p",
+   "text": "What ties a European family to a field in Ohio is not a loan. It is a savings plan. At the end of November Nvidia was 4.04% of the MSCI World, the index that many funds copy. [10] With Microsoft, Amazon, Alphabet, Broadcom and Meta, the firms at the centre of the boom were 17.75% of it. [10] The index has 1,249 names, which sounds like safety in numbers. [10] But these six buy from one another, sell to one another and, more and more, borrow while they do it."
+  },
+  {
+   "type": "callout",
+   "title": "Your slice",
+   "text": "Of €10,000 in a fund that copies the MSCI World, about €404 is in Nvidia and €1,775 in the six. [10] If the six lost a third of their value and everything else stood still, the fund would lose about €590. Nvidia alone has been through worse this year: at $138.81 on 4 December its shares stood 43% below their highest price of the past 12 months, $243.37. [2][3]"
+  },
+  {
+   "type": "p",
+   "text": "If it went wrong, it would travel in steps. This is a scenario, not a forecast: nothing of the kind has happened, and the first step is the least certain."
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "An AI firm misses its targets and cannot pay its rent",
+     "lagMonths": 0,
+     "confidence": "low"
+    },
+    {
+     "text": "Nvidia pays the landlord, and the rating agencies look at it again",
+     "lagMonths": 1,
+     "confidence": "medium"
+    },
+    {
+     "text": "Lenders ask more of every firm that leans on a guarantee",
+     "lagMonths": 2,
+     "confidence": "medium"
+    },
+    {
+     "text": "Cloud companies build less, and order fewer chips",
+     "lagMonths": 6,
+     "confidence": "medium"
+    },
+    {
+     "text": "The shares of the whole group fall together",
+     "lagMonths": 6,
+     "confidence": "medium"
+    },
+    {
+     "text": "World funds follow, and so does a savings plan in Europe",
+     "lagMonths": 6,
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to watch"
+  },
+  {
+   "type": "p",
+   "text": "The first thing is OpenAI’s revenue, because the largest promise rests on it. The second is a ratio. S&P would cut again if Nvidia’s debt rose above one and a half times its yearly earnings before interest, tax and depreciation, or if the investigations found serious breaches. [5] The third is in Washington. The Senate’s banking committee wants 12 people to testify or be interviewed by the end of January. [6] Congress has also passed a bill that would write the limits on Nvidia’s best chips into law, and it is waiting for Donald Trump’s signature. [11] The last is a year, 2028, when the first buildings in Ohio are due and the promise begins to count. [2]"
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Gains: OpenAI, which gets buildings that its own record would not get it; SB Energy, whose rent is safer; Nvidia, if the buildings fill with its chips. Pays, if it goes wrong: Nvidia’s shareholders first, and then everyone whose savings hold the same few firms without having chosen them."
+  },
+  {
+   "type": "p",
+   "text": "None of this proves that the boom is a bubble. A company that earns $65bn in a quarter can keep a large promise, and OpenAI may pay its rent for 20 years without troubling anyone. [1] But a guarantee is also a measure of doubt. If everybody were sure of the tenant, nobody would have asked the shop to sign."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "Nvidia (NVDA) 10-Q shows $118 billion in guarantees, with OpenAI’s Ohio campus at the core",
+   "publisher": "Trend & Ticker",
+   "date": "2026-12-11",
+   "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-11/nvidia-nvda-10-q-118-billion-guarantees-openai-ohio"
+  },
+  {
+   "n": 2,
+   "label": "Senator Mark Warner Calls Nvidia “the Central Bank of AI Finance.” Here’s What It Has Guaranteed",
+   "publisher": "Yahoo Finance",
+   "date": "2026-12-05",
+   "url": "https://finance.yahoo.com/technology/ai/articles/senator-mark-warner-calls-nvidia-100527963.html"
+  },
+  {
+   "n": 3,
+   "label": "Nvidia’s $118 Billion Backstop Says a Lot About Who’s Really Paying for AI",
+   "publisher": "The Motley Fool",
+   "date": "2026-12-17",
+   "url": "https://www.fool.com/investing/2026/12/17/nvidia-s-usd118-billion-backstop-says-a-lot-about-who-s-really-paying-for-ai/"
+  },
+  {
+   "n": 4,
+   "label": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+   "publisher": "Reuters, on SRN News",
+   "date": "2026-12-22",
+   "url": "https://srnnews.com/sp-downgrades-nvidia-rating-to-aa/"
+  },
+  {
+   "n": 5,
+   "label": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+   "publisher": "Investing.com, on Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"
+  },
+  {
+   "n": 6,
+   "label": "Nvidia board says lack of successor drove Jensen Huang’s return as CEO",
+   "publisher": "Beinsure",
+   "date": "2026-12-18",
+   "url": "https://beinsure.com/news/nvidia-board-says-lack-of-successor-drove-jensen-huangs-return-as-ceo/"
+  },
+  {
+   "n": 7,
+   "label": "Annual report for the year to 30 September 2000, as amended (form 10-K/A)",
+   "publisher": "Lucent Technologies, in the archive of the Securities and Exchange Commission",
+   "date": "2000-09-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001006240/000095012301503418/y49457ae10-ka.txt"
+  },
+  {
+   "n": 8,
+   "label": "Circular Financing: Does Nvidia’s $110B Bet Echo the Telecom Bubble?",
+   "publisher": "Tomasz Tunguz",
+   "date": "2025-10-03",
+   "url": "https://tomtunguz.com/nvidia_nortel_vendor_financing_comparison/"
+  },
+  {
+   "n": 9,
+   "label": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
+   "publisher": "European Central Bank",
+   "date": "2026-11-18",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html"
+  },
+  {
+   "n": 10,
+   "label": "MSCI World Index: weight of the largest constituents at 30 November 2026",
+   "publisher": "MSCI",
+   "date": "2026-11-30",
+   "url": "https://www.msci.com/indexes/index/990100/msci-world-index"
+  },
+  {
+   "n": 11,
+   "label": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+   "publisher": "The Next Web",
+   "date": "2026-12-21",
+   "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump"
+  }
+ ],
+ "question": "If the seller has to vouch for the buyer, who is really placing the order?",
+ "method": "Researched and written by World Priced on 23 December 2026 from the sources listed, with every figure checked against them on that date. Sums marked as our own, and the figures for a saver with €10,000, are World Priced calculations. This is not financial advice. World Priced uses AI to research and draft its articles.",
+ "goDeeper": [
+  {
+   "bookId": "chip-war",
+   "why": "How chips became the scarce good that everyone else lines up for. It explains why one seller can set the terms, and why governments care so much about its customers."
+  },
+  {
+   "bookId": "crashed",
+   "why": "The crisis of 2008, told through promises that sat outside the accounts until the day they were called. A guide to how a guarantee in one country ends up in the savings of another."
+  }
+ ],
+ "deeperKeywords": [
+  "Nvidia",
+  "OpenAI",
+  "vendor financing",
+  "Lucent",
+  "data centres",
+  "guarantee",
+  "circular finance",
+  "moral hazard",
+  "credit rating",
+  "MSCI World",
+  "CoreWeave",
+  "telecom bubble",
+  "financial stability",
+  "chips"
+ ],
+ "wordCount": 1784,
+ "readMinutes": 8
+}

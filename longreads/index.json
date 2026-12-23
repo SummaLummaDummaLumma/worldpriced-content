@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T00:22:00Z",
+ "updated": "2026-12-23T05:02:00Z",
  "items": [
+  {
+   "id": "2026-12-23-nvidia-guarantees-the-rent",
+   "date": "2026-12-23",
+   "title": "The seller that guarantees its buyers’ rent",
+   "dek": "Nvidia has promised up to $118bn in case its own customers cannot pay. It has paid nothing so far. A quarter of a century ago another seller of the future’s machines made promises that weighed as much, and it did not end well.",
+   "topic": "trade",
+   "region": "world",
+   "readMinutes": 8,
+   "hero": {
+    "symbol": "cpu.fill",
+    "color": "orange"
+   },
+   "path": "longreads/2026-12-23-nvidia-guarantees-the-rent.json"
+  },
   {
    "id": "2026-12-22-black-sea-other-strait",
    "date": "2026-12-22",

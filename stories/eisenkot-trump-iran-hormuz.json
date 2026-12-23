@@ -18,32 +18,32 @@
   "lng": -80.037,
   "tz": "America/New_York"
  },
- "headline": "Iran says four tankers are burning in Hormuz as Eisenkot lands to see Trump",
- "dek": "Two of them hit mines, says Iranian state media. Kuwait reports no damage from last night’s missiles. The two leaders meet at 23:00 Rome time.",
+ "headline": "Trump has “no immediate plan” to strike Iran, and oil slips",
+ "dek": "After two hours with Gadi Eisenkot in Florida he left the next step for January. At sea nothing was put off: at least four more tankers have been hit this week off the Emirates and Iraq.",
  "certainty": {
-  "level": "disputed",
-  "label": "Iran’s claims are only partly confirmed",
+  "level": "clear",
+  "label": "Said in public, and reported by four newsrooms",
   "confirmedBy": [
-   "Kuwait’s army, for the attack",
-   "The British navy’s shipping monitor, for one tanker hit on Monday",
-   "Reuters",
-   "Associated Press"
+   "AFP",
+   "Axios",
+   "Al Jazeera",
+   "Reuters"
   ],
   "disputedBy": [
    {
-    "who": "Iran’s Revolutionary Guards",
-    "says": "Their missiles struck an American Patriot battery in Kuwait."
+    "who": "Benjamin Netanyahu",
+    "says": "The new government cancelled a strike on Iran that he had planned."
    },
    {
-    "who": "Kuwait’s army",
-    "says": "Missiles and drones were intercepted, with no casualties or damage."
+    "who": "Gadi Eisenkot",
+    "says": "Denies it."
    }
   ],
   "unknown": [
-   "How many tankers are really on fire in the strait.",
-   "Whether the two leaders will set a date or a condition for new strikes on Iran."
+   "What Mr Trump would accept as Iran giving in.",
+   "Who is hitting tankers off Iraq and the Emirates: nobody has claimed it."
   ],
-  "settledBy": "Statements after tonight’s meeting, and the next report of the British navy’s monitor."
+  "settledBy": "Mr Trump’s decision, expected in January."
  },
  "price": {
   "impact": {
@@ -63,24 +63,23 @@
  },
  "gist": [
   {
-   "t": "Iran’s Revolutionary Guards say four tankers caught fire in the Strait of Hormuz on Tuesday; Iranian state media says two of them hit mines.",
+   "t": "Donald Trump said on Tuesday that he has “no immediate plan” to strike Iran, after two hours with Israel’s new prime minister, Gadi Eisenkot.",
    "src": [
-    19,
-    20
+    23,
+    24
    ]
   },
   {
-   "t": "Kuwait says it stopped last night’s missiles and drones without casualties or damage, while Iran says it struck an American air defence battery.",
+   "t": "He will decide on the next step in January, and says he would act if Iran does not “virtually surrender”.",
    "src": [
-    13,
-    20
+    24
    ]
   },
   {
-   "t": "Gadi Eisenkot has landed in Florida and meets Donald Trump at 23:00 Rome time, with Iran at the top of the list.",
+   "t": "Oil slipped to $93.42 a barrel after five days of rises, while tankers went on being hit off Iraq and the Emirates.",
    "src": [
-    3,
-    21
+    26,
+    27
    ]
   }
  ],
@@ -89,31 +88,79 @@
    "type": "p",
    "s": [
     {
-     "t": "The day of the meeting has been no calmer than its eve.",
+     "t": "The most awaited meeting of the month ended with a decision put off.",
      "src": []
     },
     {
-     "t": "Iran’s Revolutionary Guards say four tankers are on fire in the Strait of Hormuz after being hit by explosives.",
+     "t": "Donald Trump said on Tuesday that he has “no immediate plan” to strike Iran, after two hours with Gadi Eisenkot in Florida.",
      "src": [
-      19
+      23,
+      24
      ]
     },
     {
-     "t": "Iranian state media says two had struck mines.",
+     "t": "He will choose the next step in January, and he kept a way back open: he would act if Iran does not “virtually surrender”.",
      "src": [
-      20
+      24
      ]
     },
     {
-     "t": "No one else has confirmed all four; the British navy’s monitor reports one tanker hit by two projectiles on Monday.",
+     "t": "None of the reports says what that would look like.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Eisenkot spoke of “a very good meeting” and called his host the “best friend of Israel”.",
      "src": [
-      20
+      23
      ]
     },
     {
-     "t": "On Tuesday another tanker, under Panama’s flag, was hit off Basra in Iraq.",
+     "t": "He sees no imminent threat from Iran.",
      "src": [
-      19
+      24
+     ]
+    },
+    {
+     "t": "He left a gift, a sculpture with a stone from the place where his son Gal was killed, and flew straight home.",
+     "src": [
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The plan that may not have existed"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A quarrel was waiting there.",
+     "src": []
+    },
+    {
+     "t": "Benjamin Netanyahu, prime minister until 10 December, says the new government has cancelled a strike he had planned.",
+     "src": [
+      2,
+      24
+     ]
+    },
+    {
+     "t": "Mr Eisenkot denies it.",
+     "src": [
+      24
+     ]
+    },
+    {
+     "t": "Mr Trump doubts one part of the story: “I don’t think that he would have attacked without us.”",
+     "src": [
+      23
      ]
     }
    ]
@@ -122,21 +169,95 @@
    "type": "p",
    "s": [
     {
-     "t": "Kuwait’s army says it intercepted the missiles and drones fired at it, with no casualties or damage.",
+     "t": "Iran, says Mr Trump, “is doing very poorly”.",
      "src": [
-      20
+      23
      ]
     },
     {
-     "t": "Iran says its missiles struck an American Patriot battery at Ali Al Salem air base, in answer to a failed American attack near Jask.",
+     "t": "He claims that its inflation is 301% and that it has “another week of oil left”.",
      "src": [
-      13
+      25
      ]
     },
     {
-     "t": "Mohammad Mokhber, an adviser in Tehran, says the killing of three Iranians in Iraq on Monday “will not go unanswered”.",
+     "t": "The last official figure we found is far lower, and five months old: 83.9% in July, by Iran’s central bank.",
      "src": [
-      21
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gaza, Syria and a calendar"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The two men also talked about disarming Hamas.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "If the group refuses, Mr Trump said, he would support Israel “going in and taking care of Hamas”.",
+     "src": [
+      25
+     ]
+    },
+    {
+     "t": "About Syria he was hopeful: Israel “is going to get along well with Syria”.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "Behind the warm words there is a calendar.",
+     "src": []
+    },
+    {
+     "t": "Last week Washington pushed through $6bn of arms for Israel without waiting for Congress, which passes to the Democrats in January.",
+     "src": [
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The sea did not wait"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "While they talked, the danger spread beyond the strait.",
+     "src": []
+    },
+    {
+     "t": "Reuters counts at least four other tankers hit this week off the Emirates and Iraq.",
+     "src": [
+      26
+     ]
+    },
+    {
+     "t": "The Ophelia1 was struck at Basra, and nobody was hurt; a gas carrier was hit 7 nautical miles off Khor Fakkan, and the fire is out.",
+     "src": [
+      27
+     ]
+    },
+    {
+     "t": "Nobody has claimed either attack.",
+     "src": [
+      27
+     ]
+    },
+    {
+     "t": "In Saudi Arabia, where the Houthis had claimed strikes on a gas plant, the coalition says it stopped one ballistic missile and three drones, and mentions no damage.",
+     "src": [
+      27
      ]
     }
    ]
@@ -145,17 +266,23 @@
    "type": "p",
    "s": [
     {
-     "t": "Oil has noticed.",
+     "t": "Oil believes both halves of the story.",
      "src": []
     },
     {
-     "t": "Brent rose 3% to $93.35 a barrel on Tuesday afternoon, also because Yemen’s Houthis claimed strikes on Saudi Arabia.",
+     "t": "Brent closed on Tuesday at $93.90, up 3.6% in a day and for the fifth day running.",
      "src": [
-      19
+      27
      ]
     },
     {
-     "t": "That is still well below September’s $109.",
+     "t": "After Mr Trump spoke it slipped to $93.42.",
+     "src": [
+      26
+     ]
+    },
+    {
+     "t": "In September it had reached about $109.",
      "src": [
       5
      ]
@@ -163,111 +290,17 @@
    ]
   },
   {
-   "type": "h2",
-   "text": "How shut is the strait?"
-  },
-  {
    "type": "p",
    "s": [
     {
-     "t": "It depends on whom you ask, and both answers contain the number 80.",
+     "t": "The strait itself has not changed.",
      "src": []
     },
     {
-     "t": "Marco Rubio, America’s secretary of state, says traffic is back to about 80% of normal.",
+     "t": "The British navy’s monitor puts traffic about 80% below its level before the war, while Marco Rubio, America’s secretary of state, says it is back to about 80% of normal.",
      "src": [
       14,
-      16
-     ]
-    },
-    {
-     "t": "The British navy’s shipping monitor confirmed 174 crossings between 10 and 16 December and puts traffic about 80% below its level before the war.",
-     "src": [
       17
-     ]
-    },
-    {
-     "t": "America’s own energy agency counts barrels instead: 9.1m a day passed in the third quarter, against 21.6m in the last quarter of 2025.",
-     "src": [
-      16
-     ]
-    },
-    {
-     "t": "The two sides may not be counting the same ships.",
-     "src": []
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What tonight is for"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "Mr Eisenkot landed in a rainy West Palm Beach on Tuesday, his first appearance on the world stage since his government was sworn in on 10 December.",
-     "src": [
-      1,
-      2,
-      21
-     ]
-    },
-    {
-     "t": "The two men will first talk alone, then with their advisers, for about an hour and a half.",
-     "src": [
-      21
-     ]
-    },
-    {
-     "t": "He says they will discuss “the significance of joint action”.",
-     "src": [
-      20
-     ]
-    },
-    {
-     "t": "Israeli officials say he wants a lasting solution rather than more rounds of fighting.",
-     "src": [
-      18
-     ]
-    },
-    {
-     "t": "Mr Trump has said he wants to put off any decision on another major offensive until after the new year.",
-     "src": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "His predecessor is pushing from outside.",
-     "src": []
-    },
-    {
-     "t": "“Time is running out,” Benjamin Netanyahu told Fox News on Tuesday, adding that he had ordered the army on 9 December to prepare a strike.",
-     "src": [
-      21
-     ]
-    },
-    {
-     "t": "Mr Eisenkot says nobody told him of one.",
-     "src": [
-      21
-     ]
-    },
-    {
-     "t": "Iran wants the American blockade lifted, its frozen assets released and reparations paid before it reopens the strait, terms that American officials call non starters.",
-     "src": [
-      4
-     ]
-    },
-    {
-     "t": "In Washington the Senate wants answers too: Pete Hegseth, the defence secretary, is called to testify on Iran on 12 January.",
-     "src": [
-      21
      ]
     }
    ]
@@ -280,30 +313,26 @@
    "type": "p",
    "s": [
     {
-     "t": "Gas rose as well, but from a low.",
-     "src": []
-    },
-    {
-     "t": "It cost almost €70 a megawatt hour on Tuesday, 2% more than on Monday, when it had fallen to its lowest in four months.",
+     "t": "European gas cost almost €70 a megawatt hour on Tuesday, about two and a half times as much as a year ago.",
      "src": [
       8
      ]
     },
     {
-     "t": "It is still about two and a half times as dear as a year ago.",
-     "src": [
-      8
-     ]
-    },
-    {
-     "t": "Istat’s figures show what that does to households: energy on the free market cost 30.4% more in November than a year earlier, and regulated tariffs 62.7% more.",
+     "t": "In Italy energy on the free market was 30.4% dearer in November than a year earlier, and regulated tariffs 62.7%.",
      "src": [
       9
      ]
     },
     {
-     "t": "Every ship that burns in the strait makes those numbers harder to bring down.",
+     "t": "A quiet January would not reopen the strait, but it would take one fear out of the price.",
      "src": []
+    },
+    {
+     "t": "The next number comes this afternoon: America’s oil stocks, at 16:30 Rome time.",
+     "src": [
+      26
+     ]
     }
    ]
   }
@@ -311,43 +340,43 @@
  "facts": [
   {
    "id": "meeting",
-   "text": "Gadi Eisenkot and Donald Trump meet on {v}",
+   "text": "Gadi Eisenkot and Donald Trump met in Florida on {v}",
+   "v": "Tuesday 22 December, for two hours",
    "src": [
-    3
-   ],
-   "v": "Tuesday at 23:00 Rome time"
+    24
+   ]
   },
   {
    "id": "tankers",
-   "text": "Iran says {v} tankers caught fire in the Strait of Hormuz on 22 December",
+   "text": "At least {v} tankers were hit off the Emirates and Iraq in the days before 23 December, beyond those in the Strait of Hormuz",
+   "v": "four",
    "src": [
-    19
-   ],
-   "v": "four"
+    26
+   ]
   },
   {
    "id": "strait",
    "text": "Ship traffic through the Strait of Hormuz is {v} its level before the war",
+   "v": "about 80% below",
    "src": [
     17
-   ],
-   "v": "about 80% below"
+   ]
   },
   {
    "id": "brent",
-   "text": "Brent crude cost {v} a barrel on the afternoon of 22 December",
+   "text": "Brent crude closed at {v} a barrel on 22 December",
+   "v": "$93.90",
    "src": [
-    19
-   ],
-   "v": "$93.35"
+    27
+   ]
   },
   {
    "id": "gas",
    "text": "European gas costs about {v} a megawatt hour",
+   "v": "€70",
    "src": [
     8
-   ],
-   "v": "€70"
+   ]
   }
  ],
  "ladder": {
@@ -414,25 +443,26 @@
   {
    "name": "Donald Trump",
    "role": "President of the United States",
-   "wants": "No decision on another offensive before the new year",
-   "date": "2026-12-22",
-   "dateLabel": "22 Dec",
+   "wants": "No strike for now; he decides on the next step in January",
+   "date": null,
+   "dateLabel": "January",
    "src": [
-    1
+    24
    ]
   },
   {
    "name": "Gadi Eisenkot",
    "role": "Prime minister of Israel",
-   "wants": "A lasting solution on Iran rather than more rounds of fighting",
-   "date": "2026-12-22",
-   "dateLabel": "22 Dec",
+   "wants": "Sees no imminent threat, and wants a lasting solution rather than more rounds of fighting",
+   "date": null,
+   "dateLabel": "No date",
    "src": [
-    18
+    18,
+    24
    ]
   },
   {
-   "name": "Iran's government",
+   "name": "Iran’s government",
    "role": "",
    "wants": "Keeps the strait shut until the blockade ends and reparations are paid",
    "date": null,
@@ -466,11 +496,11 @@
   "question": "Wait and talk, or strike Iran now?",
   "a": {
    "title": "Wait and talk",
-   "text": "Mr Trump wants to put off a strike, and Mr Eisenkot’s stated aim is the uranium, not regime change.",
+   "text": "Mr Trump has no immediate plan for a strike, and Mr Eisenkot sees no imminent threat.",
    "points": [
     "A reopened strait is worth more to European households than any strike: gas still costs about two and a half times as much as a year ago.",
     "A narrow aim, the uranium, is easier to agree on and to check than a change of regime.",
-    "Mr Trump says he and Mr Eisenkot are on the same wavelength, so a joint plan is possible."
+    "Without an imminent threat there is time to look for terms."
    ]
   },
   "b": {
@@ -478,34 +508,35 @@
    "text": "Mr Netanyahu says Israel must act with or without American support.",
    "points": [
     "Iran ties the strait to reparations that America calls non starters, so waiting may change nothing.",
-    "The enriched uranium, which Mr Eisenkot himself calls the gravest threat, stays in place while talks go on."
+    "The enriched uranium, which Mr Eisenkot himself calls the gravest threat, stays in place while talks go on.",
+    "Ships are being hit every few days, so waiting is not the same as peace."
    ]
   }
  },
  "outlets": [
   {
-   "outlet": "The Times of Israel",
-   "title": "Eisenkot lands in Florida ahead of meeting at Mar-a-Lago with Trump",
-   "url": "https://timesofisrael.com/liveblog-december-22-2026",
-   "date": "2026-12-22"
+   "outlet": "AFP, in Malay Mail",
+   "title": "Trump says ‘no immediate plan’ for Iran strikes after first talks with Israel’s Eisenkot",
+   "url": "https://www.malaymail.com/news/world/2026/12/23/trump-says-no-immediate-plan-for-iran-strikes-after-first-talks-with-israels-eisenkot/248178",
+   "date": "2026-12-23"
   },
   {
-   "outlet": "Associated Press, on News4Jax",
-   "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-   "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
-   "date": "2026-12-22"
-  },
-  {
-   "outlet": "Gulf News",
-   "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack",
-   "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
-   "date": "2026-12-22"
+   "outlet": "Axios",
+   "title": "Trump says there’s “no immediate plan” on Iran after meeting Eisenkot",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+   "date": "2026-12-23"
   },
   {
    "outlet": "Al Jazeera",
-   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
-   "date": "2026-12-22"
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Reuters, on KFGO",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+   "url": "https://kfgo.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
+   "date": "2026-12-23"
   }
  ],
  "roots": [
@@ -538,18 +569,11 @@
    ]
   },
   {
-   "date": "2026-12-20",
-   "text": "A tanker and a bulk carrier burn in the strait after being hit",
-   "src": [
-    14,
-    15
-   ]
-  },
-  {
    "date": "2026-12-22",
-   "text": "Iran says four tankers are on fire in the strait",
+   "text": "He meets Mr Trump for two hours; no strike is planned for now",
    "src": [
-    19
+    23,
+    24
    ]
   }
  ],
@@ -602,34 +626,33 @@
    ]
   },
   {
-   "q": "Why does oil rise while gas is near its lowest in months?",
+   "q": "Why did oil slip this morning?",
    "a": [
     {
-     "t": "Record American cargoes and mild weather are keeping gas down, even after Tuesday’s rise of 2%.",
+     "t": "Traders had feared a strike, and Mr Trump says none is planned for now.",
      "src": [
-      6,
-      8
+      26
      ]
     },
     {
-     "t": "Oil has no such cushion: Tuesday’s rise was the fifth in a row.",
+     "t": "The fall is small, 0.5%, and tankers are still being hit.",
      "src": [
-      22
+      26
      ]
     }
    ]
   },
   {
-   "q": "What would a new strike change for me?",
+   "q": "Is the danger over?",
    "a": [
     {
-     "t": "Nobody can put a number on it honestly.",
+     "t": "No.",
      "src": []
     },
     {
-     "t": "In September, renewed attacks on shipping took Brent from about $70 in July to about $109.",
+     "t": "Mr Trump decides in January, and says he would act if Iran does not give in.",
      "src": [
-      5
+      24
      ]
     }
    ]
@@ -637,21 +660,23 @@
  ],
  "simple": [
   {
-   "t": "Iran and America are fighting, and ships near Iran keep getting hit.",
+   "t": "The leaders of America and Israel met for two hours in Florida.",
    "src": [
-    19
+    24
    ]
   },
   {
-   "t": "Tonight the leaders of America and Israel meet to talk about what to do next.",
+   "t": "The American president said he has no plan to attack Iran now, and will decide in January.",
    "src": [
-    21
+    23,
+    24
    ]
   },
   {
-   "t": "While the fighting goes on, heating and petrol cost more here too.",
+   "t": "Ships near Iran are still being hit, so heating and petrol cost more here too.",
    "src": [
-    9
+    9,
+    26
    ]
   }
  ],
@@ -664,7 +689,7 @@
   ],
   "closesAt": "2026-12-22T22:00:00Z",
   "settledBy": "Statements by either government within 24 hours of the meeting.",
-  "outcome": null
+  "outcome": "No"
  },
  "further": {
   "action": {
@@ -680,44 +705,28 @@
   ],
   "longread": "2026-12-21-energy-crisis-rate-hike"
  },
- "question": "If ships still burn in the strait ten months into this war, what would tonight’s meeting have to produce for you to call it a success?",
+ "question": "A strike put off to January: is that patience, or a threat with a date on it?",
  "keywords": [
   "hormuz",
   "eisenkot",
-  "ali al salem",
-  "kuwait",
-  "iran",
   "trump",
+  "iran",
   "netanyahu",
+  "no immediate plan",
+  "ophelia1",
+  "khor fakkan",
+  "basra",
   "blockade",
-  "revolutionary guards",
-  "qatar",
   "brent",
   "oil",
   "gas"
  ],
  "sources": [
   {
-   "n": 1,
-   "outlet": "The Times of Israel",
-   "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in whirlwind visit",
-   "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
-   "date": "2026-12-20",
-   "official": false
-  },
-  {
    "n": 2,
    "outlet": "Associated Press, via Spectrum News",
    "title": "New Israeli leader heads to Florida to rebuild U.S. support in Trump meeting",
    "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/21/gadi-eisenkot-israel-prime-minister-heads-to-florida-trump",
-   "date": "2026-12-21",
-   "official": false
-  },
-  {
-   "n": 3,
-   "outlet": "Jewish Telegraphic Agency",
-   "title": "Eisenkot heads to Mar-a-Lago for first meeting with Trump, with Iran topping a crowded agenda",
-   "url": "https://www.jta.org/2026/12/21/israel/eisenkot-heads-to-mar-a-lago-for-first-meeting-with-trump-with-iran-topping-a-crowded-agenda",
    "date": "2026-12-21",
    "official": false
   },
@@ -778,43 +787,11 @@
    "official": true
   },
   {
-   "n": 12,
-   "outlet": "DataHub, on IMF PortWatch data",
-   "title": "Daily ship transits through 28 maritime chokepoints since 2019",
-   "url": "https://datahub.io/core/shipping-chokepoints",
-   "date": "2026-12-18",
-   "official": false
-  },
-  {
-   "n": 13,
-   "outlet": "Gulf News",
-   "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack",
-   "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
-   "date": "2026-12-22",
-   "official": false
-  },
-  {
    "n": 14,
    "outlet": "Gulf News",
    "title": "Filipino Worker Killed in Saudi Port Attack as Iran Accuses US of Regional Interference",
    "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
    "date": "2026-12-22",
-   "official": false
-  },
-  {
-   "n": 15,
-   "outlet": "Global Oil Shock",
-   "title": "Brent Crude Price: $90.61 Close, Tanker Hit Off Oman",
-   "url": "https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/",
-   "date": "2026-12-21",
-   "official": false
-  },
-  {
-   "n": 16,
-   "outlet": "Discovery Alert, on EIA data",
-   "title": "Hormuz Oil Supply: Does the 80% Recovery Claim Hold Up?",
-   "url": "https://discoveryalert.com/analysis/hormuz-oil-supply-recovery-claim-december-2026/",
-   "date": "2026-12-21",
    "official": false
   },
   {
@@ -834,22 +811,6 @@
    "official": false
   },
   {
-   "n": 19,
-   "outlet": "Reuters, in Business Recorder",
-   "title": "Oil prices jump more than 3% on escalating Middle East attacks",
-   "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks",
-   "date": "2026-12-22",
-   "official": false
-  },
-  {
-   "n": 20,
-   "outlet": "Associated Press, on News4Jax",
-   "title": "Trump due to meet with new Israeli leader Eisenkot in Florida, and other Mideast news",
-   "url": "https://www.news4jax.com/business/2026/12/22/trump-due-to-meet-with-new-israeli-leader-eisenkot-in-florida-and-other-mideast-news/",
-   "date": "2026-12-22",
-   "official": false
-  },
-  {
    "n": 21,
    "outlet": "The Times of Israel",
    "title": "Live blog, 22 December 2026",
@@ -858,25 +819,65 @@
    "official": false
   },
   {
-   "n": 22,
-   "outlet": "Trading Economics",
-   "title": "Brent crude oil",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "n": 23,
+   "outlet": "AFP, in Malay Mail",
+   "title": "Trump says ‘no immediate plan’ for Iran strikes after first talks with Israel’s Eisenkot",
+   "url": "https://www.malaymail.com/news/world/2026/12/23/trump-says-no-immediate-plan-for-iran-strikes-after-first-talks-with-israels-eisenkot/248178",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 24,
+   "outlet": "Axios",
+   "title": "Trump says there’s “no immediate plan” on Iran after meeting Eisenkot",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 25,
+   "outlet": "Al Jazeera",
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 26,
+   "outlet": "Reuters, on KFGO",
+   "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+   "url": "https://kfgo.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 27,
+   "outlet": "Global Oil Shock",
+   "title": "Brent Crude Price: $93.90 Close as Tanker Attacks Spread",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
    "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 28,
+   "outlet": "bne IntelliNews, on Iran’s central bank",
+   "title": "Iran’s monthly inflation halves to 3.6% as annual rate hits 83.9%",
+   "url": "https://www.intellinews.com/iran-s-monthly-inflation-halves-to-3-6-as-annual-rate-hits-83-9-457490/",
+   "date": "2026-07-28",
    "official": false
   }
  ],
  "scale": [
   {
-   "t": "Between 85 and 92 ships a day crossed the strait in each of the three years before the war.",
+   "t": "Brent closed at $93.90 a barrel on Tuesday.",
    "src": [
-    12
+    27
    ]
   },
   {
-   "t": "In the week to 16 December the British navy’s monitor could confirm about 25 a day.",
+   "t": "That is about $15 below September’s peak, and about $24 above its level in July.",
    "src": [
-    17
+    5
    ]
   }
  ],
@@ -914,7 +915,7 @@
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
  "readMinutes": 2,
  "path": "stories/eisenkot-trump-iran-hormuz.json"
 }

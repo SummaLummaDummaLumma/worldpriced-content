@@ -1,0 +1,577 @@
+{
+ "id": "nvidia-rating-cut-sp-december-2026",
+ "kicker": "Nvidia",
+ "altitude": "world",
+ "topic": "trade",
+ "countries": [
+  "US",
+  "TW",
+  "CN"
+ ],
+ "room": null,
+ "place": {
+  "name": "Santa Clara, California",
+  "country": "US",
+  "lat": 37.371,
+  "lng": -121.964,
+  "tz": "America/Los_Angeles"
+ },
+ "headline": "S&P cuts Nvidia’s rating over weak controls, and world funds feel it",
+ "dek": "One notch down, from AA to AA minus, with a warning that more may follow. S&P does not doubt the money, it doubts who is watching. A world fund of €10,000 holds about €400 of Nvidia.",
+ "certainty": {
+  "level": "clear",
+  "label": "Announced by S&P and reported by two newsrooms",
+  "confirmedBy": [
+   "S&P Global Ratings, in Reuters",
+   "Investing.com, on Yahoo Finance"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the investigations will find a violation: none has been established so far.",
+   "What Nvidia’s own review of shipments to Taiwan will show."
+  ],
+  "settledBy": "The end of the federal and state investigations."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "None of your bills changes. If you own a fund that copies the MSCI World index, 4.04% of it was Nvidia at the end of November. On €10,000 that is €404, and Tuesday’s fall of about 4.8% took away about €19."
+ },
+ "gist": [
+  {
+   "t": "S&P cut Nvidia’s credit rating on Tuesday from AA to AA minus, and kept a negative outlook, which means that it could cut again.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The reason is oversight, not money: weak internal controls, open investigations into exports, and concerns that did not reach the right people.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The shares fell by about 4.8% the same day, after Congress had voted to limit exports of the best chips to China.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A credit rating is a mark for how likely a borrower is to pay.",
+     "src": []
+    },
+    {
+     "t": "Nobody doubts that Nvidia can.",
+     "src": []
+    },
+    {
+     "t": "S&P says its place in the market and its finances remain strong, and AA minus is still among the best marks it gives.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "What it doubts is who is watching.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The words behind the cut are Nvidia’s own.",
+     "src": []
+    },
+    {
+     "t": "The company has admitted material weaknesses in its controls, among them that its senior managers failed to set the right “tone at the top”.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Reports from inside the firm did not climb to the people who should have read them.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Nvidia says that none of this led to errors in its accounts; S&P answers that it still raises questions about its controls.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Federal and state authorities are looking into its exports, the conduct of its managers and its controls.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "None has established a violation.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Nvidia itself is reviewing some shipments of controlled products to Taiwan.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "In November its chief executive, Jensen Huang, resigned, and the board brought him back 11 days later, saying that it had found nobody more suitable.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The same month it set up a committee to watch over national security and exports; S&P finds it too early to judge.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What could cost another notch"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "S&P names three things: a serious breach of the export rules, proof that what Nvidia said about China was misleading, or debt above one and a half times its yearly earnings before interest, tax and depreciation.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "If the investigations close without serious findings, the outlook can return to stable.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A lower mark can make borrowing dearer, and not for Nvidia alone: other companies lean on its support.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It has promised to stand behind up to $118bn of other people’s leases and debts.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Today’s long read follows that money.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The slice in a savings plan"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "This is not only Wall Street’s business.",
+     "src": []
+    },
+    {
+     "t": "Nvidia was 4.04% of the MSCI World, the index that many funds copy, at the end of November, second only to Apple.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "On €10,000 that makes €404, and Tuesday took about €19 of it.",
+     "src": []
+    },
+    {
+     "t": "With Apple, Microsoft, Amazon, Alphabet, Broadcom and Meta, seven companies make up almost 24% of an index with 1,249 names.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Whoever owns “the whole world” owns a good deal of one industry.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "rating",
+   "text": "S&P has rated Nvidia {v} since 22 December 2026, one notch lower than before",
+   "v": "AA minus",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "id": "fall",
+   "text": "Nvidia’s shares fell by {v} on 22 December 2026",
+   "v": "about 4.8%",
+   "src": [
+    2
+   ]
+  },
+  {
+   "id": "weight",
+   "text": "Nvidia made up {v} of the MSCI World index at the end of November 2026",
+   "v": "4.04%",
+   "src": [
+    5
+   ]
+  },
+  {
+   "id": "seven",
+   "text": "Seven technology companies made up {v} of the MSCI World index at the end of November 2026",
+   "v": "almost 24%",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The company at the centre of the boom in artificial intelligence is one notch less trusted than on Monday.",
+   "src": [
+    1
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": {
+   "text": "A fund of €10,000 that copies the MSCI World holds about €404 of Nvidia.",
+   "src": [
+    5
+   ]
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "S&P Global Ratings",
+   "role": "Marks borrowers",
+   "wants": "Could cut again if the investigations find serious breaches",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "American investigators",
+   "role": "Federal and state",
+   "wants": "Are looking into exports, conduct and controls; no violation established",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Nvidia’s board",
+   "role": "Watches over its managers",
+   "wants": "Set up a committee on security and exports in November",
+   "date": null,
+   "dateLabel": "Since November",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Senate Banking Committee",
+   "role": "In Washington",
+   "wants": "Has asked 12 people to testify or be interviewed",
+   "date": "2027-01-31",
+   "dateLabel": "By end January",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Does a world fund still spread the risk when seven firms are a quarter of it?",
+  "a": {
+   "title": "Yes, it does",
+   "text": "A world fund owns 1,249 companies, and none weighs more than about 6%.",
+   "points": [
+    "If Nvidia lost half of its value and nothing else moved, a world fund would lose about 2%.",
+    "A fund that copies the market needs no guess about who will win: the weights follow the prices."
+   ]
+  },
+  "b": {
+   "title": "Less than it seems",
+   "text": "Seven names of one industry are almost a quarter of a world fund.",
+   "points": [
+    "The seven sell to one another and buy from one another, so they can fall together.",
+    "Many savers believe that they own the world, and do not know how much of one industry they hold."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Reuters, on SRN News",
+   "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+   "url": "https://srnnews.com/sp-downgrades-nvidia-rating-to-aa/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Investing.com, on Yahoo Finance",
+   "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-11-11",
+   "text": "The board accepts Mr Huang’s resignation",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "text": "It brings him back; S&P puts the rating on watch days later",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Nvidia files its accounts late and admits weak controls",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "S&P cuts the rating by one notch",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "Did Nvidia break the law?",
+   "a": [
+    {
+     "t": "No investigation has established that.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Several are open.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is my money in danger?",
+   "a": [
+    {
+     "t": "A rating is about Nvidia’s debts, not about your fund.",
+     "src": []
+    },
+    {
+     "t": "What you can know is the size: about €4 in every €100 of a fund that copies the MSCI World.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What would make it worse?",
+   "a": [
+    {
+     "t": "A serious breach of the export rules, misleading words about China, or a lot more debt, says S&P.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Nvidia makes the chips that artificial intelligence runs on.",
+   "src": []
+  },
+  {
+   "t": "A firm that gives marks to companies has lowered Nvidia’s mark a little.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "It says the people in charge did not watch closely enough.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "scale": [
+  {
+   "t": "Nvidia was worth $3.39tn on 18 December.",
+   "src": [
+    6
+   ]
+  },
+  {
+   "t": "A fall of 4.8% on that is about $163bn, more than it sold in the whole of its last quarter, $115.8bn.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": [
+   {
+    "who": "Savers in world funds",
+    "how": "About €19 on every €10,000 on Tuesday.",
+    "src": [
+     2,
+     5
+    ]
+   },
+   {
+    "who": "Companies that borrow with Nvidia’s support",
+    "how": "A lower mark for the one who vouches can raise what they pay.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "See what a world fund holds",
+   "detail": "The page of the MSCI World index, official site",
+   "url": "https://www.msci.com/indexes/index/990100/msci-world-index"
+  },
+  "books": [
+   {
+    "bookId": "chip-war",
+    "why": "How a maker of graphics cards ended up in the middle of a contest between states, which is why its exports now decide its credit mark."
+   }
+  ],
+  "longread": "2026-12-23-nvidia-guarantees-the-rent"
+ },
+ "question": "If seven companies are a quarter of “the whole world” in your savings, is that the market’s choice or yours?",
+ "follow": {
+  "topic": "chips"
+ },
+ "keywords": [
+  "nvidia",
+  "s&p global",
+  "credit rating",
+  "jensen huang",
+  "msci world",
+  "tone at the top",
+  "export control",
+  "chips",
+  "artificial intelligence"
+ ],
+ "wiki": "Nvidia",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, on SRN News",
+   "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+   "url": "https://srnnews.com/sp-downgrades-nvidia-rating-to-aa/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Investing.com, on Yahoo Finance",
+   "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Beinsure",
+   "title": "Nvidia board says lack of successor drove Jensen Huang’s return as CEO",
+   "url": "https://beinsure.com/news/nvidia-board-says-lack-of-successor-drove-jensen-huangs-return-as-ceo/",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Trend & Ticker, on Nvidia’s quarterly report",
+   "title": "Nvidia (NVDA) 10-Q shows $118 billion in guarantees, with OpenAI’s Ohio campus at the core",
+   "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-11/nvidia-nvda-10-q-118-billion-guarantees-openai-ohio",
+   "date": "2026-12-11",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "MSCI",
+   "title": "MSCI World Index, constituents at 30 November 2026",
+   "url": "https://www.msci.com/indexes/index/990100/msci-world-index",
+   "date": "2026-11-30",
+   "official": true
+  },
+  {
+   "n": 6,
+   "outlet": "The Motley Fool",
+   "title": "Nvidia’s $118 Billion Backstop Says a Lot About Who’s Really Paying for AI",
+   "url": "https://www.fool.com/investing/2026/12/17/nvidia-s-usd118-billion-backstop-says-a-lot-about-who-s-really-paying-for-ai/",
+   "date": "2026-12-17",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T05:02:00Z",
+ "readMinutes": 2,
+ "path": "stories/nvidia-rating-cut-sp-december-2026.json"
+}
