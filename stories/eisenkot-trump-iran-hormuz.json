@@ -18,7 +18,7 @@
   "lng": -80.037,
   "tz": "America/New_York"
  },
- "headline": "Trump has “no immediate plan” to strike Iran, and oil slips",
+ "headline": "Trump has “no immediate plan” to strike Iran, and oil falls",
  "dek": "After two hours with Gadi Eisenkot in Florida he left the next step for January. At sea nothing was put off: at least four more tankers have been hit this week off the Emirates and Iraq.",
  "certainty": {
   "level": "clear",
@@ -76,10 +76,11 @@
    ]
   },
   {
-   "t": "Oil slipped to $93.42 a barrel after five days of rises, while tankers went on being hit off Iraq and the Emirates.",
+   "t": "Oil fell to about $91 a barrel on Wednesday, giving back almost all of the day before’s rise, while tankers went on being hit off Iraq and the Emirates.",
    "src": [
     26,
-    27
+    27,
+    29
    ]
   }
  ],
@@ -266,7 +267,7 @@
    "type": "p",
    "s": [
     {
-     "t": "Oil believes both halves of the story.",
+     "t": "Oil believed both halves of the story, one day each.",
      "src": []
     },
     {
@@ -276,13 +277,21 @@
      ]
     },
     {
-     "t": "After Mr Trump spoke it slipped to $93.42.",
+     "t": "On Wednesday it was at $92.29 by half past eight in the morning, Rome time, and then fell to about $91, close to where it stood on Monday.",
      "src": [
-      26
+      27,
+      29,
+      30
      ]
     },
     {
-     "t": "In September it had reached about $109.",
+     "t": "America’s oil industry counted 2.5m more barrels in store last week, where analysts had expected 0.8m fewer.",
+     "src": [
+      30
+     ]
+    },
+    {
+     "t": "In September the price had reached about $109.",
      "src": [
       5
      ]
@@ -313,7 +322,7 @@
    "type": "p",
    "s": [
     {
-     "t": "European gas cost almost €70 a megawatt hour on Tuesday, about two and a half times as much as a year ago.",
+     "t": "European gas costs about €68 a megawatt hour, almost two and a half times as much as a year ago.",
      "src": [
       8
      ]
@@ -329,9 +338,10 @@
      "src": []
     },
     {
-     "t": "The next number comes this afternoon: America’s oil stocks, at 16:30 Rome time.",
+     "t": "The official count of America’s oil stocks comes at 16:30 Rome time on Wednesday.",
      "src": [
-      26
+      26,
+      30
      ]
     }
    ]
@@ -373,7 +383,7 @@
   {
    "id": "gas",
    "text": "European gas costs about {v} a megawatt hour",
-   "v": "€70",
+   "v": "€68",
    "src": [
     8
    ]
@@ -388,7 +398,7 @@
    ]
   },
   "europe": {
-   "text": "Gas costs almost €70 a megawatt hour, about two and a half times as much as a year ago, even after a month of falls.",
+   "text": "Gas costs about €68 a megawatt hour, a quarter less than a month ago and almost two and a half times as much as a year ago.",
    "src": [
     8
    ]
@@ -759,7 +769,7 @@
    "outlet": "Trading Economics",
    "title": "EU Natural Gas",
    "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "official": false
   },
   {
@@ -865,6 +875,22 @@
    "url": "https://www.intellinews.com/iran-s-monthly-inflation-halves-to-3-6-as-annual-rate-hits-83-9-457490/",
    "date": "2026-07-28",
    "official": false
+  },
+  {
+   "n": 29,
+   "outlet": "Trading Economics",
+   "title": "Brent crude oil",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 30,
+   "outlet": "Reuters, on MarineLink",
+   "title": "Oil Prices Slide as Trump Signals No Immediate Action Against Iran",
+   "url": "https://www.marinelink.com/news/oil-prices-slide-trump-signals-immediate-545298",
+   "date": "2026-12-23",
+   "official": false
   }
  ],
  "scale": [
@@ -915,7 +941,7 @@
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "readMinutes": 2,
  "path": "stories/eisenkot-trump-iran-hormuz.json"
 }

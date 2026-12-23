@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "Russia and Ukraine have agreed to stop shooting for three short holidays, the first from 24 to 26 December, while a deal to end the war stays far off. The front has barely moved in 2026, yet the year has been the deadliest for civilians since 2022.",
+ "summary": "Russia and Ukraine have agreed to stop shooting for three short holidays, the first for 48 hours from 22:01 Rome time on 23 December, while a deal to end the war stays far off. The front has barely moved in 2026, yet the year has been the deadliest for civilians since 2022.",
  "places": [
   {
    "name": "Kyiv",
@@ -34,19 +34,19 @@
  ],
  "whatWeKnow": [
   {
-   "text": "Both sides have agreed to three pauses: 24 to 26 December, 31 December to 2 January, and 6 to 8 January.",
+   "text": "Both sides have agreed to three pauses of 48 hours. In Rome time they begin at 22:01 on 23 December, on 30 December and on 5 January.",
    "confirmed": true,
    "source": {
-    "outlet": "Ukrinform",
-    "url": "https://www.ukrinform.net/rubric-polytics/4196821-zelensky-confirms-agreement-on-ceasefire-for-christmas-and-new-year-holidays.html"
+    "outlet": "Anadolu",
+    "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
    }
   },
   {
-   "text": "The terms do not mention the Black Sea, says the Kremlin. Kyiv wants it covered.",
+   "text": "The pauses apply in the Black Sea too, as long as Ukraine does not strike there, says the Kremlin. It had first said that the order did not mention the sea.",
    "confirmed": true,
    "source": {
-    "outlet": "Meduza",
-    "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+    "outlet": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
    }
   },
   {
@@ -124,6 +124,30 @@
  ],
  "timeline": [
   {
+   "time": "2026-12-23",
+   "text": "At least 14 people are killed in Zaporizhzhia, Kyiv and the Dnipropetrovsk region in the last hours before the first pause, by the count of local authorities.",
+   "source": {
+    "outlet": "Reuters, on KFGO",
+    "url": "https://kfgo.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/"
+   }
+  },
+  {
+   "time": "2026-12-23",
+   "text": "Russia says it shot down 852 Ukrainian drones in one night. Officials report 19 people injured in the regions of Belgorod and Bryansk.",
+   "source": {
+    "outlet": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602"
+   }
+  },
+  {
+   "time": "2026-12-22",
+   "text": "The Kremlin confirms the first pause after Ukraine’s strikes on the bridge to Crimea: “There are no changes.”",
+   "source": {
+    "outlet": "Reuters, in The Standard",
+    "url": "https://www.thestandard.com.hk/world/article/352067/Kremlin-confirms-Christmas-ceasefire"
+   }
+  },
+  {
    "time": "2026-12-22",
    "text": "The EU pays Ukraine €9.82bn, most of it for defence: the last payment of 2026.",
    "source": {
@@ -161,6 +185,14 @@
    "source": {
     "outlet": "Meduza",
     "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia"
+   }
+  },
+  {
+   "time": "2026-12-17",
+   "text": "The Kremlin first says that the pauses do not mention the Black Sea, and hours later that they apply there too if Ukraine does not strike.",
+   "source": {
+    "outlet": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
    }
   },
   {
@@ -380,5 +412,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-23T05:02:00Z"
+ "updatedAt": "2026-12-23T11:15:00Z"
 }

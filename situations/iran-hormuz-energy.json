@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -103,6 +103,22 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-23T09:00:00Z",
+   "text": "Istat: in November energy cost Italy €5.99bn net in its trade outside the EU, against €3.34bn a year earlier.",
+   "source": {
+    "outlet": "Agenzia Nova",
+    "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/"
+   }
+  },
+  {
+   "time": "2026-12-23T07:30:00Z",
+   "text": "Oil falls after Mr Trump’s words: Brent is at $92.29, down 1.7%, and later in the day near $91.",
+   "source": {
+    "outlet": "Reuters, on MarineLink",
+    "url": "https://www.marinelink.com/news/oil-prices-slide-trump-signals-immediate-545298"
+   }
+  },
   {
    "time": "2026-12-22T23:30:00Z",
    "text": "After two hours with Gadi Eisenkot in Florida, Donald Trump says he has “no immediate plan” to strike Iran.",
@@ -259,10 +275,10 @@
  "keyNumbers": [
   {
    "label": "Wholesale gas in Europe",
-   "value": 69.8,
+   "value": 68.2,
    "unit": "€ per MWh",
-   "asOf": "2026-12-22",
-   "before": "€30 a year ago",
+   "asOf": "2026-12-23",
+   "before": "€28 a year ago",
    "source": {
     "title": "Trading Economics: EU Natural Gas",
     "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
@@ -270,13 +286,24 @@
   },
   {
    "label": "Brent crude",
-   "value": 93.9,
-   "unit": "$ a barrel",
-   "asOf": "2026-12-22",
-   "before": "$90.61 on 21 December",
+   "value": 90.7,
+   "unit": "$ a barrel, during the day",
+   "asOf": "2026-12-23",
+   "before": "$93.90 at the close on 22 December",
    "source": {
-    "title": "Global Oil Shock: Brent closes at $93.90",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+    "title": "Trading Economics: Brent crude oil",
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   }
+  },
+  {
+   "label": "Italy’s energy deficit outside the EU",
+   "value": 5.99,
+   "unit": "€bn in November",
+   "asOf": "2026-11",
+   "before": "€3.34bn in November 2025",
+   "source": {
+    "title": "Agenzia Nova, on Istat’s figures",
+    "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/"
    }
   },
   {

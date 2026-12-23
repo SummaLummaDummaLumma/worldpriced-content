@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-22T05:18:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
    "id": "ru-ua-christmas-truce-2026",
    "who": "Russia and Ukraine",
    "role": "",
-   "what": "Stop shooting for three days over Christmas",
+   "what": "Stop shooting for 48 hours over Christmas",
    "by": "2026-12-26",
-   "byLabel": "24 to 26 December",
+   "byLabel": "From 23 to 25 December, 22:01 Rome time",
    "status": "open",
    "altitude": "europe",
    "countries": [
@@ -17,16 +17,17 @@
    ],
    "made": {
     "date": "2026-12-18",
-    "text": "Volodymyr Zelensky confirmed that three holiday pauses had been agreed.",
+    "text": "Volodymyr Zelensky confirmed that three holiday pauses had been agreed; each lasts 48 hours.",
     "src": [
-     1
+     1,
+     3
     ]
    },
    "judge": "What both armies and the towns along the front report on 27 December.",
    "progress": null,
    "latest": {
-    "date": "2026-12-21",
-    "text": "Ukraine attacked the bridge to Crimea for the second time in three days.",
+    "date": "2026-12-23",
+    "text": "At least 14 people were killed in Ukraine in the last hours before the pause.",
     "src": [
      2
     ]
@@ -43,9 +44,17 @@
     },
     {
      "n": 2,
-     "outlet": "AFP, via ABC News Australia",
-     "title": "Ukraine carries out further attacks on key Crimean bridge to Russia",
-     "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+     "outlet": "Reuters, on KFGO",
+     "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+     "url": "https://kfgo.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
+     "date": "2026-12-23",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "Anadolu",
+     "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
+     "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074",
      "date": "2026-12-21",
      "official": false
     }

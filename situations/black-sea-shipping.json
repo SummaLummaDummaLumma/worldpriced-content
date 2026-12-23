@@ -67,11 +67,11 @@
    }
   },
   {
-   "text": "Russia’s holiday truces, from 24 December to 8 January, do not cover the sea, says the Kremlin.",
+   "text": "The holiday pauses, the first from 22:01 Rome time on 23 December, apply at sea too as long as Ukraine does not strike there, says the Kremlin.",
    "confirmed": true,
    "source": {
-    "outlet": "bne IntelliNews",
-    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+    "outlet": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
    }
   },
   {
@@ -85,6 +85,14 @@
  ],
  "timeline": [
   {
+   "time": "2026-12-23",
+   "text": "Russia says it struck a bulk carrier in the port of Chornomorsk, in a night of attacks on Ukraine.",
+   "source": {
+    "outlet": "Associated Press, on ClickOnDetroit",
+    "url": "https://www.clickondetroit.com/news/world/2026/12/23/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/"
+   }
+  },
+  {
    "time": "2026-12-20",
    "text": "Ukraine attacks the bridge between Russia and Crimea for the second time in three days, with about 200 drones and missiles by the count of the Russian installed governor.",
    "source": {
@@ -94,10 +102,10 @@
   },
   {
    "time": "2026-12-17",
-   "text": "The Kremlin says the holiday truces make no mention of the Black Sea.",
+   "text": "The Kremlin first says that the holiday pauses do not mention the Black Sea, and hours later that they apply there too if Ukraine does not strike.",
    "source": {
-    "outlet": "bne IntelliNews",
-    "url": "https://www.yahoo.com/news/world/articles/russia-leaves-black-sea-shipping-163617772.html"
+    "outlet": "The Moscow Times",
+    "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
    }
   },
   {
@@ -328,5 +336,5 @@
  ],
  "wiki": "Bosporus",
  "versions": [],
- "updatedAt": "2026-12-22T05:18:00Z"
+ "updatedAt": "2026-12-23T11:15:00Z"
 }

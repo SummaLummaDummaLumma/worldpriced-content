@@ -16,7 +16,7 @@
   "Ukraine’s deep water ports have received no large merchant ship since 22 July. In July they had received 169.",
   "Insurance for a voyage has reached up to a fifth of a ship’s value, against about 1% in July.",
   "World vegetable oil prices are 20.2% above a year ago. Wheat, so far, is held down by good harvests elsewhere.",
-  "The Christmas truce that Moscow has announced on land does not mention the sea."
+  "The Christmas truce applies at sea too, says Moscow, but only as long as Ukraine does not strike there."
  ],
  "body": [
   {
@@ -258,7 +258,7 @@
   },
   {
    "type": "p",
-   "text": "The newest hope lasted three days. On 14 December Russia ordered pauses for the holidays: 24 to 26 December, 31 December to 2 January and 6 to 8 January. On the 17th the Kremlin’s spokesman said the order “made no mention whatsoever of the Black Sea”. [4] The same day Volodymyr Zelensky said Russia “continues to block” a plan by India and others for safe exports of food by sea. [12] That week, according to Moscow, its drones hit another cargo ship near Odesa; the claim could not be checked. [4]"
+   "text": "The newest hope comes with a condition. On 14 December Russia ordered pauses for the holidays: 24 to 26 December, 31 December to 2 January and 6 to 8 January. On the 17th the Kremlin’s spokesman first said that the order “made no mention whatsoever of the Black Sea”. [4] Hours later he said that it applied there too, as long as Ukraine carried out no strikes at sea. [13] The same day Volodymyr Zelensky said Russia “continues to block” a plan by India and others for safe exports of food by sea. [12] That week, according to Moscow, its drones hit another cargo ship near Odesa; the claim could not be checked. [4]"
   },
   {
    "type": "p",
@@ -358,10 +358,17 @@
    "publisher": "Euronews",
    "date": "2026-12-17",
    "url": "https://www.euronews.com/2026/12/17/zelenskyy-calls-out-russia-over-stalled-black-sea-food-exports-after-talks-with-modi"
+  },
+  {
+   "n": 13,
+   "label": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
+   "publisher": "The Moscow Times",
+   "date": "2026-12-17",
+   "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
   }
  ],
  "question": "If a sea can be emptied without anyone declaring it closed, who has the duty to reopen it: the coastal states, the insurers who set the price, or the countries whose bread depends on it?",
- "method": "Researched and written by World Priced on 22 December 2026 from the sources listed, with every figure checked against them on that date. Household figures are World Priced calculations for an illustrative family and are not financial advice. World Priced uses AI to research and draft its articles.",
+ "method": "Researched and written by World Priced on 22 December 2026 from the sources listed, with every figure checked against them on that date. Household figures are World Priced calculations for an illustrative family and are not financial advice. World Priced uses AI to research and draft its articles. Corrected on 23 December 2026: our first version said that the holiday pauses leave out the sea, and missed that the Kremlin had changed its position the same day.",
  "goDeeper": [
   {
    "bookId": "black-sea-king",

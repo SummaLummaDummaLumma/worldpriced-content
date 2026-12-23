@@ -5,6 +5,7 @@
   "home": [
    "eisenkot-trump-iran-hormuz",
    "nvidia-rating-cut-sp-december-2026",
+   "italy-energy-deficit-trade-november-2026",
    "centre-left-programme-wealth-tax-2027",
    "parma-vicofertile-railway-156-million"
   ],
@@ -12,10 +13,12 @@
    "parma-vicofertile-railway-156-million"
   ],
   "country": [
+   "italy-energy-deficit-trade-november-2026",
    "italy-eurofighters-ukraine-denial",
    "centre-left-programme-wealth-tax-2027"
   ],
   "europe": [
+   "ukraine-christmas-truce-crimea-bridge",
    "us-ukraine-guarantee-europe-russia-deal"
   ],
   "world": [
@@ -25,8 +28,8 @@
   ]
  },
  "weather": {
-  "level": "normal",
-  "text": "Calmer than feared. No strike on Iran for now, and a quarrel with America over who protects Ukraine."
+  "level": "heavy",
+  "text": "At least 14 people were killed in Ukraine in the last hours before a truce that begins tonight. No strike on Iran for now, and oil is falling."
  },
  "ahead": [
   {
@@ -38,8 +41,8 @@
   {
    "at": "2026-12-23T09:00:00Z",
    "label": "10:00",
-   "text": "Istat publishes Italy’s trade with countries outside the EU in November.",
-   "storyId": null
+   "text": "Istat: Italy’s surplus with countries outside the EU fell to €4.4bn in November, from €6.8bn a year earlier. Energy is the reason.",
+   "storyId": "italy-energy-deficit-trade-november-2026"
   },
   {
    "at": "2026-12-23T11:00:00Z",
@@ -50,13 +53,13 @@
   {
    "at": "2026-12-23T15:30:00Z",
    "label": "16:30",
-   "text": "America publishes its weekly oil stocks, the next number that can move the price of oil.",
+   "text": "America publishes its weekly oil stocks. The industry’s own count showed a rise where analysts expected a fall.",
    "storyId": "eisenkot-trump-iran-hormuz"
   },
   {
-   "at": null,
-   "label": "Thursday",
-   "text": "The first of three holiday pauses between Russia and Ukraine is due to begin.",
+   "at": "2026-12-23T21:01:00Z",
+   "label": "Tonight, 22:01",
+   "text": "The first of three pauses of 48 hours between Russia and Ukraine is due to begin.",
    "storyId": "ukraine-christmas-truce-crimea-bridge"
   }
  ],
@@ -99,21 +102,23 @@
   }
  ],
  "date": "2026-12-23",
- "id": "2026-12-23-morning",
- "publishedAt": "2026-12-23T05:02:00Z",
- "updatedAt": "2026-12-23T05:02:00Z",
- "stories": [
-  "eisenkot-trump-iran-hormuz",
-  "nvidia-rating-cut-sp-december-2026",
-  "centre-left-programme-wealth-tax-2027",
-  "parma-vicofertile-railway-156-million",
-  "italy-eurofighters-ukraine-denial",
-  "us-ukraine-guarantee-europe-russia-deal",
-  "clint-eastwood-dies-96"
- ],
  "next": {
   "slot": "evening",
   "at": "2026-12-23T17:30:00Z"
  },
- "game": "games/2026-12-23.json"
+ "game": "games/2026-12-23.json",
+ "id": "2026-12-23-morning",
+ "publishedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
+ "stories": [
+  "eisenkot-trump-iran-hormuz",
+  "nvidia-rating-cut-sp-december-2026",
+  "italy-energy-deficit-trade-november-2026",
+  "centre-left-programme-wealth-tax-2027",
+  "parma-vicofertile-railway-156-million",
+  "italy-eurofighters-ukraine-denial",
+  "ukraine-christmas-truce-crimea-bridge",
+  "us-ukraine-guarantee-europe-russia-deal",
+  "clint-eastwood-dies-96"
+ ]
 }

@@ -56,9 +56,10 @@
    ]
   },
   {
-   "t": "The first of three holiday pauses begins on Thursday, and the next round of talks has no date.",
+   "t": "The first of three holiday pauses is due to begin at 22:01 Rome time on 23 December, and the next round of talks has no date.",
    "src": [
-    1
+    1,
+    5
    ]
   }
  ],
@@ -229,9 +230,15 @@
    "type": "p",
    "s": [
     {
-     "t": "What is certain is Thursday, when the first of three pauses is due to begin.",
+     "t": "What has a date is a pause: the first of three is due to begin at 22:01 Rome time on 23 December.",
      "src": [
-      1
+      5
+     ]
+    },
+    {
+     "t": "Moscow says it hopes that the talks will go on after the holidays.",
+     "src": [
+      5
      ]
     },
     {
@@ -584,12 +591,20 @@
    "url": "https://en.wikipedia.org/wiki/Budapest_Memorandum",
    "date": "2026-12-21",
    "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Anadolu",
+   "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
+   "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074",
+   "date": "2026-12-21",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-23T05:02:00Z",
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "readMinutes": 2,
  "path": "stories/us-ukraine-guarantee-europe-russia-deal.json"
 }

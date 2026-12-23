@@ -1,6 +1,52 @@
 {
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "stories": [
+  {
+   "id": "italy-energy-deficit-trade-november-2026",
+   "kicker": "Italy’s trade",
+   "headline": "Italy pays the world €200m a day for energy, 79% more than a year ago",
+   "dek": "In November it bought €6bn more energy outside the EU than it sold there, says Istat. That took 58 cents of every euro it earned there on all its other trade; a year earlier it took 33.",
+   "altitude": "country",
+   "topic": "trade",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Official figures, published by Istat on 23 December",
+    "unknown": [
+     "How much of the rise is price and how much is quantity: these figures are in euros only."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-23T11:15:00Z",
+   "updatedAt": "2026-12-23T11:15:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "deficit energetico",
+    "energy deficit",
+    "commercio estero",
+    "extra ue",
+    "bilancia commerciale",
+    "avanzo commerciale",
+    "italian exports",
+    "italy trade",
+    "istat",
+    "export"
+   ],
+   "path": "stories/italy-energy-deficit-trade-november-2026.json"
+  },
   {
    "id": "us-ukraine-guarantee-europe-russia-deal",
    "kicker": "Ukraine",
@@ -34,7 +80,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-23T05:02:00Z",
-   "updatedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T11:15:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
@@ -736,8 +782,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "Days before a Christmas truce, Ukraine goes for the bridge to Crimea",
-   "dek": "About 200 drones and missiles were fired at Russia’s link to the peninsula on Sunday. The guns are due to fall silent on Thursday, for the first of three short pauses.",
+   "headline": "At least 14 killed in Ukraine in the last hours before the Christmas truce",
+   "dek": "Zaporizhzhia and Kyiv were hit overnight and again on Wednesday morning. The guns are due to fall silent at 22:01 Rome time on 23 December, for the first of three pauses of 48 hours.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -745,17 +791,17 @@
     "RU"
    ],
    "place": {
-    "name": "Kerch Strait",
+    "name": "Zaporizhzhia",
     "country": "UA",
-    "lat": 45.3,
-    "lng": 36.51,
-    "tz": "Europe/Simferopol"
+    "lat": 47.84,
+    "lng": 35.14,
+    "tz": "Europe/Kyiv"
    },
    "certainty": {
-    "level": "partly",
-    "label": "Both sides confirm the attack, not the damage",
+    "level": "clear",
+    "label": "Deaths counted by local authorities; both sides confirm the pause",
     "unknown": [
-     "How badly the railway is damaged."
+     "Whether the first hours of the pause will be quiet."
     ]
    },
    "price": {
@@ -763,19 +809,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-22T05:18:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-23T11:15:00Z",
+   "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
-    "crimea bridge",
-    "kerch",
     "christmas truce",
-    "ceasefire",
-    "sloviansk",
     "zaporizhzhia",
+    "ceasefire",
+    "crimea bridge",
+    "kyiv",
+    "kerch",
+    "sloviansk",
     "witkoff",
+    "peskov",
     "zelensky",
-    "crimea",
     "ukraine",
     "russia"
    ],
@@ -935,7 +982,7 @@
   {
    "id": "eisenkot-trump-iran-hormuz",
    "kicker": "Iran and Hormuz",
-   "headline": "Trump has “no immediate plan” to strike Iran, and oil slips",
+   "headline": "Trump has “no immediate plan” to strike Iran, and oil falls",
    "dek": "After two hours with Gadi Eisenkot in Florida he left the next step for January. At sea nothing was put off: at least four more tankers have been hit this week off the Emirates and Iraq.",
    "altitude": "world",
    "topic": "energy",
@@ -976,7 +1023,7 @@
     "on": "on your energy bill"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-23T11:15:00Z",
    "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [

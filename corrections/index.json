@@ -1,7 +1,31 @@
 {
- "updatedAt": "2026-12-22T12:27:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
  "note": "What we got wrong and when we fixed it, and our own prices checked against what happened.",
  "corrections": [
+  {
+   "id": "2026-12-23-truce-at-sea",
+   "date": "2026-12-23",
+   "storyId": "ukraine-christmas-truce-crimea-bridge",
+   "was": "Moscow says the terms do not mention the Black Sea; Kyiv says they should cover it.",
+   "now": "Moscow said so on the morning of 17 December. Hours later it said that the pauses apply there too, as long as Ukraine does not strike at sea.",
+   "why": "We stopped at the first statement. The same mistake was in our long read of 22 December and in the room on the Black Sea, and both are corrected.",
+   "source": {
+    "title": "The Moscow Times: Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
+    "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550"
+   }
+  },
+  {
+   "id": "2026-12-23-truce-hours",
+   "date": "2026-12-23",
+   "storyId": "ukraine-christmas-truce-crimea-bridge",
+   "was": "Both sides have agreed to stop fighting from Thursday to Saturday.",
+   "now": "The first pause lasts 48 hours, from 22:01 Rome time on Wednesday 23 December to 22:01 on Friday 25 December.",
+   "why": "The dates in the announcement are in Moscow time, and each pause ends one minute after midnight on its last date.",
+   "source": {
+    "title": "Anadolu: Russia says unaware of Ukrainian request to extend holiday ceasefires",
+    "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+   }
+  },
   {
    "id": "2026-12-22-sudan-displaced",
    "date": "2026-12-22",

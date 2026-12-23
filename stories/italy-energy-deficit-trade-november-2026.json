@@ -1,0 +1,651 @@
+{
+ "id": "italy-energy-deficit-trade-november-2026",
+ "kicker": "Italy’s trade",
+ "altitude": "country",
+ "topic": "trade",
+ "countries": [
+  "IT"
+ ],
+ "room": "iran-hormuz-energy",
+ "follow": {
+  "topic": "trade"
+ },
+ "place": {
+  "name": "Rome",
+  "country": "IT",
+  "lat": 41.9,
+  "lng": 12.48,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italy pays the world €200m a day for energy, 79% more than a year ago",
+ "dek": "In November it bought €6bn more energy outside the EU than it sold there, says Istat. That took 58 cents of every euro it earned there on all its other trade; a year earlier it took 33.",
+ "certainty": {
+  "level": "clear",
+  "label": "Official figures, published by Istat on 23 December",
+  "confirmedBy": [
+   "Istat",
+   "Reuters",
+   "ANSA",
+   "Agenzia Nova"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How much of the rise is price and how much is quantity: these figures are in euros only.",
+   "What trade with the rest of the EU did in November."
+  ],
+  "settledBy": "Istat’s full trade figures for November, still to come."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This is the country’s bill, not yours, and nothing changes at home because of it today. What dear energy does to a household is priced in our story on Iran: on the free market it cost 30.4% more in November than a year earlier."
+ },
+ "gist": [
+  {
+   "t": "Italy bought €5.99bn more energy outside the EU than it sold there in November, against €3.34bn a year earlier, Istat said on Wednesday.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "On everything else it had a surplus of €10.4bn, a little more than the €10.1bn of a year ago, so what was left over fell from €6.8bn to €4.4bn.",
+   "src": [
+    3,
+    6
+   ]
+  },
+  {
+   "t": "Exports rose by 6.3% in the month after three falls, partly thanks to the sale of ships.",
+   "src": [
+    1,
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Italy sells the world more than it buys, and in November energy took most of the difference.",
+     "src": []
+    },
+    {
+     "t": "On everything but energy the country earned €10.4bn more outside the EU than it spent there.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Oil, gas and other energy then took back €5.99bn of it, almost €200m a day.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "A year earlier the figure was €3.34bn.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Put another way, 58 cents of every euro earned on the rest went to pay for energy, against 33 a year ago.",
+     "src": []
+    },
+    {
+     "t": "October was worse: a deficit of €6.89bn, or 75 cents.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "In November the energy that Italy imported was worth 6.6% less than the month before.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The sales are fine, the surplus is not"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "What remains is a surplus of €4.4bn, down from €6.8bn.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "It is not for lack of buyers.",
+     "src": []
+    },
+    {
+     "t": "Exports outside the EU were worth 12.5% more than a year earlier.",
+     "src": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "They grew by 32.2% to Switzerland, by 29.2% to China and by 14.8% to America.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Part of the monthly rise came from ships, which are few and costly: without them exports grew by 4.6% in the month rather than 6.3%.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Imports grew much faster, by 28.9% in a year.",
+     "src": [
+      1,
+      6
+     ]
+    },
+    {
+     "t": "Purchases from the oil exporters of OPEC were up by 60.2%, and those from China by 39.8%.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Italy also sells some energy, and earned more than two and a half times as much from it as a year ago, which softened the blow.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How bad is it?"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "This is not 2022.",
+     "src": []
+    },
+    {
+     "t": "That year energy cost Italy €110.9bn net, in its trade with the whole world, and wiped out the entire surplus.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "This year the count outside the EU stood at €49.2bn after ten months.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Over eleven months the whole surplus outside the EU is still a little larger than last year’s: €43.0bn against €42.2bn.",
+     "src": [
+      4,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A deficit is not a bill that arrives by post.",
+     "src": []
+    },
+    {
+     "t": "It is the country’s version of the one that does.",
+     "src": []
+    },
+    {
+     "t": "Energy sold on the free market cost Italian families 30.4% more in November than a year earlier.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "The next months could look kinder: gas in Europe costs about a quarter less than a month ago, though still more than twice as much as a year ago.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Much depends on Donald Trump, who has put off his next step on Iran to January.",
+     "src": [
+      10
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "deficit",
+   "text": "In November 2026 Italy bought {v} more energy outside the EU than it sold there",
+   "src": [
+    2,
+    3
+   ],
+   "v": "€5.99bn"
+  },
+  {
+   "id": "year",
+   "text": "In November 2025 Italy’s energy deficit outside the EU was {v}",
+   "src": [
+    2,
+    3
+   ],
+   "v": "€3.34bn"
+  },
+  {
+   "id": "share",
+   "text": "Energy took {v} of every euro Italy earned on its other trade outside the EU in November 2026",
+   "src": [
+    3
+   ],
+   "v": "58 cents"
+  },
+  {
+   "id": "surplus",
+   "text": "Italy’s trade surplus with countries outside the EU was {v} in November 2026",
+   "src": [
+    3,
+    6
+   ],
+   "v": "€4.4bn"
+  },
+  {
+   "id": "exports",
+   "text": "Italy’s exports outside the EU were worth {v} more in November 2026 than a year earlier",
+   "src": [
+    1,
+    4
+   ],
+   "v": "12.5%"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "What Italy buys from OPEC countries was worth 60.2% more in November than a year earlier.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  "europe": {
+   "text": "Gas in Europe costs about €68 a megawatt hour, a quarter less than a month ago and more than twice as much as a year ago.",
+   "src": [
+    8
+   ]
+  },
+  "country": {
+   "text": "Italy’s surplus with countries outside the EU fell from €6.8bn to €4.4bn in a year.",
+   "src": [
+    3,
+    6
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "Energy on the free market cost families 30.4% more in November than a year earlier.",
+   "src": [
+    7
+   ]
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Decides on the next step with Iran, on which the price of oil and gas depends",
+   "date": null,
+   "dateLabel": "January",
+   "src": [
+    10
+   ]
+  },
+  {
+   "name": "ARERA",
+   "role": "Italy’s energy regulator",
+   "wants": "Proposes to cut a charge on the gas bills of 2.3m vulnerable customers by €13 a year",
+   "date": null,
+   "dateLabel": "From April",
+   "src": [
+    11
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Reuters, on Investing.com",
+   "title": "Italia, avanzo commercio extra-Ue novembre cala a 4,4 mld euro - Istat",
+   "url": "https://it.investing.com/news/economic-indicators/italia-avanzo-commercio-extraue-novembre-cala-a-44-mld-euro--istat-3697812",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Teleborsa",
+   "title": "Italia, export extra Ue in rimbalzo a novembre (+6,3%). Il deficit energetico quasi raddoppia",
+   "url": "https://www.teleborsa.it/News/2026/12/23/italia-export-extra-ue-in-rimbalzo-a-novembre-6-3percent-il-deficit-energetico-quasi-raddoppia-55.html",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Quotidiano Nazionale",
+   "title": "Commercio, a novembre 2026 cresce l’export extra Ue. Il deficit energetico sfiora i 6 miliardi",
+   "url": "https://www.quotidiano.net/economia/commercio-a-novembre-2026-cresce-lexport-extra-ue-il-deficit-energetico-sfiora-i-6-miliardi-p4fdgrri",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "ANSA",
+   "title": "Istat, a novembre export extra Ue +6,3% mese, +12,5% anno",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/istat-a-novembre-export-extra-ue-63-mese-125-anno_9f31dad4-319d-4fef-bbdd-51e42c428e2d.html",
+   "date": "2026-12-23"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-11-30",
+   "text": "A year earlier: an energy deficit of €3.34bn for the month",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-10-31",
+   "text": "October ends with one of €6.89bn",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "text": "November: €5.99bn, as Italy imports less energy than in October",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2022",
+  "title": "The year the surplus disappeared",
+  "text": [
+   {
+    "t": "Russia invaded Ukraine and the price of gas soared.",
+    "src": []
+   },
+   {
+    "t": "Italy’s energy deficit with the whole world reached €110.9bn, and its trade ended the year €34bn in the red.",
+    "src": [
+     9
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Cheaper gas turned it round.",
+    "src": [
+     9
+    ]
+   },
+   {
+    "t": "In 2023 the energy deficit fell to €64.3bn, and Italy was €34.4bn in the black.",
+    "src": [
+     9
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Does Italy still sell more than it buys?",
+   "a": [
+    {
+     "t": "Yes.",
+     "src": []
+    },
+    {
+     "t": "Outside the EU it sold €4.4bn more than it bought in November.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "That is almost €2.4bn less than a year earlier.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Will my bill go down?",
+   "a": [
+    {
+     "t": "Not because of this figure.",
+     "src": []
+    },
+    {
+     "t": "Wholesale gas costs about a quarter less than a month ago, but it takes time to reach a bill.",
+     "src": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why does it matter where the money goes?",
+   "a": [
+    {
+     "t": "What Italy pays abroad for energy cannot be spent on wages, shops and firms at home.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Italy sells machines, ships and many other things to countries far away.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "It also has to buy energy from them, and that cost much more than last year.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "So at the end of the month less money was left over.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "call": null,
+ "further": {
+  "action": {
+   "title": "Compare energy offers",
+   "detail": "Portale Offerte, the regulator’s official comparison site",
+   "url": "https://www.ilportaleofferte.it"
+  },
+  "books": [
+   {
+    "bookId": "the-new-map",
+    "why": "On how oil and gas redraw the map of who earns and who pays, which is what these figures measure for Italy."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "question": "If energy takes more than half of what Italy earns abroad, is the answer to sell more, or to burn less?",
+ "scale": [
+  {
+   "t": "The deficit of November comes to about €102 for every person in Italy.",
+   "src": []
+  },
+  {
+   "t": "A year earlier it was €57.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Sellers of oil and gas outside the EU",
+    "how": "What Italy bought from OPEC countries was worth 60.2% more than a year earlier.",
+    "src": [
+     1,
+     3
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Italian families and firms",
+    "how": "Through the price of energy, up 30.4% in a year for families on the free market.",
+    "src": [
+     7
+    ]
+   }
+  ]
+ },
+ "keywords": [
+  "deficit energetico",
+  "energy deficit",
+  "commercio estero",
+  "extra ue",
+  "bilancia commerciale",
+  "avanzo commerciale",
+  "italian exports",
+  "italy trade",
+  "istat",
+  "export"
+ ],
+ "wiki": "Economy_of_Italy",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Teleborsa",
+   "title": "Italia, export extra Ue in rimbalzo a novembre (+6,3%). Il deficit energetico quasi raddoppia",
+   "url": "https://www.teleborsa.it/News/2026/12/23/italia-export-extra-ue-in-rimbalzo-a-novembre-6-3percent-il-deficit-energetico-quasi-raddoppia-55.html",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Quotidiano Nazionale",
+   "title": "Commercio, a novembre 2026 cresce l’export extra Ue. Il deficit energetico sfiora i 6 miliardi",
+   "url": "https://www.quotidiano.net/economia/commercio-a-novembre-2026-cresce-lexport-extra-ue-il-deficit-energetico-sfiora-i-6-miliardi-p4fdgrri",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Agenzia Nova",
+   "title": "Istat: avanzo commerciale extra Ue a 4,4 miliardi a novembre",
+   "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "ANSA",
+   "title": "Istat, a novembre export extra Ue +6,3% mese, +12,5% anno",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/istat-a-novembre-export-extra-ue-63-mese-125-anno_9f31dad4-319d-4fef-bbdd-51e42c428e2d.html",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Istat",
+   "title": "Commercio estero extra UE, ottobre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/11/COE-extra-UE_ottobre2026.pdf",
+   "date": "2026-11-27",
+   "official": true
+  },
+  {
+   "n": 6,
+   "outlet": "Reuters, on Investing.com",
+   "title": "Italia, avanzo commercio extra-Ue novembre cala a 4,4 mld euro - Istat",
+   "url": "https://it.investing.com/news/economic-indicators/italia-avanzo-commercio-extraue-novembre-cala-a-44-mld-euro--istat-3697812",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Istat",
+   "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
+   "date": "2026-11-30",
+   "official": true
+  },
+  {
+   "n": 8,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Istat",
+   "title": "Annuario statistico: Commercio estero e attività internazionali delle imprese, edizione 2024",
+   "url": "https://www.istat.it/wp-content/uploads/2024/07/NOTA-STAMPA_ISTAT-ICE_2024.pdf",
+   "date": "2024-07-15",
+   "official": true
+  },
+  {
+   "n": 10,
+   "outlet": "Axios",
+   "title": "Trump says there’s “no immediate plan” on Iran after meeting Eisenkot",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "Sky TG24",
+   "title": "Bollette gas 2027, nuovi aumenti in arrivo: Arera prepara tagli per clienti vulnerabili",
+   "url": "https://tg24.sky.it/economia/2026/12/18/bollette-gas-2027-aumenti-arera-taglio-vulnerabili",
+   "date": "2026-12-18",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-23T11:15:00Z",
+ "updatedAt": "2026-12-23T11:15:00Z",
+ "readMinutes": 2,
+ "path": "stories/italy-energy-deficit-trade-november-2026.json"
+}

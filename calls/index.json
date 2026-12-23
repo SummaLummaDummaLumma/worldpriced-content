@@ -27,7 +27,7 @@
    "settledBy": "Statements by either government within 24 hours of the meeting.",
    "outcome": "No",
    "storyId": "eisenkot-trump-iran-hormuz",
-   "headline": "Trump has “no immediate plan” to strike Iran, and oil slips",
+   "headline": "Trump has “no immediate plan” to strike Iran, and oil falls",
    "topic": "energy",
    "askedAt": "2026-12-21T20:34:00Z",
    "settledAt": "2026-12-23T05:02:00Z"
@@ -43,7 +43,7 @@
    "settledBy": "Statements by the two armies on 27 December.",
    "outcome": null,
    "storyId": "ukraine-christmas-truce-crimea-bridge",
-   "headline": "Days before a Christmas truce, Ukraine goes for the bridge to Crimea",
+   "headline": "At least 14 killed in Ukraine in the last hours before the Christmas truce",
    "topic": "global",
    "askedAt": "2026-12-22T05:17:00Z"
   },
@@ -199,5 +199,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-23T05:02:00Z"
+ "updatedAt": "2026-12-23T11:15:00Z"
 }
