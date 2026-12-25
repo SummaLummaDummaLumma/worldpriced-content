@@ -1,0 +1,554 @@
+{
+ "id": "kinshasa-floods-december-2026",
+ "kicker": "DR Congo",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "CD"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "floods"
+ },
+ "place": {
+  "name": "Kinshasa",
+  "country": "CD",
+  "lat": -4.325,
+  "lng": 15.322,
+  "tz": "Africa/Kinshasa"
+ },
+ "headline": "At least 115 people die in Kinshasa’s floods, and more rain is coming",
+ "dek": "After four days of rain rivers overflowed and hillsides slid, and most of the dead were counted after a single night. In one district that had been prepared, the water killed nobody.",
+ "certainty": {
+  "level": "clear",
+  "label": "The count is official, and still provisional",
+  "confirmedBy": [
+   "Associated Press",
+   "Reuters",
+   "Actualite.cd"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "The final toll. The two health zones with the most deaths have not yet reported their damage.",
+   "How many people are missing: the health division says 12, Studio Hirondelle counts 15."
+  ],
+  "settledBy": "The next counts by Kinshasa’s health division."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No household in Europe pays for this. The story is here because of the people who died, and because the rain is not over."
+ },
+ "gist": [
+  {
+   "t": "Floods and landslides have killed at least 115 people in Kinshasa, the capital of DR Congo, since Monday 21 December.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Of these, 81 died in the night between Wednesday and Thursday, says the city’s health division.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "The government estimates that between 20,000 and 30,000 households could be exposed to floods in the coming weeks of rain.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It rained on Kinshasa for four days, and one night did most of the harm.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Between Monday and Thursday the city’s health division recorded 115 deaths, and 81 of them came between Wednesday evening and Thursday morning.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "It says that 12 people are missing, all in one health zone; the radio network Studio Hirondelle counts 15.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "Walls collapsed, hillsides slid and rivers overflowed, says Daniel Bumba, the governor.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Some people drowned and others were electrocuted, says the mayor of Mont Ngafula, one of the worst hit parts of the city.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Of ten victims identified at one morgue, five were 13 or younger.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where nobody died"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The water did not kill everywhere.",
+     "src": []
+    },
+    {
+     "t": "In Ndjili it reached 72 households, and nobody died.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The health division credits the work done there beforehand to make people aware of the danger.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "It may be the most useful line in its report.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After the water"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "More than 5,600 households have been hit in all.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "What follows a flood can last longer than the flood.",
+     "src": []
+    },
+    {
+     "t": "More than 2,800 latrines were flooded or overflowed, and wells are contaminated.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "In Matete, where eight health facilities were flooded, there are 33 cases of diarrhoea, 25 of them in children under five.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "The health ministry wants products to purify water handed out at once, to keep cholera away.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A season, not a surprise"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "More rain is on its way, says the government.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Judith Suminwa, the prime minister, called an emergency meeting on Thursday; her office estimates that between 20,000 and 30,000 households could be exposed in the coming weeks.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Families at risk are to be moved to safe places, and a site in Mont Ngafula is planned for those left without a home.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "A plan for the risks of the season should reach the cabinet early next week.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Flags are to fly at half mast, as a sign of national mourning.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The city has been here before.",
+     "src": []
+    },
+    {
+     "t": "In December 2022 floods killed at least 169 people, and the country mourned for three days.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Kinshasa has more than 15m people, many of them on the banks of its rivers, and drains that cannot cope with heavy rain.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Nobody governs the rain.",
+     "src": []
+    },
+    {
+     "t": "Where people sleep when it comes is another matter.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "dead",
+   "text": "At least {v} people were killed by floods and landslides in Kinshasa, in DR Congo, from 21 to 24 December 2026",
+   "src": [
+    1,
+    3
+   ],
+   "v": "115"
+  },
+  {
+   "id": "night",
+   "text": "{v} of the victims of Kinshasa’s floods of December 2026 died in one night, between 23 and 24 December",
+   "src": [
+    1,
+    3
+   ],
+   "v": "81"
+  },
+  {
+   "id": "households",
+   "text": "The floods of December 2026 hit more than {v} households in Kinshasa",
+   "src": [
+    1,
+    3
+   ],
+   "v": "5,600"
+  },
+  {
+   "id": "forecast",
+   "text": "Congo’s government estimates that {v} households could be exposed to floods in the weeks after Christmas 2026",
+   "src": [
+    4
+   ],
+   "v": "20,000 to 30,000"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Kinshasa, with more than 15m people, is one of the largest cities in Africa.",
+   "src": [
+    2
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Judith Suminwa",
+   "role": "Prime minister of DR Congo",
+   "wants": "Families at risk moved to safe places, and a plan for the season",
+   "date": null,
+   "dateLabel": "Early next week",
+   "src": [
+    4
+   ]
+  },
+  {
+   "name": "Kinshasa’s health division",
+   "role": "Counts the victims and the sick",
+   "wants": "Wells treated, latrines disinfected and water purified without delay",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Associated Press, on WSLS",
+   "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+   "url": "https://www.wsls.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+   "date": "2026-12-25"
+  },
+  {
+   "outlet": "Actualite.cd",
+   "title": "Kinshasa : 115 morts et 12 disparus après quatre jours de pluies diluviennes",
+   "url": "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes",
+   "date": "2026-12-24"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2022-12-13",
+   "text": "Floods kill at least 169 people in the same city",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The rain begins; 34 people die in two days",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "The worst night: 81 deaths by the morning",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "The government holds an emergency meeting and promises shelter for those at risk",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 2022",
+  "title": "The same city, four years ago",
+  "text": [
+   {
+    "t": "Heavy rain on 12 and 13 December 2022 flooded Kinshasa and set off landslides.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "On 14 December the count was above 120.",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "By 17 December it had reached at least 169.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "First counts of a flood are rarely the last.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why did so many die in one night?",
+   "a": [
+    {
+     "t": "Three rivers, the Ndjili, the Funa and the Lukunga, overflowed at the same time.",
+     "src": [
+      3,
+      6
+     ]
+    },
+    {
+     "t": "Walls and hillsides gave way as well, says the governor.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is climate change to blame?",
+   "a": [
+    {
+     "t": "The city’s health division points to climate change and to El Niño.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "We have not found a study that measures how much either of them weighed.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "It rained for four days in Kinshasa, a very big city in Africa.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Rivers overflowed and hillsides slid, and at least 115 people died.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "In one part of the city people had been prepared, and nobody died there.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "question": "If preparing people can save a district, who decides which districts get prepared?",
+ "scale": [
+  {
+   "t": "The coming rain could expose up to 30,000 households, says the government.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "That is more than five times as many as were hit this week.",
+   "src": [
+    1,
+    4
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "Follow the UN’s reports",
+   "detail": "The UN humanitarian office on DR Congo",
+   "url": "https://www.unocha.org/democratic-republic-congo"
+  },
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "kinshasa",
+  "kinshasa floods",
+  "ndjili",
+  "mont ngafula",
+  "binza ozone",
+  "floods",
+  "flooding",
+  "landslide",
+  "cholera",
+  "el nino",
+  "dr congo"
+ ],
+ "wiki": "Kinshasa",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Associated Press, on WSLS",
+   "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+   "url": "https://www.wsls.com/news/world/2026/12/24/authorities-in-congo-say-at-least-115-people-have-been-killed-after-days-of-flooding-in-the-capital-kinshasa/",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "ABC News Australia, with AP and Reuters",
+   "title": "Flooding in Congo capital Kinshasa kills at least 115 people",
+   "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Actualite.cd, on the health division’s report",
+   "title": "Kinshasa : 115 morts et 12 disparus après quatre jours de pluies diluviennes",
+   "url": "https://actualite.cd/2026/12/24/kinshasa-115-morts-et-12-disparus-apres-quatre-jours-de-pluies-diluviennes",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Actualite.cd, on the prime minister’s office",
+   "title": "Kinshasa : 115 morts et 12 disparus après les fortes pluies, le gouvernement annonce des mesures d’urgence dont la relocalisation des sinistrés",
+   "url": "https://actualite.cd/2026/12/25/kinshasa-115-morts-et-12-disparus-apres-les-fortes-pluies-le-gouvernement-annonce-des",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia",
+   "title": "2022 Kinshasa floods",
+   "url": "https://en.wikipedia.org/wiki/2022_Kinshasa_floods",
+   "date": "2026-09-04",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Studio Hirondelle RDC",
+   "title": "RDC : les pluies diluviennes font au moins 115 morts à Kinshasa et aggravent les inondations",
+   "url": "https://www.studiohirondellerdc.org/rdc-les-pluies-diluviennes-font-au-moins-115-morts-a-kinshasa-et-aggravent-les-inondations",
+   "date": "2026-12-24",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-25T11:11:00Z",
+ "updatedAt": "2026-12-25T11:11:00Z",
+ "readMinutes": 2,
+ "path": "stories/kinshasa-floods-december-2026.json"
+}

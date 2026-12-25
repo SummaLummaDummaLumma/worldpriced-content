@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T11:11:00Z",
  "editions": [
   {
    "id": "2026-12-25-morning",
@@ -7,7 +7,7 @@
    "date": "2026-12-25",
    "publishedAt": "2026-12-25T05:00:00Z",
    "cover": "Butter is 14% cheaper, tomatoes 56% dearer: the price of Christmas lunch",
-   "stories": 6,
+   "stories": 7,
    "path": "edition/2026-12-25-morning.json"
   },
   {

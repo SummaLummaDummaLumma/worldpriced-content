@@ -1,6 +1,53 @@
 {
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T11:11:00Z",
  "stories": [
+  {
+   "id": "kinshasa-floods-december-2026",
+   "kicker": "DR Congo",
+   "headline": "At least 115 people die in Kinshasa’s floods, and more rain is coming",
+   "dek": "After four days of rain rivers overflowed and hillsides slid, and most of the dead were counted after a single night. In one district that had been prepared, the water killed nobody.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "CD"
+   ],
+   "place": {
+    "name": "Kinshasa",
+    "country": "CD",
+    "lat": -4.325,
+    "lng": 15.322,
+    "tz": "Africa/Kinshasa"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The count is official, and still provisional",
+    "unknown": [
+     "The final toll. The two health zones with the most deaths have not yet reported their damage."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-25T11:11:00Z",
+   "updatedAt": "2026-12-25T11:11:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "kinshasa",
+    "kinshasa floods",
+    "ndjili",
+    "mont ngafula",
+    "binza ozone",
+    "floods",
+    "flooding",
+    "landslide",
+    "cholera",
+    "el nino",
+    "dr congo"
+   ],
+   "path": "stories/kinshasa-floods-december-2026.json"
+  },
   {
    "id": "christmas-table-prices-italy-2026",
    "kicker": "Christmas lunch",
@@ -63,8 +110,8 @@
   {
    "id": "tankers-oman-basra-sailors-december-2026",
    "kicker": "The Gulf",
-   "headline": "Two sailors are missing off Oman, and the price of oil has hardly moved",
-   "dek": "A tanker with 13 Indian sailors was hit while it lay at anchor. At least 27 attacks on ships were reported in the first three weeks of December, and still the oil gets out.",
+   "headline": "Iran says mines hit 14 tankers in two days, and America calls it a lie",
+   "dek": "Nobody outside Iran has confirmed a single mine; experts and a review by AFP point to drones and missiles. Two Indian sailors are still missing off Oman, and oil ended the week almost where it began.",
    "altitude": "world",
    "topic": "energy",
    "countries": [
@@ -81,10 +128,10 @@
     "tz": "Asia/Muscat"
    },
    "certainty": {
-    "level": "partly",
-    "label": "The strike and the missing men are official; who fired is not",
+    "level": "disputed",
+    "label": "The missing men are official; what hit the other ships is disputed",
     "unknown": [
-     "Who fired at the tanker off Oman."
+     "Which ships Iran means: it names none of them."
     ]
    },
    "price": {
@@ -92,11 +139,12 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-25T05:00:00Z",
-   "updatedAt": "2026-12-25T05:00:00Z",
-   "readMinutes": 2,
+   "updatedAt": "2026-12-25T11:11:00Z",
+   "readMinutes": 3,
    "room": "iran-hormuz-energy",
    "keywords": [
     "al tarf",
+    "naval mines",
     "shinas",
     "sohar",
     "basra",
@@ -105,8 +153,8 @@
     "ukmto",
     "hormuz",
     "al shamal",
+    "bessent",
     "brent",
-    "iraq",
     "oman"
    ],
    "path": "stories/tankers-oman-basra-sailors-december-2026.json"
@@ -984,8 +1032,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "The truce in Ukraine holds in the sky and breaks along the front",
-   "dek": "Neither side reports a missile strike deep in its own country since Wednesday night. On the ground each counts the other’s breaches by the hundred, and the pause ends tonight at 22:01 Rome time.",
+   "headline": "The truce in Ukraine ends tonight at 22:01, and nobody has extended it",
+   "dek": "The sky stayed quiet for a second night. On the ground two people were killed in the Donetsk region, says its governor, and Moscow counts ten times as many breaches as a day ago.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -1011,16 +1059,16 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-25T11:11:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
     "christmas truce",
     "ceasefire",
+    "sloviansk",
     "kramatorsk",
     "zelensky",
     "putin",
-    "deepstate",
     "eucom",
     "arakhamia",
     "peskov",

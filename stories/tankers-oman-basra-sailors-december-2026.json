@@ -20,20 +20,24 @@
   "lng": 56.47,
   "tz": "Asia/Muscat"
  },
- "headline": "Two sailors are missing off Oman, and the price of oil has hardly moved",
- "dek": "A tanker with 13 Indian sailors was hit while it lay at anchor. At least 27 attacks on ships were reported in the first three weeks of December, and still the oil gets out.",
+ "headline": "Iran says mines hit 14 tankers in two days, and America calls it a lie",
+ "dek": "Nobody outside Iran has confirmed a single mine; experts and a review by AFP point to drones and missiles. Two Indian sailors are still missing off Oman, and oil ended the week almost where it began.",
  "certainty": {
-  "level": "partly",
-  "label": "The strike and the missing men are official; who fired is not",
+  "level": "disputed",
+  "label": "The missing men are official; what hit the other ships is disputed",
   "confirmedBy": [
    "India’s government",
    "UKMTO, the British navy’s shipping monitor",
-   "Al Jazeera and AFP"
+   "AFP"
   ],
   "disputedBy": [
    {
-    "who": "Iran’s armed forces",
-    "says": "Seven tankers struck naval mines on routes that Iran had not authorised. Nobody else has confirmed it."
+    "who": "Iran’s army and navy",
+    "says": "Fourteen tankers struck naval mines in two days and caught fire. The navy calls the ships “violating” vessels."
+   },
+   {
+    "who": "Scott Bessent, America’s treasury secretary",
+    "says": "The Revolutionary Guards are lying about the mines."
    },
    {
     "who": "Donald Trump",
@@ -41,11 +45,11 @@
    }
   ],
   "unknown": [
+   "Which ships Iran means: it names none of them.",
    "Who fired at the tanker off Oman.",
-   "Whether Iraq really stopped exporting for part of Wednesday.",
-   "What damaged the Qatari gas carrier Al Shamal."
+   "Whether Iraq really stopped exporting for part of Wednesday."
   ],
-  "settledBy": "The search off Oman, and the ships that enter and leave the Gulf next week."
+  "settledBy": "The names of the ships, an inspection of their hulls and the search off Oman."
  },
  "price": {
   "impact": null,
@@ -54,20 +58,21 @@
  },
  "gist": [
   {
-   "t": "Two sailors are missing and three are injured after a projectile hit the tanker Al Tarf at anchor off Shinas, in Oman, India’s government said on Thursday.",
+   "t": "Two sailors are missing and three are injured after a projectile hit the tanker Al Tarf at anchor off Shinas, in Oman, on Thursday; the coast guard is searching.",
    "src": [
     1,
-    2
+    2,
+    13
    ]
   },
   {
-   "t": "At least 27 attacks on ships in and around the Gulf were reported or confirmed from 1 to 21 December.",
+   "t": "Iran’s army says that 14 tankers struck naval mines in two days, and America’s treasury secretary, Scott Bessent, says that this is a lie.",
    "src": [
-    3
+    12
    ]
   },
   {
-   "t": "Brent closed the week at $90.80 a barrel, only 0.9% higher than a week before; the Gulf’s exports have nearly recovered, says Reuters.",
+   "t": "Brent closed the week at $90.80 a barrel, only 0.9% higher than a week before.",
    "src": [
     1
    ]
@@ -135,6 +140,60 @@
      "src": [
       3
      ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fourteen mines, or none"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On Thursday Iran’s count was seven tankers.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "By early Friday it was 14 in two days, all of them said to have struck naval mines and caught fire.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Neither its army nor its navy names the ships or speaks of casualties.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "“The crumbling IRGC leadership is lying,” Mr Bessent wrote on X, meaning the Revolutionary Guards.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "The claims could not be checked by anyone independent; sources in the industry, experts and a review by AFP point to drones and missiles instead.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "By that review ships have been attacked about once a day since October, against once every three days before.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "The word is not a detail.",
+     "src": []
+    },
+    {
+     "t": "A drone has a sender, while a mine lets one blame the route.",
+     "src": []
     }
    ]
   },
@@ -231,22 +290,22 @@
    "type": "p",
    "s": [
     {
-     "t": "Iran’s armed forces say that seven tankers hit mines while they used routes that it had not authorised.",
+     "t": "Iran says that the ships were on routes that it had not authorised.",
      "src": [
       1,
       2
      ]
     },
     {
-     "t": "No one has confirmed it.",
-     "src": [
-      1
-     ]
-    },
-    {
      "t": "Al Jazeera’s correspondent in Tehran reports that Iran will not let normal shipping return before America meets its conditions to end the war.",
      "src": [
       2
+     ]
+    },
+    {
+     "t": "Donald Trump says that America controls the strait.",
+     "src": [
+      13
      ]
     },
     {
@@ -387,12 +446,12 @@
   {
    "name": "Donald Trump",
    "role": "President of the United States",
-   "wants": "Says more oil is getting through than before the war, and keeps the blockade of Iran’s ports",
+   "wants": "Says that America controls the strait, and keeps the blockade of Iran’s ports",
    "date": null,
    "dateLabel": "No date",
    "src": [
-    1,
-    4
+    4,
+    13
    ]
   },
   {
@@ -410,6 +469,12 @@
  "sides": null,
  "outlets": [
   {
+   "outlet": "Türkiye Today",
+   "title": "US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209",
+   "date": "2026-12-25"
+  },
+  {
    "outlet": "Al Jazeera and AFP, on Yahoo",
    "title": "Two Indian crew missing after tankers struck off Oman coast",
    "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html",
@@ -426,12 +491,6 @@
    "title": "Ship attacks resume in Iraqi waters as crude exports recover",
    "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover",
    "date": "2026-12-22"
-  },
-  {
-   "outlet": "Global Oil Shock",
-   "title": "Brent Crude Price: $90.80 Close as Tanker Is Hit Off Oman",
-   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
-   "date": "2026-12-24"
   }
  ],
  "roots": [
@@ -451,14 +510,6 @@
    ]
   },
   {
-   "date": "2026-12-22",
-   "text": "The Qatari gas carrier Al Shamal is struck in the Gulf",
-   "src": [
-    1,
-    7
-   ]
-  },
-  {
    "date": "2026-12-23",
    "text": "Drones hit three tankers south of Basra",
    "src": [
@@ -472,6 +523,13 @@
    "src": [
     1,
     2
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Iran puts its count of tankers hit by mines at 14 in two days; America denies it",
+   "src": [
+    12
    ]
   }
  ],
@@ -524,10 +582,16 @@
    ]
   },
   {
-   "q": "Who attacked the Al Tarf?",
+   "q": "Were the ships hit by mines?",
    "a": [
     {
-     "t": "Nobody has claimed it, and the authorities speak of an unknown projectile.",
+     "t": "Iran says so, and nobody independent has confirmed it.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "For the Al Tarf the authorities speak of an unknown projectile, and nobody has claimed it.",
      "src": [
       1,
       2
@@ -561,9 +625,9 @@
    ]
   },
   {
-   "t": "Many ships were attacked in that sea this month.",
+   "t": "Iran says that bombs in the water damaged many ships, and America says that this is not true.",
    "src": [
-    3
+    12
    ]
   },
   {
@@ -573,7 +637,7 @@
    ]
   }
  ],
- "question": "If the barrels arrive and the price stays still, who is counting the crews?",
+ "question": "If nobody can say what hit a ship, who will ever have to answer for its crew?",
  "scale": [
   {
    "t": "At least 27 attacks in 21 days is more than one a day.",
@@ -609,6 +673,7 @@
  },
  "keywords": [
   "al tarf",
+  "naval mines",
   "shinas",
   "sohar",
   "basra",
@@ -617,8 +682,8 @@
   "ukmto",
   "hormuz",
   "al shamal",
+  "bessent",
   "brent",
-  "iraq",
   "oman"
  ],
  "wiki": "Strait_of_Hormuz",
@@ -710,12 +775,28 @@
    "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
    "date": "2026-12-21",
    "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "Türkiye Today, with AFP",
+   "title": "US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 13,
+   "outlet": "Gulf News, live page",
+   "title": "Middle East war December 25: Trump claims control of Hormuz as Iran reports US drone losses",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+   "date": "2026-12-25",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-25T05:00:00Z",
- "updatedAt": "2026-12-25T05:00:00Z",
- "readMinutes": 2,
+ "updatedAt": "2026-12-25T11:11:00Z",
+ "readMinutes": 3,
  "path": "stories/tankers-oman-basra-sailors-december-2026.json"
 }

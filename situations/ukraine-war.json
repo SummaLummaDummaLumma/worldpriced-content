@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "The first of three holiday pauses between Russia and Ukraine began at 22:01 Rome time on 23 December and ends at the same hour on the 25th. It is holding in the sky and leaking along the front, while a deal to end the war stays far off.",
+ "summary": "The first of three holiday pauses between Russia and Ukraine ends tonight, 25 December, at 22:01 Rome time, and the Kremlin says that it has no concrete proposal to extend it. The sky has been quiet for two nights and the front has not, while a deal to end the war stays far off.",
  "places": [
   {
    "name": "Kyiv",
@@ -42,19 +42,19 @@
    }
   },
   {
-   "text": "Neither side reports missiles or mass drone attacks since the pause began. Both presidents say that it holds on the whole.",
+   "text": "Neither side reports a large attack with missiles or drones since the pause began. Both presidents say that it holds on the whole.",
    "confirmed": true,
    "source": {
-    "outlet": "Reuters, on ABC News Australia",
-    "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+    "outlet": "AFP, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
    }
   },
   {
-   "text": "Russia counts 346 Ukrainian breaches in the first day, Ukraine more than 100 Russian ones. Nobody independent has checked the counts.",
+   "text": "Russia counts 3,556 Ukrainian breaches by Friday morning, against 346 a day before. Ukraine counted more than 100 Russian ones on Thursday. We have found no independent check of either count.",
    "confirmed": false,
    "source": {
-    "outlet": "Reuters, in the Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+    "outlet": "AFP, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
    }
   },
   {
@@ -147,6 +147,30 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-25",
+   "text": "The Kremlin says that it has not received “any concrete proposals” to extend the pause.",
+   "source": {
+    "outlet": "AFP, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
+   }
+  },
+  {
+   "time": "2026-12-25",
+   "text": "Two people are killed by Russian fire in Sloviansk and Malotaranivka, says the governor of the Donetsk region. He counts 13 attacks on its towns in 24 hours.",
+   "source": {
+    "outlet": "AFP, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
+   }
+  },
+  {
+   "time": "2026-12-25",
+   "text": "Russia puts its count of Ukrainian breaches at 3,556 since the pause began.",
+   "source": {
+    "outlet": "AFP, in Arab News",
+    "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725"
+   }
+  },
   {
    "time": "2026-12-24T18:00:00Z",
    "text": "Vladimir Putin says that both sides are keeping the pause “on the whole”, and that he has received no proposal beyond three short ones.",
@@ -418,10 +442,10 @@
  "sides": [
   {
    "name": "Russia",
-   "says": "Its forces are “strictly observing” the pause. No decision has been taken beyond three short ones.",
+   "says": "Ukraine has broken the pause thousands of times. No decision has been taken beyond three short ones, and nobody has sent a concrete proposal.",
    "source": {
-    "outlet": "Reuters, in the Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+    "outlet": "AFP, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
    }
   },
   {
@@ -468,5 +492,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-25T05:00:00Z"
+ "updatedAt": "2026-12-25T11:11:00Z"
 }

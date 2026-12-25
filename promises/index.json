@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T11:11:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
@@ -26,11 +26,10 @@
    "judge": "What both armies and the towns along the front report on 27 December.",
    "progress": null,
    "latest": {
-    "date": "2026-12-24",
-    "text": "Neither side reports missiles since the pause began. Russia counts 346 breaches by Ukraine, and Ukraine more than 100 by Russia.",
+    "date": "2026-12-25",
+    "text": "The sky stayed quiet for two nights. Two people were killed in the Donetsk region, says its governor, and Russia counts 3,556 breaches by Ukraine.",
     "src": [
-     4,
-     5
+     6
     ]
    },
    "storyId": "ukraine-christmas-truce-crimea-bridge",
@@ -52,19 +51,11 @@
      "official": false
     },
     {
-     "n": 4,
-     "outlet": "Reuters, in the Cyprus Mail",
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-     "date": "2026-12-24",
-     "official": false
-    },
-    {
-     "n": 5,
-     "outlet": "AFP, in The Standard",
-     "title": "Ukraine and Russia say Christmas truce holds despite violations",
-     "url": "https://www.thestandard.com.hk/world/article/352310/Ukraine-and-Russia-say-Christmas-truce-holds-despite-violations",
-     "date": "2026-12-24",
+     "n": 6,
+     "outlet": "AFP, on Yahoo News UK",
+     "title": "Ukraine and Russia report violations as Christmas truce nears end",
+     "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html",
+     "date": "2026-12-25",
      "official": false
     }
    ]

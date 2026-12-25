@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T11:11:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -54,11 +54,11 @@
    }
   },
   {
-   "text": "Iran’s armed forces say that seven tankers struck naval mines in the strait on 23 and 24 December. No one else has confirmed it.",
+   "text": "Iran’s army says that 14 tankers struck naval mines and caught fire in two days. America’s treasury secretary, Scott Bessent, calls it a lie; experts and a review by AFP point to drones and missiles.",
    "confirmed": false,
    "source": {
-    "outlet": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+    "outlet": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
    }
   },
   {
@@ -128,11 +128,35 @@
  ],
  "timeline": [
   {
+   "time": "2026-12-25",
+   "text": "Iran’s army says that two more tankers hit mines east of the strait, 14 in two days. It names none of them.",
+   "source": {
+    "outlet": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+   }
+  },
+  {
+   "time": "2026-12-24",
+   "text": "Scott Bessent, America’s treasury secretary, writes that the leaders of the Revolutionary Guards are lying about the mines.",
+   "source": {
+    "outlet": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+   }
+  },
+  {
    "time": "2026-12-24T20:00:00Z",
    "text": "Brent closes the week at $90.80, up 0.9% from $90.02 a week before.",
    "source": {
     "outlet": "Global Oil Shock",
     "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "time": "2026-12-24T16:34:00Z",
+   "text": "A tanker reports an attack 19 nautical miles north east of Khasab, in Oman. Its crew is safe, says the British navy’s monitor.",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
    }
   },
   {
