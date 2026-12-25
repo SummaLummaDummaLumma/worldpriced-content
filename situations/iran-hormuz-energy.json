@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-23T11:15:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -38,19 +38,43 @@
    }
   },
   {
-   "text": "Iran’s Revolutionary Guards say four tankers caught fire in the strait on 22 December. No other authority has confirmed all four.",
-   "confirmed": false,
+   "text": "At least 27 attacks on ships in and around the Gulf were reported or confirmed from 1 to 21 December.",
+   "confirmed": true,
    "source": {
-    "outlet": "Reuters, in Business Recorder",
-    "url": "https://www.brecorder.com/news/40454754/oil-prices-jump-more-than-3-on-escalating-middle-east-attacks"
+    "outlet": "Seatrade Maritime News",
+    "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover"
    }
   },
   {
-   "text": "At least four other tankers were hit off the Emirates and Iraq in the same days. Nobody has claimed it.",
+   "text": "Two sailors are missing and three are injured after a projectile hit the tanker Al Tarf at anchor off Shinas, in Oman, on 24 December, says India’s government.",
    "confirmed": true,
    "source": {
-    "outlet": "Reuters, on KFGO",
-    "url": "https://kfgo.com/2026/12/22/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/"
+    "outlet": "Al Jazeera and AFP, on Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html"
+   }
+  },
+  {
+   "text": "Iran’s armed forces say that seven tankers struck naval mines in the strait on 23 and 24 December. No one else has confirmed it.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "text": "Qatar and the Emirates blame Iran for the strike that damaged the gas carrier Al Shamal on 22 December.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Anadolu",
+    "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
+   }
+  },
+  {
+   "text": "Iraq’s southern ports shipped 3.15m barrels a day in November, against 3.34m before the war. Security officials say that exports stopped on 23 December; the oil ministry denies it.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Seatrade Maritime News",
+    "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover"
    }
   },
   {
@@ -103,6 +127,46 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-24T20:00:00Z",
+   "text": "Brent closes the week at $90.80, up 0.9% from $90.02 a week before.",
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "time": "2026-12-24T07:00:00Z",
+   "text": "A tanker at anchor is struck 22 nautical miles north of Sohar, in Oman. Local authorities report several casualties.",
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "time": "2026-12-24T05:00:00Z",
+   "text": "The tanker Al Tarf is hit off Shinas, in Oman. Two of its 13 Indian sailors are missing.",
+   "source": {
+    "outlet": "Al Jazeera and AFP, on Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html"
+   }
+  },
+  {
+   "time": "2026-12-23T19:30:00Z",
+   "text": "America’s oil stocks rose by 828,000 barrels last week, where analysts expected a fall of 764,000. Brent closes at $90.65, down 3.5%.",
+   "source": {
+    "outlet": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+   }
+  },
+  {
+   "time": "2026-12-23",
+   "text": "Drones hit three tankers south of Basra, in Iraq.",
+   "source": {
+    "outlet": "Al Jazeera, on Yahoo",
+    "url": "https://www.yahoo.com/news/world/articles/drone-attacks-target-three-oil-195040433.html"
+   }
+  },
   {
    "time": "2026-12-23T09:00:00Z",
    "text": "Istat: in November energy cost Italy €5.99bn net in its trade outside the EU, against €3.34bn a year earlier.",
@@ -286,13 +350,13 @@
   },
   {
    "label": "Brent crude",
-   "value": 90.7,
-   "unit": "$ a barrel, during the day",
-   "asOf": "2026-12-23",
-   "before": "$93.90 at the close on 22 December",
+   "value": 90.8,
+   "unit": "$ a barrel",
+   "asOf": "2026-12-24",
+   "before": "$90.02 on 18 December",
    "source": {
-    "title": "Trading Economics: Brent crude oil",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    "title": "Global Oil Shock: Brent closes at $90.80",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
    }
   },
   {
@@ -304,6 +368,17 @@
    "source": {
     "title": "Agenzia Nova, on Istat’s figures",
     "url": "https://www.agenzianova.com/news/istat-avanzo-commerciale-extra-ue-a-44-miliardi-a-novembre/"
+   }
+  },
+  {
+   "label": "Ships through Hormuz in a week",
+   "value": 126,
+   "unit": "ships, by Kpler’s count",
+   "asOf": "2026-12-20",
+   "before": "215 in the week before",
+   "source": {
+    "title": "The National: Iran steps up attacks on shipping",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
    }
   },
   {
@@ -329,12 +404,12 @@
   },
   {
    "label": "Italy, regulated energy prices on a year earlier",
-   "value": 62.7,
+   "value": 62.8,
    "unit": "%",
    "asOf": "2026-11",
    "source": {
-    "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
-    "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+    "title": "Istat: Prezzi al consumo, dati definitivi, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
    }
   },
   {

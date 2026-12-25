@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:15:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
@@ -26,10 +26,11 @@
    "judge": "What both armies and the towns along the front report on 27 December.",
    "progress": null,
    "latest": {
-    "date": "2026-12-23",
-    "text": "At least 14 people were killed in Ukraine in the last hours before the pause.",
+    "date": "2026-12-24",
+    "text": "Neither side reports missiles since the pause began. Russia counts 346 breaches by Ukraine, and Ukraine more than 100 by Russia.",
     "src": [
-     2
+     4,
+     5
     ]
    },
    "storyId": "ukraine-christmas-truce-crimea-bridge",
@@ -43,19 +44,27 @@
      "official": false
     },
     {
-     "n": 2,
-     "outlet": "Reuters, on KFGO",
-     "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
-     "url": "https://kfgo.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/",
-     "date": "2026-12-23",
-     "official": false
-    },
-    {
      "n": 3,
      "outlet": "Anadolu",
      "title": "Russia says unaware of Ukrainian request to extend holiday ceasefires",
      "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074",
      "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 4,
+     "outlet": "Reuters, in the Cyprus Mail",
+     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+     "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+     "date": "2026-12-24",
+     "official": false
+    },
+    {
+     "n": 5,
+     "outlet": "AFP, in The Standard",
+     "title": "Ukraine and Russia say Christmas truce holds despite violations",
+     "url": "https://www.thestandard.com.hk/world/article/352310/Ukraine-and-Russia-say-Christmas-truce-holds-despite-violations",
+     "date": "2026-12-24",
      "official": false
     }
    ]

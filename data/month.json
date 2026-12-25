@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "country": "IT",
  "against": "the same month a year ago",
  "note": "Each driver is an official yearly change. The app applies it to your own household budget and adds them up.",
@@ -25,17 +25,17 @@
    "id": "energy",
    "impact": {
     "kind": "energy",
-    "value": 30.4,
-    "regulatedValue": 62.7,
+    "value": 30.6,
+    "regulatedValue": 62.8,
     "unit": "%",
-    "note": "Istat, November 2026 against a year earlier: energy on the free market. Regulated tariffs rose by 62.7%.",
+    "note": "Istat, November 2026 against a year earlier, final figures: energy on the free market. Regulated tariffs rose by 62.8%.",
     "confidence": "high"
    },
    "asOf": "2026-11",
-   "text": "Energy on the free market cost 30.4% more in November than a year earlier, and regulated tariffs 62.7% more.",
+   "text": "Energy on the free market cost 30.6% more in November than a year earlier, and regulated tariffs 62.8% more.",
    "source": {
-    "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
-    "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+    "title": "Istat: Prezzi al consumo, dati definitivi, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
    }
   },
   {
@@ -45,14 +45,14 @@
     "value": 14.9,
     "dieselValue": 32.0,
     "unit": "%",
-    "note": "Istat, November 2026 against a year earlier: petrol. Diesel rose by 32.0%.",
+    "note": "Istat, November 2026 against a year earlier, final figures: petrol. Diesel rose by 32.0%.",
     "confidence": "high"
    },
    "asOf": "2026-11",
    "text": "Petrol cost 14.9% more in November than a year earlier, and diesel 32.0% more.",
    "source": {
-    "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
-    "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+    "title": "Istat: Prezzi al consumo, dati definitivi, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
    }
   },
   {
@@ -60,16 +60,16 @@
    "impact": {
     "kind": "prices",
     "scope": "food",
-    "value": 2.9,
+    "value": 2.5,
     "unit": "%",
-    "note": "Istat, November 2026 against a year earlier: food.",
+    "note": "Istat, November 2026 against a year earlier, final figures: food and drink, alcohol included.",
     "confidence": "high"
    },
    "asOf": "2026-11",
-   "text": "Food cost 2.9% more in November than a year earlier.",
+   "text": "Food and drink cost 2.5% more in November than a year earlier.",
    "source": {
-    "title": "Istat: Prezzi al consumo, stime provvisorie, novembre 2026",
-    "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf"
+    "title": "Istat: Prezzi al consumo, dati definitivi, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
    }
   }
  ]

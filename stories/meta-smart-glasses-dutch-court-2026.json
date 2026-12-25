@@ -1,0 +1,584 @@
+{
+ "id": "meta-smart-glasses-dutch-court-2026",
+ "kicker": "Smart glasses",
+ "altitude": "europe",
+ "topic": "trade",
+ "countries": [
+  "NL",
+  "US"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "gadgets"
+ },
+ "place": {
+  "name": "Amsterdam",
+  "country": "NL",
+  "lat": 52.37,
+  "lng": 4.9,
+  "tz": "Europe/Amsterdam"
+ },
+ "headline": "A Dutch court takes Meta’s camera glasses off the shelves",
+ "dek": "The judges found that people cannot tell when they are being filmed, and that this is the maker’s problem and not only the wearer’s. Fines of €100,000 a day begin on 18 January.",
+ "certainty": {
+  "level": "clear",
+  "label": "A court order, reported by several outlets; an appeal is coming",
+  "confirmedBy": [
+   "Reuters",
+   "Gadget Review",
+   "Al Jazeera"
+  ],
+  "disputedBy": [
+   {
+    "who": "Meta",
+    "says": "The ruling rests on a wrong reading of how its products and its protections work. It will appeal."
+   }
+  ],
+  "unknown": [
+   "Whether an appeal court will suspend the order.",
+   "Whether courts elsewhere in Europe will follow.",
+   "How many of the glasses have been sold in the Netherlands."
+  ],
+  "settledBy": "The appeal, and what Meta does by 18 January."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "Nothing changes in what you pay. The order covers sales in the Netherlands only, and people who own the glasses there may go on wearing them."
+ },
+ "gist": [
+  {
+   "t": "A court in Amsterdam ordered Meta on Thursday to stop selling its smart glasses in the Netherlands at once.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It found that they make it easy to film people without their knowledge, because they look like ordinary glasses and the light that shows a recording is easy to miss.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Meta says that it will appeal; from 18 January it risks €100,000 a day, up to €10m.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A telephone gives itself away: you have to hold it up.",
+     "src": []
+    },
+    {
+     "t": "A pair of glasses does not, and on that difference a court in Amsterdam has built an order.",
+     "src": []
+    },
+    {
+     "t": "Meta must stop selling its smart glasses in the Netherlands, it ruled on Thursday.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Nor may the company process recordings of people who live there, or use them to train artificial intelligence.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The case was brought by the Dutch consumers’ association and two rights groups, Offlimits and The Firewall.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Meta argued that whoever wears the glasses is responsible for what they film.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The court disagreed: whoever offers the product has to make it safe enough for the people in front of it.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "It also found that Meta had not explained well enough what it does with the footage that reaches it.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it costs Meta"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Not much, for now.",
+     "src": []
+    },
+    {
+     "t": "The fine of €100,000 a day reaches its ceiling of €10m after a hundred days.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Western Europe as a whole takes about 18% of the glasses that Meta sells, says the research firm Omdia, and the Netherlands is one market among many there.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The company “fundamentally disagreed”: its glasses, it says, protect privacy better than any smartphone and follow the rules.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The danger is the example.",
+     "src": []
+    },
+    {
+     "t": "This is one national court and an interim ruling, not a European ban.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "But the privacy law on which the claimants relied is the same in all 27 countries of the Union.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The European Commission is preparing guidance on how such devices must make themselves known, and did not comment on the ruling.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "France is investigating the secret filming of women, South Korea has written new guidelines and Norway wants limits in public places.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "And Ray Ban?"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The glasses carry famous names.",
+     "src": []
+    },
+    {
+     "t": "They are made with EssilorLuxottica, the owner of Ray Ban and Oakley, which was sued as well.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The court dismissed that part of the case because the claimants had not backed it up.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The company says that it is studying the ruling.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Washington will be watching too.",
+     "src": []
+    },
+    {
+     "t": "Donald Trump accuses the Union of picking on American technology companies and has threatened tariffs in return.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "fine",
+   "text": "Meta risks {v} a day if it goes on selling its smart glasses in the Netherlands after 18 January 2027, up to €10m",
+   "src": [
+    1,
+    2
+   ],
+   "v": "€100,000"
+  },
+  {
+   "id": "share",
+   "text": "About {v} of Meta’s smart glasses are sold in Western Europe, says Omdia",
+   "src": [
+    1
+   ],
+   "v": "18%"
+  },
+  {
+   "id": "start",
+   "text": "The daily fine for Meta’s smart glasses in the Netherlands begins on {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "18 January 2027"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Pakistan’s Punjab has banned such glasses for a time, and South Korea has written guidelines on privacy.",
+   "src": [
+    1
+   ]
+  },
+  "europe": {
+   "text": "The order stops sales in one country; the privacy law behind the case applies in the whole Union.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "country": {
+   "text": "In Italy nothing changes for now: the order stops sales in the Netherlands only.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "The court of appeal",
+   "role": "Will hear Meta’s appeal",
+   "wants": "Can confirm the order, change it or lift it",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Meta",
+   "role": "Sells the glasses",
+   "wants": "An appeal; the order stands in the meantime",
+   "date": "2027-01-18",
+   "dateLabel": "18 January",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "European Commission",
+   "role": "Writes guidance for all 27 countries",
+   "wants": "Rules on how devices must show that they are recording",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should glasses that can film be sold like any others?",
+  "a": {
+   "title": "No, not like this",
+   "text": "The person in front of the camera never agreed to anything.",
+   "points": [
+    "A phone is seen when it films. Glasses that look ordinary take that warning away.",
+    "A small light protects nobody who does not know what it means, or does not see it.",
+    "The maker earns from the product, so the maker should make it safe, not the stranger on the tram."
+   ]
+  },
+  "b": {
+   "title": "Yes, judge the use",
+   "text": "Filming people in secret is already forbidden, whatever the camera.",
+   "points": [
+    "For people who are blind, or who work with both hands, a camera in the glasses is a help and not a toy.",
+    "Hidden cameras have been on sale for decades. A ban on one brand leaves the others on the shelf.",
+    "A product that is legal in 26 countries and stopped in one makes the single market a little less single."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "Reuters, in Free Malaysia Today",
+   "title": "Meta ordered to halt smart glasses sales in Netherlands",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "Gadget Review, on Yahoo",
+   "title": "Dutch Court Orders Meta to Pull Smart Glasses From Sale in the Netherlands",
+   "url": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "date": "2026-12-24"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-12-24",
+   "text": "The court in Amsterdam orders Meta to stop selling the glasses",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "text": "The daily fine begins if Meta has not complied",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2013 to 2015",
+  "title": "Google’s glasses",
+  "text": [
+   {
+    "t": "Google sent an earlier pair of glasses with a camera to its first buyers in April 2013, for $1,500.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "Cinemas and casinos in America banned them, and a woman who wore hers in a bar in San Francisco said that she was attacked.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "Google stopped selling them to the public in January 2015.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "A version for companies lasted until March 2023.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Can I still buy them in Italy?",
+   "a": [
+    {
+     "t": "Yes.",
+     "src": []
+    },
+    {
+     "t": "The order applies in the Netherlands only.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Must people who own them stop wearing them?",
+   "a": [
+    {
+     "t": "No.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The order is about selling them, and about what Meta does with the recordings.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "How do I know whether somebody is filming me?",
+   "a": [
+    {
+     "t": "A small light comes on when the glasses record.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The court found that people easily miss it.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Some glasses have a tiny camera in them.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Judges in Amsterdam say that people cannot see when they are being filmed.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "So the company may not sell them there, unless it wins its appeal.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "If a camera hides in something everybody wears, is a small light enough to ask for your permission?",
+ "scale": [
+  {
+   "t": "The daily fines stop at €10m, which takes a hundred days to reach.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": [
+   {
+    "who": "Meta",
+    "how": "Its sales in the Netherlands and, if it goes on selling, €100,000 a day.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "on-liberty",
+    "why": "Where one person’s freedom stops and another’s begins, argued in 1859 and still the best place to start on a camera that nobody sees."
+   }
+  ],
+  "longread": null
+ },
+ "call": {
+  "id": "meta-glasses-netherlands-by-2027-01-18",
+  "question": "Will Meta have stopped selling its smart glasses in the Netherlands by 18 January 2027?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-01-17T12:00:00Z",
+  "settledBy": "What Meta and the Dutch consumers’ association say when the daily fine is due to begin.",
+  "outcome": null
+ },
+ "keywords": [
+  "smart glasses",
+  "meta",
+  "ray ban",
+  "consumentenbond",
+  "offlimits",
+  "essilorluxottica",
+  "amsterdam",
+  "privacy",
+  "camera glasses",
+  "gdpr",
+  "omdia"
+ ],
+ "wiki": "Ray-Ban_Meta",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, in Free Malaysia Today",
+   "title": "Meta ordered to halt smart glasses sales in Netherlands",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/meta-ordered-to-halt-smart-glasses-sales-in-netherlands",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Gadget Review, on Yahoo",
+   "title": "Dutch Court Orders Meta to Pull Smart Glasses From Sale in the Netherlands",
+   "url": "https://www.yahoo.com/news/world/articles/dutch-court-orders-meta-pull-155929967.html",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Wikipedia",
+   "title": "Google Glass",
+   "url": "https://en.wikipedia.org/wiki/Google_Glass",
+   "date": "2026-12-14",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
+ "readMinutes": 1,
+ "path": "stories/meta-smart-glasses-dutch-court-2026.json"
+}

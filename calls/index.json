@@ -43,7 +43,7 @@
    "settledBy": "Statements by the two armies on 27 December.",
    "outcome": null,
    "storyId": "ukraine-christmas-truce-crimea-bridge",
-   "headline": "At least 14 killed in Ukraine in the last hours before the Christmas truce",
+   "headline": "The truce in Ukraine holds in the sky and breaks along the front",
    "topic": "global",
    "askedAt": "2026-12-22T05:17:00Z"
   },
@@ -61,6 +61,21 @@
    "headline": "Rome denies promising Ukraine 12 fighter jets, and keeps the list secret",
    "topic": "politics",
    "askedAt": "2026-12-23T05:02:00Z"
+  },
+  {
+   "id": "brent-above-90-on-2026-12-28",
+   "question": "Will Brent crude close above $90 a barrel on Monday 28 December 2026?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-28T08:00:00Z",
+   "settledBy": "The settlement price in London on 28 December.",
+   "outcome": null,
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "headline": "Two sailors are missing off Oman, and the price of oil has hardly moved",
+   "topic": "energy",
+   "askedAt": "2026-12-25T05:00:00Z"
   },
   {
    "id": "it-budget-2027-by-31-dec",
@@ -138,6 +153,21 @@
    "askedAt": "2026-12-21T20:34:00Z"
   },
   {
+   "id": "meta-glasses-netherlands-by-2027-01-18",
+   "question": "Will Meta have stopped selling its smart glasses in the Netherlands by 18 January 2027?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-17T12:00:00Z",
+   "settledBy": "What Meta and the Dutch consumers’ association say when the daily fine is due to begin.",
+   "outcome": null,
+   "storyId": "meta-smart-glasses-dutch-court-2026",
+   "headline": "A Dutch court takes Meta’s camera glasses off the shelves",
+   "topic": "trade",
+   "askedAt": "2026-12-25T05:00:00Z"
+  },
+  {
    "id": "ttf-below-60-by-jan-31",
    "question": "Will European gas close below €60 a megawatt hour by the end of January?",
    "options": [
@@ -179,7 +209,7 @@
    "settledBy": "The result announced by the parties.",
    "outcome": null,
    "storyId": "centre-left-programme-wealth-tax-2027",
-   "headline": "Italy’s centre left has a wealth tax, and a partner that may leave over Ukraine",
+   "headline": "Italy’s proposed wealth tax would count the whole fortune, not just the top",
    "topic": "politics",
    "askedAt": "2026-12-22T16:16:00Z"
   },
@@ -199,5 +229,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-23T11:15:00Z"
+ "updatedAt": "2026-12-25T05:00:00Z"
 }

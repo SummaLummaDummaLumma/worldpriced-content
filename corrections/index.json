@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-23T11:15:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "note": "What we got wrong and when we fixed it, and our own prices checked against what happened.",
  "corrections": [
+  {
+   "id": "2026-12-25-food-prices-final",
+   "date": "2026-12-25",
+   "storyId": "christmas-table-prices-italy-2026",
+   "was": "Food cost 2.9% more in Italy in November than a year earlier, and energy on the free market 30.4% more.",
+   "now": "Food cost 2.5% more and energy on the free market 30.6% more, by Istat’s final figures.",
+   "why": "We went on using Istat’s first estimate of November after its final figures had come out on 16 December. The price of your month and two stories now use the final ones.",
+   "source": {
+    "title": "Istat: Prezzi al consumo, dati definitivi, novembre 2026",
+    "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
+   }
+  },
   {
    "id": "2026-12-23-truce-at-sea",
    "date": "2026-12-23",

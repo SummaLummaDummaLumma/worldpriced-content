@@ -48,7 +48,7 @@
  "price": {
   "impact": {
    "kind": "energy",
-   "value": 30.4,
+   "value": 30.6,
    "min": 0,
    "max": 70,
    "step": 1,
@@ -59,7 +59,7 @@
    "durationMonths": 12
   },
   "on": "on your energy bill",
-  "how": "Istat says energy sold on the free market cost 30.4% more in November than a year earlier. We apply that rise to the energy bill in your profile. Customers on the regulated tariff for vulnerable households face 62.7%."
+  "how": "Istat says energy sold on the free market cost 30.6% more in November than a year earlier. We apply that rise to the energy bill in your profile. Customers on the regulated tariff for vulnerable households face 62.8%."
  },
  "gist": [
   {
@@ -328,7 +328,7 @@
      ]
     },
     {
-     "t": "In Italy energy on the free market was 30.4% dearer in November than a year earlier, and regulated tariffs 62.7%.",
+     "t": "In Italy energy on the free market was 30.6% dearer in November than a year earlier, and regulated tariffs 62.8%.",
      "src": [
       9
      ]
@@ -404,7 +404,7 @@
    ]
   },
   "country": {
-   "text": "Regulated energy prices were 62.7% higher in November than a year earlier.",
+   "text": "Regulated energy prices were 62.8% higher in November than a year earlier.",
    "src": [
     9
    ]
@@ -775,9 +775,9 @@
   {
    "n": 9,
    "outlet": "Istat",
-   "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
-   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
-   "date": "2026-11-30",
+   "title": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "date": "2026-12-16",
    "official": true
   },
   {
@@ -920,7 +920,7 @@
   "pays": [
    {
     "who": "European households",
-    "how": "Energy on the free market cost Italians 30.4% more in November than a year earlier.",
+    "how": "Energy on the free market cost Italians 30.6% more in November than a year earlier.",
     "src": [
      9
     ]

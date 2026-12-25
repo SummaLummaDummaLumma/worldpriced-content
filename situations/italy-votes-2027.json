@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-10-08",
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
  "places": [
   {
@@ -55,11 +55,11 @@
    }
   },
   {
-   "text": "The centre left has had a common programme since 21 December. It would ask at least 1.5% of net wealth above €30m and does not mention weapons for Ukraine.",
+   "text": "The centre left has had a common programme since 21 December. It would ask at least 1.5% of fortunes above €30m, counted on the whole fortune and without capital at work in a business, and does not mention weapons for Ukraine.",
    "confirmed": true,
    "source": {
-    "outlet": "Pagella Politica",
-    "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma"
+    "outlet": "Open",
+    "url": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/"
    }
   },
   {
@@ -88,6 +88,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-23T05:14:00Z",
+   "text": "Open reports that the rate of the proposed wealth tax would apply to the whole fortune, not only to the part above the threshold.",
+   "source": {
+    "outlet": "Open",
+    "url": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/"
+   }
+  },
   {
    "time": "2026-12-22T11:00:00Z",
    "text": "Più Europa says it could not join an alliance that campaigns on “no more weapons for Kyiv”.",

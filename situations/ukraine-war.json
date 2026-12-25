@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "Russia and Ukraine have agreed to stop shooting for three short holidays, the first for 48 hours from 22:01 Rome time on 23 December, while a deal to end the war stays far off. The front has barely moved in 2026, yet the year has been the deadliest for civilians since 2022.",
+ "summary": "The first of three holiday pauses between Russia and Ukraine began at 22:01 Rome time on 23 December and ends at the same hour on the 25th. It is holding in the sky and leaking along the front, while a deal to end the war stays far off.",
  "places": [
   {
    "name": "Kyiv",
@@ -34,11 +34,35 @@
  ],
  "whatWeKnow": [
   {
-   "text": "Both sides have agreed to three pauses of 48 hours. In Rome time they begin at 22:01 on 23 December, on 30 December and on 5 January.",
+   "text": "The first pause of 48 hours began on 23 December at 22:01 Rome time and ends tonight, 25 December, at 22:01. Two more begin at the same hour on 30 December and 5 January.",
    "confirmed": true,
    "source": {
     "outlet": "Anadolu",
     "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-says-unaware-of-ukrainian-request-to-extend-holiday-ceasefires/4166074"
+   }
+  },
+  {
+   "text": "Neither side reports missiles or mass drone attacks since the pause began. Both presidents say that it holds on the whole.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, on ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+   }
+  },
+  {
+   "text": "Russia counts 346 Ukrainian breaches in the first day, Ukraine more than 100 Russian ones. Nobody independent has checked the counts.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+   }
+  },
+  {
+   "text": "The American command in Europe collects reports of breaches several times a day, says one of Ukraine’s negotiators. The Kremlin says that it is not aware of it.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
    }
   },
   {
@@ -124,11 +148,43 @@
  ],
  "timeline": [
   {
-   "time": "2026-12-23",
-   "text": "At least 14 people are killed in Zaporizhzhia, Kyiv and the Dnipropetrovsk region in the last hours before the first pause, by the count of local authorities.",
+   "time": "2026-12-24T18:00:00Z",
+   "text": "Vladimir Putin says that both sides are keeping the pause “on the whole”, and that he has received no proposal beyond three short ones.",
    "source": {
-    "outlet": "Reuters, on KFGO",
-    "url": "https://kfgo.com/2026/12/23/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire/"
+    "outlet": "Reuters, on ABC News Australia",
+    "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"
+   }
+  },
+  {
+   "time": "2026-12-24",
+   "text": "The leaders of France, Germany, Italy, Poland, Britain and the EU ask for one truce from 24 December to 8 January.",
+   "source": {
+    "outlet": "Associated Press, on CBS News",
+    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+   }
+  },
+  {
+   "time": "2026-12-24",
+   "text": "Ukraine receives 251 bodies of presumed soldiers in an exchange, and Russia 22.",
+   "source": {
+    "outlet": "AFP, in The Standard",
+    "url": "https://www.thestandard.com.hk/world/article/352310/Ukraine-and-Russia-say-Christmas-truce-holds-despite-violations"
+   }
+  },
+  {
+   "time": "2026-12-23T21:01:00Z",
+   "text": "The first pause begins.",
+   "source": {
+    "outlet": "Associated Press, on CBS News",
+    "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+   }
+  },
+  {
+   "time": "2026-12-23",
+   "text": "At least 20 people are killed in Russia’s last strikes before the first pause, by the count that Reuters gave a day later. It had been 14 at midday.",
+   "source": {
+    "outlet": "Reuters, in the Cyprus Mail",
+    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
    }
   },
   {
@@ -362,10 +418,10 @@
  "sides": [
   {
    "name": "Russia",
-   "says": "It wants all of the Donetsk and Zaporizhzhia regions, and calls taking the rest of Donetsk a priority.",
+   "says": "Its forces are “strictly observing” the pause. No decision has been taken beyond three short ones.",
    "source": {
     "outlet": "Reuters, in the Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
+    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
    }
   },
   {
@@ -412,5 +468,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-23T11:15:00Z"
+ "updatedAt": "2026-12-25T05:00:00Z"
 }

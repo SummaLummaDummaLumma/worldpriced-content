@@ -1,6 +1,210 @@
 {
- "updatedAt": "2026-12-23T11:15:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "stories": [
+  {
+   "id": "christmas-table-prices-italy-2026",
+   "kicker": "Christmas lunch",
+   "headline": "Butter is 14% cheaper, tomatoes 56% dearer: the price of Christmas lunch",
+   "dek": "Istat’s November prices, read one dish at a time. The fish and the lamb cost more, the panettone about the same and the toast less. Food is not what makes this Christmas dear.",
+   "altitude": "country",
+   "topic": "trade",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Official prices; what a whole meal costs depends on who counts",
+    "unknown": [
+     "What prices did in December: Istat’s figures are for November."
+    ]
+   },
+   "price": {
+    "impact": {
+     "kind": "prices",
+     "scope": "food",
+     "value": 2.5,
+     "min": 0,
+     "max": 15,
+     "step": 0.1,
+     "unit": "%",
+     "note": "Istat, food and drink, November 2026 against a year earlier, final figures.",
+     "confidence": "high",
+     "startsInMonths": 0,
+     "durationMonths": 12
+    },
+    "on": "on your food shopping, against a year ago"
+   },
+   "publishedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "christmas lunch",
+    "cenone",
+    "food prices",
+    "butter",
+    "tomatoes",
+    "panettone",
+    "olive oil",
+    "federconsumatori",
+    "coldiretti",
+    "inflation",
+    "istat"
+   ],
+   "path": "stories/christmas-table-prices-italy-2026.json"
+  },
+  {
+   "id": "tankers-oman-basra-sailors-december-2026",
+   "kicker": "The Gulf",
+   "headline": "Two sailors are missing off Oman, and the price of oil has hardly moved",
+   "dek": "A tanker with 13 Indian sailors was hit while it lay at anchor. At least 27 attacks on ships were reported in the first three weeks of December, and still the oil gets out.",
+   "altitude": "world",
+   "topic": "energy",
+   "countries": [
+    "OM",
+    "IQ",
+    "IR",
+    "IN"
+   ],
+   "place": {
+    "name": "Shinas, Oman",
+    "country": "OM",
+    "lat": 24.74,
+    "lng": 56.47,
+    "tz": "Asia/Muscat"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The strike and the missing men are official; who fired is not",
+    "unknown": [
+     "Who fired at the tanker off Oman."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "al tarf",
+    "shinas",
+    "sohar",
+    "basra",
+    "tanker attack",
+    "missing sailors",
+    "ukmto",
+    "hormuz",
+    "al shamal",
+    "brent",
+    "iraq",
+    "oman"
+   ],
+   "path": "stories/tankers-oman-basra-sailors-december-2026.json"
+  },
+  {
+   "id": "meta-smart-glasses-dutch-court-2026",
+   "kicker": "Smart glasses",
+   "headline": "A Dutch court takes Meta’s camera glasses off the shelves",
+   "dek": "The judges found that people cannot tell when they are being filmed, and that this is the maker’s problem and not only the wearer’s. Fines of €100,000 a day begin on 18 January.",
+   "altitude": "europe",
+   "topic": "trade",
+   "countries": [
+    "NL",
+    "US"
+   ],
+   "place": {
+    "name": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9,
+    "tz": "Europe/Amsterdam"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "A court order, reported by several outlets; an appeal is coming",
+    "unknown": [
+     "Whether an appeal court will suspend the order."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "smart glasses",
+    "meta",
+    "ray ban",
+    "consumentenbond",
+    "offlimits",
+    "essilorluxottica",
+    "amsterdam",
+    "privacy",
+    "camera glasses",
+    "gdpr",
+    "omdia"
+   ],
+   "path": "stories/meta-smart-glasses-dutch-court-2026.json"
+  },
+  {
+   "id": "pope-leo-christmas-truce-2026",
+   "kicker": "The Vatican",
+   "headline": "The Pope welcomes a truce in Ukraine, and asks for more than a pause",
+   "dek": "Leo XIV celebrated his second Christmas night as pope before about 10,000 people. At noon today he speaks to the city and the world, ten hours before the pause runs out.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "VA"
+   ],
+   "place": {
+    "name": "St Peter’s Square",
+    "country": "VA",
+    "lat": 41.902,
+    "lng": 12.457,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "His words are public, and the homily is published in full",
+    "unknown": [
+     "Which wars and countries he will name at noon."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "urbi et orbi",
+    "leo xiv",
+    "leone xiv",
+    "papa leone",
+    "st peter",
+    "christmas mass",
+    "vatican",
+    "pope",
+    "angelus",
+    "truce"
+   ],
+   "path": "stories/pope-leo-christmas-truce-2026.json"
+  },
   {
    "id": "italy-energy-deficit-trade-november-2026",
    "kicker": "Italy’s trade",
@@ -532,8 +736,8 @@
   {
    "id": "centre-left-programme-wealth-tax-2027",
    "kicker": "Italy votes in 2027",
-   "headline": "Italy’s centre left has a wealth tax, and a partner that may leave over Ukraine",
-   "dek": "Seven parties and movements agreed on a programme that taxes fortunes above €30m. One of them, Più Europa, calls the part on Ukraine unacceptable and will decide after the primaries where it stands.",
+   "headline": "Italy’s proposed wealth tax would count the whole fortune, not just the top",
+   "dek": "The 1.5% that the centre left wants above €30m would apply from the first euro, reports Open. What may shrink it is what it leaves out: capital at work in a business.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -548,9 +752,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "The deal is official; one partner has doubts, and the full text is not public",
+    "label": "The plan is official; its yield and the number of payers are not known",
     "unknown": [
-     "Whether Più Europa stays in the alliance."
+     "Whether an owner’s controlling stake in a company counts: Open says that it does not, Il Foglio that the text leaves it open."
     ]
    },
    "price": {
@@ -558,22 +762,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T16:16:00Z",
-   "updatedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
    "readMinutes": 2,
    "room": "italy-votes-2027",
    "keywords": [
-    "campo largo",
-    "più europa",
-    "schlein",
     "patrimoniale",
+    "campo largo",
     "wealth tax",
-    "centre left",
-    "giuseppe conte",
-    "magi",
-    "primaries",
-    "bonelli",
-    "fratoianni",
     "ultra ricchi",
+    "centre left",
+    "schlein",
+    "giuseppe conte",
+    "misiani",
+    "più europa",
+    "super ricchi",
     "italian election"
    ],
    "path": "stories/centre-left-programme-wealth-tax-2027.json"
@@ -782,8 +984,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "At least 14 killed in Ukraine in the last hours before the Christmas truce",
-   "dek": "Zaporizhzhia and Kyiv were hit overnight and again on Wednesday morning. The guns are due to fall silent at 22:01 Rome time on 23 December, for the first of three pauses of 48 hours.",
+   "headline": "The truce in Ukraine holds in the sky and breaks along the front",
+   "dek": "Neither side reports a missile strike deep in its own country since Wednesday night. On the ground each counts the other’s breaches by the hundred, and the pause ends tonight at 22:01 Rome time.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -791,17 +993,17 @@
     "RU"
    ],
    "place": {
-    "name": "Zaporizhzhia",
+    "name": "Kramatorsk",
     "country": "UA",
-    "lat": 47.84,
-    "lng": 35.14,
+    "lat": 48.74,
+    "lng": 37.56,
     "tz": "Europe/Kyiv"
    },
    "certainty": {
-    "level": "clear",
-    "label": "Deaths counted by local authorities; both sides confirm the pause",
+    "level": "disputed",
+    "label": "Both say it holds on the whole; each blames the other for the breaches",
     "unknown": [
-     "Whether the first hours of the pause will be quiet."
+     "How many people have been killed since the pause began."
     ]
    },
    "price": {
@@ -809,20 +1011,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-23T11:15:00Z",
+   "updatedAt": "2026-12-25T05:00:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
     "christmas truce",
-    "zaporizhzhia",
     "ceasefire",
-    "crimea bridge",
-    "kyiv",
-    "kerch",
-    "sloviansk",
-    "witkoff",
-    "peskov",
+    "kramatorsk",
     "zelensky",
+    "putin",
+    "deepstate",
+    "eucom",
+    "arakhamia",
+    "peskov",
+    "kyiv",
     "ukraine",
     "russia"
    ],

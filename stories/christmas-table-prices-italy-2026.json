@@ -1,0 +1,575 @@
+{
+ "id": "christmas-table-prices-italy-2026",
+ "kicker": "Christmas lunch",
+ "altitude": "country",
+ "topic": "trade",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "food-prices"
+ },
+ "place": {
+  "name": "Rome",
+  "country": "IT",
+  "lat": 41.9,
+  "lng": 12.48,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Butter is 14% cheaper, tomatoes 56% dearer: the price of Christmas lunch",
+ "dek": "Istat’s November prices, read one dish at a time. The fish and the lamb cost more, the panettone about the same and the toast less. Food is not what makes this Christmas dear.",
+ "certainty": {
+  "level": "clear",
+  "label": "Official prices; what a whole meal costs depends on who counts",
+  "confirmedBy": [
+   "Istat",
+   "Truenumbers",
+   "Federconsumatori"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "What prices did in December: Istat’s figures are for November.",
+   "How much of the higher spending is price and how much is appetite."
+  ],
+  "settledBy": "Istat’s first estimate of December’s prices, due in January."
+ },
+ "price": {
+  "impact": {
+   "kind": "prices",
+   "scope": "food",
+   "value": 2.5,
+   "min": 0,
+   "max": 15,
+   "step": 0.1,
+   "unit": "%",
+   "note": "Istat, food and drink, November 2026 against a year earlier, final figures.",
+   "confidence": "high",
+   "startsInMonths": 0,
+   "durationMonths": 12
+  },
+  "on": "on your food shopping, against a year ago",
+  "how": "Istat’s final figures say that food and drink, alcohol included, cost 2.5% more in November than a year earlier. We apply that to the food shopping in your profile. The energy that cooks it rose much more: 30.6% on the free market."
+ },
+ "gist": [
+  {
+   "t": "In Italy fresh tomatoes cost 55.8% more in November than a year earlier, lamb and goat 7.4% more and fresh or frozen fish 3.7% more, while butter fell by 14.3% and olive oil by 10.7%.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "A classic Christmas Eve dinner for one costs €48.22 to put together, €1.81 more than last year, says the consumer group Federconsumatori.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "Food and drink as a whole rose by 2.5% in a year, less than half as fast as all prices together, which rose by 5.4%.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Lunch today is a small lesson in how inflation works, because it does not touch every plate.",
+     "src": []
+    },
+    {
+     "t": "Start with the salad.",
+     "src": []
+    },
+    {
+     "t": "Vegetables cost Italians 11.6% more in November than a year before: tomatoes 55.8% more, peppers 17.6%, artichokes 10.2% and potatoes 8.8%.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Then the main course.",
+     "src": []
+    },
+    {
+     "t": "Fresh and frozen fish is up by 3.7%, salt cod and stockfish by 6.6%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Lamb and goat rose by 7.4%, beef and veal by 5.5%, capon and turkey by 3.3%, pork by only 1.6%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "By the time the panettone arrives the worst is over: it belongs to a group of baked goods that rose by 0.7%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Wine, sparkling wine included, costs 2.9% less than a year ago, and chocolate 4.9% less.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why the butter fell"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Butter is 14.3% cheaper than a year ago and olive oil 10.7%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "A price that falls this fast has usually jumped before, so a yearly change says as much about last Christmas as about this one.",
+     "src": []
+    },
+    {
+     "t": "Pasta fell by 1.3% and cheese by 1.2%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "What rises now is mostly fresh: food that is not processed costs 7.4% more, and processed food 0.6% less.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What does the whole meal cost?"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It depends on whom you ask, and on what they put on the plate.",
+     "src": []
+    },
+    {
+     "t": "Federconsumatori prices a fish dinner for Christmas Eve, from the seafood salad to the coffee, at €48.22 a person against €46.41 last year.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Its cheaper version, with trout in place of sea bass, costs €27.02, 50 cents more than in 2025.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "A survey for Facile.it and Consumerismo counts the Eve and the day together and arrives at €74 a head, 17% more than a year ago.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Coldiretti, the farmers’ association, speaks of €109 a family, with seven at the table.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "That last figure is less than €16 a person.",
+     "src": []
+    },
+    {
+     "t": "The sums do not contradict each other: one is the cost of a recipe, one is what people expect to spend on two meals, and one is what a family expects to spend in all.",
+     "src": []
+    },
+    {
+     "t": "Together Italians will spend €3.9bn on these meals, €400m more than last year, says Confcooperative, an association of cooperatives.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "It calls that “a false record”, because higher prices account for the increase.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The part you do not see on the table"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Food is not what makes this Christmas dear.",
+     "src": []
+    },
+    {
+     "t": "All prices together rose by 5.4%, and energy by 32.7%.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "For many families the rise in the cost of warming the oven and the room is larger than the rise in the cost of the food, and it leaves less for everything else.",
+     "src": []
+    },
+    {
+     "t": "Almost a third of families, 32.5%, plan to cut at least one course.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Presents get less as well: €209 a head, €8 below last year.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tomatoes",
+   "text": "Tomatoes cost {v} more in Italy in November 2026 than a year earlier",
+   "src": [
+    2
+   ],
+   "v": "55.8%"
+  },
+  {
+   "id": "butter",
+   "text": "Butter cost {v} less in Italy in November 2026 than a year earlier",
+   "src": [
+    2
+   ],
+   "v": "14.3%"
+  },
+  {
+   "id": "dinner",
+   "text": "A classic Christmas Eve dinner cost {v} a person to put together in Italy in 2026, against €46.41 in 2025",
+   "src": [
+    3
+   ],
+   "v": "€48.22"
+  },
+  {
+   "id": "food",
+   "text": "Food and drink cost {v} more in Italy in November 2026 than a year earlier, and all prices together 5.4%",
+   "src": [
+    1
+   ],
+   "v": "2.5%"
+  },
+  {
+   "id": "course",
+   "text": "{v} of Italian families planned to cut at least one course from the Christmas dinner of 2026",
+   "src": [
+    3
+   ],
+   "v": "32.5%"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "Italians will spend €3.9bn on their Christmas meals, €400m more than last year, says Confcooperative.",
+   "src": [
+    4
+   ]
+  },
+  "city": null,
+  "home": {
+   "auto": "price"
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "European Central Bank",
+   "role": "Sets interest rates for the euro",
+   "wants": "Inflation back at 2%; it has raised its deposit rate three times this year, to 2.75%",
+   "date": "2027-02-04",
+   "dateLabel": "4 February",
+   "src": [
+    5
+   ]
+  },
+  {
+   "name": "Whoever does the shopping",
+   "role": "Chooses the menu",
+   "wants": "Trout in place of sea bass and a simpler wine take the dinner from €48.22 to €27.02 a person",
+   "date": null,
+   "dateLabel": "Today",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Truenumbers",
+   "title": "Prezzi cenone di Natale 2026: verdura +11,6% e cioccolato in calo",
+   "url": "https://www.truenumbers.it/prezzi-cenone-di-natale/",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "BlogSicilia",
+   "title": "Cenone di Natale, 3,9 miliardi di spesa ma è un «falso record» gonfiato dall’inflazione",
+   "url": "https://www.blogsicilia.it/oltrelostretto/cenone-natale-2026-spesa-falso-record-inflazione/1351719/",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Federconsumatori",
+   "title": "Cenone 2026: mamma mi si è ristretto il menu. Il 32,5% delle famiglie ridurrà di almeno una portata il classico cenone.",
+   "url": "https://federconsumatori.it/cenone-2026-mamma-mi-si-e-ristretto-il-menu-il-325-delle-famiglie-ridurra-di-almeno-una-portata-il-classico-cenone/",
+   "date": "2026-12-18"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-11-30",
+   "text": "The month to which today’s prices are compared",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "text": "A year later food costs 2.5% more and energy 32.7% more",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Istat publishes its final figures for November",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "Christmas 2025",
+  "title": "The dinner a year ago",
+  "text": [
+   {
+    "t": "The same Christmas Eve dinner cost €46.41 a person, and its cheaper version €26.52.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "A year later the first is 4% dearer and the second 2%.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "What has fallen most?",
+   "a": [
+    {
+     "t": "Butter, by 14.3% in a year, then olive oil, by 10.7%, and chocolate, by 4.9%.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "And if we eat out?",
+   "a": [
+    {
+     "t": "A full meal in a restaurant costs 3% more than a year ago.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Food and drink from the shop cost 2.5% more.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why do the estimates differ so much?",
+   "a": [
+    {
+     "t": "They count different things.",
+     "src": []
+    },
+    {
+     "t": "Federconsumatori prices one dinner, Facile.it asks what people will spend on two meals, and Coldiretti asks families what they will spend in all.",
+     "src": [
+      3,
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Some food at Christmas lunch costs more than last year and some costs less.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Tomatoes went up a lot, and butter came down.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Heating the house has gone up much more than food.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "If food rose by 2.5% and energy by 32.7%, why is it the food that families cut?",
+ "scale": [
+  {
+   "t": "For six at the table the classic Christmas Eve dinner comes to €289, by Federconsumatori’s prices.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "That is €11 more than last year.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Whoever bakes",
+    "how": "Butter, chocolate and sugar cost less than a year ago.",
+    "src": [
+     2
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Families who buy fresh",
+    "how": "Fresh vegetables, fruit, fish and meat rose, while processed food as a whole did not.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "Istat’s final prices for November",
+   "detail": "The official release, in Italian",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
+  },
+  "books": [
+   {
+    "bookId": "economics-users-guide",
+    "why": "What a price index measures and what it hides, explained without a formula."
+   }
+  ],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "christmas lunch",
+  "cenone",
+  "food prices",
+  "butter",
+  "tomatoes",
+  "panettone",
+  "olive oil",
+  "federconsumatori",
+  "coldiretti",
+  "inflation",
+  "istat"
+ ],
+ "wiki": "Christmas_dinner",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Istat",
+   "title": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "date": "2026-12-16",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "Truenumbers, on Istat’s figures",
+   "title": "Prezzi cenone di Natale 2026: verdura +11,6% e cioccolato in calo",
+   "url": "https://www.truenumbers.it/prezzi-cenone-di-natale/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Federconsumatori",
+   "title": "Cenone 2026: mamma mi si è ristretto il menu. Il 32,5% delle famiglie ridurrà di almeno una portata il classico cenone.",
+   "url": "https://federconsumatori.it/cenone-2026-mamma-mi-si-e-ristretto-il-menu-il-325-delle-famiglie-ridurra-di-almeno-una-portata-il-classico-cenone/",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "BlogSicilia",
+   "title": "Cenone di Natale, 3,9 miliardi di spesa ma è un «falso record» gonfiato dall’inflazione",
+   "url": "https://www.blogsicilia.it/oltrelostretto/cenone-natale-2026-spesa-falso-record-inflazione/1351719/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
+ "readMinutes": 2,
+ "path": "stories/christmas-table-prices-italy-2026.json"
+}

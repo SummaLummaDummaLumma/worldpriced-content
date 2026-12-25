@@ -38,7 +38,7 @@
  "price": {
   "impact": null,
   "on": "no direct cost",
-  "how": "This is the country’s bill, not yours, and nothing changes at home because of it today. What dear energy does to a household is priced in our story on Iran: on the free market it cost 30.4% more in November than a year earlier."
+  "how": "This is the country’s bill, not yours, and nothing changes at home because of it today. What dear energy does to a household is priced in our story on Iran: on the free market it cost 30.6% more in November than a year earlier."
  },
  "gist": [
   {
@@ -225,7 +225,7 @@
      "src": []
     },
     {
-     "t": "Energy sold on the free market cost Italian families 30.4% more in November than a year earlier.",
+     "t": "Energy sold on the free market cost Italian families 30.6% more in November than a year earlier.",
      "src": [
       7
      ]
@@ -314,7 +314,7 @@
   },
   "city": null,
   "home": {
-   "text": "Energy on the free market cost families 30.4% more in November than a year earlier.",
+   "text": "Energy on the free market cost families 30.6% more in November than a year earlier.",
    "src": [
     7
    ]
@@ -532,7 +532,7 @@
   "pays": [
    {
     "who": "Italian families and firms",
-    "how": "Through the price of energy, up 30.4% in a year for families on the free market.",
+    "how": "Through the price of energy, up 30.6% in a year for families on the free market.",
     "src": [
      7
     ]
@@ -604,9 +604,9 @@
   {
    "n": 7,
    "outlet": "Istat",
-   "title": "Prezzi al consumo, stime provvisorie, novembre 2026",
-   "url": "https://www.istat.it/wp-content/uploads/2026/11/CS_Prezzi-al-consumo_Prov_Novembre2026.pdf",
-   "date": "2026-11-30",
+   "title": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "date": "2026-12-16",
    "official": true
   },
   {

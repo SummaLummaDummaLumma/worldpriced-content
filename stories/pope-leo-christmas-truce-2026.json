@@ -1,0 +1,472 @@
+{
+ "id": "pope-leo-christmas-truce-2026",
+ "kicker": "The Vatican",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "VA"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "vatican"
+ },
+ "place": {
+  "name": "St Peter’s Square",
+  "country": "VA",
+  "lat": 41.902,
+  "lng": 12.457,
+  "tz": "Europe/Rome"
+ },
+ "headline": "The Pope welcomes a truce in Ukraine, and asks for more than a pause",
+ "dek": "Leo XIV celebrated his second Christmas night as pope before about 10,000 people. At noon today he speaks to the city and the world, ten hours before the pause runs out.",
+ "certainty": {
+  "level": "clear",
+  "label": "His words are public, and the homily is published in full",
+  "confirmedBy": [
+   "Vatican News",
+   "askanews",
+   "Quotidiano Nazionale"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Which wars and countries he will name at noon."
+  ],
+  "settledBy": "The message Urbi et Orbi, at 12:00 Rome time on 25 December."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "A blessing has no effect on a household budget. The story is here because more than a billion Catholics, and a good many diplomats, listen to what he says today."
+ },
+ "gist": [
+  {
+   "t": "Pope Leo XIV celebrated the Mass of Christmas night before about 6,000 people in St Peter’s and 4,000 in the square.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "He ended his homily with the wish that the peace of Christmas should grow and spread through the whole world.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "At 12:00 Rome time today he gives the blessing Urbi et Orbi, live on Rai 1 and TV2000.",
+   "src": [
+    2,
+    6
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On Sunday he put it in one line.",
+     "src": []
+    },
+    {
+     "t": "“The truce in Ukraine is good, but may the weapons truly fall silent,” Leo XIV told the crowd in St Peter’s Square on 20 December.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "He prayed that it would open the way to a lasting ceasefire and to talks.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The pause began three days later; it ends tonight at 22:01, and both sides say that the other has broken it.",
+     "src": [
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Last night he spoke more softly.",
+     "src": []
+    },
+    {
+     "t": "He took Jerusalem in the time of the prophet Isaiah, a city whose freedom and peace were “threatened by wars and invasions”, and the promise of a child who would bring justice.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "People, he said, cannot heal on their own the wounds of the injustices that they have caused.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "In every person, “of whatever condition and origin”, a believer can meet salvation.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "He named no war of today.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Before the Mass he came out to greet those who had found no seat, in three languages.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Inside, ten children from ten countries, from Nigeria to South Korea, brought white orchids to the crib.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "There were about as many people in the basilica as a year ago, and about 1,000 fewer in the square.",
+     "src": [
+      2,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to listen for at noon"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The message Urbi et Orbi, “to the city and to the world”, is the moment at which a pope names names.",
+     "src": []
+    },
+    {
+     "t": "Popes use it to go round the world’s wars one by one.",
+     "src": []
+    },
+    {
+     "t": "This year there are truces to praise and to doubt, and two sailors missing off Oman on Christmas Day.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "people",
+   "text": "About {v} people followed the Pope’s Mass of Christmas night in St Peter’s in 2026, inside and in the square",
+   "src": [
+    2
+   ],
+   "v": "10,000"
+  },
+  {
+   "id": "words",
+   "text": "On 20 December 2026 Pope Leo XIV said of the truce in Ukraine: {v}",
+   "src": [
+    4
+   ],
+   "v": "“may the weapons truly fall silent”"
+  },
+  {
+   "id": "noon",
+   "text": "The Pope’s message Urbi et Orbi of Christmas 2026 is at {v}",
+   "src": [
+    2
+   ],
+   "v": "12:00 Rome time on 25 December"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The message is broadcast live at noon, Rome time.",
+   "src": [
+    2,
+    6
+   ]
+  },
+  "europe": {
+   "text": "The Pope has welcomed the Christmas pause in Ukraine and asked for a lasting ceasefire.",
+   "src": [
+    4
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Leo XIV",
+   "role": "Pope since May 2025",
+   "wants": "A ceasefire that lasts, and talks",
+   "date": "2026-12-25",
+   "dateLabel": "Today, 12:00",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Vladimir Putin and Volodymyr Zelensky",
+   "role": "The presidents who agreed the pause",
+   "wants": "Kyiv would make it one truce until 8 January; Moscow says that nothing beyond three pauses is agreed",
+   "date": "2026-12-25",
+   "dateLabel": "Tonight, 22:01",
+   "src": [
+    7
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Vatican News",
+   "title": "Il Papa: nel Natale Dio soccorre l’umanità impotente davanti alle ingiustizie",
+   "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-messa-notte-natale.html",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "AgenSIR",
+   "title": "Leone XIV: alla messa della notte di Natale, “in ogni persona, di qualunque condizione e provenienza, un dono da accogliere”",
+   "url": "https://www.agensir.it/quotidiano/2026/12/24/leone-xiv-alla-messa-della-notte-di-natale-in-ogni-persona-di-qualunque-condizione-e-provenienza-un-dono-da-accogliere/",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "askanews",
+   "title": "Il Papa: bene la tregua di Natale in Ucraina, tacciano davvero le armi",
+   "url": "https://askanews.it/2026/12/20/il-papa-bene-la-tregua-di-natale-in-ucraina-tacciano-davvero-le-armi/",
+   "date": "2026-12-20"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-12-24",
+   "text": "His first Christmas night: 6,000 people in the basilica and about 5,000 in the square",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "At the Angelus he welcomes the truce in Ukraine",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "The Mass of Christmas night",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 1914",
+  "title": "The guns and the angels",
+  "text": [
+   {
+    "t": "On 7 December 1914 Pope Benedict XV begged the governments at war for a truce, so “that the guns may fall silent at least upon the night the angels sang”.",
+    "src": [
+     8
+    ]
+   },
+   {
+    "t": "Both sides refused.",
+    "src": [
+     8
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The soldiers did it without them.",
+    "src": []
+   },
+   {
+    "t": "About 100,000 British and German troops stopped shooting along the Western Front; a year later their commanders forbade it.",
+    "src": [
+     8
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Did he say that war is not an inescapable fate?",
+   "a": [
+    {
+     "t": "Some headlines put it that way.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The published homily does not contain that sentence: it says that an inescapable fate “seems” about to sweep away every hope, and it speaks of Jerusalem in Isaiah’s time.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Where can I watch the blessing?",
+   "a": [
+    {
+     "t": "Live on Rai 1 and TV2000 at 12:00, Rome time.",
+     "src": [
+      2,
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "The Pope led a big Mass on Christmas night in Rome.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "He asked for peace to spread everywhere.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "Today at noon he speaks to the whole world.",
+   "src": [
+    2,
+    6
+   ]
+  }
+ ],
+ "question": "When a pope asks for peace on Christmas Day, who is the first person who ought to feel addressed?",
+ "scale": [
+  {
+   "t": "Four in ten of those who came did not get a seat inside.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "The homily, in full",
+   "detail": "The published text, in Italian",
+   "url": "https://www.mi-lorenteggio.com/2026/12/24/santa-messa-della-notte-nella-solennita-del-natale-del-signore-il-saluto-ai-fedeli-e-il-testo-dellomelia-di-papa-leone-xiv/"
+  },
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "urbi et orbi",
+  "leo xiv",
+  "leone xiv",
+  "papa leone",
+  "st peter",
+  "christmas mass",
+  "vatican",
+  "pope",
+  "angelus",
+  "truce"
+ ],
+ "wiki": "Pope_Leo_XIV",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Vatican News",
+   "title": "Il Papa: nel Natale Dio soccorre l’umanità impotente davanti alle ingiustizie",
+   "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-messa-notte-natale.html",
+   "date": "2026-12-24",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "Quotidiano Nazionale",
+   "title": "Messa di Natale, Papa Leone XIV: “La guerra non è un destino ineluttabile, si diffonda la pace. La via della vita è nell’umiltà”",
+   "url": "https://www.quotidiano.net/cronaca/messa-di-natale-di-papa-leone-xiv-folla-di-fedeli-in-piazza-san-pietro-nh9rs2xr",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Mi Lorenteggio, full text of the homily",
+   "title": "Santa Messa della Notte nella Solennità del Natale del Signore: il saluto ai fedeli e il testo dell’omelia di Papa Leone XIV",
+   "url": "https://www.mi-lorenteggio.com/2026/12/24/santa-messa-della-notte-nella-solennita-del-natale-del-signore-il-saluto-ai-fedeli-e-il-testo-dellomelia-di-papa-leone-xiv/",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "askanews",
+   "title": "Il Papa: bene la tregua di Natale in Ucraina, tacciano davvero le armi",
+   "url": "https://askanews.it/2026/12/20/il-papa-bene-la-tregua-di-natale-in-ucraina-tacciano-davvero-le-armi/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Vatican News",
+   "title": "Nel bambino Gesù, Dio dà al mondo una vita nuova: la sua, per tutti",
+   "url": "https://www.vaticannews.va/it/papa/news/2025-12/leone-xiv-messa-notte-natale-basilica-san-pietro-omelia.html",
+   "date": "2025-12-24",
+   "official": true
+  },
+  {
+   "n": 6,
+   "outlet": "Vatican News",
+   "title": "Il Natale di Papa Leone XIV e l’annuncio di pace di Cristo",
+   "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-natale-cristo-annuncio-celebrazioni-san-pietro.html",
+   "date": "2026-12-24",
+   "official": true
+  },
+  {
+   "n": 7,
+   "outlet": "Reuters, in the Cyprus Mail",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Wikipedia",
+   "title": "Christmas truce",
+   "url": "https://en.wikipedia.org/wiki/Christmas_truce",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
+ "readMinutes": 1,
+ "path": "stories/pope-leo-christmas-truce-2026.json"
+}

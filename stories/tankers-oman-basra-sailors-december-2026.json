@@ -1,0 +1,721 @@
+{
+ "id": "tankers-oman-basra-sailors-december-2026",
+ "kicker": "The Gulf",
+ "altitude": "world",
+ "topic": "energy",
+ "countries": [
+  "OM",
+  "IQ",
+  "IR",
+  "IN"
+ ],
+ "room": "iran-hormuz-energy",
+ "follow": {
+  "topic": "shipping"
+ },
+ "place": {
+  "name": "Shinas, Oman",
+  "country": "OM",
+  "lat": 24.74,
+  "lng": 56.47,
+  "tz": "Asia/Muscat"
+ },
+ "headline": "Two sailors are missing off Oman, and the price of oil has hardly moved",
+ "dek": "A tanker with 13 Indian sailors was hit while it lay at anchor. At least 27 attacks on ships were reported in the first three weeks of December, and still the oil gets out.",
+ "certainty": {
+  "level": "partly",
+  "label": "The strike and the missing men are official; who fired is not",
+  "confirmedBy": [
+   "India’s government",
+   "UKMTO, the British navy’s shipping monitor",
+   "Al Jazeera and AFP"
+  ],
+  "disputedBy": [
+   {
+    "who": "Iran’s armed forces",
+    "says": "Seven tankers struck naval mines on routes that Iran had not authorised. Nobody else has confirmed it."
+   },
+   {
+    "who": "Donald Trump",
+    "says": "More oil went through the Strait of Hormuz last week than before the war. He gave no figures."
+   }
+  ],
+  "unknown": [
+   "Who fired at the tanker off Oman.",
+   "Whether Iraq really stopped exporting for part of Wednesday.",
+   "What damaged the Qatari gas carrier Al Shamal."
+  ],
+  "settledBy": "The search off Oman, and the ships that enter and leave the Gulf next week."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "Brent ended the week 78 cents a barrel higher. A barrel holds 159 litres, so that is about half a euro cent on a litre of petrol, tax included: too little to show as a price."
+ },
+ "gist": [
+  {
+   "t": "Two sailors are missing and three are injured after a projectile hit the tanker Al Tarf at anchor off Shinas, in Oman, India’s government said on Thursday.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "At least 27 attacks on ships in and around the Gulf were reported or confirmed from 1 to 21 December.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "Brent closed the week at $90.80 a barrel, only 0.9% higher than a week before; the Gulf’s exports have nearly recovered, says Reuters.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The Al Tarf was not even sailing.",
+     "src": []
+    },
+    {
+     "t": "The tanker, under Nicaragua’s flag and with 13 Indian sailors on board, lay at anchor off Shinas, on Oman’s coast, when a projectile hit it.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Eight of the Indians were brought ashore safely, three are in hospital and two are missing, says India’s government.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Oman’s coast guard is looking for them.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "“The continued attacks on commercial vessels and seafarers are a matter of grave concern,” said the foreign ministry in Delhi.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It was one of several on the same day.",
+     "src": []
+    },
+    {
+     "t": "Another tanker at anchor was struck 22 nautical miles north of Sohar, with an unknown number of casualties, and a third reported an attack as it left the Strait of Hormuz.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A day earlier drones hit three tankers south of Basra, in Iraq.",
+     "src": [
+      4,
+      5
+     ]
+    },
+    {
+     "t": "A trade paper, Seatrade, counts at least 27 attacks reported or confirmed between 1 and 21 December.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why the price stays calm"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "With news like this oil used to jump.",
+     "src": []
+    },
+    {
+     "t": "On Thursday Brent rose by 15 cents, to $90.80.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In the week it gained 0.9%, and in September it had cost about $109.",
+     "src": [
+      1,
+      8
+     ]
+    },
+    {
+     "t": "The reason is that the barrels keep moving.",
+     "src": []
+    },
+    {
+     "t": "Iraq’s southern ports shipped 3.15m barrels a day in November, against 3.34m in February, before the war, by the count of the data firm Kpler.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Between March and June it had been less than 1m.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The Gulf’s exports have nearly recovered, says Reuters.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "America had more oil in store last week as well: 828,000 barrels more, where analysts expected 764,000 fewer.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It is no proof that the danger is over.",
+     "src": []
+    },
+    {
+     "t": "Only 126 ships crossed the Strait of Hormuz last week, by the count of Kpler and MarineTraffic, 41% fewer than the 215 of the week before.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "That count comes from before the latest attacks.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The British navy’s monitor confirmed 174 crossings from 10 to 16 December, about 80% below the level before the war.",
+     "src": [
+      11
+     ]
+    },
+    {
+     "t": "Ships that switch off their signal can escape both counts.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who says what"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Iran’s armed forces say that seven tankers hit mines while they used routes that it had not authorised.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "No one has confirmed it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Al Jazeera’s correspondent in Tehran reports that Iran will not let normal shipping return before America meets its conditions to end the war.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Qatar calls the strike on its gas carrier Al Shamal on Tuesday a “hostile act” and blames Iran; so do the Emirates.",
+     "src": [
+      1,
+      7
+     ]
+    },
+    {
+     "t": "Iraq says that the drones did not come from its own soil.",
+     "src": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The two accounts of Iraq’s oil do not agree.",
+     "src": []
+    },
+    {
+     "t": "Security officials said that exports stopped on Wednesday; the oil ministry says that they were never disrupted.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Oil brings in about 90% of what the Iraqi state earns.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "A ministry in that position has every reason to keep its buyers calm.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Markets put a price on barrels and not on crews.",
+     "src": []
+    },
+    {
+     "t": "Oil will not trade again in London until Monday.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The search off Shinas does not have a day off.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "missing",
+   "text": "{v} sailors were missing after the tanker Al Tarf was hit off Oman on 24 December 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "Two"
+  },
+  {
+   "id": "attacks",
+   "text": "At least {v} attacks on ships in and around the Gulf were reported from 1 to 21 December 2026",
+   "src": [
+    3
+   ],
+   "v": "27"
+  },
+  {
+   "id": "brent",
+   "text": "Brent crude closed at {v} on 24 December 2026, against $90.02 on 18 December",
+   "src": [
+    1
+   ],
+   "v": "$90.80"
+  },
+  {
+   "id": "transits",
+   "text": "{v} ships crossed the Strait of Hormuz in the third week of December 2026, by Kpler’s count, against 215 the week before",
+   "src": [
+    4
+   ],
+   "v": "126"
+  },
+  {
+   "id": "iraq",
+   "text": "Iraq’s southern ports shipped {v} barrels a day in November 2026, against 3.34m before the war",
+   "src": [
+    3
+   ],
+   "v": "3.15m"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "At least 27 attacks on ships in and around the Gulf were reported in the first three weeks of December.",
+   "src": [
+    3
+   ]
+  },
+  "europe": null,
+  "country": {
+   "text": "Iraq, whose tankers were hit on Wednesday, sold Italy 6.1% of its crude oil in 2025.",
+   "src": [
+    9
+   ]
+  },
+  "city": {
+   "auto": "petrol"
+  },
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Iran’s Revolutionary Guards",
+   "role": "Control the northern side of the strait",
+   "wants": "Only ships on routes that Iran authorises, until America lifts its blockade",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Says more oil is getting through than before the war, and keeps the blockade of Iran’s ports",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Baghdad",
+   "role": "Iraq’s government",
+   "wants": "Exports without a pause; it has sent an envoy to Tehran",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Al Jazeera and AFP, on Yahoo",
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "The National",
+   "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+   "date": "2026-12-24"
+  },
+  {
+   "outlet": "Seatrade Maritime News",
+   "title": "Ship attacks resume in Iraqi waters as crude exports recover",
+   "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Global Oil Shock",
+   "title": "Brent Crude Price: $90.80 Close as Tanker Is Hit Off Oman",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
+   "date": "2026-12-24"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-02-28",
+   "text": "War with Iran begins, and Iraq’s oil exports soon fall below 1m barrels a day",
+   "src": [
+    3,
+    8
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "text": "America begins its blockade of Iran’s ports",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "The Qatari gas carrier Al Shamal is struck in the Gulf",
+   "src": [
+    1,
+    7
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Drones hit three tankers south of Basra",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "The Al Tarf is hit off Shinas; two sailors are missing",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "1981 to 1988",
+  "title": "The first tanker war",
+  "text": [
+   {
+    "t": "While Iran and Iraq fought each other, Iraq carried out 283 attacks on ships and Iran 168.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "Well over 100 sailors were killed.",
+    "src": [
+     10
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "In July 1987 America began to escort Kuwait’s tankers under its own flag.",
+    "src": [
+     10
+    ]
+   },
+   {
+    "t": "The attacks stopped in August 1988, with the war.",
+    "src": [
+     10
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Will petrol cost more?",
+   "a": [
+    {
+     "t": "Not because of this week.",
+     "src": []
+    },
+    {
+     "t": "Brent rose by 78 cents a barrel, which is about half a euro cent on a litre.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Who attacked the Al Tarf?",
+   "a": [
+    {
+     "t": "Nobody has claimed it, and the authorities speak of an unknown projectile.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is the Strait of Hormuz open?",
+   "a": [
+    {
+     "t": "Partly.",
+     "src": []
+    },
+    {
+     "t": "Ships do cross, 126 of them last week, but Iran attacks those that do not use its routes.",
+     "src": [
+      2,
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "A ship that carries oil was hit near Oman, and two sailors are missing.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Many ships were attacked in that sea this month.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "The oil still gets through, so its price hardly changed.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "If the barrels arrive and the price stays still, who is counting the crews?",
+ "scale": [
+  {
+   "t": "At least 27 attacks in 21 days is more than one a day.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "money": {
+  "gains": [],
+  "pays": []
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "the-prize",
+    "why": "A history of oil told through the straits and pipelines that somebody always wanted to close."
+   }
+  ],
+  "longread": "2026-12-22-black-sea-other-strait"
+ },
+ "call": {
+  "id": "brent-above-90-on-2026-12-28",
+  "question": "Will Brent crude close above $90 a barrel on Monday 28 December 2026?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-28T08:00:00Z",
+  "settledBy": "The settlement price in London on 28 December.",
+  "outcome": null
+ },
+ "keywords": [
+  "al tarf",
+  "shinas",
+  "sohar",
+  "basra",
+  "tanker attack",
+  "missing sailors",
+  "ukmto",
+  "hormuz",
+  "al shamal",
+  "brent",
+  "iraq",
+  "oman"
+ ],
+ "wiki": "Strait_of_Hormuz",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Global Oil Shock",
+   "title": "Brent Crude Price: $90.80 Close as Tanker Is Hit Off Oman",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Al Jazeera and AFP, on Yahoo",
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Seatrade Maritime News",
+   "title": "Ship attacks resume in Iraqi waters as crude exports recover",
+   "url": "https://www.seatrade-maritime.com/security/ship-attacks-resume-in-iraqi-waters-as-crude-exports-recover",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "The National",
+   "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+   "date": "2026-12-24",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Al Jazeera, on Yahoo",
+   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "url": "https://www.yahoo.com/news/world/articles/drone-attacks-target-three-oil-195040433.html",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Global Oil Shock",
+   "title": "Brent Crude Price: $90.65 Close as Tankers Are Hit Off Iraq",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Anadolu",
+   "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
+   "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Wikipedia",
+   "title": "2026 Iran war fuel crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Sky TG24, on data from Unem",
+   "title": "Guerra in Iran: da dove arriva il petrolio che usa l’Italia",
+   "url": "https://tg24.sky.it/economia/2026/03/05/guerra-iran-petrolio-italia",
+   "date": "2026-03-05",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "Wikipedia",
+   "title": "Tanker war",
+   "url": "https://en.wikipedia.org/wiki/Tanker_war",
+   "date": "2026-09-07",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "Gulf News, citing UKMTO and JMIC",
+   "title": "Strait of Hormuz Shipping Faces Severe Threat Amid Ongoing IRGC Activity",
+   "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
+   "date": "2026-12-21",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
+ "readMinutes": 2,
+ "path": "stories/tankers-oman-basra-sailors-december-2026.json"
+}

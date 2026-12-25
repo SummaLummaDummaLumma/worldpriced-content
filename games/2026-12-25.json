@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-25",
+ "questions": [
+  {
+   "prompt": "What fell more in price in Italy in a year?",
+   "a": {
+    "label": "Butter",
+    "value": 14.3,
+    "unit": "% cheaper"
+   },
+   "b": {
+    "label": "Olive oil",
+    "value": 10.7,
+    "unit": "% cheaper"
+   },
+   "source": "Truenumbers, on Istat’s figures for November 2026",
+   "sourceUrl": "https://www.truenumbers.it/prezzi-cenone-di-natale/",
+   "explain": "Both fell, while all prices together rose by 5.4%."
+  },
+  {
+   "prompt": "When did Spain’s tax on great fortunes bring in more?",
+   "a": {
+    "label": "2023",
+    "value": 619,
+    "unit": "€m"
+   },
+   "b": {
+    "label": "2025",
+    "value": 19,
+    "unit": "€m"
+   },
+   "source": "El Derecho for 2023, Agencia Tributaria for 2025",
+   "sourceUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/recaudacion-tributaria/informe-anual/ejercicio-2025/6-otros-impuestos.html",
+   "explain": "The rich did not vanish. The regions brought back their own wealth taxes, which come off the national one."
+  },
+  {
+   "prompt": "Where do taxes on wealth make up more of all taxes?",
+   "a": {
+    "label": "Norway",
+    "value": 1.5,
+    "unit": "% of all taxes"
+   },
+   "b": {
+    "label": "Switzerland",
+    "value": 4.3,
+    "unit": "% of all taxes"
+   },
+   "source": "Euronews, on OECD figures for 2023",
+   "sourceUrl": "https://www.euronews.com/business/2025/09/29/wealth-taxes-in-europe-who-collects-them-and-how-much-do-they-raise",
+   "explain": "In Zurich the tax begins at about €86,000, so a great many people pay a little."
+  },
+  {
+   "prompt": "In which week did more ships cross the Strait of Hormuz?",
+   "a": {
+    "label": "The second week of December",
+    "value": 215,
+    "unit": "ships"
+   },
+   "b": {
+    "label": "The third week of December",
+    "value": 126,
+    "unit": "ships"
+   },
+   "source": "The National, on counts by Kpler and MarineTraffic",
+   "sourceUrl": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+   "explain": "A fall of 41% in a week. Ships that switch off their signal can escape the count."
+  },
+  {
+   "prompt": "Which rose more in Italy in a year?",
+   "a": {
+    "label": "Food and drink",
+    "value": 2.5,
+    "unit": "%"
+   },
+   "b": {
+    "label": "Energy",
+    "value": 32.7,
+    "unit": "%"
+   },
+   "source": "Istat, final figures for November 2026",
+   "sourceUrl": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "explain": "Thirteen times as much. It is the oven that got dearer, not the roast."
+  }
+ ]
+}

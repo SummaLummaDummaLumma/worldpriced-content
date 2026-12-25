@@ -1,0 +1,109 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "christmas-table-prices-italy-2026",
+   "tankers-oman-basra-sailors-december-2026",
+   "centre-left-programme-wealth-tax-2027",
+   "ukraine-christmas-truce-crimea-bridge"
+  ],
+  "country": [
+   "christmas-table-prices-italy-2026",
+   "centre-left-programme-wealth-tax-2027"
+  ],
+  "europe": [
+   "ukraine-christmas-truce-crimea-bridge",
+   "meta-smart-glasses-dutch-court-2026"
+  ],
+  "world": [
+   "tankers-oman-basra-sailors-december-2026",
+   "pope-leo-christmas-truce-2026"
+  ]
+ },
+ "weather": {
+  "level": "normal",
+  "text": "A quieter sky over Ukraine, though not a quiet front. Off Oman the search for two sailors goes on. At home it is energy, not food, that makes this Christmas dear."
+ },
+ "ahead": [
+  {
+   "at": "2026-12-25T09:00:00Z",
+   "label": "10:00",
+   "text": "The Pope celebrates the Mass of Christmas Day in St Peter’s, live on Rai 1.",
+   "storyId": "pope-leo-christmas-truce-2026"
+  },
+  {
+   "at": "2026-12-25T11:00:00Z",
+   "label": "12:00",
+   "text": "The Pope’s message and blessing to the city and the world, live on Rai 1 and TV2000.",
+   "storyId": "pope-leo-christmas-truce-2026"
+  },
+  {
+   "at": "2026-12-25T21:01:00Z",
+   "label": "Tonight, 22:01",
+   "text": "The first of three pauses between Russia and Ukraine ends, unless somebody extends it. The next begins on 30 December.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  },
+  {
+   "at": null,
+   "label": "Monday",
+   "text": "Oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
+   "storyId": "tankers-oman-basra-sailors-december-2026"
+  }
+ ],
+ "longread": "2026-12-25-wealth-tax-receipts",
+ "better": {
+  "text": "Kenya is free of Ebola. For 42 days nobody new fell ill, after nine cases and two deaths. Health workers followed 135 people who had been near the sick.",
+  "asOf": "2026-12-23",
+  "source": {
+   "title": "UN News: WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "url": "https://news.un.org/en/story/2026/12/1169060"
+  }
+ },
+ "table": {
+  "question": "If one course had to go from Christmas lunch, which one would we miss least?",
+  "storyId": "christmas-table-prices-italy-2026"
+ },
+ "chair": "uk-1992-09-16",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. Drones hit three tankers south of Basra on Wednesday, and the oil ministry says that exports go on.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Global Oil Shock, 24 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-25",
+ "id": "2026-12-25-morning",
+ "publishedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
+ "stories": [
+  "christmas-table-prices-italy-2026",
+  "tankers-oman-basra-sailors-december-2026",
+  "centre-left-programme-wealth-tax-2027",
+  "ukraine-christmas-truce-crimea-bridge",
+  "meta-smart-glasses-dutch-court-2026",
+  "pope-leo-christmas-truce-2026"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-25T17:30:00Z"
+ },
+ "game": "games/2026-12-25.json"
+}

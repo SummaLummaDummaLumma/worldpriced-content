@@ -18,32 +18,28 @@
   "lng": 12.479,
   "tz": "Europe/Rome"
  },
- "headline": "Italy’s centre left has a wealth tax, and a partner that may leave over Ukraine",
- "dek": "Seven parties and movements agreed on a programme that taxes fortunes above €30m. One of them, Più Europa, calls the part on Ukraine unacceptable and will decide after the primaries where it stands.",
+ "headline": "Italy’s proposed wealth tax would count the whole fortune, not just the top",
+ "dek": "The 1.5% that the centre left wants above €30m would apply from the first euro, reports Open. What may shrink it is what it leaves out: capital at work in a business.",
  "certainty": {
   "level": "partly",
-  "label": "The deal is official; one partner has doubts, and the full text is not public",
+  "label": "The plan is official; its yield and the number of payers are not known",
   "confirmedBy": [
-   "A joint statement by the parties",
    "Pagella Politica",
-   "Avvenire",
-   "LaPresse"
+   "Open",
+   "Il Foglio"
   ],
   "disputedBy": [
    {
     "who": "Più Europa, one of the partners",
-    "says": "The part on Ukraine is unacceptable, and putting off the decision on military aid until the primaries is an error."
-   },
-   {
-    "who": "Giuseppe Conte, Five Star Movement",
-    "says": "There is room for Più Europa too, and voters should have the last word."
+    "says": "The part of the programme on Ukraine is unacceptable; it will decide after the primaries where it stands."
    }
   ],
   "unknown": [
+   "Whether an owner’s controlling stake in a company counts: Open says that it does not, Il Foglio that the text leaves it open.",
+   "How much money the tax would raise, and from how many people.",
+   "The details of thresholds and rates, which Open describes as still to be defined.",
    "Whether Più Europa stays in the alliance.",
-   "Whether the coalition would go on sending weapons to Ukraine.",
-   "How much money the tax would raise.",
-   "Who will lead it."
+   "What the government thinks of the text: we found no reaction."
   ],
   "settledBy": "The published text of the programme, and the primaries."
  },
@@ -54,24 +50,23 @@
  },
  "gist": [
   {
-   "t": "Italy’s centre left parties agreed on a common programme for the next election late on Monday, after about six hours of talks.",
+   "t": "The centre left’s tax on great fortunes would apply its rate to all taxable wealth, not only to the part above €30m, reports Open.",
    "src": [
-    1,
-    2
+    15
    ]
   },
   {
-   "t": "It would ask at least 1.5% of net wealth above €30m, and 2% above €100m, to pay for lower taxes on work and on firms.",
+   "t": "On €50m that is €750,000 a year, less the taxes already paid, rather than the €300,000 that a tax on the excess would bring.",
    "src": [
-    1
+    12,
+    15
    ]
   },
   {
-   "t": "On weapons for Ukraine it says nothing; Più Europa calls that unacceptable, and will decide after the primaries where to stand in the election.",
+   "t": "Capital at work in a business stays out: where that is nine tenths of a fortune, a rate of 2% comes to 0.2% of the whole.",
    "src": [
-    1,
-    13,
-    14
+    15,
+    16
    ]
   }
  ],
@@ -80,61 +75,99 @@
    "type": "p",
    "s": [
     {
-     "t": "One night was enough to agree on what to ask of the very rich, and not on what to send to Kyiv.",
+     "t": "Two days ago our story left a question open: does the tax fall on the whole fortune, or only on the slice above €30m?",
      "src": []
     },
     {
-     "t": "The Democratic Party, the Five Star Movement, the Greens and Left alliance and four smaller groups announced their programme late on Monday.",
+     "t": "On the whole of it, reports the news site Open.",
      "src": [
-      1
+      15
      ]
     },
     {
-     "t": "The talks had broken down over Ukraine on 12 December.",
+     "t": "Someone with €40m would owe 1.5% of all of it, or €600,000, less the taxes already paid; with €200m it would be 2%, or €4m.",
      "src": [
-      2,
-      3
+      15
+     ]
+    },
+    {
+     "t": "Whoever has already paid that much in income tax, property tax or duty on shares owes nothing more.",
+     "src": [
+      15
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "That makes the first step a high one.",
+     "src": []
+    },
+    {
+     "t": "A person with €29.9m of taxable wealth owes nothing extra, and one with €30.1m up to €451,500.",
+     "src": []
+    },
+    {
+     "t": "Economists call this a cliff, and people tend to stop just short of cliffs.",
+     "src": []
+    },
+    {
+     "t": "The yield and the number of people who would pay have not been worked out yet.",
+     "src": [
+      15
+     ]
+    },
+    {
+     "t": "A second measure would change the stamp duty on large financial holdings, crypto assets included; current accounts and deposits stay out.",
+     "src": [
+      15
      ]
     }
    ]
   },
   {
    "type": "h2",
-   "text": "The tax"
+   "text": "What stays out"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "The parties call it a minimum contribution.",
-     "src": [
-      1,
-      3
-     ]
-    },
-    {
-     "t": "It is 1.5% of net wealth above €30m and 2% above €100m, less the taxes on income and assets that the same person already pays in Italy or abroad.",
-     "src": [
-      1
-     ]
+     "t": "The exemptions may matter more than the rate.",
+     "src": []
     },
     {
      "t": "Capital at work in a business does not count.",
      "src": [
       1,
-      3
+      15
      ]
     },
     {
-     "t": "The Greens and Left had asked for a threshold of €5.4m, so the final one is more than five times as high.",
+     "t": "Nor do controlling stakes in companies, reports Open; Il Foglio says that the text does not make this clear.",
      "src": [
-      2
+      15,
+      16
      ]
     },
     {
-     "t": "The money would lower income tax on wages and taxes on firms.",
+     "t": "Such stakes are often what makes a billionaire.",
      "src": [
-      1
+      16
+     ]
+    },
+    {
+     "t": "Leave out nine tenths of a fortune, and 2% of the tenth that remains is 0.2% of the whole.",
+     "src": [
+      16
+     ]
+    },
+    {
+     "t": "An earlier version by the Democratic Party, 2% above €100m, was put at €8.3bn a year by the EU Tax Observatory, of which €5.4bn from 71 billionaires.",
+     "src": [
+      16
      ]
     }
    ]
@@ -143,166 +176,65 @@
    "type": "p",
    "s": [
     {
-     "t": "Who would pay? Italy has about 15,400 people with more than $30m, counts Knight Frank, a property consultancy.",
+     "t": "Estimates of this kind vary widely.",
+     "src": []
+    },
+    {
+     "t": "A review by the public finance observatory of Milan’s Catholic University lists about €13bn for the Greens and Left’s own plan, about €5bn for a bill of the Five Star Movement and €26bn for that of the trade union CGIL.",
      "src": [
-      12
+      17
      ]
     },
     {
-     "t": "On a fortune of €50m the bill would be €300,000 a year if only the part above the threshold counts, and €750,000 if all of it does; the text does not say which.",
+     "t": "Spain’s tax on great fortunes, the closest thing to a precedent, brought in €619m in its first year.",
      "src": [
-      12
+      18
      ]
     },
     {
-     "t": "Nor does it say how much the tax would raise.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "Spain collected €623m from a similar one in 2023.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "Norway put its own up in 2022, and some of those who paid it moved abroad.",
-     "src": [
-      12
-     ]
+     "t": "Our long read today looks at what such taxes have really raised.",
+     "src": []
     }
    ]
   },
   {
    "type": "h2",
-   "text": "The missing word"
+   "text": "And the alliance?"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "Support for the Ukrainian people and work for a negotiated peace are “part of the same responsibility”, says the text.",
+     "t": "Seven parties and movements announced the programme on Monday.",
      "src": [
-      2
+      1
      ]
     },
     {
-     "t": "Aid should go to civilians and respect the UN Charter and Italy’s constitution.",
+     "t": "It wants to use the money to lower tax on work and on firms.",
      "src": [
       1,
-      2
+      15
      ]
     },
     {
-     "t": "The word weapons does not appear.",
-     "src": [
-      1,
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The agreement was a night old when its first crack showed.",
-     "src": [
-      13
-     ]
-    },
-    {
-     "t": "Più Europa calls this part “unacceptable” and the delay an error.",
-     "src": [
-      14
-     ]
-    },
-    {
-     "t": "It could not join an alliance that campaigns on “no more weapons for Kyiv”, say its leaders, who will decide after the primaries where to stand in the election and are still weighing whether to take part in them.",
-     "src": [
-      13
-     ]
-    },
-    {
-     "t": "Giuseppe Conte, who leads the Five Star Movement, answers that “there is room for them too”: the text leaves a door open to military support, he says, though that is not his own position.",
+     "t": "It does not mention weapons for Ukraine, which Più Europa calls unacceptable.",
      "src": [
       13,
       14
      ]
     },
     {
-     "t": "Carlo Calenda, who leads Azione, says Mr Conte has bent the Democrats.",
+     "t": "The last polling average put the centre left at 44.6% and the centre right at 42.5%, and the larger of the two wins extra seats once it passes 42%.",
      "src": [
-      14
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "Other points are reported but not priced: a minimum wage of €10 an hour, and citizenship for children who finish a cycle of school in Italy or have a parent resident for three years.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "Beyond the wealth tax the parties have given no costs and no funding.",
-     "src": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Who leads?"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The programme has no face yet.",
-     "src": []
-    },
-    {
-     "t": "Mr Conte says he will run in the primaries, which a senior Democrat places in February.",
-     "src": [
-      2,
-      4
-     ]
-    },
-    {
-     "t": "Elly Schlein, who leads the Democrats, says the alliance has what it takes “to challenge and beat the right”.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "By Tuesday morning the parties in government had not commented on the text.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "Their view of such taxes is known: with the right in government they “will never see the light of day”, Giorgia Meloni wrote in November 2025, and Matteo Salvini has said “we are not even thinking about it”.",
-     "src": [
-      5,
-      12
-     ]
-    },
-    {
-     "t": "The last polling average put the centre left at 44.6% and the centre right at 42.5%.",
-     "src": [
-      6
-     ]
-    },
-    {
-     "t": "Under the new law the larger of the two wins extra seats once it passes 42%, so two points may decide who governs.",
-     "src": [
+      6,
       7
+     ]
+    },
+    {
+     "t": "Giorgia Meloni’s view of such taxes is on record: with the right in government they “will never see the light of day”, she wrote in November 2025.",
+     "src": [
+      5
      ]
     }
    ]
@@ -318,6 +250,14 @@
    "v": "€30m"
   },
   {
+   "id": "rate",
+   "text": "The minimum tax on great fortunes proposed by Italy’s centre left is {v}, or 2% above €100m",
+   "src": [
+    1
+   ],
+   "v": "1.5% of the whole fortune"
+  },
+  {
    "id": "people",
    "text": "About {v} people in Italy own more than $30m, by Knight Frank’s count",
    "src": [
@@ -326,20 +266,12 @@
    "v": "15,400"
   },
   {
-   "id": "rate",
-   "text": "The minimum tax on great fortunes proposed by Italy’s centre left is {v}, or 2% above €100m",
+   "id": "yield",
+   "text": "A 2% tax above €100m in Italy was estimated to raise {v} a year, before exemptions for business capital",
    "src": [
-    1
+    16
    ],
-   "v": "1.5%"
-  },
-  {
-   "id": "wage",
-   "text": "Italy’s centre left wants a minimum wage of {v} an hour",
-   "src": [
-    2
-   ],
-   "v": "€10"
+   "v": "€8.3bn"
   },
   {
    "id": "poll",
@@ -410,21 +342,33 @@
    "text": "Those at the very top should not pay a smaller share than those who work for them.",
    "points": [
     "Great wealth grows by itself, and a tax on income barely sees it.",
-    "Everyone below €30m is spared, and so is capital at work in a business.",
-    "Spain collected €623m from a similar tax in 2023, and the proceeds here would lower the tax on wages."
+    "It is a minimum: whoever already pays that much in other taxes owes nothing more.",
+    "Everyone below €30m is spared, and so is capital at work in a business."
    ]
   },
   "b": {
    "title": "No, leave it alone",
    "text": "Money moves faster than a tax office.",
    "points": [
-    "Norway raised its wealth tax in 2022, and some of those who paid it left; when they go, the state loses their income tax as well.",
-    "Paintings, land and firms that are not listed have no clear price, so every bill would end in court.",
+    "Norway raised its wealth tax in 2022, and more than twice the usual number of its rich moved abroad.",
+    "With business capital left out, it would hit savers with flats and shares harder than the owners of empires.",
     "Its authors do not say how much it would raise, so nobody knows what it could pay for."
    ]
   }
  },
  "outlets": [
+  {
+   "outlet": "Open",
+   "title": "Come sarà la patrimoniale del Campo Largo",
+   "url": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Il Foglio",
+   "title": "Il campo largo trova la sintesi sulla patrimoniale: tassare più persone e forse meno miliardari",
+   "url": "https://ilfoglio.it/economia/2026/12/23/news/la-patrimoniale-del-campo-largo-fa-meno-paura-ai-paperoni-che-ai-paperini--417578",
+   "date": "2026-12-23"
+  },
   {
    "outlet": "Pagella Politica",
    "title": "Che cosa sappiamo dell’accordo sul programma del campo largo",
@@ -436,28 +380,9 @@
    "title": "Annunciazione, annunciazione: il campo largo ha un programma. Conte mette Schlein nel sacco sull’Ucraina",
    "url": "https://www.secoloditalia.it/2026/12/annunciazione-annunciazione-il-campo-largo-ha-un-programma-conte-mette-schlein-nel-sacco-sullucraina/",
    "date": "2026-12-22"
-  },
-  {
-   "outlet": "Avvenire",
-   "title": "Campo largo, l’accordo dura soltanto una notte. Strappo di +Europa sull’Ucraina",
-   "url": "https://www.avvenire.it/politica/campo-largo-la-tassa-sui-super-ricchi-per-blindare-lintesa_117499",
-   "date": "2026-12-22"
-  },
-  {
-   "outlet": "LaPresse",
-   "title": "Campo Largo, accordo sul programma ma +Europa avverte: “Sull’Ucraina è inaccettabile”",
-   "url": "https://www.lapresse.it/politica/2026/12/22/campo-largo-accordo-sul-programma-ma-europa-avverte-sullucraina-e-inaccettabile/",
-   "date": "2026-12-22"
   }
  ],
  "roots": [
-  {
-   "date": "2026-10-24",
-   "text": "The new electoral law, with its bonus for a winner above 42%, comes into force",
-   "src": [
-    7
-   ]
-  },
   {
    "date": "2026-12-12",
    "text": "The parties’ talks break down over Ukraine",
@@ -468,7 +393,7 @@
   },
   {
    "date": "2026-12-21",
-   "text": "They announce a common programme",
+   "text": "They announce a common programme with a tax on great fortunes",
    "src": [
     1
    ]
@@ -478,6 +403,13 @@
    "text": "Più Europa calls the part on Ukraine unacceptable",
    "src": [
     14
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Open reports that the rate applies to the whole fortune",
+   "src": [
+    15
    ]
   }
  ],
@@ -516,7 +448,7 @@
    "q": "Would I pay it?",
    "a": [
     {
-     "t": "Only with net wealth above €30m, which about 15,000 people in Italy have.",
+     "t": "Only with taxable wealth above €30m; about 15,000 people in Italy own that much.",
      "src": [
       1,
       12
@@ -531,20 +463,18 @@
    ]
   },
   {
-   "q": "Would the centre left stop sending weapons to Ukraine?",
+   "q": "Does my house count?",
    "a": [
     {
-     "t": "The programme does not say.",
+     "t": "Homes, shares and other holdings go into the sum, after debts.",
      "src": [
-      1,
-      3
+      15
      ]
     },
     {
-     "t": "The Five Star Movement is against them, Più Europa wants them, and the choice is left to the primaries.",
+     "t": "Below €30m it makes no difference.",
      "src": [
-      1,
-      13
+      1
      ]
     }
    ]
@@ -569,22 +499,21 @@
  ],
  "simple": [
   {
-   "t": "The parties on the left in Italy have written a plan together.",
+   "t": "Some parties in Italy want very rich people to pay an extra tax.",
    "src": [
     1
    ]
   },
   {
-   "t": "They want people who own more than €30m to pay an extra tax.",
+   "t": "It would count everything they own, except the businesses they run.",
    "src": [
-    1
+    15
    ]
   },
   {
-   "t": "They do not agree on sending weapons to Ukraine, and one of them may leave.",
+   "t": "Nobody knows yet how much money it would bring in.",
    "src": [
-    13,
-    14
+    15
    ]
   }
  ],
@@ -606,16 +535,17 @@
     "who": "People on wages, and firms",
     "how": "Lower taxes, by an amount the parties have not said.",
     "src": [
-     1
+     1,
+     15
     ]
    }
   ],
   "pays": [
    {
     "who": "Owners of more than €30m",
-    "how": "At least 1.5% of it, or 2% above €100m, less the taxes they already pay.",
+    "how": "1.5% of all they own, or 2% above €100m, less the taxes they already pay and without their businesses.",
     "src": [
-     1
+     15
     ]
    }
   ]
@@ -643,22 +573,20 @@
     "why": "Where the modern case for taxing great fortunes comes from, with three centuries of figures to argue with."
    }
   ],
-  "longread": null
+  "longread": "2026-12-25-wealth-tax-receipts"
  },
- "question": "Is a programme that leaves its hardest sentence for later a compromise, or a bill passed on to the voters?",
+ "question": "If a tax on the rich leaves out the companies that made them rich, whom does it really tax?",
  "keywords": [
-  "campo largo",
-  "più europa",
-  "schlein",
   "patrimoniale",
+  "campo largo",
   "wealth tax",
-  "centre left",
-  "giuseppe conte",
-  "magi",
-  "primaries",
-  "bonelli",
-  "fratoianni",
   "ultra ricchi",
+  "centre left",
+  "schlein",
+  "giuseppe conte",
+  "misiani",
+  "più europa",
+  "super ricchi",
   "italian election"
  ],
  "sources": [
@@ -773,12 +701,44 @@
    "url": "https://www.lapresse.it/politica/2026/12/22/campo-largo-accordo-sul-programma-ma-europa-avverte-sullucraina-e-inaccettabile/",
    "date": "2026-12-22",
    "official": false
+  },
+  {
+   "n": 15,
+   "outlet": "Open",
+   "title": "Come sarà la patrimoniale del Campo Largo",
+   "url": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 16,
+   "outlet": "Il Foglio",
+   "title": "Il campo largo trova la sintesi sulla patrimoniale: tassare più persone e forse meno miliardari",
+   "url": "https://ilfoglio.it/economia/2026/12/23/news/la-patrimoniale-del-campo-largo-fa-meno-paura-ai-paperoni-che-ai-paperini--417578",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 17,
+   "outlet": "Osservatorio CPI, Università Cattolica",
+   "title": "Le proposte di imposta patrimoniale a confronto: gettito, criticità e alternative",
+   "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html",
+   "date": "2026-11-27",
+   "official": false
+  },
+  {
+   "n": 18,
+   "outlet": "El Derecho, with Europa Press",
+   "title": "La recaudación del impuesto a grandes fortunas cae casi un 95% en 2024",
+   "url": "https://elderecho.com/la-recaudacion-del-impuesto-a-grandes-fortunas-cae-casi-un-95-en-2024",
+   "date": "2024-09-30",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T16:16:00Z",
- "updatedAt": "2026-12-23T05:02:00Z",
+ "updatedAt": "2026-12-25T05:00:00Z",
  "readMinutes": 2,
  "path": "stories/centre-left-programme-wealth-tax-2027.json"
 }

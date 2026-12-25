@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T05:02:00Z",
+ "updated": "2026-12-25T05:00:00Z",
  "items": [
+  {
+   "id": "2026-12-25-wealth-tax-receipts",
+   "date": "2026-12-25",
+   "title": "The net and the harpoon: what taxes on wealth really catch",
+   "dek": "Italy’s centre left wants at least 1.5% of every fortune above €30m. Switzerland, Norway, Spain and France have all taxed wealth, and their receipts tell a story that neither side of the argument likes to hear.",
+   "topic": "politics",
+   "region": "europe",
+   "readMinutes": 7,
+   "hero": {
+    "symbol": "scalemass.fill",
+    "color": "blue"
+   },
+   "path": "longreads/2026-12-25-wealth-tax-receipts.json"
+  },
   {
    "id": "2026-12-23-nvidia-guarantees-the-rent",
    "date": "2026-12-23",

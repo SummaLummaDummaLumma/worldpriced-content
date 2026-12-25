@@ -1,0 +1,329 @@
+{
+ "id": "2026-12-25-wealth-tax-receipts",
+ "date": "2026-12-25",
+ "title": "The net and the harpoon: what taxes on wealth really catch",
+ "dek": "Italy’s centre left wants at least 1.5% of every fortune above €30m. Switzerland, Norway, Spain and France have all taxed wealth, and their receipts tell a story that neither side of the argument likes to hear.",
+ "byline": "World Priced",
+ "topic": "politics",
+ "region": "europe",
+ "hero": {
+  "symbol": "scalemass.fill",
+  "color": "blue"
+ },
+ "argument": "Taxes on wealth bring in real money where they are broad, low and old. Where they are narrow, high and new they bring in less than hoped, because the part that is left out is usually the part that made the owner rich. A country can choose to tax many people a little or a few people a lot, but it should not expect the second to pay like the first.",
+ "keyPoints": [
+  "Wealth taxes brought in 4.3% of all taxes in Switzerland in 2023, 1.5% in Norway, 0.6% in Spain and 0.2% in France.",
+  "The Swiss tax begins at about €86,000 in Zurich. The Italian proposal begins at €30m.",
+  "Spain’s special tax on fortunes above €3m brought in €619m in 2023 and almost €19m in 2025, because the regions took the money back.",
+  "When Norway raised its rates more than twice the usual number of rich people left, and the tax still brought in more.",
+  "Twelve members of the OECD taxed net wealth in 1990. In 2017 four did."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "In Zurich a single person with savings of 100,000 francs pays a tax on wealth. The rate begins at 0.05% above 80,000 francs, about €86,000, which is 50 centimes for every thousand francs beyond it. [1] Nobody makes speeches about this tax. In 2023 the Swiss version brought in €9.5bn, or 4.3% of all the taxes in the country. [1]"
+  },
+  {
+   "type": "p",
+   "text": "In Rome a very different tax is on the table. The parties of the centre left want at least 1.5% of fortunes above €30m and 2% above €100m, less the taxes that the owner already pays. [2][3] About 15,400 people in Italy have more than $30m. [4] The two taxes share a name and very little else. One is a net, which catches a great many small fish. The other is a harpoon, which catches a whale if it hits, and if the whale stays where it is."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "What taxes on wealth bring in, as a share of all taxes, 2023",
+    "unit": "%",
+    "source": "OECD figures for 2023, in Euronews. The French figure is for a tax on property only.",
+    "series": [
+     {
+      "label": "% of all tax revenue",
+      "points": [
+       {
+        "x": "Switzerland",
+        "y": 4.3
+       },
+       {
+        "x": "Norway",
+        "y": 1.5
+       },
+       {
+        "x": "Spain",
+        "y": 0.6
+       },
+       {
+        "x": "France",
+        "y": 0.2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "h2",
+   "text": "The net"
+  },
+  {
+   "type": "p",
+   "text": "Two countries in Europe raise serious money from wealth, and both ask it of ordinary people. The Swiss tax “does not target only the wealthiest households but also affects a significant share of the middle class”, says the OECD, the club of mostly rich countries. [1] In Zurich even the top rate is modest, 0.3% above about €3.5m. [1] Divided by the population, the tax brings in more than €1,000 a head each year. [1][5]"
+  },
+  {
+   "type": "p",
+   "text": "Norway has taxed wealth since 1892. [6] In 2023 the tax fell on 671,639 people, 12% of the population, at 1% from 1.76m kroner, about $174,000, and 1.1% at the top. [6] It is gentle with the family home, of which only a quarter counts, and less so with shares, of which 80% do. [6] It brings in 0.6% of the country’s GDP, or about €480 a head. [1][5][6]"
+  },
+  {
+   "type": "p",
+   "text": "A net has its price. Christine Blandhol, a researcher at Princeton, estimates that the latest changes will make Norway’s economy 1.3% smaller in the long run. [6] Nor is the tax much loved: in a poll before the election of 2025, 39% wanted to keep it or raise it, while 23% wanted it lower and 28% wanted it gone. [6] But it pays, every year, and it has done so for more than a century."
+  },
+  {
+   "type": "h2",
+   "text": "The harpoon"
+  },
+  {
+   "type": "p",
+   "text": "Spain built something closer to the Italian plan. In 2022 it introduced a “solidarity” tax of 1.7% to 3.5% on fortunes above €3m, first for a time and then for good. [1] In 2023 it brought in €619m, of which 89% came from Madrid. [7] In 2024 it brought in about €37m, and in 2025 almost €19m. [8]"
+  },
+  {
+   "type": "p",
+   "text": "It was not that the rich had fled. The regions had woken up. What a Spaniard pays in regional tax on wealth comes off the national one, and Madrid, Andalusia and Galicia, which had wanted no such tax, brought theirs back and kept the money at home. [7] The harpoon had hit something after all: not a whale, but a contest between regions over who taxes least. In 2023 Spain’s taxes on wealth raised €3.1bn in all. That is about €63 a head, a seventeenth of the Swiss figure. [1][5]"
+  },
+  {
+   "type": "p",
+   "text": "France went the other way. In 2018 it scrapped its old tax on fortunes and kept only the part on property. The new tax brought in €1.29bn in its first year, 29% of what the old one would have. [9] By 2022 the gap had grown to about €4.5bn a year. [9] The government of the day wanted capital to stay in the country and to be put to work. Whether it did is still argued about; the hole in the accounts is not."
+  },
+  {
+   "type": "h2",
+   "text": "What the whale is made of"
+  },
+  {
+   "type": "p",
+   "text": "Here lies the difficulty that no slogan solves. The very rich do not keep their money in a bank. They own companies. In France business assets are 24% of the wealth of the richest 1%, and 49% of that of the richest 0.1%. [9] Gabriel Zucman, the economist on whose idea the Italian plan is based, puts them at up to 90% of the fortunes of billionaires. [3][10]"
+  },
+  {
+   "type": "p",
+   "text": "Tax those companies, and an owner who has shares but no cash may have to sell a piece of the firm every year. Leave them out, and there is little left to tax. The programme of the Italian centre left leaves out “productive business capital”. [3] Il Foglio, a newspaper, does the sum: if nine tenths of a fortune are exempt, 2% of the tenth that remains is 0.2% of the whole. [10] It adds that the text does not make clear whether the stake with which an owner controls a company counts as such capital; Open, a news site, reports that it does. [3][10]"
+  },
+  {
+   "type": "callout",
+   "title": "Your share",
+   "text": "Suppose that Italy raised the €8.3bn that the EU Tax Observatory expected from an earlier plan, a tax of 2% above €100m with companies included. [10] Handed out equally, that would be €141 a year for each inhabitant, or about €12 a month. [5] Suppose instead that it raised, for its size, what Spain’s special tax did in its best year. That would be about €12.50 a year, or one euro a month. [5][7] The sums are our own. The truth depends on what is left out."
+  },
+  {
+   "type": "h2",
+   "text": "Do they leave?"
+  },
+  {
+   "type": "p",
+   "text": "Some do. After Norway raised its rates, 261 residents with more than 10m kroner, about $1m, moved abroad in 2022 and 254 in 2023, more than twice the usual number. [6] Of the 400 richest Norwegians, 105 now live elsewhere or have passed their wealth to relatives who do. [6] Norway answered with a tax on leaving: 37.8% of the gains on what one owns, above 3m kroner. [6] And yet the receipts have gone on rising. [6]"
+  },
+  {
+   "type": "p",
+   "text": "Research points the same way: the effect is real, and smaller than its fame. In France about 0.2% of the top 1% leave in a year, fewer than the 0.38% of the population as a whole. [11] One more point of tax would drive out between 0.02% and 0.23% of the very wealthy in the long run, a group of French economists found. [11] In Sweden the number of the super rich fell by about 2% for each point of tax. [12] When an owner does go, the firm suffers: five years later its sales are about 15% lower. [11] For the whole economy the loss hardly shows, because so few go: the authors put it at no more than 0.05% of output for €4bn of extra tax. [11]"
+  },
+  {
+   "type": "p",
+   "text": "So both camps are half right. Those who say that the rich will flee are describing a few hundred people, not a class. Those who say that nobody will flee forget that a harpoon is aimed at a few hundred people."
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "A government announces a tax on the largest fortunes only",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "Advisers move wealth into whatever is exempt",
+     "lagMonths": 3,
+     "confidence": "medium"
+    },
+    {
+     "text": "More of the very rich than usual change country",
+     "lagMonths": 12,
+     "confidence": "medium"
+    },
+    {
+     "text": "The first receipts come in below the forecast",
+     "lagMonths": 18,
+     "confidence": "medium"
+    },
+    {
+     "text": "The tax cut promised to everybody else shrinks, or another tax fills the gap",
+     "lagMonths": 24,
+     "confidence": "low"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What Italy can expect"
+  },
+  {
+   "type": "p",
+   "text": "Nobody knows, and the parties say as much: the yield is still “to be quantified”. [3] The estimates in circulation belong to other plans. The Greens and Left alliance borrowed one from Oxfam, put at about €13bn from fortunes above €5.4m. The trade union CGIL speaks of €26bn from 467,000 people who own more than €2m, and a bill of the Five Star Movement might raise about €5bn from financial assets above €1m. [12] They cannot be compared like for like, because each has its own bar, its own rate and its own idea of what counts. For the 2,500 or so people above €100m the figure was €8bn to €8.3bn, and it counted their companies. [10][12]"
+  },
+  {
+   "type": "p",
+   "text": "Spain is the only large country in Europe that has tried something similar of late. Its tax began at a tenth of the Italian threshold, with rates as high or higher, and in its best year it brought in a thirteenth of that sum. [1][7][10] The comparison is not quite fair, because the regional taxes come off the Spanish bill. It is still the closest thing to a receipt that there is."
+  },
+  {
+   "type": "h2",
+   "text": "The tax that nobody campaigns on"
+  },
+  {
+   "type": "p",
+   "text": "In 1990 twelve members of the OECD taxed net wealth, and in 2017 four did. [13] The OECD looked into why the others stopped, and drew a careful conclusion: a country that taxes income from capital and inheritances well has little need for such a tax, and one that does not has a better case. [13] On inheritances Italy is of the second kind. It taxes them at 4% to 8% and raises about €1bn a year, while in some countries the rate goes above 50%. [12]"
+  },
+  {
+   "type": "p",
+   "text": "The public finance observatory of the Catholic University in Milan would rather start there, or with higher rates on top incomes and on income from capital. [12] It seldom makes the headline of a programme. An inheritance is easier to find than a fortune, because it has to be declared before anyone can enjoy it. It is also less popular to tax: a billionaire is somebody else, and an heir is your own child."
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Gains, if it works: people on wages, whose income tax the proceeds are meant to lower. [3] Pays: owners of large fortunes in flats, bonds and shares, more than those whose fortune is a company. If it brings in less than hoped, the promise to everybody else pays as well."
+  },
+  {
+   "type": "h2",
+   "text": "What to watch"
+  },
+  {
+   "type": "p",
+   "text": "Three things will tell a net from a harpoon. The first is the definition of “productive capital”, a few words that are worth billions. The second is whether France moves: its National Assembly rejected a tax of 2% above €100m in October 2025, by 228 votes to 172, and a tax that two neighbours levy together is harder to escape than a tax that one levies alone. [14] The third is the threshold. Everyone agrees that somebody richer should pay."
+  },
+  {
+   "type": "p",
+   "text": "That is the uncomfortable lesson of Zurich. The countries where wealth pays are not the ones that found a way to reach the richest. They are the ones where almost everybody with something put aside accepted a very small bill."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "Wealth taxes in Europe: Who collects them and how much do they raise?",
+   "publisher": "Euronews, on OECD figures",
+   "date": "2025-09-29",
+   "url": "https://www.euronews.com/business/2025/09/29/wealth-taxes-in-europe-who-collects-them-and-how-much-do-they-raise"
+  },
+  {
+   "n": 2,
+   "label": "Che cosa sappiamo dell’accordo sul programma del campo largo",
+   "publisher": "Pagella Politica",
+   "date": "2026-12-22",
+   "url": "https://pagellapolitica.it/articoli/campo-largo-accordo-programma"
+  },
+  {
+   "n": 3,
+   "label": "Come sarà la patrimoniale del Campo Largo",
+   "publisher": "Open",
+   "date": "2026-12-23",
+   "url": "https://www.open.online/2026/12/23/campo-largo-patrimoniale-nuova-legge/"
+  },
+  {
+   "n": 4,
+   "label": "Tassa sui super ricchi del campo largo: chi la paga",
+   "publisher": "BlogSicilia, on Knight Frank’s count",
+   "date": "2026-12-22",
+   "url": "https://www.blogsicilia.it/oltrelostretto/tassa-super-ricchi-campo-largo-chi-paga-quanto-conti-correnti-esclusi/1351128/"
+  },
+  {
+   "n": 5,
+   "label": "Population, total",
+   "publisher": "World Bank, in datasets/population",
+   "date": "2026-12-22",
+   "url": "https://github.com/datasets/population"
+  },
+  {
+   "n": 6,
+   "label": "Norway lesson for Europe on wealth taxes: let some millionaires go",
+   "publisher": "Reuters, in Gulf Times",
+   "date": "2025-11-27",
+   "url": "https://www.gulf-times.com/article/715920/opinion/norway-lesson-for-europe-on-wealth-taxes-let-some-millionaires-go/amp"
+  },
+  {
+   "n": 7,
+   "label": "La recaudación del impuesto a grandes fortunas cae casi un 95% en 2024",
+   "publisher": "El Derecho, with Europa Press",
+   "date": "2024-09-30",
+   "url": "https://elderecho.com/la-recaudacion-del-impuesto-a-grandes-fortunas-cae-casi-un-95-en-2024"
+  },
+  {
+   "n": 8,
+   "label": "Informe anual de recaudación tributaria, ejercicio 2025: otros impuestos",
+   "publisher": "Agencia Tributaria, Spain",
+   "date": "2025-12-31",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/recaudacion-tributaria/informe-anual/ejercicio-2025/6-otros-impuestos.html"
+  },
+  {
+   "n": 9,
+   "label": "Impôt de solidarité sur la fortune (ISF) : un remplacement au coût élevé",
+   "publisher": "Vie publique, French government",
+   "date": "2023-10-19",
+   "url": "https://www.vie-publique.fr/en-bref/291443-impot-de-solidarite-sur-la-fortune-isf-le-cout-de-son-remplacement"
+  },
+  {
+   "n": 10,
+   "label": "Il campo largo trova la sintesi sulla patrimoniale: tassare più persone e forse meno miliardari",
+   "publisher": "Il Foglio",
+   "date": "2026-12-23",
+   "url": "https://ilfoglio.it/economia/2026/12/23/news/la-patrimoniale-del-campo-largo-fa-meno-paura-ai-paperoni-che-ai-paperini--417578"
+  },
+  {
+   "n": 11,
+   "label": "Fiscalité du capital : quels sont les effets de l’exil fiscal sur l’économie ?",
+   "publisher": "Conseil d’analyse économique, Focus 118",
+   "date": "2025-07-25",
+   "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf"
+  },
+  {
+   "n": 12,
+   "label": "Le proposte di imposta patrimoniale a confronto: gettito, criticità e alternative",
+   "publisher": "Osservatorio CPI, Università Cattolica",
+   "date": "2026-11-27",
+   "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/le-proposte-di-imposta-patrimoniale-a-confronto-gettito-criticita-e-alternative.html"
+  },
+  {
+   "n": 13,
+   "label": "The Role and Design of Net Wealth Taxes in the OECD",
+   "publisher": "OECD Tax Policy Studies 26",
+   "date": "2018-04-12",
+   "url": "https://www.oecd.org/ctp/tax-policy/role-and-design-of-net-wealth-taxes-in-the-OECD-summary.pdf"
+  },
+  {
+   "n": 14,
+   "label": "Budget 2026 : la taxe Zucman rejetée par l’Assemblée nationale",
+   "publisher": "LCP, the channel of the French National Assembly",
+   "date": "2025-10-31",
+   "url": "https://lcp.fr/actualites/budget-2026-la-taxe-zucman-rejetee-par-l-assemblee-nationale-413632"
+  }
+ ],
+ "question": "Would you accept a very small tax on your own savings, if that is what it takes for the one on great fortunes to work?",
+ "method": "Researched and written by World Priced on 25 December 2026 from the sources listed, with every figure checked against them on that date. Amounts a head, the sums in “Your share” and the comparison between Italy and Spain are World Priced calculations. This is not financial advice. World Priced uses AI to research and draft its articles.",
+ "goDeeper": [
+  {
+   "bookId": "capital-21st-century",
+   "why": "The book that brought the tax on wealth back into politics: three centuries of figures on who owns what, and the case for a tax that crosses borders."
+  },
+  {
+   "bookId": "wealth-of-nations",
+   "why": "The fifth part holds four short rules for a good tax, written in 1776: fair, certain, convenient and cheap to collect. Try them on each of the four countries in this article. Free to read inside the app."
+  }
+ ],
+ "deeperKeywords": [
+  "wealth tax",
+  "patrimoniale",
+  "Zucman",
+  "Switzerland",
+  "Norway",
+  "Spain",
+  "France",
+  "ISF",
+  "inheritance tax",
+  "OECD",
+  "campo largo",
+  "exit tax",
+  "tax competition",
+  "inequality"
+ ],
+ "wordCount": 1654,
+ "readMinutes": 7
+}
