@@ -43,7 +43,7 @@
    "settledBy": "Statements by the two armies on 27 December.",
    "outcome": null,
    "storyId": "ukraine-christmas-truce-crimea-bridge",
-   "headline": "The truce in Ukraine ends tonight at 22:01, and nobody has extended it",
+   "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
    "topic": "global",
    "askedAt": "2026-12-22T05:17:00Z"
   },
@@ -118,7 +118,7 @@
    "settledBy": "An announcement by the White House, or the record at congress.gov.",
    "outcome": null,
    "storyId": "us-chip-export-law-nvidia",
-   "headline": "Congress votes 331 to 0 to lock the best chips away from China",
+   "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
    "topic": "trade",
    "askedAt": "2026-12-22T05:17:00Z"
   },
@@ -229,5 +229,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-25T11:11:00Z"
+ "updatedAt": "2026-12-26T11:19:00Z"
 }

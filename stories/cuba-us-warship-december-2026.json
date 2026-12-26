@@ -1,0 +1,542 @@
+{
+ "id": "cuba-us-warship-december-2026",
+ "kicker": "Cuba",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "CU",
+  "US"
+ ],
+ "room": null,
+ "follow": {
+  "topic": null,
+  "place": "Cuba",
+  "country": "CU"
+ },
+ "place": {
+  "name": "Playa Covarrubias, Cuba",
+  "country": "CU",
+  "lat": 21.4,
+  "lng": -76.9,
+  "tz": "America/Havana"
+ },
+ "headline": "An American warship sails 12 km off Cuba, whose economy is shrinking by 12%",
+ "dek": "Passengers on a cruise ship filmed it on Christmas Eve. Washington has not said what it was doing there, a year after the campaign that began with oil and ended with soldiers in Venezuela.",
+ "certainty": {
+  "level": "partly",
+  "label": "The ship is identified; its purpose is not",
+  "confirmedBy": [
+   "Reuters",
+   "AFP"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "What the ship was doing there: the American command has not answered.",
+   "Whether Donald Trump has decided anything.",
+   "Whether Cuba’s leaders were really told to leave, as The New York Times reported."
+  ],
+  "settledBy": "A statement from Washington, or the next move."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no measurable effect on household prices in Europe. The story is here because of the 9.4m people on the island, and because the last campaign of this kind ended with soldiers."
+ },
+ "gist": [
+  {
+   "t": "The passengers of a cruise ship filmed an American warship about 12 kilometres off the coast of Cuba on Christmas Eve, and Reuters has identified it.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Cuba’s government expects the economy to shrink by 12% this year, more than in the pandemic, after America cut off its oil.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Donald Trump does not rule out a change of regime in Havana, and has not said what he will do.",
+   "src": [
+    2,
+    5
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The first to see it were tourists.",
+     "src": []
+    },
+    {
+     "t": "On 24 December passengers of the cruise ship Volendam filmed an American warship, with helicopters on its deck, about 12 kilometres from the beach of Playa Covarrubias.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Reuters recognised the USS Hershel “Woody” Williams by its stern and its deck.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The American command for the region did not say what it was doing there, and Cuba’s embassy in Washington did not answer either.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A country’s own waters reach at most 12 nautical miles from its coast, about 22 kilometres, and foreign warships may cross them only in “innocent passage”.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "An island without oil"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The pressure is much older than the ship.",
+     "src": []
+    },
+    {
+     "t": "In January American forces removed Nicolás Maduro in Venezuela, and the oil that Venezuela sent to Cuba stopped.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Weeks later Mr Trump threatened tariffs on any country that took Venezuela’s place.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Only private firms may now bring in small amounts, from America.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Havana expects the economy to shrink by 12% in 2026, against 10.9% in the year of the pandemic, and prices to rise by more than 34%.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Three in ten of the visitors that it had expected came, and 73% of the hotels are closed.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The economy minister blames the pressure from abroad, the hardest since 1993, and also faults in Cuba’s own system.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What Washington wants"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Trump has said a good deal about Cuba and decided nothing in public.",
+     "src": []
+    },
+    {
+     "t": "On Christmas Eve he called it a “failed nation”.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The week before he had said that an attack was unlikely soon, but that “something will probably happen”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The New York Times reported on 16 December that Washington was pressing Cuba’s leaders to go into exile in Turkey, or face what happened to Mr Maduro.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Miguel Díaz Canel, the president, answers that an attack would mean “hell on earth”.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Experts told the broadcaster PBS that a raid is likelier than an invasion; one of them reckons that to hold the island would take 50,000 soldiers for five years.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Others are already stepping back.",
+     "src": []
+    },
+    {
+     "t": "Trinidad and Tobago says that it will take its diplomats out of Havana.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "China has sent money and rice, and a Russian tanker brought 730,000 barrels of oil in March.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "One ship off one beach proves nothing.",
+     "src": []
+    },
+    {
+     "t": "After a year like this one, people in Havana may find that hard to believe.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "distance",
+   "text": "An American warship was filmed about {v} off the coast of Cuba on 24 December 2026",
+   "src": [
+    1
+   ],
+   "v": "12 kilometres"
+  },
+  {
+   "id": "gdp",
+   "text": "Cuba’s government expects its economy to shrink by {v} in 2026, against 10.9% in the pandemic",
+   "src": [
+    2
+   ],
+   "v": "12%"
+  },
+  {
+   "id": "hotels",
+   "text": "{v} of Cuba’s hotels were closed in December 2026",
+   "src": [
+    2
+   ],
+   "v": "73%"
+  },
+  {
+   "id": "people",
+   "text": "About {v} people live in Cuba",
+   "src": [
+    2
+   ],
+   "v": "9.4 million"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "America, China and Russia all have a hand in what happens to an island of 9.4m people.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  "europe": {
+   "text": "European hotel chains have left Cuba because of American sanctions.",
+   "src": [
+    2
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Does not rule out a change of regime; says that “something will probably happen”",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2,
+    5
+   ]
+  },
+  {
+   "name": "Miguel Díaz Canel",
+   "role": "President of Cuba",
+   "wants": "An end to the oil blockade, without talks on Cuba’s internal affairs",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Reuters, in Business Recorder",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://www.brecorder.com/news/40455388/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "US warship spotted off Cuban coast as fears of a strike grow",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "The Week",
+   "title": "Cuba turns powder keg as US deploys warship near coast",
+   "url": "https://www.theweek.in/news/world/2026/12/26/us-navy-warship-spotted-off-cuban-coast.html",
+   "date": "2026-12-26"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-01-03",
+   "text": "American forces remove Nicolás Maduro, and Venezuela’s oil stops reaching Cuba",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-01-29",
+   "text": "Mr Trump threatens tariffs on whoever sends Cuba oil",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Havana says that the economy will shrink by 12% this year",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "The president of Cuba warns of “hell on earth” if it is attacked",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "The warship is filmed off Playa Covarrubias",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "January 2026",
+  "title": "Venezuela",
+  "text": [
+   {
+    "t": "In December 2025 America seized tankers and declared a blockade of Venezuela’s oil.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "On 3 January its forces removed the president, Nicolás Maduro.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "Venezuela’s oil stopped reaching Cuba.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is an attack coming?",
+   "a": [
+    {
+     "t": "Nobody outside Washington knows.",
+     "src": []
+    },
+    {
+     "t": "An American official said on 17 December that action was not imminent.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "May a warship sail that close?",
+   "a": [
+    {
+     "t": "Within 12 nautical miles, about 22 kilometres, a foreign ship has only the right of innocent passage.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "America has not said what this one was doing.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why has Cuba no oil?",
+   "a": [
+    {
+     "t": "Most of it came from Venezuela and Mexico.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Both stopped in January, under pressure from Washington.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Cuba is an island near America, and it has hardly any oil left.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "America stopped the ships that used to bring it.",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": "Now people on a cruise have seen an American warship close to Cuba’s beaches.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "When an economy shrinks by 12%, how do you divide the blame between the pressure from outside and the faults within?",
+ "scale": [
+  {
+   "t": "A fall of 12% is as if one euro in eight that the country earned a year ago had gone.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "cuba",
+  "havana",
+  "hershel woody williams",
+  "playa covarrubias",
+  "diaz canel",
+  "díaz canel",
+  "guantanamo",
+  "oil blockade",
+  "rubio",
+  "caribbean",
+  "trump"
+ ],
+ "wiki": "2026_Cuban_crisis",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, in Business Recorder",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://www.brecorder.com/news/40455388/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "AFP, on Yahoo News Singapore",
+   "title": "Cuban GDP collapses as US piles on pressure",
+   "url": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Wikipedia",
+   "title": "2026 Cuban crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "The Week",
+   "title": "Cuba turns powder keg as US deploys warship near coast",
+   "url": "https://www.theweek.in/news/world/2026/12/26/us-navy-warship-spotted-off-cuban-coast.html",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Al Jazeera, headline and summary in its feed",
+   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "Territorial waters",
+   "url": "https://en.wikipedia.org/wiki/Territorial_waters",
+   "date": "2026-09-04",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "readMinutes": 2,
+ "path": "stories/cuba-us-warship-december-2026.json"
+}

@@ -3,69 +3,68 @@
  "slot": "morning",
  "altitudes": {
   "home": [
-   "christmas-table-prices-italy-2026",
-   "tankers-oman-basra-sailors-december-2026",
-   "centre-left-programme-wealth-tax-2027",
-   "ukraine-christmas-truce-crimea-bridge"
+   "italy-christmas-travel-2026",
+   "ukraine-christmas-truce-crimea-bridge",
+   "us-chip-export-law-nvidia",
+   "cuba-us-warship-december-2026"
   ],
   "country": [
-   "christmas-table-prices-italy-2026",
-   "centre-left-programme-wealth-tax-2027"
+   "italy-christmas-travel-2026"
   ],
   "europe": [
    "ukraine-christmas-truce-crimea-bridge",
-   "meta-smart-glasses-dutch-court-2026"
+   "northern-cyprus-coalition-reunification-2026"
   ],
   "world": [
-   "kinshasa-floods-december-2026",
-   "tankers-oman-basra-sailors-december-2026",
+   "cuba-us-warship-december-2026",
+   "us-chip-export-law-nvidia",
    "pope-leo-christmas-truce-2026"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "Floods have killed at least 115 people in Kinshasa. The truce in Ukraine ends tonight at 22:01, and nobody has extended it. At home it is energy, not food, that makes this Christmas dear."
+  "text": "The quiet over Kyiv lasted 48 hours, and about one more. Off Cuba an American warship has been seen, and Washington does not say why. At home 19m Italians are on the move, many with a smaller budget."
  },
  "ahead": [
   {
-   "at": "2026-12-25T09:00:00Z",
-   "label": "10:00",
-   "text": "The Pope celebrated the Mass of Christmas Day in St Peter’s.",
-   "storyId": "pope-leo-christmas-truce-2026"
-  },
-  {
-   "at": "2026-12-25T11:00:00Z",
-   "label": "12:00",
-   "text": "The Pope’s message and blessing to the city and the world, live on Rai 1 and TV2000.",
-   "storyId": "pope-leo-christmas-truce-2026"
-  },
-  {
-   "at": "2026-12-25T21:01:00Z",
-   "label": "Tonight, 22:01",
-   "text": "The first of three pauses between Russia and Ukraine ends, unless somebody extends it. The Kremlin says that it has no concrete proposal. The next begins on 30 December.",
-   "storyId": "ukraine-christmas-truce-crimea-bridge"
+   "at": null,
+   "label": "Today",
+   "text": "Premier League on Boxing Day in England. In Davos the Spengler Cup begins, an old tournament of ice hockey clubs.",
+   "storyId": null
   },
   {
    "at": null,
    "label": "Monday",
    "text": "Oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
-   "storyId": "tankers-oman-basra-sailors-december-2026"
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  },
+  {
+   "at": null,
+   "label": "Tuesday",
+   "text": "The new cabinet of northern Cyprus goes to its president.",
+   "storyId": "northern-cyprus-coalition-reunification-2026"
+  },
+  {
+   "at": "2026-12-30T21:01:00Z",
+   "label": "Wednesday, 22:01",
+   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
   }
  ],
  "longread": "2026-12-25-wealth-tax-receipts",
  "better": {
-  "text": "Kenya is free of Ebola. For 42 days nobody new fell ill, after nine cases and two deaths. Health workers followed 135 people who had been near the sick.",
-  "asOf": "2026-12-23",
+  "text": "Tripoli’s international airport is open again, after 12 years. One terminal is ready, and work on a second is about to begin.",
+  "asOf": "2026-12-25",
   "source": {
-   "title": "UN News: WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-   "url": "https://news.un.org/en/story/2026/12/1169060"
+   "title": "Al Jazeera: Libya reopens Tripoli international airport after 12 years of closure",
+   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
   }
  },
  "table": {
-  "question": "If one course had to go from Christmas lunch, which one would we miss least?",
-  "storyId": "christmas-table-prices-italy-2026"
+  "question": "Is it better to go away for two days every year, or for two weeks every five?",
+  "storyId": "italy-christmas-travel-2026"
  },
- "chair": "uk-1992-09-16",
+ "chair": "ecb-2011-11-03",
  "lines": [
   {
    "good": "petrol",
@@ -90,22 +89,21 @@
    }
   }
  ],
- "date": "2026-12-25",
+ "date": "2026-12-26",
+ "id": "2026-12-26-morning",
+ "publishedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "stories": [
+  "italy-christmas-travel-2026",
+  "ukraine-christmas-truce-crimea-bridge",
+  "us-chip-export-law-nvidia",
+  "cuba-us-warship-december-2026",
+  "northern-cyprus-coalition-reunification-2026",
+  "pope-leo-christmas-truce-2026"
+ ],
  "next": {
   "slot": "evening",
-  "at": "2026-12-25T17:30:00Z"
+  "at": "2026-12-26T17:30:00Z"
  },
- "game": "games/2026-12-25.json",
- "id": "2026-12-25-morning",
- "publishedAt": "2026-12-25T05:00:00Z",
- "updatedAt": "2026-12-25T11:11:00Z",
- "stories": [
-  "christmas-table-prices-italy-2026",
-  "tankers-oman-basra-sailors-december-2026",
-  "centre-left-programme-wealth-tax-2027",
-  "ukraine-christmas-truce-crimea-bridge",
-  "meta-smart-glasses-dutch-court-2026",
-  "kinshasa-floods-december-2026",
-  "pope-leo-christmas-truce-2026"
- ]
+ "game": "games/2026-12-26.json"
 }

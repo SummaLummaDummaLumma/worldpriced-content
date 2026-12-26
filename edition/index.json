@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-25T11:11:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
  "editions": [
+  {
+   "id": "2026-12-26-morning",
+   "slot": "morning",
+   "date": "2026-12-26",
+   "publishedAt": "2026-12-26T11:19:00Z",
+   "cover": "19m Italians travel for the holidays, and nearly two in five cut the budget",
+   "stories": 6,
+   "path": "edition/2026-12-26-morning.json"
+  },
   {
    "id": "2026-12-25-morning",
    "slot": "morning",

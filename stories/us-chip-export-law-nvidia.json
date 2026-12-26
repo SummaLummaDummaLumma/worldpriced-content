@@ -20,22 +20,23 @@
   "lng": -77.009,
   "tz": "America/New_York"
  },
- "headline": "Congress votes 331 to 0 to lock the best chips away from China",
- "dek": "The bill turns the limits on Nvidia’s top chips into law and leans on allies to stop selling China the machines that make them. Donald Trump has not said whether he will sign.",
+ "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
+ "dek": "Congress voted without a single no to keep the best chips from China. Beijing promises “countermeasures”, and it makes 94% of the strongest magnets in the world, for cars, wind turbines and weapons.",
  "certainty": {
-  "level": "clear",
-  "label": "Both votes are recorded; the signature is open",
+  "level": "partly",
+  "label": "The votes are recorded and the promise is public; the signature is not there yet",
   "confirmedBy": [
    "Reuters",
    "The Next Web",
-   "Chip Dispatch"
+   "NBC, quoted by Reuters"
   ],
   "disputedBy": [],
   "unknown": [
-   "Whether Donald Trump will sign, veto or wait.",
+   "Whether Donald Trump has signed: we have found no announcement by midday on 26 December.",
+   "What China will do. Two sources told Reuters that broad limits on rare earths are being weighed; nothing is decided.",
    "By when allies would have to fall in line."
   ],
-  "settledBy": "A signature or a veto from the White House."
+  "settledBy": "A signature in Washington, and then a notice from China’s commerce ministry."
  },
  "price": {
   "impact": null,
@@ -44,23 +45,24 @@
  },
  "gist": [
   {
-   "t": "America’s House of Representatives passed a package of chip export rules by 331 votes to 0 on Monday, a day after the Senate approved it unanimously.",
+   "t": "Donald Trump said on Christmas Eve that he will sign the law on chip exports, two days after he had said that it would hurt America’s chip industry.",
    "src": [
-    1,
-    2
+    6,
+    7
    ]
   },
   {
-   "t": "It writes the limits on Nvidia’s best chips into law and pushes allies to stop selling China the machines it cannot buy from America.",
+   "t": "China announces “resolute countermeasures”, and is weighing limits on its rare earths that could go as far as a ban, two sources told Reuters.",
    "src": [
-    1,
-    2
+    6,
+    8
    ]
   },
   {
-   "t": "The White House has not said whether Donald Trump will sign.",
+   "t": "China makes 94% of the strongest type of magnet, which goes into cars, wind turbines and weapons.",
    "src": [
-    1
+    8,
+    9
    ]
   }
  ],
@@ -69,51 +71,30 @@
    "type": "p",
    "s": [
     {
-     "t": "American politicians agree on very little, which makes the number striking.",
+     "t": "On Tuesday he thought that it would hurt.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "On Thursday he said that he would sign.",
+     "src": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "Donald Trump told NBC so on Christmas Eve, and later added, at his house in Florida, that he would read the bill that evening first.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "By midday on 26 December we had found no news of a signature.",
      "src": []
     },
     {
-     "t": "The House passed the package through a fast procedure that needs two thirds, and nobody voted against.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "The Senate had done the same on Sunday.",
-     "src": [
-      1,
-      2
-     ]
-    },
-    {
-     "t": "A new Congress, controlled by the Democrats, starts in January.",
-     "src": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The bill does three things.",
-     "src": []
-    },
-    {
-     "t": "It writes the existing limits on Nvidia’s most powerful chips into law, and makes the Commerce Department warn Congress at least 15 days before it approves certain sales to China.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "Within a year, some chips sold abroad would have to pass checks on where they are.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "And it wants allies to match America’s rules on chipmaking machines, so that China cannot buy elsewhere what it cannot buy in America.",
+     "t": "The House passed the package by 331 votes to 0 and the Senate unanimously, so he may have little choice.",
      "src": [
       1,
       2
@@ -125,21 +106,25 @@
    "type": "p",
    "s": [
     {
-     "t": "Hearings about smuggling gave it speed.",
+     "t": "The law does three things.",
+     "src": []
+    },
+    {
+     "t": "It fixes the present limits on Nvidia’s most powerful chips, and the Commerce Department must warn Congress at least 15 days before it approves certain sales to China.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Within a year some chips sold abroad must pass checks on where they are.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "And it pushes allies to match America’s rules on the machines that make chips.",
      "src": [
       1,
-      2
-     ]
-    },
-    {
-     "t": "One firm, Megaspeed, acquired billions of dollars of advanced Nvidia chips and is suspected of links to Chinese intelligence.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "Jensen Huang, Nvidia’s chief executive, was questioned by both parties; the company did not immediately answer Reuters.",
-     "src": [
       2
      ]
     }
@@ -147,24 +132,108 @@
   },
   {
    "type": "h2",
-   "text": "The longest arm reaches the Netherlands"
+   "text": "The answer is underground"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "The part on machines is aimed at one European firm above all.",
+     "t": "China has said that it will reply, and it has something to reply with.",
      "src": []
     },
     {
-     "t": "ASML, the continent’s most valuable company, expects China to provide about 20% of its €44bn to €45bn of sales this year.",
+     "t": "Its embassy in Washington promises “resolute countermeasures”.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "Beijing is weighing broad limits on exports of rare earths, up to an outright ban, and could aim them also at foreign machines for making chips that contain them, two sources told Reuters.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Nothing is decided.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Rare earths are 17 metals with difficult names and everyday jobs, above all in the magnets of cars, wind turbines, factory motors and weapons.",
+     "src": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "In 2024 China refined 91% of those used for magnets and made 94% of the strongest type of permanent magnet, says the International Energy Agency.",
+     "src": [
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It has pulled this lever before.",
+     "src": []
+    },
+    {
+     "t": "On 4 April 2025 it restricted seven of them, and exports of yttrium, dysprosium and terbium fell by about half.",
+     "src": [
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Some carmakers in Europe and America cut production or closed factories for a time, and in Europe the metals came to cost up to six times as much as in China.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "Broader rules, announced in October 2025, are suspended until 10 January.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "That date now matters more than it did a week ago.",
+     "src": []
+    },
+    {
+     "t": "The two powers have just extended their trade truce by six months, but export controls are not part of it.",
+     "src": [
+      6,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Europe stands in between"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Europe makes the machines and buys the magnets.",
+     "src": []
+    },
+    {
+     "t": "ASML, the continent’s most valuable company, expects China to provide about 20% of its sales this year.",
      "src": [
       2,
       4
      ]
     },
     {
-     "t": "Analysts at JPMorgan reckoned in November that the rule would cut its revenue by about 10%.",
+     "t": "Analysts at JPMorgan reckoned in November that the rule on machines would cost it about 10% of its revenue.",
      "src": [
       1
      ]
@@ -177,50 +246,8 @@
      ]
     },
     {
-     "t": "The EU “regrets” the vote and says rules that reach beyond America’s borders are no way to treat close partners.",
-     "src": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "China promised “resolute measures” to protect its companies.",
-     "src": [
-      1,
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "The man with the pen"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "Mr Trump has opposed limits of this kind.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "His officials say the rule on machines could hurt Japan and the Netherlands, and that the tracking of chips goes too far.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "A veto is possible, but it would have to survive two chambers that have just voted without a single no.",
-     "src": [
-      1,
-      3
-     ]
+     "t": "So the law is written in Washington, the reply is written in Beijing, and part of the bill arrives in Veldhoven.",
+     "src": []
     }
    ]
   }
@@ -243,26 +270,30 @@
    "v": "about 20%"
   },
   {
-   "id": "cut",
-   "text": "The American rule on chip machines could cost ASML {v} of its revenue",
-   "src": [
-    1
-   ],
-   "v": "about 10%"
-  },
-  {
    "id": "notice",
    "text": "Congress would get {v} of notice before some chip sales",
    "src": [
     1
    ],
    "v": "15 days"
+  },
+  {
+   "id": "magnets",
+   "text": "China made {v} of the strongest type of permanent magnet in 2024, says the International Energy Agency",
+   "src": [
+    8,
+    9
+   ],
+   "v": "94%"
   }
  ],
  "ladder": {
   "world": {
-   "text": "Limits that a president could loosen with a signature would become a law that only Congress can change.",
-   "src": []
+   "text": "One country designs the best chips, another makes the strongest magnets, and each now uses it against the other.",
+   "src": [
+    1,
+    8
+   ]
   },
   "europe": {
    "text": "ASML, Europe’s most valuable company, could lose about 10% of its revenue, by JPMorgan’s estimate.",
@@ -279,27 +310,29 @@
   {
    "name": "Donald Trump",
    "role": "President of the United States",
-   "wants": "Has not said whether he will sign or veto",
+   "wants": "Says that he will sign, after calling the law harmful two days earlier",
    "date": null,
-   "dateLabel": "No date",
+   "dateLabel": "Any day",
    "src": [
-    1
-   ]
-  },
-  {
-   "name": "Rob Jetten",
-   "role": "Prime minister of the Netherlands",
-   "wants": "Was told America would work with his country if the bill passed",
-   "date": null,
-   "dateLabel": "No date",
-   "src": [
-    1
+    6,
+    7
    ]
   },
   {
    "name": "China’s government",
    "role": "",
-   "wants": "Promises “resolute measures” in reply",
+   "wants": "“Resolute countermeasures”; its broader rules on rare earths are suspended until 10 January",
+   "date": "2027-01-10",
+   "dateLabel": "10 January",
+   "src": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "Rob Jetten",
+   "role": "Prime minister of the Netherlands",
+   "wants": "Called it a “bad, bad bill”",
    "date": null,
    "dateLabel": "No date",
    "src": [
@@ -341,36 +374,36 @@
  },
  "outlets": [
   {
-   "outlet": "Reuters, via Investing.com",
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
-   "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-   "date": "2026-12-20"
+   "outlet": "Reuters, in the Taipei Times",
+   "title": "China vows to counter US chip curbs",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Reuters, in Business Recorder",
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "url": "https://www.brecorder.com/news/40455282/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "date": "2026-12-25"
+  },
+  {
+   "outlet": "Reuters, on BNN Bloomberg",
+   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "date": "2026-12-23"
   },
   {
    "outlet": "The Next Web",
    "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
    "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
    "date": "2026-12-21"
-  },
-  {
-   "outlet": "ABC News",
-   "title": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
-   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
-   "date": "2026-12-21"
-  },
-  {
-   "outlet": "The Washington Post",
-   "title": "Senate passes chip export control bill in wake of Nvidia controversy",
-   "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy/",
-   "date": "2026-12-20"
   }
  ],
  "roots": [
   {
-   "date": "2026-10-14",
-   "text": "ASML reports that China took 23% of its machine sales over the summer, against 42% a year earlier",
+   "date": "2025-04-04",
+   "text": "China limits exports of seven rare earths, and some car factories stop for lack of magnets",
    "src": [
-    4
+    9
    ]
   },
   {
@@ -385,6 +418,21 @@
    "text": "The House follows, 331 to 0",
    "src": [
     1
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Reuters reports that China weighs broad limits on rare earths",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Mr Trump says that he will sign",
+   "src": [
+    6,
+    7
    ]
   }
  ],
@@ -416,16 +464,19 @@
  },
  "asks": [
   {
-   "q": "What is an export control?",
+   "q": "What are rare earths?",
    "a": [
     {
-     "t": "A rule that says which goods may leave a country, and for whom.",
-     "src": []
+     "t": "Seventeen metals, used above all for strong magnets.",
+     "src": [
+      8,
+      9
+     ]
     },
     {
-     "t": "America already uses them to keep Nvidia’s top chips from China; the bill would turn that practice into law.",
+     "t": "The hard part is less digging them up than refining them: China mines about 60% of the magnet metals and refines 91%.",
      "src": [
-      1
+      9
      ]
     }
    ]
@@ -455,10 +506,16 @@
      "src": []
     },
     {
-     "t": "The bill is about the most powerful chips, the ones used for artificial intelligence, and about the machines that make chips.",
+     "t": "The law is about the most powerful chips, the ones used for artificial intelligence, and about the machines that make chips.",
      "src": [
       1,
       2
+     ]
+    },
+    {
+     "t": "A real ban on magnets would be felt sooner, as the car factories that stopped in 2025 can tell.",
+     "src": [
+      9
      ]
     }
    ]
@@ -466,20 +523,20 @@
  ],
  "simple": [
   {
-   "t": "The best computer chips in the world are designed in America.",
+   "t": "America does not want to sell its best computer chips to China.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "China makes nearly all of the strongest magnets in the world, and may stop selling the metals for them.",
+   "src": [
+    8
+   ]
+  },
+  {
+   "t": "Factories in other countries need both.",
    "src": []
-  },
-  {
-   "t": "The American Congress has voted that they may not be sold to China, and wants friendly countries to say no as well.",
-   "src": [
-    1
-   ]
-  },
-  {
-   "t": "The president still has to decide whether to sign.",
-   "src": [
-    1
-   ]
   }
  ],
  "call": {
@@ -507,7 +564,7 @@
   ],
   "longread": null
  },
- "question": "If allies have to choose between a customer and a protector, who should pay for the choice: the company, its government or America?",
+ "question": "If one country holds the chips and another the magnets, is that a balance or a standoff?",
  "scale": [
   {
    "t": "China’s share of ASML’s sales this year is worth about €9bn.",
@@ -518,6 +575,11 @@
  ],
  "money": {
   "gains": [
+   {
+    "who": "Mines and refiners outside China",
+    "how": "Every threat from Beijing makes their dearer metal look like good insurance.",
+    "src": []
+   },
    {
     "who": "Chinese toolmakers",
     "how": "A closed door abroad sends their customers home to them.",
@@ -533,10 +595,11 @@
     ]
    },
    {
-    "who": "Nvidia",
-    "how": "Its best chips would stay barred from China by law.",
+    "who": "Makers of cars and turbines",
+    "how": "They need magnets, and China makes 94% of the strongest type.",
     "src": [
-     1
+     8,
+     9
     ]
    }
   ]
@@ -546,12 +609,15 @@
   "asml",
   "chip export",
   "export control",
-  "megaspeed",
+  "rare earths",
+  "magnets",
+  "yttrium",
+  "dysprosium",
   "match act",
-  "jensen huang",
   "jetten",
   "semiconductor",
-  "chips"
+  "chips",
+  "china"
  ],
  "sources": [
   {
@@ -593,12 +659,44 @@
    "url": "https://en.wikipedia.org/wiki/Toshiba%E2%80%93Kongsberg_scandal",
    "date": "2026-11-30",
    "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Reuters, in the Taipei Times",
+   "title": "China vows to counter US chip curbs",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Reuters, in Business Recorder",
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "url": "https://www.brecorder.com/news/40455282/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Reuters, on BNN Bloomberg",
+   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "International Energy Agency",
+   "title": "With new export controls on critical minerals, supply concentration risks become reality",
+   "url": "https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality",
+   "date": "2025-10-23",
+   "official": true
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-22T05:18:00Z",
- "readMinutes": 1,
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "readMinutes": 2,
  "path": "stories/us-chip-export-law-nvidia.json"
 }

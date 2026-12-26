@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-26",
+ "questions": [
+  {
+   "prompt": "Which trip costs Italians more?",
+   "a": {
+    "label": "Only for Christmas",
+    "value": 546,
+    "unit": "€ a head"
+   },
+   "b": {
+    "label": "Only for New Year",
+    "value": 679,
+    "unit": "€ a head"
+   },
+   "source": "SoldiOnline, on the survey by Tecnè for Federalberghi, December 2026",
+   "sourceUrl": "https://www.soldionline.it/notizie/economia-politica/vacanze-di-fine-anno-19-milioni-in-viaggio-e-162-miliardi-di-spesa",
+   "explain": "At Christmas six travellers in ten sleep at the home of relatives or friends, and that bed is free."
+  },
+  {
+   "prompt": "What did more Christmas travellers in Italy do?",
+   "a": {
+    "label": "Go by car",
+    "value": 57.1,
+    "unit": "% of travellers"
+   },
+   "b": {
+    "label": "Stay with relatives or friends",
+    "value": 61.7,
+    "unit": "% of travellers"
+   },
+   "source": "SoldiOnline, on the survey by Tecnè for Federalberghi, December 2026",
+   "sourceUrl": "https://www.soldionline.it/notizie/economia-politica/vacanze-di-fine-anno-19-milioni-in-viaggio-e-162-miliardi-di-spesa",
+   "explain": "Hotels and resorts took 8.3% of them."
+  },
+  {
+   "prompt": "Of which does China make a bigger share for the whole world?",
+   "a": {
+    "label": "Refined rare earths for magnets",
+    "value": 91,
+    "unit": "% of the world"
+   },
+   "b": {
+    "label": "The strongest magnets",
+    "value": 94,
+    "unit": "% of the world"
+   },
+   "source": "International Energy Agency, figures for 2024, quoted by Reuters",
+   "sourceUrl": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+   "explain": "It mines about 60% of the metals for these magnets. The further along the chain, the bigger its share."
+  },
+  {
+   "prompt": "When did Cuba’s economy shrink more?",
+   "a": {
+    "label": "In the year of the pandemic",
+    "value": 10.9,
+    "unit": "%"
+   },
+   "b": {
+    "label": "In 2026, by its government’s estimate",
+    "value": 12,
+    "unit": "%"
+   },
+   "source": "AFP, on Yahoo News Singapore, 18 December 2026",
+   "sourceUrl": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html",
+   "explain": "This time there is no virus. There is no oil."
+  },
+  {
+   "prompt": "Who said yes more often in 2004, when the UN asked Cyprus whether to reunite?",
+   "a": {
+    "label": "Greek Cypriots",
+    "value": 24.2,
+    "unit": "% yes"
+   },
+   "b": {
+    "label": "Turkish Cypriots",
+    "value": 65,
+    "unit": "% yes"
+   },
+   "source": "Politis, 27 July 2026",
+   "sourceUrl": "https://en.politis.com.cy/in-depth/1022013/cyprus-problem-52-years-of-solution-proposals",
+   "explain": "The Turkish Cypriot figure is rounded. Both sides had to say yes, so the plan never took effect."
+  }
+ ]
+}

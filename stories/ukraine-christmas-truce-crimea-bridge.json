@@ -12,38 +12,38 @@
   "topic": "ukraine"
  },
  "place": {
-  "name": "Kramatorsk",
+  "name": "Desnianskyi district, Kyiv",
   "country": "UA",
-  "lat": 48.74,
-  "lng": 37.56,
+  "lat": 50.52,
+  "lng": 30.6,
   "tz": "Europe/Kyiv"
  },
- "headline": "The truce in Ukraine ends tonight at 22:01, and nobody has extended it",
- "dek": "The sky stayed quiet for a second night. On the ground two people were killed in the Donetsk region, says its governor, and Moscow counts ten times as many breaches as a day ago.",
+ "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
+ "dek": "One person was killed and 13 are in hospital in the capital. Each army now counts thousands of breaches by the other in 48 hours, and the next pause begins on Wednesday night.",
  "certainty": {
-  "level": "disputed",
-  "label": "Both say it holds on the whole; each blames the other for the breaches",
+  "level": "partly",
+  "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
   "confirmedBy": [
-   "AFP",
-   "Reuters",
-   "Associated Press"
+   "Associated Press",
+   "Meduza",
+   "Al Jazeera"
   ],
   "disputedBy": [
    {
-    "who": "Russia’s defence ministry",
-    "says": "Ukraine has broken the pause 3,556 times since it began, mostly with drones."
+    "who": "Ukraine’s general staff",
+    "says": "Russia broke the pause 7,383 times on 24 and 25 December, 6,213 of them with drones."
    },
    {
-    "who": "Vadym Filashkin, governor of the Donetsk region for Ukraine",
-    "says": "Russian fire killed two people, in Sloviansk and Malotaranivka, and hit towns of the region 13 times in 24 hours."
+    "who": "Russia’s defence ministry",
+    "says": "Ukraine broke it 3,556 times by Friday morning. The strikes on Kyiv hit a power plant that serves Ukraine’s army."
    }
   ],
   "unknown": [
-   "How many people have been killed since the pause began.",
-   "What lies behind Moscow’s count: we have found no independent check.",
-   "Whether the pause holds at sea."
+   "How many missiles were fired: Ukraine’s air force has given a figure only for drones.",
+   "What lies behind the two counts: we have found no independent check.",
+   "Whether the next pause will begin as agreed."
   ],
-  "settledBy": "What both armies do and report after 22:01 tonight."
+  "settledBy": "What happens at 22:01 Rome time on 30 December, when the second pause is due."
  },
  "price": {
   "impact": null,
@@ -52,24 +52,24 @@
  },
  "gist": [
   {
-   "t": "The first Christmas pause between Russia and Ukraine ends tonight at 22:01 Rome time, and the Kremlin says that it has received no “concrete proposals” to extend it.",
+   "t": "The first Christmas pause between Russia and Ukraine ended on Friday at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv.",
    "src": [
-    9,
-    10
+    12,
+    13
    ]
   },
   {
-   "t": "The sky stayed quiet for a second night: neither side reports a large attack with missiles or drones.",
-   "src": [
-    10,
-    11
-   ]
-  },
-  {
-   "t": "On the ground two people were killed in the Donetsk region, says its governor, and Moscow now counts 3,556 Ukrainian breaches, against 346 a day earlier.",
+   "t": "One person was killed and 13 were taken to hospital in the capital, say the emergency services; on the last day before the pause at least 20 were killed across the country.",
    "src": [
     6,
-    10
+    12
+   ]
+  },
+  {
+   "t": "Ukraine counts 7,383 Russian breaches in the two days and Russia 3,556 Ukrainian ones; we have found no independent check of either figure.",
+   "src": [
+    10,
+    12
    ]
   }
  ],
@@ -78,193 +78,169 @@
    "type": "p",
    "s": [
     {
-     "t": "For two nights the sirens have had little to announce.",
+     "t": "The quiet lasted as long as the contract said, and not much longer.",
      "src": []
     },
     {
-     "t": "Since the pause began, at 22:01 Rome time on Wednesday, neither side has reported a large attack with missiles or drones.",
+     "t": "The pause ran out at 22:01 Rome time on Friday.",
+     "src": [
+      9,
+      12
+     ]
+    },
+    {
+     "t": "About an hour later the mayor of Kyiv, Vitali Klitschko, reported ballistic missiles over the city.",
+     "src": [
+      12,
+      13
+     ]
+    },
+    {
+     "t": "One person was killed and 13 were taken to hospital; a block of flats of five floors was hit in the Desnianskyi district.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Part of the city lost its electricity; the left bank of the Dnipro, and part of the right, lost its water.",
+     "src": [
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Russia says that it struck the Darnytsia heat and power plant, because it serves Ukraine’s army.",
+     "src": [
+      13
+     ]
+    },
+    {
+     "t": "A plant of that kind also heats homes, and on Christmas Eve more than 2,000 blocks of flats in Kyiv were already without heating.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Ukraine’s air force says that Russia sent 73 drones in the night and that 56 were shot down; it did not say how many missiles came.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "In the Zaporizhzhia region one person was killed and two were injured.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Russia says that it shot down 87 Ukrainian drones in the same night.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "On the last night before the pause Russia had sent 240 drones and 76 missiles, by Mr Zelensky’s count.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Two counts of one truce"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Both armies have done their sums, and the sums do not meet.",
+     "src": []
+    },
+    {
+     "t": "Ukraine’s general staff counts 7,383 Russian breaches on 24 and 25 December: 6,213 strikes by drone, 1,041 shellings and 129 assaults.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "Russia’s last figure, on Friday morning, was 3,556 breaches by Ukraine.",
+     "src": [
+      10
+     ]
+    },
+    {
+     "t": "At Easter, in a pause of 32 hours, the counts stood at 2,299 and 1,971 by Sunday morning, less than a day after it had begun.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Hour by hour, Ukraine’s count runs at about the same pace as then.",
+     "src": []
+    },
+    {
+     "t": "Put side by side, they describe not peace but a smaller war: drones and guns along the front, and no large attack from the air on the cities.",
      "src": [
       10,
       11
      ]
     },
     {
-     "t": "Volodymyr Zelensky says that most of the front is calm, and Vladimir Putin speaks of “minor violations” of “no significant consequence”.",
-     "src": [
-      8,
-      11
-     ]
-    },
-    {
-     "t": "When two enemies describe the same quiet sky, it is probably quiet.",
+     "t": "For the people who live in those cities, that was a good deal.",
      "src": []
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The ground is another matter.",
-     "src": []
-    },
-    {
-     "t": "Russian fire killed two people in the Donetsk region, in Sloviansk and in Malotaranivka, says its governor, Vadym Filashkin, who counts 13 attacks on its towns in 24 hours.",
-     "src": [
-      10
-     ]
-    },
-    {
-     "t": "In Kramatorsk strikes cut off the gas on Thursday, says the mayor.",
-     "src": [
-      7
-     ]
-    },
-    {
-     "t": "Russia’s defence ministry counts 3,556 Ukrainian breaches since the pause began, most of them by drone.",
-     "src": [
-      10
-     ]
-    },
-    {
-     "t": "A day earlier it had counted 346.",
-     "src": [
-      6
-     ]
-    },
-    {
-     "t": "Ukraine’s general staff gave its last figure on Thursday: more than 100 by Russia.",
-     "src": [
-      6,
-      11
-     ]
     }
    ]
   },
   {
    "type": "h2",
-   "text": "What a number is worth"
+   "text": "What comes next"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "There is a yardstick for this.",
-     "src": []
-    },
-    {
-     "t": "At Easter, in a pause of 32 hours, Ukraine counted 2,299 breaches by Sunday morning and Russia 1,971.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "On Thursday this pause looked several times quieter; by Friday Moscow’s count alone was above both of those.",
-     "src": [
-      5,
-      6,
-      10
-     ]
-    },
-    {
-     "t": "A count that grows tenfold in a day, while both sides call the front largely calm, may say as much about who is counting as about the front.",
-     "src": []
-    },
-    {
-     "t": "The American command in Europe collects reports several times a day, with officers of both military intelligence services in the same group, says David Arakhamia, one of Ukraine’s negotiators.",
-     "src": [
-      1,
-      6
-     ]
-    },
-    {
-     "t": "The Kremlin says that it knows nothing about it.",
-     "src": [
-      1,
-      6
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "The night before"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "For some the calm came too late.",
-     "src": []
-    },
-    {
-     "t": "At least 20 people were killed on Wednesday in Russia’s last strikes before the pause, more than the 14 known by midday.",
-     "src": [
-      6
-     ]
-    },
-    {
-     "t": "Mr Zelensky counts 76 missiles and 240 drones in that attack.",
-     "src": [
-      4
-     ]
-    },
-    {
-     "t": "In Kyiv more than 2,000 blocks of flats had no heating on Christmas Eve, and repairs will take at least five days.",
-     "src": [
-      8
-     ]
-    },
-    {
-     "t": "The two sides also exchanged their dead: Ukraine received 251 bodies and Russia 22.",
-     "src": [
-      8
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What happens at 22:01"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "Unless something changes, the war resumes.",
-     "src": []
-    },
-    {
-     "t": "Two more pauses of 48 hours are agreed, from 30 December and from 5 January.",
+     "t": "Two more pauses of 48 hours are agreed, from 22:01 Rome time on 30 December and on 5 January.",
      "src": [
       9
      ]
     },
     {
-     "t": "Mr Zelensky wants to join them into one: “it would be even better not to return to war after these ceasefires,” he wrote.",
-     "src": [
-      2,
-      6
-     ]
-    },
-    {
-     "t": "The leaders of France, Germany, Italy, Poland, Britain and the EU support one truce until 8 January, and call it “a unique opportunity”.",
+     "t": "Mr Zelensky had asked for one truce without a break until 8 January, and the leaders of France, Germany, Italy, Poland, Britain and the EU backed him.",
      "src": [
       1,
       6
      ]
     },
     {
-     "t": "The Kremlin answered on Friday that nobody had sent it “any concrete proposals”.",
+     "t": "The Kremlin said on Friday that nobody had sent it “any concrete proposals”.",
      "src": [
       10
      ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The war also brushed against its neighbours.",
+     "src": []
     },
     {
-     "t": "Donald Trump wrote that the truce runs through Saturday; the agreed hours say Friday night.",
+     "t": "Finland suspects that a Russian military plane crossed its airspace off Porvoo on the evening of Christmas Day, says its defence minister, Antti Häkkänen.",
      "src": [
-      1,
-      9
+      12
+     ]
+    },
+    {
+     "t": "An object that the Finns shot down on Wednesday was “highly likely” a Russian cruise missile with explosives on board, and President Alexander Stubb sees “no reason to believe” that it was sent on purpose.",
+     "src": [
+      12
      ]
     }
    ]
@@ -281,7 +257,7 @@
   },
   {
    "id": "truce",
-   "text": "The first Christmas pause in Ukraine runs from {v}",
+   "text": "The first Christmas pause in Ukraine ran from {v}",
    "src": [
     9
    ],
@@ -289,10 +265,10 @@
   },
   {
    "id": "breaches",
-   "text": "Russia counted {v} Ukrainian breaches of the Christmas pause of 2026 by the morning of its last day, against 346 a day before",
+   "text": "Russia counted {v} Ukrainian breaches of the Christmas pause of 2026 by its last morning, and Ukraine 7,383 Russian ones in the two days",
    "src": [
-    6,
-    10
+    10,
+    12
    ],
    "v": "3,556"
   },
@@ -340,9 +316,9 @@
   {
    "name": "Vladimir Putin",
    "role": "President of Russia",
-   "wants": "Three separate pauses; the Kremlin says that it has no concrete proposal to extend the first",
-   "date": "2026-12-25",
-   "dateLabel": "Tonight, 22:01",
+   "wants": "Three separate pauses of 48 hours, and no longer one so far",
+   "date": "2026-12-30",
+   "dateLabel": "30 December, 22:01",
    "src": [
     8,
     10
@@ -352,8 +328,8 @@
    "name": "Volodymyr Zelensky",
    "role": "President of Ukraine",
    "wants": "One truce without a break until 8 January",
-   "date": "2026-12-25",
-   "dateLabel": "Tonight, 22:01",
+   "date": "2026-12-30",
+   "dateLabel": "30 December, 22:01",
    "src": [
     2,
     6
@@ -372,28 +348,28 @@
  ],
  "outlets": [
   {
-   "outlet": "AFP, on Yahoo News UK",
-   "title": "Ukraine and Russia report violations as Christmas truce nears end",
-   "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html",
-   "date": "2026-12-25"
+   "outlet": "Associated Press, on ABC News",
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "date": "2026-12-26"
   },
   {
-   "outlet": "AFP, in Arab News",
-   "title": "Russia accuses Ukraine of violating Christmas truce over 3,000 times",
-   "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
-   "date": "2026-12-25"
+   "outlet": "Meduza",
+   "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+   "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+   "date": "2026-12-26"
   },
   {
-   "outlet": "Reuters, in the Cyprus Mail",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "date": "2026-12-24"
+   "outlet": "Al Jazeera",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "date": "2026-12-26"
   },
   {
-   "outlet": "Reuters, on ABC News Australia",
-   "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-   "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-   "date": "2026-12-25"
+   "outlet": "NPR",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "date": "2026-12-26"
   }
  ],
  "roots": [
@@ -420,19 +396,19 @@
    ]
   },
   {
-   "date": "2026-12-24",
-   "text": "Each side accuses the other, and both say that the pause holds on the whole",
+   "date": "2026-12-25",
+   "text": "The Kremlin says that nobody has sent it a concrete proposal to extend it; at 22:01 the pause ends",
    "src": [
-    7,
-    8
+    9,
+    10
    ]
   },
   {
    "date": "2026-12-25",
-   "text": "Two people are killed in the Donetsk region, says its governor; the pause ends at 22:01 Rome time",
+   "text": "About an hour later ballistic missiles hit Kyiv",
    "src": [
-    9,
-    10
+    12,
+    13
    ]
   }
  ],
@@ -464,20 +440,22 @@
  },
  "asks": [
   {
-   "q": "Is the truce holding?",
+   "q": "Was the truce respected?",
    "a": [
     {
-     "t": "In the sky yes, along the front only in part.",
+     "t": "In the sky largely, along the front not.",
      "src": [
       10,
-      11
+      11,
+      12
      ]
     },
     {
-     "t": "Both presidents say that it holds on the whole.",
+     "t": "By Friday noon neither army had reported a large attack from the air, and each counts thousands of smaller breaches.",
      "src": [
-      6,
-      8
+      10,
+      11,
+      12
      ]
     }
    ]
@@ -513,23 +491,22 @@
  ],
  "simple": [
   {
-   "t": "Russia and Ukraine have stopped sending missiles for two days.",
+   "t": "For two days Russia and Ukraine sent no large waves of missiles.",
    "src": [
     10,
     11
    ]
   },
   {
-   "t": "Near the front there is still shooting, and two people died.",
+   "t": "When the two days were over, missiles fell on Kyiv again, and one person died.",
    "src": [
-    10
+    12
    ]
   },
   {
-   "t": "Tonight the two days are over, unless they agree to go on.",
+   "t": "On Wednesday night a new pause of two days should begin.",
    "src": [
-    9,
-    10
+    9
    ]
   }
  ],
@@ -557,28 +534,27 @@
  "question": "If two armies can stop their missiles for 48 hours, what exactly stops them from doing it for 49?",
  "scale": [
   {
-   "t": "The pause lasts 48 hours.",
+   "t": "Added together, the two counts come to almost 11,000 breaches in two days, or nearly four a minute.",
    "src": [
-    9
+    10,
+    12
    ]
-  },
-  {
-   "t": "By this evening the war will have lasted 1,765 days.",
-   "src": []
   }
  ],
  "money": null,
  "keywords": [
   "christmas truce",
   "ceasefire",
-  "sloviansk",
-  "kramatorsk",
+  "kyiv",
+  "klitschko",
+  "desnianskyi",
+  "darnytsia",
+  "zaporizhzhia",
   "zelensky",
   "putin",
-  "eucom",
-  "arakhamia",
-  "peskov",
-  "kyiv",
+  "finland",
+  "porvoo",
+  "stubb",
   "ukraine",
   "russia"
  ],
@@ -632,14 +608,6 @@
    "official": false
   },
   {
-   "n": 7,
-   "outlet": "Reuters, on ABC News Australia",
-   "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-   "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-   "date": "2026-12-25",
-   "official": false
-  },
-  {
    "n": 8,
    "outlet": "AFP, in The Standard",
    "title": "Ukraine and Russia say Christmas truce holds despite violations",
@@ -670,12 +638,28 @@
    "url": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
    "date": "2026-12-25",
    "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "Associated Press, on ABC News",
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 13,
+   "outlet": "Meduza",
+   "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+   "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+   "date": "2026-12-26",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-25T11:11:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
  "readMinutes": 2,
  "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
 }

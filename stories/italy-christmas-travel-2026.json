@@ -1,0 +1,501 @@
+{
+ "id": "italy-christmas-travel-2026",
+ "kicker": "Holidays",
+ "altitude": "country",
+ "topic": "trade",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "travel"
+ },
+ "place": {
+  "name": "Rome",
+  "country": "IT",
+  "lat": 41.9,
+  "lng": 12.48,
+  "tz": "Europe/Rome"
+ },
+ "headline": "19m Italians travel for the holidays, and nearly two in five cut the budget",
+ "dek": "Almost as many people leave as a year ago, for almost the same €16.2bn, while prices have risen by 5.4%. Six in ten Christmas travellers sleep at the home of relatives or friends.",
+ "certainty": {
+  "level": "clear",
+  "label": "One survey, the same as last year’s; it is an estimate made before the holidays",
+  "confirmedBy": [
+   "Federalberghi",
+   "Tecnè"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How many people were asked: the reports do not say.",
+   "What travellers really spend. The survey records plans."
+  ],
+  "settledBy": "Istat’s figures on tourism for the winter, months from now."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This is what others spend, not a price that went up. A trip only for New Year costs €679 a head on average, and €582 for those who stay in Italy."
+ },
+ "gist": [
+  {
+   "t": "About 19m Italians travel over these holidays, against 19.3m a year ago, says the yearly survey for the hoteliers’ association.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "They plan to spend €16.2bn, against €16.3bn, in a year in which prices rose by 5.4%.",
+   "src": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "t": "Of those who leave for New Year 40% have cut what they spend; at Christmas it is 37.3%.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The crowd at the motorway tolls is almost as big as last year, and the wallet is thinner.",
+     "src": []
+    },
+    {
+     "t": "Some 19m Italians travel over the holidays, almost a third of the country.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "A year ago the same survey, made by Tecnè for the hoteliers of Federalberghi, counted 19.3m.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "They plan to spend €16.2bn, against €16.3bn.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Prices rose by 5.4% in the year to November, so nearly the same money buys a smaller holiday.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "People save where they can.",
+     "src": []
+    },
+    {
+     "t": "Of those who travel at Christmas 37.3% have cut what they spend, and 40% of those who leave for New Year.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "At Christmas 17.5% go less far and 14% stay away for fewer days.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Bernabò Bocca, who chairs the association, calls the rising cost of living the “sworn enemy” of his trade.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The cheapest bed belongs to an aunt"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "At Christmas 61.7% of travellers sleep at the home of relatives or friends, and 8.3% in a hotel or resort.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "At New Year the hotels do better, with 27.5%.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Nine in ten stay in Italy, as they did last year.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "A trip only for Christmas costs €546 a head on average, and one only for New Year €679.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Those who go abroad for New Year pay €1,388, more than twice the €582 of those who stay.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A long holiday, over at least two of the feasts, costs €1,494, against €1,482 last year.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The two thirds who stay"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Most of the country is not in this count.",
+     "src": []
+    },
+    {
+     "t": "Of those who gave up a trip at Christmas 34.3% say that they lack the money, and at New Year 38.3%.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A hotelier reads that as a lost customer.",
+     "src": []
+    },
+    {
+     "t": "Energy on the free market cost 30.6% more in November than a year earlier.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Some of the missing trips may have gone into the heating.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "travellers",
+   "text": "About {v} Italians planned to travel over the holidays of 2026, against 19.3 million a year before",
+   "src": [
+    1,
+    3
+   ],
+   "v": "19 million"
+  },
+  {
+   "id": "turnover",
+   "text": "Italians planned to spend {v} on their trips over the holidays of 2026, against €16.3bn a year before",
+   "src": [
+    1,
+    3
+   ],
+   "v": "€16.2bn"
+  },
+  {
+   "id": "cuts",
+   "text": "{v} of the Italians who travel for New Year 2027 have cut what they spend",
+   "src": [
+    2
+   ],
+   "v": "40%"
+  },
+  {
+   "id": "relatives",
+   "text": "{v} of the Italians who travelled at Christmas 2026 slept at the home of relatives or friends, and 8.3% in a hotel",
+   "src": [
+    1
+   ],
+   "v": "61.7%"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "Almost a third of Italians travel over these holidays, and nine in ten of them stay in Italy.",
+   "src": [
+    1,
+    5
+   ]
+  },
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Bernabò Bocca",
+   "role": "Chairs Federalberghi, the hoteliers’ association",
+   "wants": "Guests who spend: he calls the cost of living the “sworn enemy” of his trade",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "European Central Bank",
+   "role": "Sets interest rates for the euro",
+   "wants": "Inflation back at 2%",
+   "date": "2027-02-04",
+   "dateLabel": "4 February",
+   "src": [
+    6
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "SoldiOnline",
+   "title": "Vacanze di fine anno: 19 milioni in viaggio e 16,2 miliardi di spesa",
+   "url": "https://www.soldionline.it/notizie/economia-politica/vacanze-di-fine-anno-19-milioni-in-viaggio-e-162-miliardi-di-spesa",
+   "date": "2026-12-18"
+  },
+  {
+   "outlet": "Help Consumatori",
+   "title": "Natale e Capodanno, Federalberghi: 19 milioni in viaggio per tutto il periodo delle feste",
+   "url": "https://www.helpconsumatori.it/natale-e-capodanno-federalberghi-19-milioni-in-viaggio-per-tutto-il-periodo-delle-feste/",
+   "date": "2026-12-18"
+  },
+  {
+   "outlet": "Italia Oggi",
+   "title": "Vacanze di Natale e Capodanno, 19 milioni di italiani in viaggio ma il carovita pesa sui budget",
+   "url": "https://www.italiaoggi.it/economia-e-politica/vacanze-di-natale-e-capodanno-19-milioni-di-italiani-in-viaggio-ma-il-carovita-pesa-sui-budget-hn55poyg",
+   "date": "2026-12-18"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-12-17",
+   "text": "Last year’s survey: 19.3m travellers and €16.3bn",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Istat’s final figures: prices rose by 5.4% in the year to November",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "This year’s survey: 19m travellers and €16.2bn",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "When is it cheaper to go?",
+   "a": [
+    {
+     "t": "At Christmas, by these averages: €546 a head against €679 at New Year.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The main reason is the bed, which is often a relative’s.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Where do they go?",
+   "a": [
+    {
+     "t": "At New Year 33.5% of those who stay in Italy choose the mountains and 27.3% the cities of art.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Abroad 85.1% choose a European capital.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Many Italians go away for the holidays, almost as many as last year.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "Things cost more now, so many of them spend less on the trip.",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "t": "Most of them sleep at the home of relatives or friends.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "When the budget shrinks, what is the last thing a family gives up: the distance, the days or the company?",
+ "scale": [
+  {
+   "t": "The trips are worth €16.2bn, about €850 for each traveller.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Mountain resorts",
+    "how": "At New Year they take 33.5% of the travellers who stay in Italy, more than the cities of art.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "Hotels",
+    "how": "At Christmas they see 8.3% of the travellers; relatives and friends host 61.7%.",
+    "src": [
+     1
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "leisure-class",
+    "why": "Why a holiday is also something to be seen with, by the economist who gave us conspicuous consumption."
+   }
+  ],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "federalberghi",
+  "christmas travel",
+  "new year travel",
+  "capodanno",
+  "vacanze di natale",
+  "hotels",
+  "tourism",
+  "bocca",
+  "cost of living",
+  "holidays",
+  "italy"
+ ],
+ "wiki": "Tourism_in_Italy",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "SoldiOnline, on the survey by Tecnè for Federalberghi",
+   "title": "Vacanze di fine anno: 19 milioni in viaggio e 16,2 miliardi di spesa",
+   "url": "https://www.soldionline.it/notizie/economia-politica/vacanze-di-fine-anno-19-milioni-in-viaggio-e-162-miliardi-di-spesa",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Help Consumatori, on the same survey",
+   "title": "Natale e Capodanno, Federalberghi: 19 milioni in viaggio per tutto il periodo delle feste",
+   "url": "https://www.helpconsumatori.it/natale-e-capodanno-federalberghi-19-milioni-in-viaggio-per-tutto-il-periodo-delle-feste/",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "ANSA, in L’Adige",
+   "title": "Tra Natale e la Befana 19,3 milioni di italiani in viaggio",
+   "url": "https://www.ladige.it/attualita/tra-natale-e-la-befana-19-3-milioni-di-italiani-in-viaggio-ijxtcrnm",
+   "date": "2025-12-17",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Istat",
+   "title": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "date": "2026-12-16",
+   "official": true
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia, on Istat’s figures",
+   "title": "Regions of Italy",
+   "url": "https://en.wikipedia.org/wiki/Regions_of_Italy",
+   "date": "2026-01-01",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "European Central Bank",
+   "title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "date": "2026-12-17",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "readMinutes": 1,
+ "path": "stories/italy-christmas-travel-2026.json"
+}

@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "The first of three holiday pauses between Russia and Ukraine ends tonight, 25 December, at 22:01 Rome time, and the Kremlin says that it has no concrete proposal to extend it. The sky has been quiet for two nights and the front has not, while a deal to end the war stays far off.",
+ "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv. Two more pauses of 48 hours are agreed, from 30 December and from 5 January, while a deal to end the war stays far off.",
  "places": [
   {
    "name": "Kyiv",
@@ -34,7 +34,7 @@
  ],
  "whatWeKnow": [
   {
-   "text": "The first pause of 48 hours began on 23 December at 22:01 Rome time and ends tonight, 25 December, at 22:01. Two more begin at the same hour on 30 December and 5 January.",
+   "text": "The first pause of 48 hours ended on 25 December at 22:01 Rome time. Two more begin at the same hour on 30 December and 5 January.",
    "confirmed": true,
    "source": {
     "outlet": "Anadolu",
@@ -42,19 +42,19 @@
    }
   },
   {
-   "text": "Neither side reports a large attack with missiles or drones since the pause began. Both presidents say that it holds on the whole.",
+   "text": "About an hour after the pause ended ballistic missiles hit Kyiv. One person was killed and 13 were taken to hospital, say the emergency services.",
    "confirmed": true,
    "source": {
-    "outlet": "AFP, on Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
+    "outlet": "Associated Press, on ABC News",
+    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
    }
   },
   {
-   "text": "Russia counts 3,556 Ukrainian breaches by Friday morning, against 346 a day before. Ukraine counted more than 100 Russian ones on Thursday. We have found no independent check of either count.",
+   "text": "Ukraine counts 7,383 Russian breaches on 24 and 25 December, and Russia counted 3,556 Ukrainian ones by Friday morning. We have found no independent check of either count.",
    "confirmed": false,
    "source": {
-    "outlet": "AFP, on Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
+    "outlet": "Associated Press, on ABC News",
+    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
    }
   },
   {
@@ -147,6 +147,30 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-25T22:00:00Z",
+   "text": "About an hour after the end of the pause ballistic missiles hit Kyiv. One person is killed and 13 are taken to hospital.",
+   "source": {
+    "outlet": "Associated Press, on ABC News",
+    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+   }
+  },
+  {
+   "time": "2026-12-25T21:01:00Z",
+   "text": "The first pause ends.",
+   "source": {
+    "outlet": "Meduza",
+    "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+   }
+  },
+  {
+   "time": "2026-12-25",
+   "text": "Finland suspects that a Russian military plane crossed its airspace off Porvoo in the evening. An object that it shot down on Wednesday was “highly likely” a Russian cruise missile.",
+   "source": {
+    "outlet": "Associated Press, on ABC News",
+    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+   }
+  },
   {
    "time": "2026-12-25",
    "text": "The Kremlin says that it has not received “any concrete proposals” to extend the pause.",
@@ -442,10 +466,10 @@
  "sides": [
   {
    "name": "Russia",
-   "says": "Ukraine has broken the pause thousands of times. No decision has been taken beyond three short ones, and nobody has sent a concrete proposal.",
+   "says": "The strikes on Kyiv hit a heat and power plant because it serves Ukraine’s army. By its own count Ukraine broke the Christmas pause thousands of times.",
    "source": {
-    "outlet": "AFP, on Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html"
+    "outlet": "Meduza",
+    "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
    }
   },
   {
@@ -492,5 +516,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-25T11:11:00Z"
+ "updatedAt": "2026-12-26T11:19:00Z"
 }

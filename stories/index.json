@@ -1,6 +1,150 @@
 {
- "updatedAt": "2026-12-25T11:11:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
  "stories": [
+  {
+   "id": "italy-christmas-travel-2026",
+   "kicker": "Holidays",
+   "headline": "19m Italians travel for the holidays, and nearly two in five cut the budget",
+   "dek": "Almost as many people leave as a year ago, for almost the same €16.2bn, while prices have risen by 5.4%. Six in ten Christmas travellers sleep at the home of relatives or friends.",
+   "altitude": "country",
+   "topic": "trade",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "One survey, the same as last year’s; it is an estimate made before the holidays",
+    "unknown": [
+     "How many people were asked: the reports do not say."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-26T11:19:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "federalberghi",
+    "christmas travel",
+    "new year travel",
+    "capodanno",
+    "vacanze di natale",
+    "hotels",
+    "tourism",
+    "bocca",
+    "cost of living",
+    "holidays",
+    "italy"
+   ],
+   "path": "stories/italy-christmas-travel-2026.json"
+  },
+  {
+   "id": "cuba-us-warship-december-2026",
+   "kicker": "Cuba",
+   "headline": "An American warship sails 12 km off Cuba, whose economy is shrinking by 12%",
+   "dek": "Passengers on a cruise ship filmed it on Christmas Eve. Washington has not said what it was doing there, a year after the campaign that began with oil and ended with soldiers in Venezuela.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "CU",
+    "US"
+   ],
+   "place": {
+    "name": "Playa Covarrubias, Cuba",
+    "country": "CU",
+    "lat": 21.4,
+    "lng": -76.9,
+    "tz": "America/Havana"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The ship is identified; its purpose is not",
+    "unknown": [
+     "What the ship was doing there: the American command has not answered."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-26T11:19:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "cuba",
+    "havana",
+    "hershel woody williams",
+    "playa covarrubias",
+    "diaz canel",
+    "díaz canel",
+    "guantanamo",
+    "oil blockade",
+    "rubio",
+    "caribbean",
+    "trump"
+   ],
+   "path": "stories/cuba-us-warship-december-2026.json"
+  },
+  {
+   "id": "northern-cyprus-coalition-reunification-2026",
+   "kicker": "Cyprus",
+   "headline": "Northern Cyprus gets a government that wants one island, not two states",
+   "dek": "Two parties of the left agreed on Christmas Day to govern the part of Cyprus that only Turkey recognises. For the first time since 2019 its president and its prime minister want the same thing.",
+   "altitude": "europe",
+   "topic": "politics",
+   "countries": [
+    "CY",
+    "TR"
+   ],
+   "place": {
+    "name": "Nicosia",
+    "country": "CY",
+    "lat": 35.18,
+    "lng": 33.36,
+    "tz": "Asia/Nicosia"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The agreement is announced; the vote of confidence comes on 9 January",
+    "unknown": [
+     "How far Turkey will let it go."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-26T11:19:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "cyprus",
+    "northern cyprus",
+    "nicosia",
+    "incirli",
+    "usar incirli",
+    "erhurman",
+    "erhürman",
+    "christodoulides",
+    "crans montana",
+    "annan plan",
+    "turkey",
+    "guterres"
+   ],
+   "path": "stories/northern-cyprus-coalition-reunification-2026.json"
+  },
   {
    "id": "kinshasa-floods-december-2026",
    "kicker": "DR Congo",
@@ -210,8 +354,8 @@
   {
    "id": "pope-leo-christmas-truce-2026",
    "kicker": "The Vatican",
-   "headline": "The Pope welcomes a truce in Ukraine, and asks for more than a pause",
-   "dek": "Leo XIV celebrated his second Christmas night as pope before about 10,000 people. At noon today he speaks to the city and the world, ten hours before the pause runs out.",
+   "headline": "This Christmas the Pope names three wars: Ukraine, Gaza and Sudan",
+   "dek": "A year ago his message went round 16 countries and territories. This time Leo XIV spoke of children in the dark, cold or hungry, and of the force of law against the law of force.",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -226,9 +370,9 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "His words are public, and the homily is published in full",
+    "label": "His words are public; the count of countries is ours",
     "unknown": [
-     "Which wars and countries he will name at noon."
+     "Why the list was so much shorter than a year ago: we have found no explanation by the Vatican."
     ]
    },
    "price": {
@@ -236,7 +380,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-25T05:00:00Z",
-   "updatedAt": "2026-12-25T05:00:00Z",
+   "updatedAt": "2026-12-26T11:19:00Z",
    "readMinutes": 1,
    "room": null,
    "keywords": [
@@ -245,10 +389,12 @@
     "leone xiv",
     "papa leone",
     "st peter",
-    "christmas mass",
+    "christmas message",
     "vatican",
     "pope",
-    "angelus",
+    "gaza",
+    "sudan",
+    "ukraine",
     "truce"
    ],
    "path": "stories/pope-leo-christmas-truce-2026.json"
@@ -1032,8 +1178,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "The truce in Ukraine ends tonight at 22:01, and nobody has extended it",
-   "dek": "The sky stayed quiet for a second night. On the ground two people were killed in the Donetsk region, says its governor, and Moscow counts ten times as many breaches as a day ago.",
+   "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
+   "dek": "One person was killed and 13 are in hospital in the capital. Each army now counts thousands of breaches by the other in 48 hours, and the next pause begins on Wednesday night.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -1041,17 +1187,17 @@
     "RU"
    ],
    "place": {
-    "name": "Kramatorsk",
+    "name": "Desnianskyi district, Kyiv",
     "country": "UA",
-    "lat": 48.74,
-    "lng": 37.56,
+    "lat": 50.52,
+    "lng": 30.6,
     "tz": "Europe/Kyiv"
    },
    "certainty": {
-    "level": "disputed",
-    "label": "Both say it holds on the whole; each blames the other for the breaches",
+    "level": "partly",
+    "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
     "unknown": [
-     "How many people have been killed since the pause began."
+     "How many missiles were fired: Ukraine’s air force has given a figure only for drones."
     ]
    },
    "price": {
@@ -1059,20 +1205,22 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-25T11:11:00Z",
+   "updatedAt": "2026-12-26T11:19:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
     "christmas truce",
     "ceasefire",
-    "sloviansk",
-    "kramatorsk",
+    "kyiv",
+    "klitschko",
+    "desnianskyi",
+    "darnytsia",
+    "zaporizhzhia",
     "zelensky",
     "putin",
-    "eucom",
-    "arakhamia",
-    "peskov",
-    "kyiv",
+    "finland",
+    "porvoo",
+    "stubb",
     "ukraine",
     "russia"
    ],
@@ -1081,8 +1229,8 @@
   {
    "id": "us-chip-export-law-nvidia",
    "kicker": "America and chips",
-   "headline": "Congress votes 331 to 0 to lock the best chips away from China",
-   "dek": "The bill turns the limits on Nvidia’s top chips into law and leans on allies to stop selling China the machines that make them. Donald Trump has not said whether he will sign.",
+   "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
+   "dek": "Congress voted without a single no to keep the best chips from China. Beijing promises “countermeasures”, and it makes 94% of the strongest magnets in the world, for cars, wind turbines and weapons.",
    "altitude": "world",
    "topic": "trade",
    "countries": [
@@ -1099,10 +1247,10 @@
     "tz": "America/New_York"
    },
    "certainty": {
-    "level": "clear",
-    "label": "Both votes are recorded; the signature is open",
+    "level": "partly",
+    "label": "The votes are recorded and the promise is public; the signature is not there yet",
     "unknown": [
-     "Whether Donald Trump will sign, veto or wait."
+     "Whether Donald Trump has signed: we have found no announcement by midday on 26 December."
     ]
    },
    "price": {
@@ -1110,20 +1258,23 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-22T05:18:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-26T11:19:00Z",
+   "readMinutes": 2,
    "room": null,
    "keywords": [
     "nvidia",
     "asml",
     "chip export",
     "export control",
-    "megaspeed",
+    "rare earths",
+    "magnets",
+    "yttrium",
+    "dysprosium",
     "match act",
-    "jensen huang",
     "jetten",
     "semiconductor",
-    "chips"
+    "chips",
+    "china"
    ],
    "path": "stories/us-chip-export-law-nvidia.json"
   },

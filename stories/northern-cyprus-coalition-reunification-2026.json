@@ -1,0 +1,535 @@
+{
+ "id": "northern-cyprus-coalition-reunification-2026",
+ "kicker": "Cyprus",
+ "altitude": "europe",
+ "topic": "politics",
+ "countries": [
+  "CY",
+  "TR"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "european-union"
+ },
+ "place": {
+  "name": "Nicosia",
+  "country": "CY",
+  "lat": 35.18,
+  "lng": 33.36,
+  "tz": "Asia/Nicosia"
+ },
+ "headline": "Northern Cyprus gets a government that wants one island, not two states",
+ "dek": "Two parties of the left agreed on Christmas Day to govern the part of Cyprus that only Turkey recognises. For the first time since 2019 its president and its prime minister want the same thing.",
+ "certainty": {
+  "level": "clear",
+  "label": "The agreement is announced; the vote of confidence comes on 9 January",
+  "confirmedBy": [
+   "AFP",
+   "GreekReporter",
+   "Al Jazeera"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How far Turkey will let it go.",
+   "Whether formal talks with the Greek Cypriots will start again, and when."
+  ],
+  "settledBy": "The confidence vote on 9 January, and then a date for talks."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no effect on household prices. The story is here because a member of the European Union has been divided for 52 years, and has a new reason to talk."
+ },
+ "gist": [
+  {
+   "t": "Two parties that want to reunite Cyprus agreed on Christmas Day to govern its Turkish Cypriot north together, with 28 seats of 50.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Sıla Usar İncirli is to become prime minister in place of Ünal Üstel, whose government wants two separate states.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "For the first time since 2019 the north has a president and a prime minister who both want a federation.",
+   "src": [
+    2,
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Few governments are announced on Christmas Day.",
+     "src": []
+    },
+    {
+     "t": "This one is for the northern third of an island that has been divided since 1974, and only Turkey recognises it as a state.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "In the early election of 6 December the Republican Turkish Party won 25 seats of 50, one short of a majority.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Its smaller partner, the TDP, adds three.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "The nationalists of the National Unity Party, who governed until now, won 18.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Both partners want a federation, in which two communities would share one country.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The outgoing government wanted two states.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Tufan Erhürman, the president since October 2025, thinks like the new coalition; Ersin Tatar, whom he beat, did not.",
+     "src": [
+      2,
+      6
+     ]
+    },
+    {
+     "t": "The last time that the two offices agreed on this was in 2019.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ankara is in the room"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Goodwill on one side of the line has never been enough.",
+     "src": []
+    },
+    {
+     "t": "Before she had a coalition, Mrs İncirli went to Ankara and reached an understanding with Cevdet Yılmaz, Turkey’s vice president.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Mr Erhürman says that steps on Cyprus are taken in close consultation with Turkey.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On 10 December he met Nikos Christodoulides, the president of the Republic of Cyprus, in New York with António Guterres, the head of the United Nations; the UN then announced more crossing points between the two halves.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "That is a modest result, and more than most years have brought.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Twenty years of almost"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The nearest miss was on 24 April 2004.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The plan of Kofi Annan, then head of the UN, went to a vote on both sides of the line.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "About 65% of Turkish Cypriots said yes, and 76% of Greek Cypriots said no.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "A week later, on 1 May, the Republic of Cyprus joined the European Union without a settlement.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The last full round of talks collapsed at Crans Montana, in Switzerland, in July 2017.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The new cabinet goes to the president on 29 December, and the vote of confidence is due on 9 January.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "seats",
+   "text": "The two parties that want a federation hold {v} in the parliament of northern Cyprus after the election of 6 December 2026",
+   "src": [
+    2
+   ],
+   "v": "28 seats of 50"
+  },
+  {
+   "id": "vote2004",
+   "text": "In 2004 {v} of Greek Cypriots voted against the UN’s plan to reunite the island, and about 65% of Turkish Cypriots for it",
+   "src": [
+    4
+   ],
+   "v": "76%"
+  },
+  {
+   "id": "confidence",
+   "text": "The new government of northern Cyprus faces its vote of confidence on {v}",
+   "src": [
+    2
+   ],
+   "v": "9 January 2027"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "UN peacekeepers have been on the island since 1964, and UN plans to reunite it have come and gone for decades.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  "europe": {
+   "text": "Cyprus joined the EU in 2004 without a settlement, so the Union has a ceasefire line inside it.",
+   "src": [
+    4
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Sıla Usar İncirli",
+   "role": "To be prime minister in the north",
+   "wants": "A federation, and a cabinet by Tuesday",
+   "date": "2026-12-29",
+   "dateLabel": "29 December",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Tufan Erhürman",
+   "role": "President in the north since October 2025",
+   "wants": "A federation, step by step with Ankara",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Nikos Christodoulides",
+   "role": "President of the Republic of Cyprus",
+   "wants": "Met Mr Erhürman and the head of the UN in New York on 10 December; more crossing points are to open",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Turkey’s government",
+   "role": "The only one that recognises the north",
+   "wants": "Expects to be consulted on every step; its vice president received Mrs İncirli before the coalition existed",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "AFP, on Euronews",
+   "title": "Pro-reunification parties agree to form new ‘government’ in northern Cyprus",
+   "url": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "GreekReporter",
+   "title": "Pro-Reunification Parties Agree to Form Government in Turkish-Occupied Cyprus",
+   "url": "https://greekreporter.com/2026/12/26/cyprus-reunification-coalition/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+   "date": "2026-12-25"
+  }
+ ],
+ "roots": [
+  {
+   "date": "1974-07-20",
+   "text": "Turkey invades after a coup by supporters of union with Greece, and the island is divided",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2004-04-24",
+   "text": "A plan to reunite it is accepted in the north and rejected in the south",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2017-07-07",
+   "text": "The talks at Crans Montana collapse",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "date": "2025-10-19",
+   "text": "Tufan Erhürman, who wants a federation, is elected president in the north",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "text": "The early election gives the two parties 28 seats of 50",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "April 2004",
+  "title": "The plan that half the island wanted",
+  "text": [
+   {
+    "t": "The United Nations put one plan to two votes on the same day.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "t": "About 65% of Turkish Cypriots accepted it, and 76% of Greek Cypriots refused.",
+    "src": [
+     4
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The plan was dead.",
+    "src": [
+     4
+    ]
+   },
+   {
+    "t": "The Republic of Cyprus joined the European Union a week later, without a settlement.",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is this a country?",
+   "a": [
+    {
+     "t": "Only Turkey recognises it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "For the other members of the UN it is part of the Republic of Cyprus, which is in the EU.",
+     "src": [
+      1,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What is the difference between a federation and two states?",
+   "a": [
+    {
+     "t": "In a federation the two communities each run their own zone and share one country.",
+     "src": []
+    },
+    {
+     "t": "With two states the division would become a border for good.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "What happens next?",
+   "a": [
+    {
+     "t": "The cabinet goes to the president on 29 December, the programme is read on 4 January and the vote of confidence is on 9 January.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Cyprus is an island cut in two.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "In the northern part the new leaders would like to join the two halves together again.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "They cannot decide it alone.",
+   "src": []
+  }
+ ],
+ "question": "When a neighbour finally wants the same thing as you, what do you do first: test it or trust it?",
+ "scale": null,
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "cyprus",
+  "northern cyprus",
+  "nicosia",
+  "incirli",
+  "usar incirli",
+  "erhurman",
+  "erhürman",
+  "christodoulides",
+  "crans montana",
+  "annan plan",
+  "turkey",
+  "guterres"
+ ],
+ "wiki": "Cyprus_problem",
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "AFP, on Euronews",
+   "title": "Pro-reunification parties agree to form new ‘government’ in northern Cyprus",
+   "url": "https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "GreekReporter",
+   "title": "Pro-Reunification Parties Agree to Form Government in Turkish-Occupied Cyprus",
+   "url": "https://greekreporter.com/2026/12/26/cyprus-reunification-coalition/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Al Jazeera, headline and summary in its feed",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Politis",
+   "title": "Cyprus Problem: 52 Years of Solution Proposals",
+   "url": "https://en.politis.com.cy/in-depth/1022013/cyprus-problem-52-years-of-solution-proposals",
+   "date": "2026-07-27",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Wikipedia",
+   "title": "Cyprus problem",
+   "url": "https://en.wikipedia.org/wiki/Cyprus_problem",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "2025 Northern Cypriot presidential election",
+   "url": "https://en.wikipedia.org/wiki/2025_Northern_Cypriot_presidential_election",
+   "date": "2026-11-02",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "readMinutes": 1,
+ "path": "stories/northern-cyprus-coalition-reunification-2026.json"
+}

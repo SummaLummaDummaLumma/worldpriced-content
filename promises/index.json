@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T11:11:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
@@ -26,10 +26,11 @@
    "judge": "What both armies and the towns along the front report on 27 December.",
    "progress": null,
    "latest": {
-    "date": "2026-12-25",
-    "text": "The sky stayed quiet for two nights. Two people were killed in the Donetsk region, says its governor, and Russia counts 3,556 breaches by Ukraine.",
+    "date": "2026-12-26",
+    "text": "The pause ended on time, on Friday at 22:01 Rome time, and about an hour later missiles hit Kyiv. Ukraine counts 7,383 Russian breaches, Russia 3,556 Ukrainian ones.",
     "src": [
-     6
+     6,
+     7
     ]
    },
    "storyId": "ukraine-christmas-truce-crimea-bridge",
@@ -56,6 +57,14 @@
      "title": "Ukraine and Russia report violations as Christmas truce nears end",
      "url": "https://uk.news.yahoo.com/ukraine-russia-report-violations-christmas-104642721.html",
      "date": "2026-12-25",
+     "official": false
+    },
+    {
+     "n": 7,
+     "outlet": "Associated Press, on ABC News",
+     "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+     "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+     "date": "2026-12-26",
      "official": false
     }
    ]

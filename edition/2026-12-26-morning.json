@@ -1,0 +1,109 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "italy-christmas-travel-2026",
+   "ukraine-christmas-truce-crimea-bridge",
+   "us-chip-export-law-nvidia",
+   "cuba-us-warship-december-2026"
+  ],
+  "country": [
+   "italy-christmas-travel-2026"
+  ],
+  "europe": [
+   "ukraine-christmas-truce-crimea-bridge",
+   "northern-cyprus-coalition-reunification-2026"
+  ],
+  "world": [
+   "cuba-us-warship-december-2026",
+   "us-chip-export-law-nvidia",
+   "pope-leo-christmas-truce-2026"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "The quiet over Kyiv lasted 48 hours, and about one more. Off Cuba an American warship has been seen, and Washington does not say why. At home 19m Italians are on the move, many with a smaller budget."
+ },
+ "ahead": [
+  {
+   "at": null,
+   "label": "Today",
+   "text": "Premier League on Boxing Day in England. In Davos the Spengler Cup begins, an old tournament of ice hockey clubs.",
+   "storyId": null
+  },
+  {
+   "at": null,
+   "label": "Monday",
+   "text": "Oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  },
+  {
+   "at": null,
+   "label": "Tuesday",
+   "text": "The new cabinet of northern Cyprus goes to its president.",
+   "storyId": "northern-cyprus-coalition-reunification-2026"
+  },
+  {
+   "at": "2026-12-30T21:01:00Z",
+   "label": "Wednesday, 22:01",
+   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  }
+ ],
+ "longread": "2026-12-25-wealth-tax-receipts",
+ "better": {
+  "text": "Tripoli’s international airport is open again, after 12 years. One terminal is ready, and work on a second is about to begin.",
+  "asOf": "2026-12-25",
+  "source": {
+   "title": "Al Jazeera: Libya reopens Tripoli international airport after 12 years of closure",
+   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+  }
+ },
+ "table": {
+  "question": "Is it better to go away for two days every year, or for two weeks every five?",
+  "storyId": "italy-christmas-travel-2026"
+ },
+ "chair": "ecb-2011-11-03",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. Drones hit three tankers south of Basra on Wednesday, and the oil ministry says that exports go on.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Global Oil Shock, 24 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-26",
+ "id": "2026-12-26-morning",
+ "publishedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T11:19:00Z",
+ "stories": [
+  "italy-christmas-travel-2026",
+  "ukraine-christmas-truce-crimea-bridge",
+  "us-chip-export-law-nvidia",
+  "cuba-us-warship-december-2026",
+  "northern-cyprus-coalition-reunification-2026",
+  "pope-leo-christmas-truce-2026"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-26T17:30:00Z"
+ },
+ "game": "games/2026-12-26.json"
+}
