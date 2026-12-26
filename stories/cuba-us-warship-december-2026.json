@@ -20,22 +20,23 @@
   "lng": -76.9,
   "tz": "America/Havana"
  },
- "headline": "An American warship sails 12 km off Cuba, whose economy is shrinking by 12%",
- "dek": "Passengers on a cruise ship filmed it on Christmas Eve. Washington has not said what it was doing there, a year after the campaign that began with oil and ended with soldiers in Venezuela.",
+ "headline": "Trump is to decide on force against Cuba in the “next couple of weeks”",
+ "dek": "He wants to know whether the island is making weapons. An American warship has been filmed 12 km from its coast, hundreds of soldiers are on their way to Guantánamo, and China tells Washington to stop its threats.",
  "certainty": {
   "level": "partly",
-  "label": "The ship is identified; its purpose is not",
+  "label": "He has said when he will decide, not what",
   "confirmedBy": [
    "Reuters",
-   "AFP"
+   "The Hawk",
+   "The Express Gazette"
   ],
   "disputedBy": [],
   "unknown": [
-   "What the ship was doing there: the American command has not answered.",
-   "Whether Donald Trump has decided anything.",
+   "Whether Cuba is making such weapons at all: Mr Trump says that he does not know.",
+   "What the warship was doing there: the American command has not answered.",
    "Whether Cuba’s leaders were really told to leave, as The New York Times reported."
   ],
-  "settledBy": "A statement from Washington, or the next move."
+  "settledBy": "A decision from Washington, by about the middle of January if he keeps to his own words."
  },
  "price": {
   "impact": null,
@@ -44,22 +45,23 @@
  },
  "gist": [
   {
-   "t": "The passengers of a cruise ship filmed an American warship about 12 kilometres off the coast of Cuba on Christmas Eve, and Reuters has identified it.",
+   "t": "Donald Trump says that he will decide in the “next couple of weeks” whether military action against Cuba is necessary.",
    "src": [
-    1
+    7,
+    8
+   ]
+  },
+  {
+   "t": "An American warship was filmed about 12 kilometres from the island’s coast on Christmas Eve, and hundreds of soldiers, most of them Marines, are going to the American base at Guantánamo.",
+   "src": [
+    1,
+    7
    ]
   },
   {
    "t": "Cuba’s government expects the economy to shrink by 12% this year, more than in the pandemic, after America cut off its oil.",
    "src": [
     2
-   ]
-  },
-  {
-   "t": "Donald Trump does not rule out a change of regime in Havana, and has not said what he will do.",
-   "src": [
-    2,
-    5
    ]
   }
  ],
@@ -68,31 +70,59 @@
    "type": "p",
    "s": [
     {
-     "t": "The first to see it were tourists.",
+     "t": "Cuba now has something like a date.",
      "src": []
     },
     {
-     "t": "On 24 December passengers of the cruise ship Volendam filmed an American warship, with helicopters on its deck, about 12 kilometres from the beach of Playa Covarrubias.",
+     "t": "At his estate in Florida Donald Trump told reporters that he would decide in the “next couple of weeks” whether military action against the island is necessary.",
+     "src": [
+      7,
+      8
+     ]
+    },
+    {
+     "t": "Cuba, he says, cannot have offensive weapons that threaten America.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "“We don’t know if they are making weapons or anything, but we’ll figure it out,” he told NBC on Thursday.",
+     "src": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A ship, an exercise, a garrison"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On 21 December American forces trained at sea near Guantánamo, their base on Cuban soil; the command for the region spoke of practice in stopping ships, recovering people and evacuating the wounded.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "On Christmas Eve passengers of the cruise ship Volendam filmed a warship, with helicopters on its deck, about 12 kilometres from the beach of Playa Covarrubias.",
      "src": [
       1
      ]
     },
     {
-     "t": "Reuters recognised the USS Hershel “Woody” Williams by its stern and its deck.",
+     "t": "Reuters recognised the USS Hershel “Woody” Williams; Washington has not said what it was doing there.",
      "src": [
       1
      ]
     },
     {
-     "t": "The American command for the region did not say what it was doing there, and Cuba’s embassy in Washington did not answer either.",
+     "t": "Hundreds of soldiers, most of them Marines, are being sent to the base.",
      "src": [
-      1
-     ]
-    },
-    {
-     "t": "A country’s own waters reach at most 12 nautical miles from its coast, about 22 kilometres, and foreign warships may cross them only in “innocent passage”.",
-     "src": [
-      6
+      7
      ]
     }
    ]
@@ -150,35 +180,37 @@
   },
   {
    "type": "h2",
-   "text": "What Washington wants"
+   "text": "What the others say"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "Mr Trump has said a good deal about Cuba and decided nothing in public.",
-     "src": []
-    },
-    {
-     "t": "On Christmas Eve he called it a “failed nation”.",
+     "t": "Miguel Díaz Canel, Cuba’s president, says that the island is not looking for a confrontation and would resist one.",
      "src": [
-      5
+      7
      ]
     },
     {
-     "t": "The week before he had said that an attack was unlikely soon, but that “something will probably happen”.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "The New York Times reported on 16 December that Washington was pressing Cuba’s leaders to go into exile in Turkey, or face what happened to Mr Maduro.",
+     "t": "Before Christmas he warned that an attack would mean “hell on earth”.",
      "src": [
       3
      ]
     },
     {
-     "t": "Miguel Díaz Canel, the president, answers that an attack would mean “hell on earth”.",
+     "t": "China asks Washington to “immediately stop its threats to use force against Cuba”.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Trinidad and Tobago says that it will take its diplomats out of Havana.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The New York Times reported on 16 December that Washington was pressing Cuba’s leaders to go into exile in Turkey, or face what happened to Mr Maduro.",
      "src": [
       3
      ]
@@ -195,33 +227,32 @@
    "type": "p",
    "s": [
     {
-     "t": "Others are already stepping back.",
-     "src": []
-    },
-    {
-     "t": "Trinidad and Tobago says that it will take its diplomats out of Havana.",
+     "t": "A week before Christmas Mr Trump still thought an attack unlikely soon, though he added that “something will probably happen”.",
      "src": [
-      4
+      2
      ]
     },
     {
-     "t": "China has sent money and rice, and a Russian tanker brought 730,000 barrels of oil in March.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "One ship off one beach proves nothing.",
+     "t": "A deadline that a man sets for himself can also be a way of putting something off.",
      "src": []
     },
     {
-     "t": "After a year like this one, people in Havana may find that hard to believe.",
+     "t": "In Havana they cannot count on that.",
      "src": []
     }
    ]
   }
  ],
  "facts": [
+  {
+   "id": "weeks",
+   "text": "In December 2026 Donald Trump said that he would decide in the {v} whether to use force against Cuba",
+   "src": [
+    7,
+    8
+   ],
+   "v": "“next couple of weeks”"
+  },
   {
    "id": "distance",
    "text": "An American warship was filmed about {v} off the coast of Cuba on 24 December 2026",
@@ -277,12 +308,12 @@
   {
    "name": "Donald Trump",
    "role": "President of the United States",
-   "wants": "Does not rule out a change of regime; says that “something will probably happen”",
+   "wants": "To know whether Cuba is making weapons that threaten America; does not rule out a change of regime",
    "date": null,
-   "dateLabel": "No date",
+   "dateLabel": "In the “next couple of weeks”",
    "src": [
     2,
-    5
+    8
    ]
   },
   {
@@ -306,14 +337,20 @@
   },
   {
    "outlet": "Al Jazeera",
-   "title": "US warship spotted off Cuban coast as fears of a strike grow",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "title": "As the US threatens Cuba, what are the possible scenarios?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
    "date": "2026-12-26"
   },
   {
-   "outlet": "The Week",
-   "title": "Cuba turns powder keg as US deploys warship near coast",
-   "url": "https://www.theweek.in/news/world/2026/12/26/us-navy-warship-spotted-off-cuban-coast.html",
+   "outlet": "The Hawk",
+   "title": "Trump Says US Will Decide Within Weeks Whether Military Action Against Cuba Is Necessary",
+   "url": "https://www.thehawk.in/news/world/america/trump-says-us-will-decide-within-weeks-whether-military-action-against-cuba-is-necessary",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "The Express Gazette",
+   "title": "US warship spotted near Cuba as Trump warns he will decide on military action within weeks",
+   "url": "https://www.express-gazette.com/world/us-warship-spotted-near-cuba-as-trump-warns-he-will-decide-on-military-action-within-weeks-327244",
    "date": "2026-12-26"
   }
  ],
@@ -340,17 +377,18 @@
    ]
   },
   {
-   "date": "2026-12-19",
-   "text": "The president of Cuba warns of “hell on earth” if it is attacked",
+   "date": "2026-12-21",
+   "text": "American forces train at sea near Guantánamo",
    "src": [
-    3
+    9
    ]
   },
   {
    "date": "2026-12-24",
-   "text": "The warship is filmed off Playa Covarrubias",
+   "text": "The warship is filmed; Mr Trump tells NBC that he wants to know whether Cuba is making weapons",
    "src": [
-    1
+    1,
+    8
    ]
   }
  ],
@@ -393,6 +431,27 @@
      "src": [
       3
      ]
+    },
+    {
+     "t": "Since then Mr Trump has said that he will decide in the “next couple of weeks”.",
+     "src": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is Cuba making weapons?",
+   "a": [
+    {
+     "t": "Mr Trump says that he does not know.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "We have found no evidence shown in public.",
+     "src": []
     }
    ]
   },
@@ -447,13 +506,14 @@
    ]
   },
   {
-   "t": "Now people on a cruise have seen an American warship close to Cuba’s beaches.",
+   "t": "Now America’s president says that he will soon decide whether to use force against it.",
    "src": [
-    1
+    7,
+    8
    ]
   }
  ],
- "question": "When an economy shrinks by 12%, how do you divide the blame between the pressure from outside and the faults within?",
+ "question": "How much should a country have to prove before it sends soldiers to another’s coast?",
  "scale": [
   {
    "t": "A fall of 12% is as if one euro in eight that the country earned a year ago had gone.",
@@ -480,7 +540,9 @@
   "oil blockade",
   "rubio",
   "caribbean",
-  "trump"
+  "trump",
+  "marines",
+  "volendam"
  ],
  "wiki": "2026_Cuban_crisis",
  "sources": [
@@ -517,26 +579,42 @@
    "official": false
   },
   {
-   "n": 5,
-   "outlet": "Al Jazeera, headline and summary in its feed",
-   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
-   "date": "2026-12-25",
-   "official": false
-  },
-  {
    "n": 6,
    "outlet": "Wikipedia",
    "title": "Territorial waters",
    "url": "https://en.wikipedia.org/wiki/Territorial_waters",
    "date": "2026-09-04",
    "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "The Hawk",
+   "title": "Trump Says US Will Decide Within Weeks Whether Military Action Against Cuba Is Necessary",
+   "url": "https://www.thehawk.in/news/world/america/trump-says-us-will-decide-within-weeks-whether-military-action-against-cuba-is-necessary",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "The Express Gazette",
+   "title": "US warship spotted near Cuba as Trump warns he will decide on military action within weeks",
+   "url": "https://www.express-gazette.com/world/us-warship-spotted-near-cuba-as-trump-warns-he-will-decide-on-military-action-within-weeks-327244",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Saudi Gazette, with agencies",
+   "title": "US military holds drills near Guantanamo Bay in Cuba as tensions rise",
+   "url": "https://saudigazette.com.sa/article/667144/world/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tensions-rise",
+   "date": "2026-12-22",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T11:19:00Z",
- "updatedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "readMinutes": 2,
  "path": "stories/cuba-us-warship-december-2026.json"
 }

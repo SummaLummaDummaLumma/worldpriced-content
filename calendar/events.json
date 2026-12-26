@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-26",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -45,6 +45,25 @@
    ]
   },
   {
+   "id": "rs-president-2026-12-27",
+   "date": "2026-12-27",
+   "time": "07:00",
+   "tz": "Europe/Belgrade",
+   "kind": "election",
+   "title": "Serbia elects a president",
+   "place": "Belgrade",
+   "whatToWatch": "The turnout. Aleksandar Vučić’s party asks its voters to stay at home, and almost 69% came in October. Polling stations close at 20:00.",
+   "walletLink": null,
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "The New Union Post: All you need to know about Serbia’s (almost decided) presidential election",
+     "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/"
+    }
+   ]
+  },
+  {
    "id": "it-cabinet-ukraine-aid-2026-12-28",
    "date": "2026-12-28",
    "time": null,
@@ -60,6 +79,25 @@
     {
      "title": "Quotidiano Nazionale, 22 December 2026",
      "url": "https://www.quotidiano.net/politica/via-libera-al-decreto-milleproroghe-lh7vekng"
+    }
+   ]
+  },
+  {
+   "id": "it-senate-budget-2026-12-29",
+   "date": "2026-12-29",
+   "time": "12:30",
+   "tz": "Europe/Rome",
+   "kind": "budget",
+   "title": "Italy’s Senate votes on the 2027 budget",
+   "place": "Rome",
+   "whatToWatch": "A confidence vote at about 12:30, and the final vote after it. The Chamber has already passed the text.",
+   "walletLink": "taxes",
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "Notizie.it: Manovra, rush finale al Senato: via libera atteso martedì 29",
+     "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/"
     }
    ]
   },

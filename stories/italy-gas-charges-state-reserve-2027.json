@@ -1,0 +1,554 @@
+{
+ "id": "italy-gas-charges-state-reserve-2027",
+ "kicker": "Your gas bill",
+ "altitude": "country",
+ "topic": "energy",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "energy-bills"
+ },
+ "place": {
+  "name": "Rome",
+  "country": "IT",
+  "lat": 41.9,
+  "lng": 12.48,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italy sells its crisis gas, and €1.06bn will lighten gas bills from January",
+ "dek": "Families are included this time, and nobody has to apply. How much each one saves is not set yet: spread evenly, the money is worth about 1.6 cents a cubic metre, against 95 cents for the gas itself.",
+ "certainty": {
+  "level": "partly",
+  "label": "The law and the money are there; the new tariffs are not",
+  "confirmedBy": [
+   "Affaritaliani",
+   "Milano Finanza",
+   "GreenMe"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How much a family saves: the regulator has not published the new tariffs.",
+   "How much the state lost on the whole operation: the reports give the loan of 2022 and what the last sale brought.",
+   "Whether Brussels will allow the second part of the law, a refund for power plants."
+  ],
+  "settledBy": "The tariffs of Arera, the energy regulator, that apply from 1 January."
+ },
+ "price": {
+  "impact": null,
+  "on": "a small cut from January, its size not set yet",
+  "how": "The cut is law, and the regulator still has to turn it into tariffs. If the €1.06bn were spread evenly over the 65bn cubic metres of gas that Italy uses in a year, it would be worth about 1.6 cents a cubic metre: €16 a year for a home that burns 1,000. That is our own estimate, not an official figure."
+ },
+ "gist": [
+  {
+   "t": "Italy has sold a reserve of gas that the state paid for in the crisis of 2022, and €1.06bn of the money will lower the charges in gas bills from 1 January.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "The law passed for good on 23 December, by 160 votes to 105, and it covers families as well as firms.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The new tariffs are not out; spread evenly, the money would be worth about €16 a year for a home that burns 1,000 cubic metres.",
+   "src": []
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In 2022, shortly after Russia invaded Ukraine, Italy’s treasury lent €4bn without interest to its energy agency, the GSE, to buy gas as a reserve.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "What was left of that reserve has now been sold.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "After costs, and after €200m kept for the gas market, €1.06bn remains.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "That is 74% more than the €609m that the government had expected.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The money goes back to whoever pays a gas bill.",
+     "src": []
+    },
+    {
+     "t": "Every bill carries charges for storing gas and keeping the network in balance; from 1 January part of them is paid with this money instead.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Families and blocks of flats are in, whatever their income, and nobody has to apply.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "At first it was meant for businesses only; the government widened it at the request of the European Commission.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The Chamber of Deputies made it law on Wednesday, by 160 votes to 105.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Real money, small change"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "How much a family saves is not known, because Arera, the regulator, has not published the new tariffs.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The order of magnitude can be worked out.",
+     "src": []
+    },
+    {
+     "t": "Spread evenly over the 65bn cubic metres of gas that Italy uses in a year, €1.06bn is about 1.6 cents each.",
+     "src": []
+    },
+    {
+     "t": "A home that burns 1,000 cubic metres would save about €16 in a year.",
+     "src": []
+    },
+    {
+     "t": "The gas itself cost €90.12 a megawatt hour in November, in the price that Arera sets for vulnerable customers.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "That is about 95 cents a cubic metre.",
+     "src": []
+    },
+    {
+     "t": "A fall of 2% in the price of gas would do more for the bill than this whole billion.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The law has a second part, for electricity.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "When gas costs more than €58.9 a megawatt hour, the power plants that burn it get part of the cost back, for up to 18 months; the idea is that power then becomes cheaper for everybody.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Europe’s gas stood at about €68 on 23 December.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "The site PMI.it reckons that a home using 2,000 kilowatt hours would save about €18 in 2027.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Brussels has to agree first.",
+     "src": [
+      1,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Whose billion is it?"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It is tempting to call this a present.",
+     "src": []
+    },
+    {
+     "t": "But the reserve was bought with public money.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The bills of January will be a little lighter because the taxpayers’ own gas has been sold.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "money",
+   "text": "Italy puts {v} from the sale of its gas reserve into the gas bills of 2027",
+   "src": [
+    1,
+    2
+   ],
+   "v": "€1.06bn"
+  },
+  {
+   "id": "votes",
+   "text": "Italy’s Chamber passed the decree on energy bills for good on 23 December 2026 by {v}",
+   "src": [
+    1
+   ],
+   "v": "160 votes to 105"
+  },
+  {
+   "id": "gasprice",
+   "text": "Italy’s regulator put the price of gas for vulnerable customers at {v} in November 2026",
+   "src": [
+    4
+   ],
+   "v": "€90.12 a megawatt hour"
+  },
+  {
+   "id": "loan",
+   "text": "In 2022 Italy’s treasury lent its energy agency {v} to buy a reserve of gas",
+   "src": [
+    2
+   ],
+   "v": "€4bn"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "The European Commission asked that the money should reach all customers, and it must still approve the refund for power plants.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "country": {
+   "text": "€1.06bn goes into the gas bills of the whole country from 1 January.",
+   "src": [
+    1
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "By our own estimate it is worth about €16 a year to a home that burns 1,000 cubic metres.",
+   "src": []
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "Arera",
+   "role": "Italy’s energy regulator",
+   "wants": "Has to put the money into the tariffs that apply from 1 January",
+   "date": "2027-01-01",
+   "dateLabel": "1 January",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "European Commission",
+   "role": "Watches over state aid",
+   "wants": "Must say yes before power plants get their refund",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Affaritaliani",
+   "title": "Decreto Bollette, la Camera dà il via libera: oltre un miliardo per il gas, ecco che cosa cambia dal 2027",
+   "url": "https://www.affaritaliani.it/politica/decreto-bollette-la-camera-da-il-via-libera-oltre-un-miliardo-per-il-gas-ecco-che-cosa-cambia-dal-2027.html",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "Milano Finanza",
+   "title": "Gas di Stato, bollette più leggere",
+   "url": "https://www.milanofinanza.it/news/gas-di-stato-bollette-piu-leggere-2726893",
+   "date": "2026-12-09"
+  },
+  {
+   "outlet": "GreenMe",
+   "title": "“Gas di Stato”: oltre un miliardo per alleggerire le bollette da gennaio (ma non è un bonus)",
+   "url": "https://www.greenme.it/energia/gas-di-stato-oltre-un-miliardo-per-alleggerire-le-bollette-da-gennaio-ma-non-e-un-bonus/",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2022-02-24",
+   "text": "Russia invades Ukraine; soon afterwards Italy lends €4bn to its energy agency to buy gas",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "text": "The government issues its decree on energy bills",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "text": "The regulator sets out how €1.06bn will be used",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "The Chamber turns the decree into law",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "Do I have to do anything?",
+   "a": [
+    {
+     "t": "No.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The cut is in the tariff, so it comes with the bill, whatever your income.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "When will I see it?",
+   "a": [
+    {
+     "t": "In the tariffs that apply from 1 January.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "How large it is depends on figures that Arera has yet to publish.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is there anything else for families?",
+   "a": [
+    {
+     "t": "Suppliers may give a discount of up to about €60 on electricity to families with an ISEE, the official index of a family’s means, of up to €25,000 who do not get the social bonus.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "It is voluntary.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Ask your supplier whether it takes part.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In 2022 Italy bought a lot of gas, to be safe.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Now it has sold what was left.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "It uses the money to make everybody’s gas bill a little smaller.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "If the state has a billion to give back, should it go to everybody who pays a bill, or only to those who struggle to?",
+ "scale": [
+  {
+   "t": "Shared among 59m Italians, €1.06bn is about €18 each.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Everybody with a gas bill",
+    "how": "Lower charges from January, the amount still to be set.",
+    "src": [
+     1,
+     3
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "The state",
+    "how": "It gives up €1.06bn that it earned with its reserve.",
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "Are you a vulnerable customer?",
+   "detail": "The regulator’s page on who may keep a price that it sets",
+   "url": "https://www.arera.it/consumatori/clienti-vulnerabili-e-servizio-tutele-graduali-1"
+  },
+  "books": [
+   {
+    "bookId": "the-new-map",
+    "why": "How gas became a weapon and a shield, by the historian of oil Daniel Yergin."
+   }
+  ],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "arera",
+  "gas bill",
+  "gas di stato",
+  "decreto bollette",
+  "bollette",
+  "gse",
+  "gas storage",
+  "gas charges",
+  "energy bills",
+  "italy"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Affaritaliani",
+   "title": "Decreto Bollette, la Camera dà il via libera: oltre un miliardo per il gas, ecco che cosa cambia dal 2027",
+   "url": "https://www.affaritaliani.it/politica/decreto-bollette-la-camera-da-il-via-libera-oltre-un-miliardo-per-il-gas-ecco-che-cosa-cambia-dal-2027.html",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Milano Finanza",
+   "title": "Gas di Stato, bollette più leggere",
+   "url": "https://www.milanofinanza.it/news/gas-di-stato-bollette-piu-leggere-2726893",
+   "date": "2026-12-09",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "GreenMe",
+   "title": "“Gas di Stato”: oltre un miliardo per alleggerire le bollette da gennaio (ma non è un bonus)",
+   "url": "https://www.greenme.it/energia/gas-di-stato-oltre-un-miliardo-per-alleggerire-le-bollette-da-gennaio-ma-non-e-un-bonus/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Arera",
+   "title": "Gas: Arera comunica il valore della materia prima del Servizio di tutela della vulnerabilità per novembre 2026",
+   "url": "https://www.arera.it/comunicati-stampa/dettaglio/gas-arera-comunica-il-valore-della-materia-prima-del-servizio-di-tutela-della-vulnerabilita-per-novembre-2026",
+   "date": "2026-12-02",
+   "official": true
+  },
+  {
+   "n": 5,
+   "outlet": "PMI.it",
+   "title": "Decreto Bollette 2027, sì del Senato: gli sconti per famiglie e imprese",
+   "url": "https://www.pmi.it/impresa/normativa/505508/decreto-bollette-2027.html",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Trading Economics",
+   "title": "EU Natural Gas",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "date": "2026-12-23",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "readMinutes": 2,
+ "path": "stories/italy-gas-charges-state-reserve-2027.json"
+}

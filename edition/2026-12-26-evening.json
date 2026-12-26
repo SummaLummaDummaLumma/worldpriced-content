@@ -1,0 +1,113 @@
+{
+ "v": 1,
+ "slot": "evening",
+ "altitudes": {
+  "home": [
+   "italy-gas-charges-state-reserve-2027",
+   "serbia-presidential-election-2026",
+   "sudan-ethiopia-gallabat-december-2026",
+   "congo-ebola-7000-deaths-2026"
+  ],
+  "country": [
+   "italy-gas-charges-state-reserve-2027"
+  ],
+  "europe": [
+   "serbia-presidential-election-2026"
+  ],
+  "world": [
+   "sudan-ethiopia-gallabat-december-2026",
+   "congo-ebola-7000-deaths-2026",
+   "cuba-us-warship-december-2026"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "Sudan speaks of war with Ethiopia, and Ebola has now killed more than 7,000 people in Congo. Serbia votes on Sunday, and the party that lost in October asks its voters not to come. At home a little comes off the gas bill in January."
+ },
+ "ahead": [
+  {
+   "at": "2026-12-27T06:00:00Z",
+   "label": "Sunday, 07:00",
+   "text": "Polling stations open in Serbia for the presidential election.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": "2026-12-27T12:00:00Z",
+   "label": "Sunday, 13:00",
+   "text": "The budget committee of Italy’s Senate meets to finish its work on the budget for 2027.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-27T19:00:00Z",
+   "label": "Sunday, 20:00",
+   "text": "Polling stations close in Serbia. The number to compare: almost 69% voted in October.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": null,
+   "label": "Monday",
+   "text": "The UN Security Council meets on Sudan and Ethiopia, oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
+   "storyId": "sudan-ethiopia-gallabat-december-2026"
+  },
+  {
+   "at": "2026-12-29T11:30:00Z",
+   "label": "Tuesday, 12:30",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "storyId": "italy-budget-2027-confidence"
+  }
+ ],
+ "longread": "2026-12-25-wealth-tax-receipts",
+ "better": {
+  "text": "Four of the eight Congolese provinces hit by Ebola have had no new case for 42 days, and Kenya, Nigeria and Uganda have been declared free of it.",
+  "asOf": "2026-12-26",
+  "source": {
+   "title": "Associated Press, on WLKY: Congo’s fastest growing Ebola outbreak surpasses 7,000 deaths as violence hinders response",
+   "url": "https://www.wlky.com/article/congo-ebola-death-toll-surpasses-7000/74795993"
+  }
+ },
+ "table": {
+  "question": "If the state has a billion to give back, should it go to everybody with a bill, or only to those who need it most?",
+  "storyId": "italy-gas-charges-state-reserve-2027"
+ },
+ "chair": "ecb-2011-11-03",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. Drones hit three tankers south of Basra on Wednesday, and the oil ministry says that exports go on.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Global Oil Shock, 24 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-26",
+ "id": "2026-12-26-evening",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "stories": [
+  "italy-gas-charges-state-reserve-2027",
+  "serbia-presidential-election-2026",
+  "sudan-ethiopia-gallabat-december-2026",
+  "congo-ebola-7000-deaths-2026",
+  "cuba-us-warship-december-2026"
+ ],
+ "next": {
+  "slot": "morning",
+  "at": "2026-12-27T05:00:00Z"
+ },
+ "game": "games/2026-12-26.json"
+}

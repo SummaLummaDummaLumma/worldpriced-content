@@ -1,0 +1,522 @@
+{
+ "id": "congo-ebola-7000-deaths-2026",
+ "kicker": "Ebola",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "CD"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "outbreaks"
+ },
+ "place": {
+  "name": "Beni, North Kivu",
+  "country": "CD",
+  "lat": 0.49,
+  "lng": 29.47,
+  "tz": "Africa/Lubumbashi"
+ },
+ "headline": "Ebola has killed 7,021 people in Congo, most of them outside treatment centres",
+ "dek": "Only the epidemic in West Africa ten years ago was deadlier. There is no approved vaccine against this kind of the virus, and fighting in the east keeps health workers from the sick.",
+ "certainty": {
+  "level": "clear",
+  "label": "An official count; the true number may be higher",
+  "confirmedBy": [
+   "Reuters",
+   "Associated Press",
+   "ABC News Australia"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How many deaths are missing from the count: an analysis of satellite pictures by Reuters suggests that it is far too low in two of the areas hit hardest."
+  ],
+  "settledBy": "Surveys in the east, once it is safe to make them."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no effect on household prices in Europe. The story is here because of the people, and because the war decides how far this epidemic goes."
+ },
+ "gist": [
+  {
+   "t": "Congo’s health ministry counted 7,021 deaths from Ebola by Saturday, among 13,946 confirmed cases; on 15 December it was 6,635.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "It is the second deadliest epidemic of the virus on record, after the one that killed more than 11,000 people in West Africa from 2014 to 2016.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "More than 60% of the deaths happen outside treatment centres, and fighting in the east keeps health workers away from the sick.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Of every two people who are known to have caught it, one has died.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "By Saturday the health ministry of the Democratic Republic of Congo had counted 7,021 deaths among 13,946 confirmed cases, and 3,921 recoveries.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "On 15 December it had been 6,635 deaths and 13,278 cases.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "That is about 35 deaths a day.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The outbreak was declared on 15 May, the seventeenth in Congo’s history.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Only one was ever deadlier anywhere: in West Africa more than 11,000 people died from 2014 to 2016, of more than 28,000 who fell ill.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "This time the cause is a rare species of the virus, called Bundibugyo, and there is no approved vaccine or treatment for it.",
+     "src": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Trials are under way.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dying outside"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "More than 60% of the deaths happen outside treatment centres, by the figures of Africa’s health agency.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The virus passes through the blood and the body fluids of the sick and of the dead, so whoever nurses or buries them without protection is at risk as well.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Most new infections are now in North Kivu, and in some areas, such as Beni, more than 60% of the patients die.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The war is a large part of the reason.",
+     "src": []
+    },
+    {
+     "t": "More than 130 health facilities have been caught up in the fighting between the army and rebel groups since May.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Early in December two people who were carrying supplies were killed in an armed attack.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Tedros Adhanom Ghebreyesus, who heads the World Health Organisation, has been to Bunia, and asks for a ceasefire so that health workers can reach the sick.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where it stops"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The same numbers hold some good news.",
+     "src": []
+    },
+    {
+     "t": "Four of the eight provinces, South Kivu, Nord Ubangi, Sud Ubangi and Bas Uélé, have had no new confirmed case for 42 days.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Kenya, Nigeria and Uganda had cases too, and have been declared free of the virus.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "So the disease can be stopped without a vaccine, where the people who fight it can work.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "deaths",
+   "text": "Ebola had killed {v} people in Congo by 26 December 2026, by the health ministry’s count, against 6,635 on 15 December",
+   "src": [
+    1,
+    2,
+    3
+   ],
+   "v": "7,021"
+  },
+  {
+   "id": "cases",
+   "text": "Congo had counted {v} confirmed cases of Ebola by 26 December 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "13,946"
+  },
+  {
+   "id": "facilities",
+   "text": "{v} health facilities in Congo were caught up in fighting from May to December 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "More than 130"
+  },
+  {
+   "id": "provinces",
+   "text": "{v} Congolese provinces hit by Ebola had had no new case for 42 days by 26 December 2026",
+   "src": [
+    1,
+    2
+   ],
+   "v": "Four of the eight"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Cases reached Kenya, Nigeria and Uganda, which have been declared free of Ebola again.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Congo’s army and the rebel groups",
+   "role": "At war in the east",
+   "wants": "The World Health Organisation asks them for a ceasefire that lets health workers through",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Tedros Adhanom Ghebreyesus",
+   "role": "Head of the World Health Organisation",
+   "wants": "Safe access to the sick",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Reuters, in Arab News",
+   "title": "Congo says Ebola outbreak death toll tops 7,000",
+   "url": "https://www.arabnews.com/world/congo-says-ebola-outbreak-death-toll-tops-7000-3017829",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Associated Press, on WLKY",
+   "title": "Congo’s fastest growing Ebola outbreak surpasses 7,000 deaths as violence hinders response",
+   "url": "https://www.wlky.com/article/congo-ebola-death-toll-surpasses-7000/74795993",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "ABC News Australia",
+   "title": "Congo’s Ebola death toll pushes past 7,000 in country’s deadliest outbreak",
+   "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+   "date": "2026-12-26"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-05-15",
+   "text": "Congo declares its seventeenth outbreak of Ebola",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "text": "6,635 deaths and 13,278 cases",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "text": "7,021 deaths and 13,946 cases",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2014 to 2016",
+  "title": "West Africa",
+  "text": [
+   {
+    "t": "More than 28,000 people fell ill with Ebola in West Africa, and more than 11,000 of them died.",
+    "src": [
+     1
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "It was over in 2016, and it is still the only one that killed more people than this.",
+    "src": [
+     1,
+     2
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "How does Ebola spread?",
+   "a": [
+    {
+     "t": "Through direct contact with the blood or body fluids of somebody who is ill or has died of it, or with things that they have soiled.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "People do not pass it on before they have symptoms.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is there a vaccine?",
+   "a": [
+    {
+     "t": "Not an approved one against this species of the virus.",
+     "src": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Candidates are being tested.",
+     "src": [
+      1,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is half of the patients dying unusual?",
+   "a": [
+    {
+     "t": "No.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The average over past outbreaks is about 50%, and it has ranged from 25% to 90%.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Ebola is a dangerous illness, and in Congo it has killed more than 7,000 people since May.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Doctors cannot reach many of the sick, because there is a war.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "In four provinces there has been no new confirmed case for six weeks.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "question": "When a war keeps doctors from the sick, what should the world work on first: the vaccine or the ceasefire?",
+ "scale": [
+  {
+   "t": "From 15 to 26 December the count of the dead rose by 386.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "That is about 35 a day, or one every 41 minutes.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "What Ebola is",
+   "detail": "The World Health Organisation’s fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease"
+  },
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "ebola",
+  "bundibugyo",
+  "north kivu",
+  "beni",
+  "bunia",
+  "tedros",
+  "outbreak",
+  "congo",
+  "world health organisation",
+  "epidemic"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "ABC News Australia",
+   "title": "Congo’s Ebola death toll pushes past 7,000 in country’s deadliest outbreak",
+   "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Associated Press, on WLKY",
+   "title": "Congo’s fastest growing Ebola outbreak surpasses 7,000 deaths as violence hinders response",
+   "url": "https://www.wlky.com/article/congo-ebola-death-toll-surpasses-7000/74795993",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Reuters, in Arab News",
+   "title": "Congo says Ebola outbreak death toll tops 7,000",
+   "url": "https://www.arabnews.com/world/congo-says-ebola-outbreak-death-toll-tops-7000-3017829",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "World Health Organisation",
+   "title": "Ebola disease",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease",
+   "date": "2025-04-24",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "readMinutes": 1,
+ "path": "stories/congo-ebola-7000-deaths-2026.json"
+}

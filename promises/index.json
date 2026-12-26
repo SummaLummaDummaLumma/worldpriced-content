@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
@@ -91,10 +91,11 @@
    "judge": "The Senate’s final vote, on the same text the Chamber passed.",
    "progress": null,
    "latest": {
-    "date": "2026-12-21",
-    "text": "The Chamber backed it in a confidence vote by 216 to 134.",
+    "date": "2026-12-24",
+    "text": "The Chamber backed it by 216 to 134. In the Senate the committee meets on Sunday at 13:00 and the debate opens on Monday at 15:00; on Tuesday 29 December come a confidence vote, at about 12:30, and the final vote.",
     "src": [
-     2
+     2,
+     3
     ]
    },
    "storyId": "italy-budget-2027-confidence",
@@ -113,6 +114,14 @@
      "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
      "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
      "date": "2026-12-21",
+     "official": false
+    },
+    {
+     "n": 3,
+     "outlet": "Notizie.it",
+     "title": "Manovra, rush finale al Senato: via libera atteso martedì 29",
+     "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/",
+     "date": "2026-12-24",
      "official": false
     }
    ]
@@ -306,6 +315,49 @@
      "title": "Europe to Cut Off No. 2 LNG Supplier Russia in Middle of Winter",
      "url": "https://www.energyconnects.com/news/gas-lng/2026/december/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
      "date": "2026-12-18",
+     "official": false
+    }
+   ]
+  },
+  {
+   "id": "it-gas-charges-2027-01",
+   "who": "Italy’s government",
+   "role": "",
+   "what": "Lower everybody’s gas bill with €1.06bn from the state’s gas reserve",
+   "by": "2027-01-01",
+   "byLabel": "From 1 January 2027",
+   "status": "open",
+   "altitude": "country",
+   "countries": [
+    "IT"
+   ],
+   "made": {
+    "date": "2026-12-23",
+    "text": "Parliament passed the decree on energy bills, which puts the money into the charges that every customer pays, families included.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   "judge": "The tariffs that Arera, the regulator, sets for the first months of 2027, against those of the end of 2026.",
+   "progress": null,
+   "latest": null,
+   "storyId": "italy-gas-charges-state-reserve-2027",
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Affaritaliani",
+     "title": "Decreto Bollette, la Camera dà il via libera: oltre un miliardo per il gas, ecco che cosa cambia dal 2027",
+     "url": "https://www.affaritaliani.it/politica/decreto-bollette-la-camera-da-il-via-libera-oltre-un-miliardo-per-il-gas-ecco-che-cosa-cambia-dal-2027.html",
+     "date": "2026-12-23",
+     "official": false
+    },
+    {
+     "n": 2,
+     "outlet": "GreenMe",
+     "title": "“Gas di Stato”: oltre un miliardo per alleggerire le bollette da gennaio (ma non è un bonus)",
+     "url": "https://www.greenme.it/energia/gas-di-stato-oltre-un-miliardo-per-alleggerire-le-bollette-da-gennaio-ma-non-e-un-bonus/",
+     "date": "2026-12-22",
      "official": false
     }
    ]

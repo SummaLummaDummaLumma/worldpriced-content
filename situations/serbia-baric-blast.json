@@ -4,8 +4,8 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-12-12",
- "updatedAt": "2026-12-21T19:10:03Z",
- "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and investigators have not yet named a cause.",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. All three candidates for president stopped campaigning after the blast; Serbia votes on 27 December.",
  "places": [
   {
    "name": "Barič"
@@ -16,11 +16,11 @@
  ],
  "whatWeKnow": [
   {
-   "text": "At least 16 people were killed, up from a first count of 13, and about 1,700 needed medical attention.",
+   "text": "Twenty people were killed, against 16 in the count of 18 December and 13 in the first, and more than 1,700 were injured.",
    "confirmed": true,
    "source": {
-    "outlet": "Demócrata",
-    "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+    "outlet": "Euronews, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html"
    }
   },
   {
@@ -57,6 +57,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-26",
+   "text": "On the eve of Serbia’s presidential election Euronews gives the number of the dead as 20.",
+   "source": {
+    "outlet": "Euronews, on Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html"
+   }
+  },
   {
    "time": "2026-12-21T17:08:05Z",
    "text": "Al Jazeera reports that US intelligence ties the blasts to Russia’s GRU.",
@@ -109,13 +117,13 @@
  "keyNumbers": [
   {
    "label": "Deaths",
-   "value": 16,
+   "value": 20,
    "unit": "people",
-   "asOf": "2026-12-18",
-   "before": "13 in the first count",
+   "asOf": "2026-12-26",
+   "before": "16 on 18 December",
    "source": {
-    "title": "Demócrata: Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
-    "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
+    "title": "Euronews, on Yahoo News UK: Serbia holds presidential elections after factory blast and political shift",
+    "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html"
    }
   },
   {

@@ -1,0 +1,573 @@
+{
+ "id": "serbia-presidential-election-2026",
+ "kicker": "Serbia",
+ "altitude": "europe",
+ "topic": "politics",
+ "countries": [
+  "RS"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "elections"
+ },
+ "place": {
+  "name": "Belgrade",
+  "country": "RS",
+  "lat": 44.82,
+  "lng": 20.46,
+  "tz": "Europe/Belgrade"
+ },
+ "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
+ "dek": "A chemistry professor chosen by the student movement is the favourite. The question is how many people come: almost 69% voted in October, and some projections for Sunday say 40% to 50%.",
+ "certainty": {
+  "level": "clear",
+  "label": "The candidates and the rules are known; the result is not",
+  "confirmedBy": [
+   "Euronews",
+   "The New Union Post",
+   "Europe Elects"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How many people will vote.",
+   "What caused the explosions at Barič on 12 December, after which the candidates stopped campaigning."
+  ],
+  "settledBy": "The count of Serbia’s election commission."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no effect on household prices. The story is here because a country that wants to join the European Union is choosing who comes after the man who dominated it for more than a decade."
+ },
+ "gist": [
+  {
+   "t": "Serbia elects a president on Sunday, two months after a list chosen by the student movement won 140 of the 250 seats in parliament.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "The favourite is its candidate, the chemistry professor Radomir Saičić; the party of Aleksandar Vučić has no candidate and boycotts the vote.",
+   "src": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "t": "So the number to watch is the turnout: almost 69% in October, and 40% to 50% in some projections for Sunday.",
+   "src": [
+    1,
+    5
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Aleksandar Vučić dominated Serbia for more than a decade, as prime minister and then as president.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "On Sunday the country chooses his successor, and he asks his voters to stay at home.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "His party, the SNS, speaks of “revolutionary terror”, now that some of its best known figures have been arrested or are under investigation on suspicion of corruption.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It was his own gamble that brought this about.",
+     "src": []
+    },
+    {
+     "t": "In September he resigned as president, to lead his party into an early election for parliament.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On 25 October a list put together by the student movement won 140 of the 250 seats, and his own 103.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The students’ list drew 2.35m votes, his 1.73m.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "From a station roof to a palace"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The movement was born in November 2024, when a canopy at the railway station of Novi Sad fell and killed 16 people.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The protesters blamed corruption.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Its candidate, Radomir Saičić, is 65 and teaches chemistry.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Against him run Ivica Dačić, the leader of the Socialists, whose party lost all its seats in October, and Bogoljub Karić, a businessman under European sanctions since 2022.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "All three stopped campaigning after explosions at a factory in Barič, near Belgrade, killed 20 people on 12 December.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Their cause has not been established.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why turnout matters"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A boycott turns every empty polling station into an argument.",
+     "src": []
+    },
+    {
+     "t": "Serbia knows this better than most.",
+     "src": []
+    },
+    {
+     "t": "In 2002 and 2003 three votes for president were declared void, because fewer than half of the voters came.",
+     "src": [
+      6,
+      7
+     ]
+    },
+    {
+     "t": "In June 2004 Boris Tadić was elected with a turnout of only 48%, and the result stood.",
+     "src": [
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The office is largely ceremonial on paper, and grew under Mr Vučić.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The president commands the army, names the candidate for prime minister and can dissolve parliament if the government asks for it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The new government, under Dejan Šoškić, a former governor of the central bank, is not expected before the middle of January; until then people whom Mr Vučić appointed hold the executive.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "If nobody wins more than half of the votes, a second round follows, provisionally on 10 January.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "seats",
+   "text": "A list chosen by the student movement won {v} in Serbia’s parliament on 25 October 2026",
+   "src": [
+    4
+   ],
+   "v": "140 of 250 seats"
+  },
+  {
+   "id": "turnout",
+   "text": "Turnout at Serbia’s parliamentary election of October 2026 was {v}",
+   "src": [
+    1,
+    4
+   ],
+   "v": "68.9%"
+  },
+  {
+   "id": "voters",
+   "text": "About {v} people may vote in Serbia’s presidential election of 27 December 2026",
+   "src": [
+    1
+   ],
+   "v": "6.45 million"
+  },
+  {
+   "id": "baric",
+   "text": "Explosions at a factory in Barič, near Belgrade, killed {v} people on 12 December 2026",
+   "src": [
+    2
+   ],
+   "v": "20"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "Serbia has 21 chapters of its talks with the EU open, and only two of them provisionally closed.",
+   "src": [
+    1
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Serbia’s voters",
+   "role": "About 6.45m people",
+   "wants": "Can choose between three candidates, or stay at home",
+   "date": "2026-12-27",
+   "dateLabel": "Sunday, 07:00 to 20:00",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Radomir Saičić",
+   "role": "Candidate of the student list",
+   "wants": "Needs more than half of the votes to win at once",
+   "date": "2026-12-27",
+   "dateLabel": "Sunday",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Aleksandar Vučić",
+   "role": "Former president, who leads the SNS",
+   "wants": "Asks voters to stay at home",
+   "date": null,
+   "dateLabel": "Sunday",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Euronews, on Yahoo News UK",
+   "title": "Serbia holds presidential elections after factory blast and political shift",
+   "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Europe Elects",
+   "title": "Serbia: Preview of Presidential Elections",
+   "url": "https://europeelects.eu/2026/12/26/serbia-presidential-elections/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "What to expect as Serbia heads to key presidential election?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "The New Union Post",
+   "title": "All you need to know about Serbia’s (almost decided) presidential election",
+   "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/",
+   "date": "2026-12-22"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2024-11-01",
+   "text": "The canopy of Novi Sad’s station falls and kills 16 people; protests begin",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "text": "Mr Vučić resigns as president to lead his party in an early election",
+   "src": [
+    1
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "text": "The student list wins 140 of the 250 seats",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Explosions in Barič kill 20 people, and the candidates stop campaigning",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2002 and 2003",
+  "title": "Three votes without a president",
+  "text": [
+   {
+    "t": "Serbia voted for a president in the autumn of 2002, in December 2002 and in November 2003.",
+    "src": [
+     6,
+     7
+    ]
+   },
+   {
+    "t": "Each time fewer than half of the voters came to the deciding round, and the law made the result void.",
+    "src": [
+     6,
+     7
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "In June 2004 Boris Tadić won at a turnout of 48%, and became president.",
+    "src": [
+     8
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "When will the result be known?",
+   "a": [
+    {
+     "t": "Polling stations close at 20:00, which is also 20:00 in Rome.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The count of the election commission follows.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "What can a Serbian president do?",
+   "a": [
+    {
+     "t": "On paper not very much.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "He commands the army, represents the country abroad and names the candidate for prime minister.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Was Barič an attack?",
+   "a": [
+    {
+     "t": "The cause has not been established.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "There is speculation about Russian sabotage, which Moscow denies.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "On Sunday people in Serbia choose a new president.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The favourite is a chemistry professor whom the students picked.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The man who used to rule asks his voters to stay at home.",
+   "src": [
+    5
+   ]
+  }
+ ],
+ "question": "When a party asks its voters to stay at home, does an empty polling station count as a vote?",
+ "scale": [
+  {
+   "t": "Of 6.45m registered voters 2.35m chose the student list in October, more than one in three.",
+   "src": [
+    1,
+    4
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": {
+  "id": "serbia-turnout-above-half-2026-12-27",
+  "question": "Will more than half of Serbia’s voters turn out for the presidential election of 27 December 2026?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-27T08:00:00Z",
+  "settledBy": "The turnout given by Serbia’s election commission.",
+  "outcome": null
+ },
+ "keywords": [
+  "saičić",
+  "saicic",
+  "serbian election",
+  "vučić",
+  "vucic",
+  "student list",
+  "sns",
+  "dačić",
+  "karić",
+  "novi sad",
+  "belgrade",
+  "serbia"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The New Union Post",
+   "title": "All you need to know about Serbia’s (almost decided) presidential election",
+   "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Euronews, on Yahoo News UK",
+   "title": "Serbia holds presidential elections after factory blast and political shift",
+   "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "EUobserver",
+   "title": "Serbia’s student protestors win parliamentary majority – setting scene for showdown with Vučić in December’s presidential poll",
+   "url": "https://euobserver.com/244879/serbias-student-protestors-win-parliamentary-majority-setting-scene-for-showdown-with-vucic-for-decembers-presidential-poll/",
+   "date": "2026-10-26",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "N1",
+   "title": "Election Commission announces final results of parliamentary elections",
+   "url": "https://n1info.rs/english/news/election-commission-announces-final-results-of-parliamentary-elections/",
+   "date": "2026-11-05",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Europe Elects",
+   "title": "Serbia: Preview of Presidential Elections",
+   "url": "https://europeelects.eu/2026/12/26/serbia-presidential-elections/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "December 2002 Serbian presidential election",
+   "url": "https://en.wikipedia.org/wiki/December_2002_Serbian_presidential_election",
+   "date": "2026-12-07",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Wikipedia",
+   "title": "2003 Serbian presidential election",
+   "url": "https://en.wikipedia.org/wiki/2003_Serbian_presidential_election",
+   "date": "2026-12-07",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Wikipedia",
+   "title": "2004 Serbian presidential election",
+   "url": "https://en.wikipedia.org/wiki/2004_Serbian_presidential_election",
+   "date": "2026-09-04",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "readMinutes": 1,
+ "path": "stories/serbia-presidential-election-2026.json"
+}

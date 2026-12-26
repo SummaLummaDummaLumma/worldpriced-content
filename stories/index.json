@@ -1,6 +1,194 @@
 {
- "updatedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "stories": [
+  {
+   "id": "italy-gas-charges-state-reserve-2027",
+   "kicker": "Your gas bill",
+   "headline": "Italy sells its crisis gas, and €1.06bn will lighten gas bills from January",
+   "dek": "Families are included this time, and nobody has to apply. How much each one saves is not set yet: spread evenly, the money is worth about 1.6 cents a cubic metre, against 95 cents for the gas itself.",
+   "altitude": "country",
+   "topic": "energy",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.48,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The law and the money are there; the new tariffs are not",
+    "unknown": [
+     "How much a family saves: the regulator has not published the new tariffs."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "a small cut from January, its size not set yet"
+   },
+   "publishedAt": "2026-12-26T17:17:00Z",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "arera",
+    "gas bill",
+    "gas di stato",
+    "decreto bollette",
+    "bollette",
+    "gse",
+    "gas storage",
+    "gas charges",
+    "energy bills",
+    "italy"
+   ],
+   "path": "stories/italy-gas-charges-state-reserve-2027.json"
+  },
+  {
+   "id": "serbia-presidential-election-2026",
+   "kicker": "Serbia",
+   "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
+   "dek": "A chemistry professor chosen by the student movement is the favourite. The question is how many people come: almost 69% voted in October, and some projections for Sunday say 40% to 50%.",
+   "altitude": "europe",
+   "topic": "politics",
+   "countries": [
+    "RS"
+   ],
+   "place": {
+    "name": "Belgrade",
+    "country": "RS",
+    "lat": 44.82,
+    "lng": 20.46,
+    "tz": "Europe/Belgrade"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The candidates and the rules are known; the result is not",
+    "unknown": [
+     "How many people will vote."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T17:17:00Z",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "saičić",
+    "saicic",
+    "serbian election",
+    "vučić",
+    "vucic",
+    "student list",
+    "sns",
+    "dačić",
+    "karić",
+    "novi sad",
+    "belgrade",
+    "serbia"
+   ],
+   "path": "stories/serbia-presidential-election-2026.json"
+  },
+  {
+   "id": "sudan-ethiopia-gallabat-december-2026",
+   "kicker": "Sudan and Ethiopia",
+   "headline": "Sudan calls an attack from Ethiopian soil a declaration of war",
+   "dek": "Paramilitary fighters came over the border at dawn on Christmas Day, says Sudan’s army. Ethiopia rejects the blame and offers to mediate; the UN Security Council meets on Monday.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "SD",
+    "ET"
+   ],
+   "place": {
+    "name": "Gallabat",
+    "country": "SD",
+    "lat": 12.97,
+    "lng": 36.15,
+    "tz": "Africa/Khartoum"
+   },
+   "certainty": {
+    "level": "disputed",
+    "label": "There was fighting at Gallabat; who holds it, and who helped, is disputed",
+    "unknown": [
+     "Who controls the crossing tonight."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T17:17:00Z",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "readMinutes": 2,
+   "room": "sudan-war",
+   "keywords": [
+    "gallabat",
+    "metemma",
+    "gedaref",
+    "rapid support forces",
+    "sudan",
+    "ethiopia",
+    "rsf",
+    "abiy ahmed",
+    "al fashaga",
+    "horn of africa",
+    "burhan"
+   ],
+   "path": "stories/sudan-ethiopia-gallabat-december-2026.json"
+  },
+  {
+   "id": "congo-ebola-7000-deaths-2026",
+   "kicker": "Ebola",
+   "headline": "Ebola has killed 7,021 people in Congo, most of them outside treatment centres",
+   "dek": "Only the epidemic in West Africa ten years ago was deadlier. There is no approved vaccine against this kind of the virus, and fighting in the east keeps health workers from the sick.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "CD"
+   ],
+   "place": {
+    "name": "Beni, North Kivu",
+    "country": "CD",
+    "lat": 0.49,
+    "lng": 29.47,
+    "tz": "Africa/Lubumbashi"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "An official count; the true number may be higher",
+    "unknown": [
+     "How many deaths are missing from the count: an analysis of satellite pictures by Reuters suggests that it is far too low in two of the areas hit hardest."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-26T17:17:00Z",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "ebola",
+    "bundibugyo",
+    "north kivu",
+    "beni",
+    "bunia",
+    "tedros",
+    "outbreak",
+    "congo",
+    "world health organisation",
+    "epidemic"
+   ],
+   "path": "stories/congo-ebola-7000-deaths-2026.json"
+  },
   {
    "id": "italy-christmas-travel-2026",
    "kicker": "Holidays",
@@ -51,8 +239,8 @@
   {
    "id": "cuba-us-warship-december-2026",
    "kicker": "Cuba",
-   "headline": "An American warship sails 12 km off Cuba, whose economy is shrinking by 12%",
-   "dek": "Passengers on a cruise ship filmed it on Christmas Eve. Washington has not said what it was doing there, a year after the campaign that began with oil and ended with soldiers in Venezuela.",
+   "headline": "Trump is to decide on force against Cuba in the “next couple of weeks”",
+   "dek": "He wants to know whether the island is making weapons. An American warship has been filmed 12 km from its coast, hundreds of soldiers are on their way to Guantánamo, and China tells Washington to stop its threats.",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -68,9 +256,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "The ship is identified; its purpose is not",
+    "label": "He has said when he will decide, not what",
     "unknown": [
-     "What the ship was doing there: the American command has not answered."
+     "Whether Cuba is making such weapons at all: Mr Trump says that he does not know."
     ]
    },
    "price": {
@@ -78,7 +266,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T11:19:00Z",
-   "updatedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-26T17:17:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -92,7 +280,9 @@
     "oil blockade",
     "rubio",
     "caribbean",
-    "trump"
+    "trump",
+    "marines",
+    "volendam"
    ],
    "path": "stories/cuba-us-warship-december-2026.json"
   },

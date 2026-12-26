@@ -4,8 +4,13 @@
  "status": "active",
  "region": "africa",
  "startedAt": "2023-04-15",
- "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and both now fight with drones. The UN counts 11.4 million people driven from their homes, about 19.5 million are short of food, and every truce so far has failed.",
+ "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia: Khartoum speaks of a declaration of war, and Addis Ababa rejects the blame. The UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
  "places": [
+  {
+   "name": "Gallabat",
+   "lat": 12.97,
+   "lng": 36.15
+  },
   {
    "name": "Khartoum",
    "lat": 15.5,
@@ -33,6 +38,30 @@
   }
  ],
  "whatWeKnow": [
+  {
+   "text": "There was fighting at Gallabat, on the border with Ethiopia, on 25 December. The army says that it threw the attackers back; the Rapid Support Forces say that their alliance took the crossing. Neither account has been independently verified.",
+   "confirmed": false,
+   "source": {
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
+   }
+  },
+  {
+   "text": "Sudan’s foreign minister called the attack “a declaration of war on Sudan” on 26 December. Ethiopia rejects the blame, asks for an immediate ceasefire and offers its good offices.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322751"
+   }
+  },
+  {
+   "text": "The UN Security Council meets on 28 December at Sudan’s request.",
+   "confirmed": true,
+   "source": {
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
+   }
+  },
   {
    "text": "The war has driven 11.4 million people from their homes. About 6.4 million of them are displaced inside Sudan, 3.7 million fled abroad as refugees, almost 1 million were refugees from other countries who went home, most of them to South Sudan, and 270,000 were refugees who moved within Sudan. The UN’s refugee agency lowered its count on 18 December; earlier ones were near 14 million.",
    "confirmed": true,
@@ -107,6 +136,38 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-26",
+   "text": "Khartoum calls the attack on Gallabat a declaration of war by Ethiopia, which rejects the blame.",
+   "source": {
+    "outlet": "The Defense Post",
+    "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/"
+   }
+  },
+  {
+   "time": "2026-12-25",
+   "text": "Fighters attack the border town of Gallabat at dawn, after a wave of drones across the state of Gedaref. Three people are killed when a drone hits a house in Gedaref city.",
+   "source": {
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
+   }
+  },
+  {
+   "time": "2026-12-23",
+   "text": "The army has closed 265 of the almost 750 kilometres of the border with Ethiopia.",
+   "source": {
+    "outlet": "Ahram Online",
+    "url": "https://english.ahram.org.eg/News/586567.aspx"
+   }
+  },
+  {
+   "time": "2026-12-22",
+   "text": "A drone kills six people in Basinda, in the east.",
+   "source": {
+    "outlet": "Ahram Online",
+    "url": "https://english.ahram.org.eg/News/586567.aspx"
+   }
+  },
   {
    "time": "2026-12-19",
    "text": "A drone hits a market and a football pitch in Nyala and kills at least 43 people.",
@@ -282,23 +343,39 @@
   {
    "name": "Emergency Response Rooms",
    "role": "Sudanese volunteers who run kitchens and clinics where aid agencies cannot go"
+  },
+  {
+   "name": "Mohieddin Salem",
+   "role": "Sudan’s foreign minister"
+  },
+  {
+   "name": "Abiy Ahmed",
+   "role": "Prime minister of Ethiopia"
   }
  ],
  "sides": [
   {
    "name": "The army",
-   "says": "Its forces and their allies are still advancing towards Darfur and Kordofan.",
+   "says": "Fighters came from Ethiopia, attacked Gallabat and were thrown back.",
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
    }
   },
   {
    "name": "Rapid Support Forces",
-   "says": "They claimed a major victory over the army west of El Obeid in September.",
+   "says": "Their alliance took the crossing at Gallabat and is still advancing.",
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/9/21/why-do-sudans-humanitarian-truces-keep-failing-and-who-is-to-blame"
+    "outlet": "IntelliNews",
+    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
+   }
+  },
+  {
+   "name": "Ethiopia",
+   "says": "It is not responsible for what the Rapid Support Forces do. It wants an immediate ceasefire.",
+   "source": {
+    "outlet": "The Defense Post",
+    "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/"
    }
   },
   {
@@ -331,11 +408,15 @@
   "hemedti",
   "rsf",
   "famine",
-  "drone"
+  "drone",
+  "gallabat",
+  "ethiopia",
+  "gedaref"
  ],
  "wiki": "Sudanese_civil_war_(2023–present)",
  "versions": [
-  "sudan-nyala-market-drone-strike"
+  "sudan-nyala-market-drone-strike",
+  "sudan-ethiopia-gallabat-december-2026"
  ],
- "updatedAt": "2026-12-22T16:01:00Z"
+ "updatedAt": "2026-12-26T17:17:00Z"
 }

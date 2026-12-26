@@ -1,0 +1,570 @@
+{
+ "id": "sudan-ethiopia-gallabat-december-2026",
+ "kicker": "Sudan and Ethiopia",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "SD",
+  "ET"
+ ],
+ "room": "sudan-war",
+ "follow": {
+  "topic": "sudan"
+ },
+ "place": {
+  "name": "Gallabat",
+  "country": "SD",
+  "lat": 12.97,
+  "lng": 36.15,
+  "tz": "Africa/Khartoum"
+ },
+ "headline": "Sudan calls an attack from Ethiopian soil a declaration of war",
+ "dek": "Paramilitary fighters came over the border at dawn on Christmas Day, says Sudan’s army. Ethiopia rejects the blame and offers to mediate; the UN Security Council meets on Monday.",
+ "certainty": {
+  "level": "disputed",
+  "label": "There was fighting at Gallabat; who holds it, and who helped, is disputed",
+  "confirmedBy": [
+   "Sudan Tribune",
+   "IntelliNews",
+   "The Defense Post"
+  ],
+  "disputedBy": [
+   {
+    "who": "Sudan’s army",
+    "says": "The attackers came from Ethiopia, and had been thrown back by the evening."
+   },
+   {
+    "who": "The Rapid Support Forces",
+    "says": "Their alliance took the crossing and is still advancing."
+   },
+   {
+    "who": "Ethiopia’s foreign ministry",
+    "says": "What the Rapid Support Forces do is not the work of the Ethiopian state."
+   }
+  ],
+  "unknown": [
+   "Who controls the crossing tonight.",
+   "How many people were killed there: the army speaks of dozens of attackers killed or wounded, and nobody independent has checked."
+  ],
+  "settledBy": "Independent reports from Gallabat, and what the Security Council hears on 28 December."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no effect on household prices in Europe. The story is here because a war that has driven 11.4m people from their homes may be about to gain a second front and a second country."
+ },
+ "gist": [
+  {
+   "t": "Sudan’s army says that fighters of the Rapid Support Forces came over from Ethiopia at dawn on Christmas Day and attacked the border town of Gallabat.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "Its foreign minister calls that “a declaration of war on Sudan”; Ethiopia rejects the blame and asks for a ceasefire.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "The UN Security Council meets on Monday at Sudan’s request.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Sudan’s war has reached the border with Ethiopia.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "At dawn on 25 December, says the army, fighters of the Rapid Support Forces crossed from Metemma, on the Ethiopian side, and attacked its positions in Gallabat.",
+     "src": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "By the evening, it says, they had been thrown back, with dozens killed or wounded.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "The paramilitaries tell it the other way round: their alliance took the crossing and is still advancing.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "A reporter of Al Jazeera in Khartoum says that they held it for a short time before the army took it back.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Neither account has been independently verified.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Drones had prepared the way.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "More than 20 of them hit places across the state of Gedaref, and three people were killed when one struck a house in its capital.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Thousands of civilians have fled from Gallabat towards that city, and the crossing is closed until further notice.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What each side says"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mohieddin Salem, Sudan’s foreign minister, spoke on Saturday of Ethiopian aggression by means of a militia, and called it “a declaration of war on Sudan”.",
+     "src": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Ethiopia’s foreign ministry “categorically rejects” the idea that its state is behind the paramilitaries; it asks for an immediate ceasefire and offers its good offices.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "It says in turn that Sudan’s army supports armed groups that fight the government in Addis Ababa, which Khartoum denies.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Only a day before the attack Abiy Ahmed, Ethiopia’s prime minister, had promised that his country would not be used for one.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Salem promises an answer of “firmness and decisiveness”.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "He also asks for help: the Security Council meets on Monday, and Sudan has asked the African Union and the Arab League for urgent meetings too.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "A government that wanted a second war at any price would hardly begin with three requests for a meeting.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A border with a memory"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The war between the army and the paramilitaries began in April 2023 and has driven 11.4m people from their homes, by the UN’s count.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Sudan had seen the danger in the east coming: by 23 December it had closed 265 of the nearly 750 kilometres of its border with Ethiopia.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The two countries have fought here before, over the farmland of Al Fashaga, from 2020 to 2022.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "Sudan alone lost 97 soldiers.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "In the end both agreed to settle their disputes peacefully.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "That promise is now being tested.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "words",
+   "text": "On 26 December 2026 Sudan’s foreign minister called an attack from Ethiopian soil {v}",
+   "src": [
+    1,
+    3
+   ],
+   "v": "“a declaration of war on Sudan”"
+  },
+  {
+   "id": "border",
+   "text": "By 23 December 2026 Sudan had closed {v} of its border with Ethiopia, which is almost 750 long",
+   "src": [
+    5
+   ],
+   "v": "265 kilometres"
+  },
+  {
+   "id": "displaced",
+   "text": "The war in Sudan has driven {v} people from their homes, by the UN’s count of December 2026",
+   "src": [
+    4
+   ],
+   "v": "11.4 million"
+  },
+  {
+   "id": "fashaga",
+   "text": "Sudan lost {v} in the clashes with Ethiopia over the land of Al Fashaga from 2020 to 2022",
+   "src": [
+    6
+   ],
+   "v": "97 soldiers"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "The UN Security Council meets on Monday at Sudan’s request.",
+   "src": [
+    3
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Sudan’s government",
+   "role": "Led by the army",
+   "wants": "An answer of “firmness and decisiveness”, and the UN’s attention",
+   "date": "2026-12-28",
+   "dateLabel": "Monday",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Abiy Ahmed",
+   "role": "Prime minister of Ethiopia",
+   "wants": "Promises that nobody will attack Sudan from his country",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "The UN Security Council",
+   "role": "Meets at Sudan’s request",
+   "wants": "Will hear Sudan’s complaint",
+   "date": "2026-12-28",
+   "dateLabel": "Monday",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Sudan Tribune",
+   "title": "Sudan calls RSF border attacks a declaration of war by Ethiopia",
+   "url": "https://sudantribune.com/article/322751",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "IntelliNews",
+   "title": "Sudan says RSF attacked Gallabat from Ethiopia, Khartoum calls it a “declaration of war”",
+   "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "The Defense Post",
+   "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
+   "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+   "date": "2026-12-26"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2020-12-15",
+   "text": "Clashes over the farmland of Al Fashaga begin on the same border",
+   "src": [
+    6
+   ]
+  },
+  {
+   "date": "2023-04-15",
+   "text": "War breaks out between Sudan’s army and the Rapid Support Forces",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Sudan closes 265 kilometres of the border for fear of an attack",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Fighters attack Gallabat at dawn",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Khartoum speaks of a declaration of war; Ethiopia rejects the blame",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2020 to 2022",
+  "title": "The fields of Al Fashaga",
+  "text": [
+   {
+    "t": "From December 2020 to December 2022 soldiers and militias clashed over farmland on this border.",
+    "src": [
+     6
+    ]
+   },
+   {
+    "t": "Sudan lost 97 soldiers; how many died on the Ethiopian side is not known.",
+    "src": [
+     6
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The two countries agreed to settle their disputes peacefully.",
+    "src": [
+     6
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Are Sudan and Ethiopia at war now?",
+   "a": [
+    {
+     "t": "Sudan’s minister says that Ethiopia has declared one; Ethiopia says that it has done nothing.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "We have found no report of the two regular armies fighting each other.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Who are the Rapid Support Forces?",
+   "a": [
+    {
+     "t": "A paramilitary force that has fought Sudan’s army since April 2023.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The government calls them a terrorist militia.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In Sudan the army and a militia have been fighting for more than three years.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "Now the army says that the militia attacked from the country next door, Ethiopia.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Ethiopia says that it had nothing to do with it.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "question": "When a militia crosses a border, how much of the blame belongs to the country it came from?",
+ "scale": [
+  {
+   "t": "The war has driven 11.4m people from their homes.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "That is more than the whole population of Greece.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "gallabat",
+  "metemma",
+  "gedaref",
+  "rapid support forces",
+  "sudan",
+  "ethiopia",
+  "rsf",
+  "abiy ahmed",
+  "al fashaga",
+  "horn of africa",
+  "burhan"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Sudan Tribune",
+   "title": "Sudan calls RSF border attacks a declaration of war by Ethiopia",
+   "url": "https://sudantribune.com/article/322751",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "The Defense Post",
+   "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
+   "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "IntelliNews",
+   "title": "Sudan says RSF attacked Gallabat from Ethiopia, Khartoum calls it a “declaration of war”",
+   "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Sudan Tribune, on UN data",
+   "title": "UN refugee agency lowers Sudan displacement estimate to 11.4 million",
+   "url": "https://sudantribune.com/article/322491",
+   "date": "2026-12-18",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Ahram Online",
+   "title": "Sudanese army seals 265 km of Ethiopia border as drone attack kills six",
+   "url": "https://english.ahram.org.eg/News/586567.aspx",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "Al Fashaga conflict",
+   "url": "https://en.wikipedia.org/wiki/Al-Fashaga_conflict",
+   "date": "2026-11-16",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
+ "readMinutes": 2,
+ "path": "stories/sudan-ethiopia-gallabat-december-2026.json"
+}

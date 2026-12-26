@@ -48,6 +48,21 @@
    "askedAt": "2026-12-22T05:17:00Z"
   },
   {
+   "id": "serbia-turnout-above-half-2026-12-27",
+   "question": "Will more than half of Serbia’s voters turn out for the presidential election of 27 December 2026?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-27T08:00:00Z",
+   "settledBy": "The turnout given by Serbia’s election commission.",
+   "outcome": null,
+   "storyId": "serbia-presidential-election-2026",
+   "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
+   "topic": "politics",
+   "askedAt": "2026-12-26T17:17:00Z"
+  },
+  {
    "id": "italy-ukraine-aid-decree-by-2026-12-31",
    "question": "Will Italy’s government approve a decree to keep sending military aid to Ukraine by 31 December?",
    "options": [
@@ -229,5 +244,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-26T11:19:00Z"
+ "updatedAt": "2026-12-26T17:17:00Z"
 }

@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "situations": [
+  {
+   "id": "sudan-war",
+   "title": "Sudan: the war, the hunger and the displaced",
+   "status": "active",
+   "region": "africa",
+   "startedAt": "2023-04-15",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia: Khartoum speaks of a declaration of war, and Addis Ababa rejects the blame. The UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
+   "path": "situations/sudan-war.json"
+  },
+  {
+   "id": "serbia-baric-blast",
+   "title": "The Barič blast and suspected Russian sabotage in Europe",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2026-12-12",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. All three candidates for president stopped campaigning after the blast; Serbia votes on 27 December.",
+   "path": "situations/serbia-baric-blast.json"
+  },
+  {
+   "id": "iran-hormuz-energy",
+   "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
+   "status": "active",
+   "region": "middle-east",
+   "startedAt": "2026-03-02",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
+   "path": "situations/iran-hormuz-energy.json"
+  },
+  {
+   "id": "gaza-aid-ceasefire",
+   "title": "Gaza: the ceasefire, the aid and Israel’s new government",
+   "status": "active",
+   "region": "middle-east",
+   "startedAt": "2023-10-07",
+   "updatedAt": "2026-12-26T17:17:00Z",
+   "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
+   "path": "situations/gaza-aid-ceasefire.json"
+  },
   {
    "id": "ukraine-war",
    "title": "The war in Ukraine: the front, the talks and the truce",
@@ -10,16 +50,6 @@
    "updatedAt": "2026-12-26T11:19:00Z",
    "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv. Two more pauses of 48 hours are agreed, from 30 December and from 5 January, while a deal to end the war stays far off.",
    "path": "situations/ukraine-war.json"
-  },
-  {
-   "id": "iran-hormuz-energy",
-   "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
-   "status": "active",
-   "region": "middle-east",
-   "startedAt": "2026-03-02",
-   "updatedAt": "2026-12-26T11:19:00Z",
-   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
-   "path": "situations/iran-hormuz-energy.json"
   },
   {
    "id": "italy-votes-2027",
@@ -40,36 +70,6 @@
    "updatedAt": "2026-12-23T11:15:00Z",
    "summary": "Drones have hit hundreds of merchant ships in the Black Sea since July, first in a Ukrainian campaign against Russian ports and then mostly in Russian attacks. Traffic through the Bosporus has almost halved, and Ukraine’s deep water ports have seen no large merchant ship since 22 July.",
    "path": "situations/black-sea-shipping.json"
-  },
-  {
-   "id": "gaza-aid-ceasefire",
-   "title": "Gaza: the ceasefire, the aid and Israel’s new government",
-   "status": "active",
-   "region": "middle-east",
-   "startedAt": "2023-10-07",
-   "updatedAt": "2026-12-22T16:16:00Z",
-   "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
-   "path": "situations/gaza-aid-ceasefire.json"
-  },
-  {
-   "id": "sudan-war",
-   "title": "Sudan: the war, the hunger and the displaced",
-   "status": "active",
-   "region": "africa",
-   "startedAt": "2023-04-15",
-   "updatedAt": "2026-12-22T16:01:00Z",
-   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and both now fight with drones. The UN counts 11.4 million people driven from their homes, about 19.5 million are short of food, and every truce so far has failed.",
-   "path": "situations/sudan-war.json"
-  },
-  {
-   "id": "serbia-baric-blast",
-   "title": "The Barič blast and suspected Russian sabotage in Europe",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-12-12",
-   "updatedAt": "2026-12-21T19:10:03Z",
-   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed at least 16 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and investigators have not yet named a cause.",
-   "path": "situations/serbia-baric-blast.json"
   }
  ]
 }

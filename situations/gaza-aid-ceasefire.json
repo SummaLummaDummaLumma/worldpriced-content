@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2023-10-07",
- "updatedAt": "2026-12-22T16:16:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
  "places": [
   {
@@ -127,6 +127,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-26",
+   "text": "Israeli attacks kill at least four people and wound a girl, reports Al Jazeera. It puts the dead since the truce of October 2025 at more than 1,830.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl"
+   }
+  },
   {
    "time": "2026-12-22",
    "text": "An Israeli strike on a flat in Gaza City kills one person and wounds two, say officials at Shifa hospital. The army says it was aiming at a militant.",

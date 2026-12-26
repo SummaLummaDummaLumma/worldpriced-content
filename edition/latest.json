@@ -1,68 +1,73 @@
 {
  "v": 1,
- "slot": "morning",
+ "slot": "evening",
  "altitudes": {
   "home": [
-   "italy-christmas-travel-2026",
-   "ukraine-christmas-truce-crimea-bridge",
-   "us-chip-export-law-nvidia",
-   "cuba-us-warship-december-2026"
+   "italy-gas-charges-state-reserve-2027",
+   "serbia-presidential-election-2026",
+   "sudan-ethiopia-gallabat-december-2026",
+   "congo-ebola-7000-deaths-2026"
   ],
   "country": [
-   "italy-christmas-travel-2026"
+   "italy-gas-charges-state-reserve-2027"
   ],
   "europe": [
-   "ukraine-christmas-truce-crimea-bridge",
-   "northern-cyprus-coalition-reunification-2026"
+   "serbia-presidential-election-2026"
   ],
   "world": [
-   "cuba-us-warship-december-2026",
-   "us-chip-export-law-nvidia",
-   "pope-leo-christmas-truce-2026"
+   "sudan-ethiopia-gallabat-december-2026",
+   "congo-ebola-7000-deaths-2026",
+   "cuba-us-warship-december-2026"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "The quiet over Kyiv lasted 48 hours, and about one more. Off Cuba an American warship has been seen, and Washington does not say why. At home 19m Italians are on the move, many with a smaller budget."
+  "text": "Sudan speaks of war with Ethiopia, and Ebola has now killed more than 7,000 people in Congo. Serbia votes on Sunday, and the party that lost in October asks its voters not to come. At home a little comes off the gas bill in January."
  },
  "ahead": [
   {
-   "at": null,
-   "label": "Today",
-   "text": "Premier League on Boxing Day in England. In Davos the Spengler Cup begins, an old tournament of ice hockey clubs.",
-   "storyId": null
+   "at": "2026-12-27T06:00:00Z",
+   "label": "Sunday, 07:00",
+   "text": "Polling stations open in Serbia for the presidential election.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": "2026-12-27T12:00:00Z",
+   "label": "Sunday, 13:00",
+   "text": "The budget committee of Italy’s Senate meets to finish its work on the budget for 2027.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-27T19:00:00Z",
+   "label": "Sunday, 20:00",
+   "text": "Polling stations close in Serbia. The number to compare: almost 69% voted in October.",
+   "storyId": "serbia-presidential-election-2026"
   },
   {
    "at": null,
    "label": "Monday",
-   "text": "Oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
-   "storyId": "ukraine-christmas-truce-crimea-bridge"
+   "text": "The UN Security Council meets on Sudan and Ethiopia, oil trades again in London, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
+   "storyId": "sudan-ethiopia-gallabat-december-2026"
   },
   {
-   "at": null,
-   "label": "Tuesday",
-   "text": "The new cabinet of northern Cyprus goes to its president.",
-   "storyId": "northern-cyprus-coalition-reunification-2026"
-  },
-  {
-   "at": "2026-12-30T21:01:00Z",
-   "label": "Wednesday, 22:01",
-   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
-   "storyId": "ukraine-christmas-truce-crimea-bridge"
+   "at": "2026-12-29T11:30:00Z",
+   "label": "Tuesday, 12:30",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "storyId": "italy-budget-2027-confidence"
   }
  ],
  "longread": "2026-12-25-wealth-tax-receipts",
  "better": {
-  "text": "Tripoli’s international airport is open again, after 12 years. One terminal is ready, and work on a second is about to begin.",
-  "asOf": "2026-12-25",
+  "text": "Four of the eight Congolese provinces hit by Ebola have had no new case for 42 days, and Kenya, Nigeria and Uganda have been declared free of it.",
+  "asOf": "2026-12-26",
   "source": {
-   "title": "Al Jazeera: Libya reopens Tripoli international airport after 12 years of closure",
-   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+   "title": "Associated Press, on WLKY: Congo’s fastest growing Ebola outbreak surpasses 7,000 deaths as violence hinders response",
+   "url": "https://www.wlky.com/article/congo-ebola-death-toll-surpasses-7000/74795993"
   }
  },
  "table": {
-  "question": "Is it better to go away for two days every year, or for two weeks every five?",
-  "storyId": "italy-christmas-travel-2026"
+  "question": "If the state has a billion to give back, should it go to everybody with a bill, or only to those who need it most?",
+  "storyId": "italy-gas-charges-state-reserve-2027"
  },
  "chair": "ecb-2011-11-03",
  "lines": [
@@ -90,20 +95,19 @@
   }
  ],
  "date": "2026-12-26",
- "id": "2026-12-26-morning",
- "publishedAt": "2026-12-26T11:19:00Z",
- "updatedAt": "2026-12-26T11:19:00Z",
+ "id": "2026-12-26-evening",
+ "publishedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-26T17:17:00Z",
  "stories": [
-  "italy-christmas-travel-2026",
-  "ukraine-christmas-truce-crimea-bridge",
-  "us-chip-export-law-nvidia",
-  "cuba-us-warship-december-2026",
-  "northern-cyprus-coalition-reunification-2026",
-  "pope-leo-christmas-truce-2026"
+  "italy-gas-charges-state-reserve-2027",
+  "serbia-presidential-election-2026",
+  "sudan-ethiopia-gallabat-december-2026",
+  "congo-ebola-7000-deaths-2026",
+  "cuba-us-warship-december-2026"
  ],
  "next": {
-  "slot": "evening",
-  "at": "2026-12-26T17:30:00Z"
+  "slot": "morning",
+  "at": "2026-12-27T05:00:00Z"
  },
  "game": "games/2026-12-26.json"
 }
