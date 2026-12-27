@@ -1,0 +1,741 @@
+{
+ "id": "italy-pensions-january-2027",
+ "kicker": "Pensions",
+ "altitude": "country",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "pensions"
+ },
+ "place": {
+  "name": "Rome",
+  "country": "IT",
+  "lat": 41.903,
+  "lng": 12.496,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Pensions rise by 3.2% in January, and prices in Italy are up by 5.4%",
+ "dek": "The first payments come on 4 and 5 January. The budget that the Senate votes on Tuesday gives less to pensions above €2,447 a month, and about 3.5m people have one.",
+ "certainty": {
+  "level": "clear",
+  "label": "The 3.2% is official; the smaller raise above €2,447 becomes law only with the budget",
+  "confirmedBy": [
+   "A decree of 13 November",
+   "Istat",
+   "The budget office of the Chamber"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Whether the January payment of larger pensions will follow the old rule or the new one; a correction would come later.",
+   "How many people lose: most reports say about 3.5m, one counts 2.7m."
+  ],
+  "settledBy": "The Senate’s final vote, expected on Tuesday 29 December, and the instructions of INPS, the pension office."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "This story is about income and not about prices. A pension of €1,500 a month before tax rises by €48, which is about €34 after tax. What prices did to your own home this year is in Your inflation."
+ },
+ "gist": [
+  {
+   "t": "Italy’s pensions rise by 3.2% from January, against 1.4% a year ago; the post office pays on Monday 4 January and the banks on Tuesday 5 January.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "In November prices were 5.4% higher than a year before; the raise is smaller because it follows the average of the whole year, not its expensive end.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": "The budget before the Senate gives less to pensions above €2,447 a month before tax: at €3,500 the raise shrinks from €106.52 to €67.20.",
+   "src": [
+    2,
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On Monday 4 January Italy’s post offices pay the first pensions of 2027, and a day later the banks follow.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "For most people the money will be 3.2% more than in December, by a decree of the treasury and the labour ministry.",
+     "src": [
+      1,
+      6
+     ]
+    },
+    {
+     "t": "A year ago the raise was 1.4%.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On €1,500 a month before tax it comes to €48, or about €34 after tax.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "It sounds generous until one looks at a receipt.",
+     "src": []
+    },
+    {
+     "t": "In November prices in Italy were 5.4% higher than a year before.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The raise follows the average of the whole year, which Istat put at 3.3% when it published November’s prices.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "Prices began 2026 calmly and are ending it dear, and an average remembers both halves.",
+     "src": []
+    },
+    {
+     "t": "If the final figure turns out above 3.2%, the difference arrives in January 2028.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A staircase with odd steps"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The budget that the Senate votes on Tuesday changes the rule for one year.",
+     "src": [
+      4,
+      11
+     ]
+    },
+    {
+     "t": "Up to €2,447 a month before tax a pension keeps the full raise.",
+     "src": [
+      2,
+      9
+     ]
+    },
+    {
+     "t": "Above that the share falls in five steps, from 90% of the raise to 32% for pensions over €6,118.",
+     "src": [
+      2,
+      9
+     ]
+    },
+    {
+     "t": "And the smaller share applies to the whole pension, not only to the part above the line, as the present rule does.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The result is odd.",
+     "src": []
+    },
+    {
+     "t": "A pension of €2,400 rises by €76.80 a month, and one of €3,500 by €67.20.",
+     "src": [
+      2,
+      6
+     ]
+    },
+    {
+     "t": "Under the present rule the second would have got €106.52.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "About 3.5m people have a pension above the line.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "On average they lose €225 a year after tax, by a sum that still assumed a raise of 2.8%, so it may be more.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The state saves €1.32bn in 2027, or €786m once the tax that it loses is taken off, says the budget office of the Chamber.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "In December the government softened its own text: the first step went from 85% to 90%, the second from 53% to 60%.",
+     "src": [
+      9,
+      12
+     ]
+    },
+    {
+     "t": "For those who lose, the loss stays, because every later raise starts from a lower pension.",
+     "src": [
+      5,
+      7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "At the bottom"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The smallest pensions have a problem of their own.",
+     "src": []
+    },
+    {
+     "t": "The minimum goes from €611.85 to €631.43 a month.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "In 2026, however, an extra 1.3% had lifted it to €619.80, and the budget does not renew it.",
+     "src": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "What is left is €11.63 more a month.",
+     "src": [
+      4,
+      6
+     ]
+    },
+    {
+     "t": "That is 1.9%, a smaller raise than somebody with four times as much will get.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The January payment can disappoint for another reason.",
+     "src": []
+    },
+    {
+     "t": "INPS settles the income tax of 2026 in January and February, and takes the regional and municipal surcharges in eleven instalments until November.",
+     "src": [
+      1,
+      6
+     ]
+    },
+    {
+     "t": "Whoever finds less than expected should look there first.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Tania Scacchetti, who leads the pensioners’ union of the CGIL, says that those who lose are “neither rich nor people who are taking the future away from the new generations”.",
+     "src": [
+      10
+     ]
+    },
+    {
+     "t": "The constitutional court found an earlier cut of this kind lawful in 2025, because it left the smaller pensions whole.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Both can be right.",
+     "src": []
+    },
+    {
+     "t": "A cut may be lawful and still reach people who can no longer do anything about their income.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "raise",
+   "text": "Italy’s pensions rise by {v} in January 2027, against 1.4% a year earlier",
+   "src": [
+    1
+   ],
+   "v": "3.2%"
+  },
+  {
+   "id": "prices",
+   "text": "Prices in Italy were {v} higher in November 2026 than a year before, says Istat",
+   "src": [
+    3
+   ],
+   "v": "5.4%"
+  },
+  {
+   "id": "line",
+   "text": "Italy’s budget for 2027 gives a smaller raise to pensions above {v} a month before tax",
+   "src": [
+    2,
+    9
+   ],
+   "v": "€2,447"
+  },
+  {
+   "id": "saving",
+   "text": "The smaller raise for larger pensions saves the Italian state {v} in 2027, before the tax that it loses",
+   "src": [
+    5
+   ],
+   "v": "€1.32bn"
+  },
+  {
+   "id": "minimum",
+   "text": "Italy’s minimum pension is {v} a month from January 2027, against €619.80 with the extra of 2026",
+   "src": [
+    2,
+    4
+   ],
+   "v": "€631.43"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "About 3.5m pensioners would get less than the full raise, and the state would save €1.32bn.",
+   "src": [
+    5
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "A pension of €1,500 a month before tax rises by €48, or about €34 after tax.",
+   "src": [
+    2
+   ]
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "Italy’s Senate",
+   "role": "Votes on the budget",
+   "wants": "No more changes to the text are expected",
+   "date": "2026-12-29",
+   "dateLabel": "Tuesday",
+   "src": [
+    11
+   ]
+  },
+  {
+   "name": "INPS",
+   "role": "Pays the pensions",
+   "wants": "Applies the raise in January, and corrects it later if the rule changes",
+   "date": "2027-01-04",
+   "dateLabel": "Monday 4 January",
+   "src": [
+    1,
+    6
+   ]
+  },
+  {
+   "name": "Italy’s government",
+   "role": "Wrote the smaller raise into the budget",
+   "wants": "Softened the first two steps in December",
+   "date": null,
+   "dateLabel": "Done",
+   "src": [
+    9,
+    12
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Italy’s larger pensions keep up with prices in full?",
+  "a": {
+   "title": "Yes, all of them",
+   "text": "People paid contributions on the whole of their wages, and a pensioner cannot ask for a rise.",
+   "points": [
+    "Above €2,447 a month before tax there are skilled workers, technicians and public employees, says the pensioners’ union SPI CGIL.",
+    "A raise that is lost in one year lowers every pension payment that follows."
+   ]
+  },
+  "b": {
+   "title": "No, the small ones first",
+   "text": "Inflation hurts most where there is least to spare, and the state’s money has a limit.",
+   "points": [
+    "Italy’s constitutional court held in 2025 that larger pensions stand up better to inflation.",
+    "A smaller raise above that line saves about €1.3bn in 2027, which nobody else has to find."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "QuiFinanza",
+   "title": "Cedolino pensione gennaio 2027, date di pagamento e aumenti: rivalutazione, conguagli e trattenute",
+   "url": "https://quifinanza.it/pensioni/cedolino-pensione-gennaio-2027-date-pagamento-aumenti/1028767/",
+   "date": "2026-12-23"
+  },
+  {
+   "outlet": "PMI.it",
+   "title": "Rivalutazione pensioni 2027, gli aumenti in Manovra: tabelle con importi netti e lordi",
+   "url": "https://www.pmi.it/economia/lavoro/481281/rivalutazione-pensioni-stime-perequazione.html",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Riparte l’Italia",
+   "title": "Pensionati, autonomi e dipendenti. Ecco chi vince e chi perde con la Manovra 2027",
+   "url": "https://www.ripartelitalia.it/manovra-2027-autonomi-pensionati-magistrati/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "SPI CGIL Veneto, a union",
+   "title": "Rivalutazione 2027: 1,5 miliardi prelevati dalle tasche dei pensionati",
+   "url": "https://www.spi.veneto.it/rivalutazione-2027-15-miliardi-prelevati-dalle-tasche-dei-pensionati/",
+   "date": "2026-11-10"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2023-01-01",
+   "text": "A budget law gives pensions above four times the minimum only part of the raise, by the same method",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2025-02-14",
+   "text": "Italy’s constitutional court finds that cut lawful",
+   "src": [
+    8
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "text": "A decree sets the raise for 2027 at 3.2%",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "text": "The government softens the smaller raise in its budget",
+   "src": [
+    12
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2023",
+  "title": "The last time the raise was cut",
+  "text": [
+   {
+    "t": "In 2023, when inflation had jumped, a budget law gave pensions above four times the minimum only a share of the raise.",
+    "src": [
+     4,
+     8
+    ]
+   },
+   {
+    "t": "Regional chambers of the court of auditors took it to the constitutional court.",
+    "src": [
+     8
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "In February 2025 the constitutional court let it stand: it lasted for a limited time and left the smaller pensions whole.",
+    "src": [
+     8
+    ]
+   },
+   {
+    "t": "It added that later laws may take the losses into account.",
+    "src": [
+     8
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "When does the money arrive?",
+   "a": [
+    {
+     "t": "On Monday 4 January at the post office, and on Tuesday 5 January in a bank account.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "My pension is below €2,447 before tax. Does the budget change anything for me?",
+   "a": [
+    {
+     "t": "No, you keep the full 3.2%.",
+     "src": [
+      2,
+      9
+     ]
+    },
+    {
+     "t": "If you have the minimum with the extra of 2026, your raise is smaller, because that extra ends on 31 December.",
+     "src": [
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why could I receive less in January?",
+   "a": [
+    {
+     "t": "INPS settles last year’s income tax in January and February, and the regional and municipal surcharges start again.",
+     "src": [
+      1,
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In January people with a pension in Italy get a little more money.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Prices have gone up more than the pensions.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "People with a larger pension will get a smaller part of the raise, if parliament says yes on Tuesday.",
+   "src": [
+    2,
+    11
+   ]
+  }
+ ],
+ "question": "If prices rise for everybody, is it fair that only the smaller pensions keep up with them?",
+ "scale": [
+  {
+   "t": "On €1,500 a month the raise is €33.87 after tax.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "That is a little more than a euro a day.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "The Italian state",
+    "how": "Saves €1.32bn in 2027, or €786m after the tax that it loses",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "pays": [
+   {
+    "who": "About 3.5m pensioners above €2,447 a month",
+    "how": "Get €225 a year less on average, after tax",
+    "src": [
+     5
+    ]
+   }
+  ]
+ },
+ "further": {
+  "action": {
+   "title": "Read the pension office’s note",
+   "detail": "INPS, on the raise in the January payment, in Italian",
+   "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.11.pensioni-perequazione-da-gennaio-aumento-subito-nel-cedolino.html"
+  },
+  "books": [
+   {
+    "bookId": "economics-users-guide",
+    "why": "A plain guide to the schools of economics, for anyone who wants to judge a budget without a degree."
+   }
+  ],
+  "longread": "2026-12-21-energy-crisis-rate-hike"
+ },
+ "call": null,
+ "keywords": [
+  "pensioni",
+  "rivalutazione",
+  "perequazione",
+  "cedolino",
+  "inps",
+  "pensions",
+  "trattamento minimo",
+  "manovra 2027",
+  "spi cgil",
+  "istat",
+  "italy budget"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "QuiFinanza",
+   "title": "Cedolino pensione gennaio 2027, date di pagamento e aumenti: rivalutazione, conguagli e trattenute",
+   "url": "https://quifinanza.it/pensioni/cedolino-pensione-gennaio-2027-date-pagamento-aumenti/1028767/",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "PMI.it",
+   "title": "Rivalutazione pensioni 2027, gli aumenti in Manovra: tabelle con importi netti e lordi",
+   "url": "https://www.pmi.it/economia/lavoro/481281/rivalutazione-pensioni-stime-perequazione.html",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Istat",
+   "title": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf",
+   "date": "2026-12-16",
+   "official": true
+  },
+  {
+   "n": 4,
+   "outlet": "aPensione",
+   "title": "Pensioni 2027, rivalutazione provvisoria al 3,2%: aumenti, fasce della manovra e conguaglio",
+   "url": "https://www.apensione.it/pensioni-2027-rivalutazione-provvisoria-al-32-aumenti-fasce-della-manovra-e-conguaglio/",
+   "date": "2026-11-26",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Riparte l’Italia, on figures of the Chamber’s budget office",
+   "title": "Pensionati, autonomi e dipendenti. Ecco chi vince e chi perde con la Manovra 2027 | L’analisi",
+   "url": "https://www.ripartelitalia.it/manovra-2027-autonomi-pensionati-magistrati/",
+   "date": "2026-12-22",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "BlogSicilia",
+   "title": "Pensioni gennaio 2027, aumento del 3,2% ma il netto può scendere: importi, date di pagamento e trattenute nel cedolino",
+   "url": "https://www.blogsicilia.it/oltrelostretto/pensioni-gennaio-2027-cedolino-aumento-rivalutazione-date-pagamento/1350513/",
+   "date": "2026-12-20",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "La Legge per Tutti",
+   "title": "Rivalutazione pensioni: 101,8 euro persi oggi, e per sempre",
+   "url": "https://www.laleggepertutti.it/859094_rivalutazione-pensioni-1018-euro-persi-oggi-e-per-sempre",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Italy’s constitutional court",
+   "title": "Legittimo il sistema di “raffreddamento” della rivalutazione automatica delle pensioni, press release on judgment 19 of 2025",
+   "url": "https://cortecostituzionale.it/documenti/comunicatistampa/CC_CS_20250214133611.pdf",
+   "date": "2025-02-14",
+   "official": true
+  },
+  {
+   "n": 9,
+   "outlet": "Notizie.it",
+   "title": "Pensioni, la Manovra riscrive la rivalutazione degli assegni: chi guadagna e chi perde con le nuove regole",
+   "url": "https://www.notizie.it/pensioni-manovra-riscrive-rivalutazione-assegni-guadagna-perde-nuove-regole/",
+   "date": "2026-12-16",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "SPI CGIL Veneto, a union",
+   "title": "Rivalutazione 2027: 1,5 miliardi prelevati dalle tasche dei pensionati",
+   "url": "https://www.spi.veneto.it/rivalutazione-2027-15-miliardi-prelevati-dalle-tasche-dei-pensionati/",
+   "date": "2026-11-10",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "ANSA",
+   "title": "La manovra blindata all’esame della commissione Bilancio, al via i lavori",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "QuiFinanza",
+   "title": "Rivalutazione pensioni 2027, sale l’adeguamento per gli assegni medio-alti: quanto si guadagna",
+   "url": "https://quifinanza.it/pensioni/rivalutazione-pensioni-2027-emendamento-governo-percentuali/1028214/",
+   "date": "2026-12-16",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
+ "readMinutes": 2,
+ "path": "stories/italy-pensions-january-2027.json"
+}

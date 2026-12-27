@@ -18,24 +18,24 @@
   "lng": 36.15,
   "tz": "Africa/Khartoum"
  },
- "headline": "Sudan calls an attack from Ethiopian soil a declaration of war",
- "dek": "Paramilitary fighters came over the border at dawn on Christmas Day, says Sudan’s army. Ethiopia rejects the blame and offers to mediate; the UN Security Council meets on Monday.",
+ "headline": "Nearly 5,000 flee a Sudanese border town in a day, and the UN meets on Monday",
+ "dek": "The fighting at Gallabat puts more than 200,000 people at risk who had already fled once, says the UN’s humanitarian office. The Security Council takes up Sudan’s complaint against Ethiopia on Monday evening.",
  "certainty": {
   "level": "disputed",
-  "label": "There was fighting at Gallabat; who holds it, and who helped, is disputed",
+  "label": "People are fleeing; who holds Gallabat, and who helped, is disputed",
   "confirmedBy": [
-   "Sudan Tribune",
-   "IntelliNews",
-   "The Defense Post"
+   "The International Organisation for Migration",
+   "OCHA, the UN’s humanitarian office",
+   "Sudan Tribune"
   ],
   "disputedBy": [
    {
     "who": "Sudan’s army",
-    "says": "The attackers came from Ethiopia, and had been thrown back by the evening."
+    "says": "It threw the attackers back into Ethiopia and bombed their positions."
    },
    {
     "who": "The Rapid Support Forces",
-    "says": "Their alliance took the crossing and is still advancing."
+    "says": "They have taken the town."
    },
    {
     "who": "Ethiopia’s foreign ministry",
@@ -43,8 +43,8 @@
    }
   ],
   "unknown": [
-   "Who controls the crossing tonight.",
-   "How many people were killed there: the army speaks of dozens of attackers killed or wounded, and nobody independent has checked."
+   "Who controls Gallabat tonight.",
+   "How many people were killed there: nobody independent has counted."
   ],
   "settledBy": "Independent reports from Gallabat, and what the Security Council hears on 28 December."
  },
@@ -55,25 +55,22 @@
  },
  "gist": [
   {
-   "t": "Sudan’s army says that fighters of the Rapid Support Forces came over from Ethiopia at dawn on Christmas Day and attacked the border town of Gallabat.",
+   "t": "About 4,975 people left the border town of Gallabat on Friday alone, says the International Organisation for Migration.",
    "src": [
-    1,
-    2,
-    3
+    7
    ]
   },
   {
-   "t": "Its foreign minister calls that “a declaration of war on Sudan”; Ethiopia rejects the blame and asks for a ceasefire.",
+   "t": "Sudan’s army says that it threw back paramilitaries who had come from Ethiopia, and bombed their positions; the Rapid Support Forces say that they hold the town.",
    "src": [
-    1,
-    2,
-    3
+    7
    ]
   },
   {
-   "t": "The UN Security Council meets on Monday at Sudan’s request.",
+   "t": "The UN Security Council meets on Monday at 21:00 Rome time, at Sudan’s request; Ethiopia rejects the blame and asks for a ceasefire.",
    "src": [
-    3
+    8,
+    9
    ]
   }
  ],
@@ -82,14 +79,11 @@
    "type": "p",
    "s": [
     {
-     "t": "Sudan’s war has reached the border with Ethiopia.",
-     "src": [
-      1,
-      3
-     ]
+     "t": "On Christmas Day thousands of people took to the road in the east of Sudan.",
+     "src": []
     },
     {
-     "t": "At dawn on 25 December, says the army, fighters of the Rapid Support Forces crossed from Metemma, on the Ethiopian side, and attacked its positions in Gallabat.",
+     "t": "At dawn, says the army, fighters of the Rapid Support Forces had crossed from Ethiopia and attacked its positions at Gallabat.",
      "src": [
       1,
       2,
@@ -97,28 +91,27 @@
      ]
     },
     {
-     "t": "By the evening, it says, they had been thrown back, with dozens killed or wounded.",
+     "t": "About 4,975 people left Gallabat, on the border with Ethiopia, on Friday alone, says the International Organisation for Migration.",
      "src": [
-      2,
-      3
+      7
      ]
     },
     {
-     "t": "The paramilitaries tell it the other way round: their alliance took the crossing and is still advancing.",
+     "t": "They moved elsewhere in the same district, Basunda, where 5,750 people have been driven from their homes since 5 December.",
      "src": [
-      3
+      7
      ]
     },
     {
-     "t": "A reporter of Al Jazeera in Khartoum says that they held it for a short time before the army took it back.",
+     "t": "Another 500 fled from the town of Douka, reports Radio Dabanga.",
      "src": [
-      3
+      7
      ]
     },
     {
-     "t": "Neither account has been independently verified.",
+     "t": "Witnesses told the Sudan Tribune that dozens of homes were set on fire, and that the paramilitaries looted houses and the market.",
      "src": [
-      3
+      7
      ]
     }
    ]
@@ -127,21 +120,47 @@
    "type": "p",
    "s": [
     {
-     "t": "Drones had prepared the way.",
+     "t": "The region had taken in those who fled before.",
+     "src": []
+    },
+    {
+     "t": "The state of Gedaref shelters more than 55,000 refugees and 150,000 displaced Sudanese, and the UN’s humanitarian office says that the fighting puts them at risk.",
      "src": [
-      3
+      8
      ]
     },
     {
-     "t": "More than 20 of them hit places across the state of Gedaref, and three people were killed when one struck a house in its capital.",
+     "t": "A wider war would mean “an expansion of the suffering and the trauma”, it says.",
      "src": [
-      3
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Who won is as disputed as who began.",
+     "src": []
+    },
+    {
+     "t": "Sudan’s army says that it repelled the attack and carried out intensive air strikes.",
+     "src": [
+      7
      ]
     },
     {
-     "t": "Thousands of civilians have fled from Gallabat towards that city, and the crossing is closed until further notice.",
+     "t": "The paramilitaries claim the town.",
      "src": [
-      3
+      7
+     ]
+    },
+    {
+     "t": "The crossing, a main road for trade between the two countries, is closed until further notice.",
+     "src": [
+      7,
+      9
      ]
     }
    ]
@@ -186,20 +205,29 @@
    "type": "p",
    "s": [
     {
+     "t": "The next move is a meeting.",
+     "src": []
+    },
+    {
+     "t": "The Security Council sits on Monday at 15:00 in New York, which is 21:00 in Rome, and has asked the secretary general, António Guterres, to report.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "France’s president, Emmanuel Macron, says that Ethiopia’s prime minister has assured him that his country has no part in the war.",
+     "src": [
+      9
+     ]
+    },
+    {
      "t": "Mr Salem promises an answer of “firmness and decisiveness”.",
      "src": [
       3
      ]
     },
     {
-     "t": "He also asks for help: the Security Council meets on Monday, and Sudan has asked the African Union and the Arab League for urgent meetings too.",
-     "src": [
-      2,
-      3
-     ]
-    },
-    {
-     "t": "A government that wanted a second war at any price would hardly begin with three requests for a meeting.",
+     "t": "A government that wanted a second war at any price would hardly begin by asking for a meeting.",
      "src": []
     }
    ]
@@ -250,6 +278,14 @@
  ],
  "facts": [
   {
+   "id": "fled",
+   "text": "About {v} people fled the Sudanese border town of Gallabat on 25 December 2026, says the International Organisation for Migration",
+   "src": [
+    7
+   ],
+   "v": "4,975"
+  },
+  {
    "id": "words",
    "text": "On 26 December 2026 Sudan’s foreign minister called an attack from Ethiopian soil {v}",
    "src": [
@@ -285,9 +321,9 @@
  ],
  "ladder": {
   "world": {
-   "text": "The UN Security Council meets on Monday at Sudan’s request.",
+   "text": "The UN Security Council meets on Monday evening at Sudan’s request.",
    "src": [
-    3
+    9
    ]
   },
   "europe": null,
@@ -296,6 +332,16 @@
   "home": null
  },
  "whoDecides": [
+  {
+   "name": "The UN Security Council",
+   "role": "Meets at Sudan’s request",
+   "wants": "Will hear Sudan’s complaint and a report by Mr Guterres",
+   "date": "2026-12-28",
+   "dateLabel": "Monday, 21:00 in Rome",
+   "src": [
+    9
+   ]
+  },
   {
    "name": "Sudan’s government",
    "role": "Led by the army",
@@ -313,22 +359,25 @@
    "date": null,
    "dateLabel": "No date",
    "src": [
-    2
-   ]
-  },
-  {
-   "name": "The UN Security Council",
-   "role": "Meets at Sudan’s request",
-   "wants": "Will hear Sudan’s complaint",
-   "date": "2026-12-28",
-   "dateLabel": "Monday",
-   "src": [
-    3
+    2,
+    9
    ]
   }
  ],
  "sides": null,
  "outlets": [
+  {
+   "outlet": "Al Jazeera and Anadolu, on Yahoo News",
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "url": "https://www.yahoo.com/news/world/articles/thousands-flee-sudan-gallabat-army-082342669.html",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Anadolu, in Yeni Şafak",
+   "title": "Thousands flee fighting in Sudan’s Gedaref as UN warns of risks",
+   "url": "https://en.yenisafak.com/world/thousands-flee-fighting-in-sudans-gedaref-as-un-warns-of-risks-3727226",
+   "date": "2026-12-27"
+  },
   {
    "outlet": "Sudan Tribune",
    "title": "Sudan calls RSF border attacks a declaration of war by Ethiopia",
@@ -340,28 +389,9 @@
    "title": "Sudan says RSF attacked Gallabat from Ethiopia, Khartoum calls it a “declaration of war”",
    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/",
    "date": "2026-12-26"
-  },
-  {
-   "outlet": "The Defense Post",
-   "title": "Sudan Calls RSF Border Attack a ‘Declaration of War’ by Ethiopia",
-   "url": "https://thedefensepost.com/2026/12/26/sudan-calls-rsf-border-attack-a-declaration-of-war-by-ethiopia/",
-   "date": "2026-12-26"
-  },
-  {
-   "outlet": "Al Jazeera",
-   "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-   "date": "2026-12-26"
   }
  ],
  "roots": [
-  {
-   "date": "2020-12-15",
-   "text": "Clashes over the farmland of Al Fashaga begin on the same border",
-   "src": [
-    6
-   ]
-  },
   {
    "date": "2023-04-15",
    "text": "War breaks out between Sudan’s army and the Rapid Support Forces",
@@ -392,6 +422,13 @@
     1,
     2,
     3
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "The UN’s migration agency counts almost 5,000 people who fled in one day",
+   "src": [
+    7
    ]
   }
  ],
@@ -464,14 +501,13 @@
    ]
   },
   {
-   "t": "Now the army says that the militia attacked from the country next door, Ethiopia.",
+   "t": "Now they fight at the border with Ethiopia, and almost 5,000 people left one town in a day.",
    "src": [
-    1,
-    2
+    7
    ]
   },
   {
-   "t": "Ethiopia says that it had nothing to do with it.",
+   "t": "Sudan says that Ethiopia helped the militia, and Ethiopia says no.",
    "src": [
     1,
     2
@@ -559,12 +595,36 @@
    "url": "https://en.wikipedia.org/wiki/Al-Fashaga_conflict",
    "date": "2026-11-16",
    "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Al Jazeera and Anadolu, on Yahoo News",
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "url": "https://www.yahoo.com/news/world/articles/thousands-flee-sudan-gallabat-army-082342669.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Anadolu, in Yeni Şafak",
+   "title": "Thousands flee fighting in Sudan’s Gedaref as UN warns of risks",
+   "url": "https://en.yenisafak.com/world/thousands-flee-fighting-in-sudans-gedaref-as-un-warns-of-risks-3727226",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Horseed Media",
+   "title": "UN Security Council to hold emergency meeting on Sudan-Ethiopia tensions",
+   "url": "https://horseedmedia.net/en/un-security-council-sudan-ethiopia-emergency-meeting/429389/",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T17:17:00Z",
- "updatedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "readMinutes": 2,
  "path": "stories/sudan-ethiopia-gallabat-december-2026.json"
 }

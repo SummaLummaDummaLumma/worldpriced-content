@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -67,6 +67,22 @@
    "source": {
     "outlet": "Türkiye Today",
     "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+   }
+  },
+  {
+   "text": "AFP reviewed about 200 attacks on ships and found no evidence of a mine. The shipowners’ association BIMCO speaks of drones and, at times, missiles.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Rudaw",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
+   }
+  },
+  {
+   "text": "Iran’s own exports of crude oil are close to zero under America’s blockade, says Kpler, against 1.7m barrels a day in 2025.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Rudaw",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
    }
   },
   {
@@ -137,10 +153,10 @@
  "timeline": [
   {
    "time": "2026-12-27",
-   "text": "Iran says that two more tankers in the “prohibited zone” struck mines and caught fire. Nobody independent has confirmed it.",
+   "text": "Iran’s navy and its Revolutionary Guards each say that two tankers struck mines. The counts may overlap, and nobody independent has confirmed them.",
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    "outlet": "Rudaw",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
    }
   },
   {
@@ -460,6 +476,17 @@
    "source": {
     "title": "Wikipedia: 2026 Iran war fuel crisis",
     "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+   }
+  },
+  {
+   "label": "Iran’s exports of crude oil",
+   "value": "almost 0",
+   "unit": "barrels a day",
+   "asOf": "2026-12-27",
+   "before": "1.7m a day in 2025",
+   "source": {
+    "title": "Rudaw, on data from Kpler, 27 December 2026",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
    }
   }
  ],

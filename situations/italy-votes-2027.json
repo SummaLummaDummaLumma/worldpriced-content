@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-10-08",
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
  "places": [
   {
@@ -88,6 +88,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-24",
+   "text": "Matteo Salvini offers the League’s votes for a new decree on military aid to Ukraine, if no new weapon is sent before the elections. The cabinet meets on 29 December.",
+   "source": {
+    "outlet": "Quotidiano Nazionale",
+    "url": "https://www.quotidiano.net/politica/decreto-legge-aiuti-allucraina-meloni-la-pace-si-difende-anche-con-la-forza-il-nodo-kiev-in-maggioranza-knp8hgae"
+   }
+  },
   {
    "time": "2026-12-23T05:14:00Z",
    "text": "Open reports that the rate of the proposed wealth tax would apply to the whole fortune, not only to the part above the threshold.",

@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "slot": "evening",
+ "altitudes": {
+  "home": [
+   "italy-pensions-january-2027",
+   "serbia-presidential-election-2026",
+   "lebanon-hezbollah-chief-killed-december-2026",
+   "nigeria-christmas-crushes-december-2026",
+   "italy-eurofighters-ukraine-denial"
+  ],
+  "country": [
+   "italy-pensions-january-2027",
+   "italy-eurofighters-ukraine-denial"
+  ],
+  "europe": [
+   "serbia-presidential-election-2026"
+  ],
+  "world": [
+   "lebanon-hezbollah-chief-killed-december-2026",
+   "nigeria-christmas-crushes-december-2026",
+   "sudan-ethiopia-gallabat-december-2026",
+   "tankers-oman-basra-sailors-december-2026"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "Hezbollah buries its military chief and warns of consequences, and thousands flee on Sudan’s border with Ethiopia. Serbia votes, and fewer people came than in October. At home pensions rise by 3.2% in January, less than prices."
+ },
+ "ahead": [
+  {
+   "at": "2026-12-27T19:00:00Z",
+   "label": "Tonight, 20:00",
+   "text": "Polling stations close in Serbia. By 16:00 25% of the voters had come, against 56% in October.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": "2026-12-28T05:00:00Z",
+   "label": "Monday morning",
+   "text": "Sheikh Hasina says that she will cross from India into Bangladesh at Benapole, where an arrest awaits her.",
+   "storyId": "bangladesh-hasina-return-december-2026"
+  },
+  {
+   "at": "2026-12-28T10:30:00Z",
+   "label": "Monday, 11:30",
+   "text": "The men’s World Cup downhill in Bormio, free to watch on Rai 2.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-28T14:00:00Z",
+   "label": "Monday, 15:00",
+   "text": "Italy’s Senate opens its debate on the budget for 2027.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-28T20:00:00Z",
+   "label": "Monday, 21:00",
+   "text": "The UN Security Council meets on Sudan and Ethiopia.",
+   "storyId": "sudan-ethiopia-gallabat-december-2026"
+  },
+  {
+   "at": null,
+   "label": "Monday",
+   "text": "Oil trades again in London, for the first time since Christmas Eve. Brent stood at $90.80.",
+   "storyId": "tankers-oman-basra-sailors-december-2026"
+  },
+  {
+   "at": "2026-12-29T10:30:00Z",
+   "label": "Tuesday, 11:30",
+   "text": "Italy’s cabinet decides whether the country may go on sending Ukraine weapons in 2027.",
+   "storyId": "italy-eurofighters-ukraine-denial"
+  },
+  {
+   "at": "2026-12-29T11:30:00Z",
+   "label": "Tuesday, 12:30",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "storyId": "italy-budget-2027-confidence"
+  }
+ ],
+ "longread": "2026-12-27-rare-earths-insurance",
+ "better": {
+  "text": "Kyiv has a timetable for its power cuts again, after four days of emergency cuts. At the worst moment almost 750,000 households had no electricity.",
+  "asOf": "2026-12-27",
+  "source": {
+   "title": "MY.UA, on the supplier DTEK, 27 December 2026",
+   "url": "https://my.ua/en/news/cluster/2026-12-27-kiev-vozvrashchaetsia-k-planovym-grafikam-posle-chetyrekh-dnei-ekstrennykh-otkliuchenii"
+  }
+ },
+ "table": {
+  "question": "If prices rise for everybody, is it fair that only the smaller pensions keep up with them?",
+  "storyId": "italy-pensions-january-2027"
+ },
+ "chair": "fed-1979-10-06",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq supplied 6.1% of the crude that Italy imported in 2025. Its government says that 13 drone attacks on ships with its oil have cost it more than $700m.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Rudaw, 27 December 2026",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-27",
+ "id": "2026-12-27-evening",
+ "publishedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
+ "stories": [
+  "italy-pensions-january-2027",
+  "serbia-presidential-election-2026",
+  "lebanon-hezbollah-chief-killed-december-2026",
+  "nigeria-christmas-crushes-december-2026",
+  "italy-eurofighters-ukraine-denial",
+  "sudan-ethiopia-gallabat-december-2026",
+  "tankers-oman-basra-sailors-december-2026"
+ ],
+ "next": {
+  "slot": "morning",
+  "at": "2026-12-28T05:00:00Z"
+ },
+ "game": "games/2026-12-27.json"
+}

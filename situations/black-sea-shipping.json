@@ -1,7 +1,7 @@
 {
  "id": "black-sea-shipping",
  "title": "The Black Sea: merchant ships under fire",
- "status": "active",
+ "status": "calming",
  "region": "europe",
  "startedAt": "2026-07-06",
  "summary": "Drones have hit hundreds of merchant ships in the Black Sea since July, first in a Ukrainian campaign against Russian ports and then mostly in Russian attacks. Traffic through the Bosporus has almost halved, and Ukraine’s deep water ports have seen no large merchant ship since 22 July.",
@@ -336,5 +336,5 @@
  ],
  "wiki": "Bosporus",
  "versions": [],
- "updatedAt": "2026-12-23T11:15:00Z"
+ "updatedAt": "2026-12-27T17:22:00Z"
 }

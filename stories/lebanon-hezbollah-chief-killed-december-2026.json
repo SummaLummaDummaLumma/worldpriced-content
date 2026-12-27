@@ -7,7 +7,7 @@
   "LB",
   "IL"
  ],
- "room": null,
+ "room": "lebanon-hezbollah-israel",
  "follow": {
   "topic": "lebanon"
  },
@@ -18,14 +18,15 @@
   "lng": 35.48,
   "tz": "Asia/Beirut"
  },
- "headline": "Israel kills Hezbollah’s military chief near Beirut, and bombs the Bekaa valley",
- "dek": "Three people died, says Lebanon’s health ministry, in the strike closest to the capital since the agreement of June. The president speaks of a dangerous escalation, and on Thursday the UN’s peacekeepers lose their mandate.",
+ "headline": "Hezbollah buries its military chief and warns of “dangerous consequences”",
+ "dek": "It does not say what it will do. Israel bombed the Bekaa valley more than 15 times on Sunday, and on Thursday the UN’s peacekeepers lose their mandate.",
  "certainty": {
   "level": "clear",
-  "label": "Both sides confirm the death; what Hezbollah will do is not known",
+  "label": "Both sides confirm the death; Hezbollah has not said what it will do",
   "confirmedBy": [
    "Hezbollah",
    "Israel’s army",
+   "AFP",
    "Reuters"
   ],
   "disputedBy": [
@@ -35,15 +36,14 @@
    },
    {
     "who": "Joseph Aoun, president of Lebanon",
-    "says": "The strike near Beirut was an “unacceptable violation”, and the one in the Bekaa valley a dangerous escalation."
+    "says": "The strikes are a dangerous escalation and a flagrant violation of Lebanon’s sovereignty."
    }
   ],
   "unknown": [
    "Whether Hezbollah will strike back.",
-   "How far Israel’s strikes in the Bekaa valley will go.",
-   "Whether the three dead of the health ministry include the commander."
+   "How far Israel’s strikes in the Bekaa valley will go."
   ],
-  "settledBy": "What Hezbollah announces after the funeral, and whether the strikes go on."
+  "settledBy": "What Hezbollah does in the next days, and whether the strikes go on."
  },
  "price": {
   "impact": null,
@@ -52,27 +52,60 @@
  },
  "gist": [
   {
-   "t": "An Israeli air strike on a block of flats just south of Beirut killed Hezbollah’s military chief, known as Abu Issa, on Saturday evening; Lebanon’s health ministry counts three dead and two wounded.",
+   "t": "Ali Damous, one of Hezbollah’s leaders, said at the funeral of its military chief that the killing “opens a new phase”, with “dangerous consequences” for Lebanon and the region.",
    "src": [
-    1,
-    3
+    7
    ]
   },
   {
-   "t": "No strike had come so close to the capital since the agreement that America brokered in June, and on Sunday Israel bombed the Bekaa valley as well.",
+   "t": "An Israeli strike on a block of flats just south of Beirut had killed the commander, known as Abu Issa, and two other people on Saturday evening.",
    "src": [
-    1,
-    3
+    7,
+    9
    ]
   },
   {
-   "t": "Hezbollah has lifted its blockade of the road to Beirut’s airport for his funeral, and says that its protests will go on.",
+   "t": "On Sunday Israel bombed the Bekaa valley more than 15 times, after its first warning in months to leave a village there.",
    "src": [
-    4
+    8,
+    9
    ]
   }
  ],
  "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Hezbollah has buried the man who led its fighters, and keeps its next step to itself.",
+     "src": []
+    },
+    {
+     "t": "His killing “opens a new phase”, with “dangerous consequences and repercussions” for Lebanon and the region, said Ali Damous, the head of its executive council.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "He promised to go on “with full determination and strength”.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "So far that has meant more than three weeks of protests against Lebanon’s own government.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "Nicholas Blanford of the Atlantic Council, an American think tank, thinks that Hezbollah will probably not strike back.",
+     "src": [
+      8
+     ]
+    }
+   ]
+  },
   {
    "type": "p",
    "s": [
@@ -84,46 +117,77 @@
      ]
     },
     {
-     "t": "The first was killed in July 2024 and the second in November 2025, and he took over the same month.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "On Saturday evening a strike hit a block of flats in Dohat al Hoss, just outside Beirut.",
+     "t": "On Saturday evening a strike hit a block of flats in Dohat al Hoss, just outside Beirut, and killed him and two others.",
      "src": [
       2,
-      3
+      9
      ]
     },
     {
-     "t": "The health ministry counts three dead, one of them a woman, and two wounded, a child and his mother.",
+     "t": "One of the dead was a woman, says the health ministry; another was Mohammad Itani, an officer of General Security, a state agency, says the prime minister’s office.",
      "src": [
-      3
+      7
+     ]
+    },
+    {
+     "t": "A child and his mother were wounded.",
+     "src": [
+      3,
+      9
+     ]
+    },
+    {
+     "t": "Israel says that Abu Issa was rebuilding Hezbollah’s forces and planning attacks.",
+     "src": [
+      2
      ]
     }
    ]
   },
   {
+   "type": "h2",
+   "text": "More than fifteen strikes in a day"
+  },
+  {
    "type": "p",
    "s": [
     {
-     "t": "Israel says that he was rebuilding Hezbollah’s forces and planning attacks.",
+     "t": "On Sunday Israel told people to leave part of Nabi Sheet, in the Bekaa valley, and then destroyed a building there with three missiles.",
      "src": [
-      2
+      7,
+      9
      ]
     },
     {
-     "t": "Hezbollah says much the same of the first part: he oversaw its planning, and the effort to restore its strength.",
+     "t": "It had not given such a warning in Lebanon for months.",
      "src": [
-      1,
-      3
+      8,
+      9
      ]
     },
     {
-     "t": "America was told before the strike and was not asked for its approval, says an Israeli officer.",
+     "t": "It struck there and at another point in the valley more than 15 times, and other raids hit empty mountains near the Syrian border.",
      "src": [
-      2
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Two members of the civil defence were wounded.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "Israel speaks of a military site and a weapons store.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "President Joseph Aoun speaks of a “dangerous escalation and a flagrant violation of Lebanon’s sovereignty”.",
+     "src": [
+      7
      ]
     }
    ]
@@ -155,33 +219,16 @@
      ]
     },
     {
-     "t": "Israel went on striking the south, but it had not hit anything this close to the capital.",
+     "t": "About 300,000 people still cannot go home.",
      "src": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "On Sunday it told people to leave Nabi Sheet, in the Bekaa valley, its first such warning in months, and bombed a building there.",
-     "src": [
-      1,
-      3
-     ]
-    },
-    {
-     "t": "President Joseph Aoun calls the strike near Beirut an “unacceptable violation” and the one in the Bekaa a dangerous escalation.",
-     "src": [
-      3
+      8
      ]
     },
     {
      "t": "The war has killed more than 4,300 people in Lebanon, by the country’s own count.",
      "src": [
-      3
+      3,
+      7
      ]
     }
    ]
@@ -198,28 +245,22 @@
      "src": []
     },
     {
-     "t": "From noon on Saturday until the night its supporters blocked every road to Beirut’s airport with earth and rubble.",
+     "t": "For 18 hours its supporters had blocked the roads to Beirut’s airport, and they opened them only for the funeral.",
      "src": [
-      4
+      4,
+      7
      ]
     },
     {
-     "t": "For weeks they have protested against decisions that ban the group’s military activities.",
+     "t": "They want the government to release prisoners and to take back its ban on the group’s military activities, which dates from March.",
      "src": [
-      1
+      7
      ]
     },
     {
-     "t": "The airport stopped all flights from 6:00 to noon on Sunday, and Middle East Airlines cancelled more than 30.",
+     "t": "Mr Aoun and the prime minister, Nawaf Salam, condemned the blockade.",
      "src": [
-      3,
-      4
-     ]
-    },
-    {
-     "t": "By then the road was open again, because the mourners needed it.",
-     "src": [
-      4
+      7
      ]
     }
    ]
@@ -255,7 +296,8 @@
    "id": "dead",
    "text": "An Israeli air strike just south of Beirut killed {v} people on 26 December 2026, says Lebanon’s health ministry",
    "src": [
-    3
+    3,
+    9
    ],
    "v": "three"
   },
@@ -269,10 +311,19 @@
    "v": "three"
   },
   {
+   "id": "strikes",
+   "text": "Israel struck Lebanon’s Bekaa valley {v} on 27 December 2026",
+   "src": [
+    8
+   ],
+   "v": "more than 15 times"
+  },
+  {
    "id": "war",
    "text": "The war of 2026 has killed {v} people in Lebanon, by the country’s own count in December",
    "src": [
-    3
+    3,
+    7
    ],
    "v": "more than 4,300"
   },
@@ -304,25 +355,25 @@
  },
  "whoDecides": [
   {
-   "name": "Israel’s government",
-   "role": "Led by Gadi Eisenkot since 10 December",
-   "wants": "Will not let Hezbollah rebuild its strength, says the army",
-   "date": null,
-   "dateLabel": "Now",
-   "src": [
-    1,
-    2
-   ]
-  },
-  {
    "name": "Hezbollah",
    "role": "Led by Naim Qassem",
-   "wants": "Refuses to disarm, and announces more protests",
+   "wants": "Warns of consequences, refuses to disarm and announces more protests",
    "date": null,
    "dateLabel": "No date",
    "src": [
     2,
-    4
+    4,
+    7
+   ]
+  },
+  {
+   "name": "Israel’s government",
+   "role": "Led by Gadi Eisenkot since 10 December",
+   "wants": "Says that it will go on killing commanders",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    9
    ]
   },
   {
@@ -332,13 +383,25 @@
    "date": "2026-12-31",
    "dateLabel": "31 December, end of the UN’s mandate",
    "src": [
-    3,
-    5
+    5,
+    7
    ]
   }
  ],
  "sides": null,
  "outlets": [
+  {
+   "outlet": "AFP, on Ahram Online",
+   "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty",
+   "date": "2026-12-27"
+  },
   {
    "outlet": "Reuters, on Al Monitor",
    "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group’s commander",
@@ -346,22 +409,10 @@
    "date": "2026-12-27"
   },
   {
-   "outlet": "Asharq Al Awsat",
-   "title": "Lebanon Says 3 Dead in Strike that Killed Hezbollah Commander as Israel Hits the Bekaa",
-   "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa",
-   "date": "2026-12-27"
-  },
-  {
    "outlet": "The Times of Israel",
    "title": "IDF strikes Hezbollah’s latest military chief in Lebanon, believes he was likely killed",
    "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
    "date": "2026-12-26"
-  },
-  {
-   "outlet": "L’Orient Today",
-   "title": "Hezbollah suspends Beirut airport blockade to allow military chief’s funeral",
-   "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html",
-   "date": "2026-12-27"
   }
  ],
  "roots": [
@@ -397,9 +448,10 @@
   },
   {
    "date": "2026-12-27",
-   "text": "Israel bombs Nabi Sheet, in the Bekaa valley",
+   "text": "Hezbollah buries him, and Israel bombs the Bekaa valley",
    "src": [
-    3
+    7,
+    8
    ]
   }
  ],
@@ -448,6 +500,12 @@
      "src": [
       1
      ]
+    },
+    {
+     "t": "Hezbollah speaks of consequences and names none.",
+     "src": [
+      7
+     ]
     }
    ]
   },
@@ -494,9 +552,9 @@
    ]
   },
   {
-   "t": "Three people died in the strike, and a child was hurt.",
+   "t": "At his funeral the group said that this will have consequences.",
    "src": [
-    3
+    7
    ]
   },
   {
@@ -529,11 +587,11 @@
   "hezbollah",
   "abu issa",
   "sharaf",
+  "ali damous",
   "dohat al hoss",
   "nabi sheet",
   "bekaa",
   "beirut airport",
-  "tabatabai",
   "aoun",
   "eisenkot",
   "unifil",
@@ -587,12 +645,36 @@
    "url": "https://www.wikiwand.com/en/articles/Haytham_Ali_Tabatabai",
    "date": "2026-12-27",
    "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "AFP, on Ahram Online",
+   "title": "Hezbollah warns commander’s slaying will have ‘dangerous consequences’",
+   "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "Al Jazeera",
+   "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "Al Jazeera",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-27T11:08:00Z",
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "readMinutes": 2,
  "path": "stories/lebanon-hezbollah-chief-killed-december-2026.json"
 }

@@ -17,23 +17,23 @@
   "lng": 20.46,
   "tz": "Europe/Belgrade"
  },
- "headline": "Serbia is voting: 5% had turned up by 10:00, against almost 20% in October",
- "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asks its voters to stay at home. Polling stations close at 20:00.",
+ "headline": "Serbia elects a president without a rush: 25% by 16:00, 56% in October",
+ "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asked its voters to stay at home. Polling stations close at 20:00.",
  "certainty": {
   "level": "clear",
-  "label": "The turnout until 10:00 is official; the rest of the day is open",
+  "label": "The turnout until 16:00 is official; the result comes tonight",
   "confirmedBy": [
    "Serbia’s election commission",
-   "N1",
-   "021"
+   "CRTA, which observes elections",
+   "N1"
   ],
   "disputedBy": [],
   "unknown": [
-   "How many people will vote by 20:00.",
+   "How many people will have voted by 20:00.",
    "Whether anybody wins more than half of the votes today.",
    "What caused the explosions at Barič on 12 December, after which the candidates stopped campaigning."
   ],
-  "settledBy": "The count of Serbia’s election commission, from this evening."
+  "settledBy": "The count of Serbia’s election commission, from tonight."
  },
  "price": {
   "impact": null,
@@ -42,9 +42,9 @@
  },
  "gist": [
   {
-   "t": "By 10:00 5.01% of Serbia’s voters had cast a ballot, says the election commission, against 19.72% at the same hour of the election for parliament in October.",
+   "t": "By 16:00 24.98% of Serbia’s voters had cast a ballot, says the election commission, against 56.38% at the same hour of October’s election for parliament and 41.56% in the presidential election of 2022.",
    "src": [
-    9
+    11
    ]
   },
   {
@@ -56,9 +56,10 @@
    ]
   },
   {
-   "t": "Polling stations close at 20:00, and if nobody wins more than half of the votes a second round follows, provisionally on 10 January.",
+   "t": "The law asks for no minimum turnout; if nobody wins more than half of the votes, a second round follows, provisionally on 10 January.",
    "src": [
-    1
+    1,
+    13
    ]
   }
  ],
@@ -71,21 +72,21 @@
      "src": []
     },
     {
-     "t": "By 10:00 5.01% of the voters had come, says the election commission.",
+     "t": "By 16:00 24.98% of the voters had come, says the election commission.",
      "src": [
-      9
+      11
      ]
     },
     {
-     "t": "At the same hour of October’s election for parliament it was 19.72%, and in the presidential election of 2022 it was 9.59%.",
+     "t": "At the same hour of October’s election for parliament it was 56.38%, and in the presidential election of 2022 it was 41.56%.",
      "src": [
-      9
+      11
      ]
     },
     {
-     "t": "All the polling stations opened on time.",
+     "t": "Belgrade voted most, with 29.25%, and the south and east least, with 21.39%.",
      "src": [
-      10
+      11
      ]
     }
    ]
@@ -94,18 +95,45 @@
    "type": "p",
    "s": [
     {
-     "t": "The organisation CeSID, which observes elections, had expected as much, for three reasons: there was no real campaign, the outcome looks certain, and one side called for a boycott.",
+     "t": "The day was slow, and also calm.",
+     "src": []
+    },
+    {
+     "t": "By that hour in October the observers of CRTA, an independent organisation, had recorded pressure on voters at 29% of polling stations; this time they report none.",
      "src": [
-      10
+      11
      ]
     },
     {
-     "t": "A low number would still suit two stories at once.",
+     "t": "Voters photographed their ballots at 4% of the stations, against 40% in October.",
+     "src": [
+      12
+     ]
+    },
+    {
+     "t": "In Novi Pazar five stations had not opened by 14:00, because the members of their boards had not come.",
+     "src": [
+      12
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "A low number suits two stories at once.",
      "src": []
     },
     {
      "t": "The boycotters can say that Serbia stayed at home for them, and the winner that nobody needed persuading.",
      "src": []
+    },
+    {
+     "t": "For the law it makes no difference: Serbia gave up the minimum turnout in 2004.",
+     "src": [
+      13
+     ]
     }
    ]
   },
@@ -302,11 +330,11 @@
   },
   {
    "id": "morning",
-   "text": "By 10:00 on 27 December 2026 {v} of Serbia’s voters had voted for a president, against 19.72% at the same hour in October",
+   "text": "By 16:00 on 27 December 2026 {v} of Serbia’s voters had voted for a president, against 56.38% at the same hour in October",
    "src": [
-    9
+    11
    ],
-   "v": "5.01%"
+   "v": "24.98%"
   }
  ],
  "ladder": {
@@ -337,7 +365,7 @@
    "role": "Candidate of the student list",
    "wants": "Needs more than half of the votes to win at once",
    "date": "2026-12-27",
-   "dateLabel": "Today",
+   "dateLabel": "Tonight",
    "src": [
     1
    ]
@@ -345,7 +373,7 @@
   {
    "name": "Aleksandar Vučić",
    "role": "Former president, who leads the SNS",
-   "wants": "Asks voters to stay at home",
+   "wants": "Asked voters to stay at home",
    "date": null,
    "dateLabel": "Today",
    "src": [
@@ -357,8 +385,14 @@
  "outlets": [
   {
    "outlet": "N1, Serbia",
-   "title": "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
-   "url": "https://n1info.rs/vesti/rik-objavio-kolika-je-izlaznost-do-10-casova",
+   "title": "Serbia’s presidential election turnout at 24.98% by 4 pm, down sharply from previous elections",
+   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Danas, Serbia",
+   "title": "BLOG UŽIVO Srbija bira predsednika: Do 16 časova na izbore izašlo 25 odsto građana, najveća izlaznost u Beogradu",
+   "url": "https://danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic",
    "date": "2026-12-27"
   },
   {
@@ -371,12 +405,6 @@
    "outlet": "Euronews, on Yahoo News UK",
    "title": "Serbia holds presidential elections after factory blast and political shift",
    "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html",
-   "date": "2026-12-26"
-  },
-  {
-   "outlet": "Europe Elects",
-   "title": "Serbia: Preview of Presidential Elections",
-   "url": "https://europeelects.eu/2026/12/26/serbia-presidential-elections/",
    "date": "2026-12-26"
   }
  ],
@@ -411,9 +439,9 @@
   },
   {
    "date": "2026-12-27",
-   "text": "Serbia votes for a president; by 10:00 about 5% have come",
+   "text": "Serbia votes for a president; by 16:00 a quarter of the voters have come",
    "src": [
-    9
+    11
    ]
   }
  ],
@@ -511,10 +539,10 @@
    ]
   },
   {
-   "t": "In the morning few people went to vote, because the man who used to rule asked his supporters to stay at home.",
+   "t": "Fewer people went to vote than in October, because the man who used to rule asked his supporters to stay at home.",
    "src": [
     5,
-    9
+    11
    ]
   }
  ],
@@ -625,18 +653,26 @@
    "official": false
   },
   {
-   "n": 9,
+   "n": 11,
    "outlet": "N1, Serbia",
-   "title": "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
-   "url": "https://n1info.rs/vesti/rik-objavio-kolika-je-izlaznost-do-10-casova",
+   "title": "Serbia’s presidential election turnout at 24.98% by 4 pm, down sharply from previous elections",
+   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta",
    "date": "2026-12-27",
    "official": false
   },
   {
-   "n": 10,
-   "outlet": "021, Novi Sad",
-   "title": "Uživo blog: Srbija bira predsednika",
-   "url": "https://www.021.rs/info/srbija/466030/uzivo-blog-srbija-bira-predsednika-glasali-dacic-saicic-i-srdanovic-prva-procena-izlaznosti-rik-a-oko-11h",
+   "n": 12,
+   "outlet": "Danas, Serbia",
+   "title": "BLOG UŽIVO Srbija bira predsednika",
+   "url": "https://danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 13,
+   "outlet": "Direktno, Serbia",
+   "title": "Da li predsednički izbori mogu da propadnu zbog male izlaznosti? Šta kaže zakon",
+   "url": "https://direktno.rs/politika/762949/predsednicki-izbori-izlaznost-mogu-li-da-propadnu.html",
    "date": "2026-12-27",
    "official": false
   }
@@ -644,7 +680,7 @@
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T17:17:00Z",
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "readMinutes": 2,
  "path": "stories/serbia-presidential-election-2026.json"
 }

@@ -1,7 +1,31 @@
 {
- "updatedAt": "2026-12-25T05:00:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "note": "What we got wrong and when we fixed it, and our own prices checked against what happened.",
  "corrections": [
+  {
+   "id": "2026-12-27-cabinet-date",
+   "date": "2026-12-27",
+   "storyId": "italy-eurofighters-ukraine-denial",
+   "was": "Italy’s cabinet may decide on military aid to Ukraine on 28 December.",
+   "now": "It meets on Tuesday 29 December at 11:30.",
+   "why": "We had the date from a report of 22 December. The meeting was called for the 29th on Christmas Eve, and we did not check again.",
+   "source": {
+    "title": "ANSA: Consiglio dei ministri convocato il 29 dicembre, atteso il decreto Ucraina",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
+   }
+  },
+  {
+   "id": "2026-12-27-senate-hour",
+   "date": "2026-12-27",
+   "storyId": "italy-budget-2027-confidence",
+   "was": "The budget committee of Italy’s Senate meets on Sunday at 13:00.",
+   "now": "It met at 16:00.",
+   "why": "We had the hour from a report of 24 December, and this morning we did not check it again.",
+   "source": {
+    "title": "Stampa Parlamento, with Italpress: La manovra arriva in Senato",
+    "url": "https://www.stampaparlamento.it/2026/12/27/la-manovra-arriva-in-senato-scade-oggi-il-termine-per-la-presentazione-degli-emendamenti/"
+   }
+  },
   {
    "id": "2026-12-25-food-prices-final",
    "date": "2026-12-25",

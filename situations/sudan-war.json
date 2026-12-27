@@ -4,7 +4,7 @@
  "status": "active",
  "region": "africa",
  "startedAt": "2023-04-15",
- "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia: Khartoum speaks of a declaration of war, and Addis Ababa rejects the blame. The UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
+ "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and on 25 December the fighting reached the border with Ethiopia: almost 5,000 people fled one town in a day. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
  "places": [
   {
    "name": "Gallabat",
@@ -55,6 +55,14 @@
    }
   },
   {
+   "text": "The state of Gedaref, where the new fighting is, shelters more than 55,000 refugees and 150,000 displaced Sudanese. The UN’s humanitarian office says that they are at risk.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Anadolu, in Yeni Şafak",
+    "url": "https://en.yenisafak.com/world/thousands-flee-fighting-in-sudans-gedaref-as-un-warns-of-risks-3727226"
+   }
+  },
+  {
    "text": "Sudan’s foreign minister called the attack “a declaration of war on Sudan” on 26 December. Ethiopia rejects the blame, asks for an immediate ceasefire and offers its good offices.",
    "confirmed": true,
    "source": {
@@ -63,11 +71,11 @@
    }
   },
   {
-   "text": "The UN Security Council meets on 28 December at Sudan’s request.",
+   "text": "The UN Security Council meets on 28 December at 21:00 Rome time, at Sudan’s request, and has asked its secretary general to report.",
    "confirmed": true,
    "source": {
-    "outlet": "IntelliNews",
-    "url": "https://www.intellinews.com/sudan-says-rsf-attacked-gallabat-from-ethiopia-khartoum-calls-it-a-declaration-of-war/"
+    "outlet": "Horseed Media",
+    "url": "https://horseedmedia.net/en/un-security-council-sudan-ethiopia-emergency-meeting/429389/"
    }
   },
   {
@@ -144,6 +152,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "The UN’s humanitarian office warns that a wider war would mean “an expansion of the suffering and the trauma”.",
+   "source": {
+    "outlet": "Anadolu, in Yeni Şafak",
+    "url": "https://en.yenisafak.com/world/thousands-flee-fighting-in-sudans-gedaref-as-un-warns-of-risks-3727226"
+   }
+  },
   {
    "time": "2026-12-26",
    "text": "The UN’s migration agency counts about 4,975 people who fled Gallabat in one day. Witnesses speak of dozens of homes set alight.",
@@ -434,5 +450,5 @@
   "sudan-nyala-market-drone-strike",
   "sudan-ethiopia-gallabat-december-2026"
  ],
- "updatedAt": "2026-12-27T11:08:00Z"
+ "updatedAt": "2026-12-27T17:22:00Z"
 }

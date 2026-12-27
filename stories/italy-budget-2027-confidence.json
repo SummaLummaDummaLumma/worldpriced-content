@@ -15,7 +15,7 @@
   "tz": "Europe/Rome"
  },
  "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
- "dek": "The budget committee sits today, on a Sunday. If the Senate changes one word the text goes back to the Chamber, and the deadline is Thursday.",
+ "dek": "The budget committee sat today, on a Sunday, and nobody expects a change. If the Senate altered one word the text would go back to the Chamber, and the deadline is Thursday.",
  "certainty": {
   "level": "clear",
   "label": "The timetable is set; the vote is still to come",
@@ -45,9 +45,10 @@
  },
  "gist": [
   {
-   "t": "The budget committee of Italy’s Senate meets today at 13:00, and on Tuesday 29 December the whole house holds a confidence vote at about 12:30, then the final vote.",
+   "t": "The budget committee of Italy’s Senate opened its debate this afternoon, and on Tuesday 29 December the whole house holds a confidence vote at about 12:30, then the final vote.",
    "src": [
-    15
+    15,
+    17
    ]
   },
   {
@@ -74,15 +75,24 @@
      "src": []
     },
     {
-     "t": "The Senate’s budget committee meets at 13:00 to finish with the budget for 2027.",
+     "t": "The Senate’s budget committee opened its debate at 16:00, three hours later than first planned, and took amendments until 17:00.",
      "src": [
-      15
+      15,
+      16,
+      17
      ]
     },
     {
-     "t": "Senators can hand in amendments until 9:00 on Monday, and the debate opens at 15:00.",
+     "t": "No further change to the text is expected.",
      "src": [
-      15
+      17
+     ]
+    },
+    {
+     "t": "For the whole house senators can hand in amendments until 9:00 on Monday, and the debate opens at 15:00.",
+     "src": [
+      15,
+      16
      ]
     },
     {
@@ -751,6 +761,22 @@
    "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/",
    "date": "2026-12-24",
    "official": false
+  },
+  {
+   "n": 16,
+   "outlet": "Stampa Parlamento, with Italpress",
+   "title": "La manovra arriva in Senato, scade oggi il termine per la presentazione degli emendamenti",
+   "url": "https://www.stampaparlamento.it/2026/12/27/la-manovra-arriva-in-senato-scade-oggi-il-termine-per-la-presentazione-degli-emendamenti/",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 17,
+   "outlet": "ANSA",
+   "title": "La manovra blindata all’esame della commissione Bilancio, al via i lavori",
+   "url": "https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "scale": [
@@ -822,7 +848,7 @@
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "readMinutes": 2,
  "path": "stories/italy-budget-2027-confidence.json"
 }

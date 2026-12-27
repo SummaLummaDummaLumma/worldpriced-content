@@ -20,61 +20,60 @@
   "lng": 56.47,
   "tz": "Asia/Muscat"
  },
- "headline": "Iran says mines hit 14 tankers in two days, and America calls it a lie",
- "dek": "Nobody outside Iran has confirmed a single mine; experts and a review by AFP point to drones and missiles. Two Indian sailors are still missing off Oman, and oil ended the week almost where it began.",
+ "headline": "Another tanker burns in the Gulf, and Iran’s own oil exports are near zero",
+ "dek": "Iran blames mines again, and a review of about 200 attacks finds no sign of any. Oil trades again in London on Monday, for the first time since Christmas Eve.",
  "certainty": {
   "level": "disputed",
-  "label": "The missing men are official; what hit the other ships is disputed",
+  "label": "The fires are confirmed; mines are not",
   "confirmedBy": [
-   "India’s government",
    "UKMTO, the British navy’s shipping monitor",
+   "India’s government",
    "AFP"
   ],
   "disputedBy": [
    {
-    "who": "Iran’s army and navy",
-    "says": "Fourteen tankers struck naval mines in two days and caught fire. The navy calls the ships “violating” vessels."
+    "who": "Iran’s navy and its Revolutionary Guards",
+    "says": "Two tankers each struck mines on Sunday; the four may be the same two."
    },
    {
-    "who": "Scott Bessent, America’s treasury secretary",
-    "says": "The Revolutionary Guards are lying about the mines."
+    "who": "America",
+    "says": "Iran makes the mines up."
    },
    {
-    "who": "Donald Trump",
-    "says": "More oil went through the Strait of Hormuz last week than before the war. He gave no figures."
+    "who": "Jakob Larsen, head of security at the shipowners’ association BIMCO",
+    "says": "Drones hit the ships, and sometimes missiles. Mines do not."
    }
   ],
   "unknown": [
+   "Who fired at the tanker off Jubail.",
    "Which ships Iran means: it names none of them.",
-   "Who fired at the tanker off Oman.",
-   "Whether Iraq really stopped exporting for part of Wednesday."
+   "What became of the two sailors missing off Oman since 24 December: we have found no news of them."
   ],
-  "settledBy": "The names of the ships, an inspection of their hulls and the search off Oman."
+  "settledBy": "The names of the ships and an inspection of their hulls."
  },
  "price": {
   "impact": null,
   "on": "no direct cost",
-  "how": "Brent ended the week 78 cents a barrel higher. A barrel holds 159 litres, so that is about half a euro cent on a litre of petrol, tax included: too little to show as a price."
+  "how": "Brent has not traded since Thursday, when it closed at $90.80 a barrel, 78 cents more than a week before. Spread over the 159 litres of a barrel that is less than half a euro cent on a litre of petrol. Monday will show whether the weekend adds to it."
  },
  "gist": [
   {
-   "t": "Two sailors are missing and three are injured after a projectile hit the tanker Al Tarf at anchor off Shinas, in Oman, on Thursday; the coast guard is searching.",
+   "t": "A projectile hit the engine room of a tanker about 69 nautical miles off Jubail, in Saudi Arabia, in the night to Sunday, and set its upper deck on fire; the crew is safe, says the British navy’s monitor.",
    "src": [
-    1,
-    2,
-    13
+    14,
+    15
    ]
   },
   {
-   "t": "Iran’s army says that 14 tankers struck naval mines in two days, and America’s treasury secretary, Scott Bessent, says that this is a lie.",
+   "t": "Iran says that tankers struck mines again; AFP reviewed about 200 attacks on ships and found no sign of a single mine.",
    "src": [
-    12
+    14
    ]
   },
   {
-   "t": "Brent closed the week at $90.80 a barrel, only 0.9% higher than a week before.",
+   "t": "Iran’s own exports of crude oil have fallen to almost nothing under America’s blockade, says the data firm Kpler, from 1.7m barrels a day in 2025.",
    "src": [
-    1
+    14
    ]
   }
  ],
@@ -83,33 +82,34 @@
    "type": "p",
    "s": [
     {
-     "t": "The Al Tarf was not even sailing.",
+     "t": "The fire this time was off Saudi Arabia.",
      "src": []
     },
     {
-     "t": "The tanker, under Nicaragua’s flag and with 13 Indian sailors on board, lay at anchor off Shinas, on Oman’s coast, when a projectile hit it.",
+     "t": "In the night to Sunday a projectile hit a tanker about 69 nautical miles north east of Jubail, says UKMTO, the monitor of the British navy.",
      "src": [
-      1,
-      2
+      14,
+      15
      ]
     },
     {
-     "t": "Eight of the Indians were brought ashore safely, three are in hospital and two are missing, says India’s government.",
+     "t": "It struck the engine room, and the upper deck burned; the crew is safe.",
      "src": [
-      1,
-      2
+      14,
+      15
      ]
     },
     {
-     "t": "Oman’s coast guard is looking for them.",
+     "t": "Another tanker had been hit as it sailed into the Strait of Hormuz, again without casualties.",
      "src": [
-      2
+      14,
+      15
      ]
     },
     {
-     "t": "“The continued attacks on commercial vessels and seafarers are a matter of grave concern,” said the foreign ministry in Delhi.",
+     "t": "UKMTO does not say who did it.",
      "src": [
-      2
+      14
      ]
     }
    ]
@@ -118,82 +118,95 @@
    "type": "p",
    "s": [
     {
-     "t": "It was one of several on the same day.",
+     "t": "Iran tells it as a story of mines.",
      "src": []
     },
     {
-     "t": "Another tanker at anchor was struck 22 nautical miles north of Sohar, with an unknown number of casualties, and a third reported an attack as it left the Strait of Hormuz.",
+     "t": "Its navy says that two tankers struck some east of the strait, and the Revolutionary Guards speak of two as well, one north of Oman’s Ghanam island and one west of the strait.",
      "src": [
-      1,
-      2
+      14,
+      15
      ]
     },
     {
-     "t": "A day earlier drones hit three tankers south of Basra, in Iraq.",
+     "t": "Neither names a ship, and the two counts may overlap.",
      "src": [
-      4,
-      5
+      14,
+      15
      ]
     },
     {
-     "t": "A trade paper, Seatrade, counts at least 27 attacks reported or confirmed between 1 and 21 December.",
+     "t": "By Christmas Iran had claimed 14 such hits in two days.",
      "src": [
-      3
+      12
      ]
+    },
+    {
+     "t": "America says that it makes them up.",
+     "src": [
+      12,
+      14
+     ]
+    },
+    {
+     "t": "AFP looked at about 200 attacks and found no evidence of a mine in any of them; Jakob Larsen of the shipowners’ association BIMCO speaks of drones and, at times, missiles.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "A drone has a sender, while a mine lets one blame the route.",
+     "src": []
     }
    ]
   },
   {
    "type": "h2",
-   "text": "Fourteen mines, or none"
+   "text": "The exporter that cannot export"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "On Thursday Iran’s count was seven tankers.",
-     "src": [
-      1,
-      2
-     ]
-    },
-    {
-     "t": "By early Friday it was 14 in two days, all of them said to have struck naval mines and caught fire.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "Neither its army nor its navy names the ships or speaks of casualties.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "“The crumbling IRGC leadership is lying,” Mr Bessent wrote on X, meaning the Revolutionary Guards.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "The claims could not be checked by anyone independent; sources in the industry, experts and a review by AFP point to drones and missiles instead.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "By that review ships have been attacked about once a day since October, against once every three days before.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "The word is not a detail.",
+     "t": "The country that threatens the traffic has almost none of its own left.",
      "src": []
     },
     {
-     "t": "A drone has a sender, while a mine lets one blame the route.",
+     "t": "Iran’s exports of crude are close to zero under the American blockade, says Kpler, against 1.7m barrels a day on average in 2025.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "It lived for a while on 89m barrels that waited on tankers outside the blockade in the middle of July; by the middle of October they were gone.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "A government with nothing left to ship has less to lose when others cannot ship either.",
      "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Iraq pays as well.",
+     "src": []
+    },
+    {
+     "t": "Its government says that 13 drone attacks on ships with Iraqi crude have cost it more than $700m.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "Oil brings in about 90% of what the Iraqi state earns.",
+     "src": [
+      5
+     ]
     }
    ]
   },
@@ -244,7 +257,7 @@
      ]
     },
     {
-     "t": "America had more oil in store last week as well: 828,000 barrels more, where analysts expected 764,000 fewer.",
+     "t": "America had more oil in store as well: 828,000 barrels more than a week before, where analysts expected 764,000 fewer.",
      "src": [
       6
      ]
@@ -259,7 +272,7 @@
      "src": []
     },
     {
-     "t": "Only 126 ships crossed the Strait of Hormuz last week, by the count of Kpler and MarineTraffic, 41% fewer than the 215 of the week before.",
+     "t": "Only 126 ships crossed the Strait of Hormuz in the third week of December, by the count of Kpler and MarineTraffic, 41% fewer than the 215 of the week before.",
      "src": [
       4
      ]
@@ -283,88 +296,17 @@
    ]
   },
   {
-   "type": "h2",
-   "text": "Who says what"
-  },
-  {
    "type": "p",
    "s": [
     {
-     "t": "Iran says that the ships were on routes that it had not authorised.",
+     "t": "Off Shinas, in Oman, two Indian sailors of the tanker Al Tarf were still missing when we last found news of them, on 25 December.",
      "src": [
       1,
       2
      ]
     },
-    {
-     "t": "Al Jazeera’s correspondent in Tehran reports that Iran will not let normal shipping return before America meets its conditions to end the war.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "Donald Trump says that America controls the strait.",
-     "src": [
-      13
-     ]
-    },
-    {
-     "t": "Qatar calls the strike on its gas carrier Al Shamal on Tuesday a “hostile act” and blames Iran; so do the Emirates.",
-     "src": [
-      1,
-      7
-     ]
-    },
-    {
-     "t": "Iraq says that the drones did not come from its own soil.",
-     "src": [
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The two accounts of Iraq’s oil do not agree.",
-     "src": []
-    },
-    {
-     "t": "Security officials said that exports stopped on Wednesday; the oil ministry says that they were never disrupted.",
-     "src": [
-      1,
-      5
-     ]
-    },
-    {
-     "t": "Oil brings in about 90% of what the Iraqi state earns.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "A ministry in that position has every reason to keep its buyers calm.",
-     "src": []
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
     {
      "t": "Markets put a price on barrels and not on crews.",
-     "src": []
-    },
-    {
-     "t": "Oil will not trade again in London until Monday.",
-     "src": [
-      1
-     ]
-    },
-    {
-     "t": "The search off Shinas does not have a day off.",
      "src": []
     }
    ]
@@ -379,14 +321,6 @@
     2
    ],
    "v": "Two"
-  },
-  {
-   "id": "attacks",
-   "text": "At least {v} attacks on ships in and around the Gulf were reported from 1 to 21 December 2026",
-   "src": [
-    3
-   ],
-   "v": "27"
   },
   {
    "id": "brent",
@@ -411,6 +345,14 @@
     3
    ],
    "v": "3.15m"
+  },
+  {
+   "id": "iran",
+   "text": "Iran exported {v} barrels of crude oil a day in 2025, and almost none in December 2026 under America’s blockade, says Kpler",
+   "src": [
+    14
+   ],
+   "v": "1.7m"
   }
  ],
  "ladder": {
@@ -469,22 +411,22 @@
  "sides": null,
  "outlets": [
   {
+   "outlet": "Rudaw",
+   "title": "Iran says oil tankers hit mines near Hormuz as crude exports approach zero",
+   "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "JBizNews",
+   "title": "Tanker Set Ablaze Off Saudi Arabia as Iran Claims More Mine Hits Near Hormuz",
+   "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/",
+   "date": "2026-12-27"
+  },
+  {
    "outlet": "Türkiye Today",
    "title": "US says Iran ‘lying’ about tankers hitting mines in Hormuz",
    "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209",
    "date": "2026-12-25"
-  },
-  {
-   "outlet": "Al Jazeera and AFP, on Yahoo",
-   "title": "Two Indian crew missing after tankers struck off Oman coast",
-   "url": "https://www.yahoo.com/news/world/articles/two-indian-crew-missing-tankers-160411964.html",
-   "date": "2026-12-24"
-  },
-  {
-   "outlet": "The National",
-   "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
-   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
-   "date": "2026-12-24"
   },
   {
    "outlet": "Seatrade Maritime News",
@@ -510,14 +452,6 @@
    ]
   },
   {
-   "date": "2026-12-23",
-   "text": "Drones hit three tankers south of Basra",
-   "src": [
-    4,
-    5
-   ]
-  },
-  {
    "date": "2026-12-24",
    "text": "The Al Tarf is hit off Shinas; two sailors are missing",
    "src": [
@@ -530,6 +464,14 @@
    "text": "Iran puts its count of tankers hit by mines at 14 in two days; America denies it",
    "src": [
     12
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "A tanker burns off Jubail; Iran speaks of mines again",
+   "src": [
+    14,
+    15
    ]
   }
  ],
@@ -570,11 +512,11 @@
    "q": "Will petrol cost more?",
    "a": [
     {
-     "t": "Not because of this week.",
+     "t": "Nobody knows before Monday, when oil trades again in London.",
      "src": []
     },
     {
-     "t": "Brent rose by 78 cents a barrel, which is about half a euro cent on a litre.",
+     "t": "Last week Brent rose by 78 cents a barrel, which is less than half a euro cent on a litre.",
      "src": [
       1
      ]
@@ -585,16 +527,16 @@
    "q": "Were the ships hit by mines?",
    "a": [
     {
-     "t": "Iran says so, and nobody independent has confirmed it.",
+     "t": "Iran says so, and nobody independent has confirmed one.",
      "src": [
-      12
+      12,
+      14
      ]
     },
     {
-     "t": "For the Al Tarf the authorities speak of an unknown projectile, and nobody has claimed it.",
+     "t": "The British navy’s monitor speaks of a projectile that it could not identify.",
      "src": [
-      1,
-      2
+      14
      ]
     }
    ]
@@ -607,7 +549,7 @@
      "src": []
     },
     {
-     "t": "Ships do cross, 126 of them last week, but Iran attacks those that do not use its routes.",
+     "t": "Ships do cross, 126 of them in the third week of December, but Iran attacks those that do not use its routes.",
      "src": [
       2,
       4
@@ -618,32 +560,35 @@
  ],
  "simple": [
   {
-   "t": "A ship that carries oil was hit near Oman, and two sailors are missing.",
+   "t": "A ship that carries oil was hit near Saudi Arabia and caught fire, and the crew is safe.",
    "src": [
-    1,
-    2
+    14
    ]
   },
   {
-   "t": "Iran says that bombs in the water damaged many ships, and America says that this is not true.",
+   "t": "Iran says that bombs in the water did it, and experts do not believe that.",
    "src": [
-    12
+    14
    ]
   },
   {
-   "t": "The oil still gets through, so its price hardly changed.",
+   "t": "Iran itself can hardly sell any oil now, because American ships stop it.",
    "src": [
-    1
+    14
    ]
   }
  ],
  "question": "If nobody can say what hit a ship, who will ever have to answer for its crew?",
  "scale": [
   {
-   "t": "At least 27 attacks in 21 days is more than one a day.",
+   "t": "Iran sold 1.7m barrels a day in 2025.",
    "src": [
-    3
+    14
    ]
+  },
+  {
+   "t": "At last week’s price that would be about $154m a day.",
+   "src": []
   }
  ],
  "money": {
@@ -672,17 +617,16 @@
   "outcome": null
  },
  "keywords": [
-  "al tarf",
+  "jubail",
   "naval mines",
-  "shinas",
-  "sohar",
-  "basra",
   "tanker attack",
-  "missing sailors",
   "ukmto",
   "hormuz",
-  "al shamal",
-  "bessent",
+  "kpler",
+  "iran exports",
+  "bimco",
+  "al tarf",
+  "basra",
   "brent",
   "oman"
  ],
@@ -737,14 +681,6 @@
    "official": false
   },
   {
-   "n": 7,
-   "outlet": "Anadolu",
-   "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
-   "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109",
-   "date": "2026-12-23",
-   "official": false
-  },
-  {
    "n": 8,
    "outlet": "Wikipedia",
    "title": "2026 Iran war fuel crisis",
@@ -791,12 +727,28 @@
    "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
    "date": "2026-12-25",
    "official": false
+  },
+  {
+   "n": 14,
+   "outlet": "Rudaw",
+   "title": "Iran says oil tankers hit mines near Hormuz as crude exports approach zero",
+   "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 15,
+   "outlet": "JBizNews",
+   "title": "Tanker Set Ablaze Off Saudi Arabia as Iran Claims More Mine Hits Near Hormuz",
+   "url": "https://jbiznews.com/tanker-ablaze-off-jubail-iran-claims-mine-hits-near-hormuz-december-27/",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-25T05:00:00Z",
- "updatedAt": "2026-12-25T11:11:00Z",
- "readMinutes": 3,
+ "updatedAt": "2026-12-27T17:22:00Z",
+ "readMinutes": 2,
  "path": "stories/tankers-oman-basra-sailors-december-2026.json"
 }

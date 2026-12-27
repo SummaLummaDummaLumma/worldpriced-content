@@ -1,25 +1,15 @@
 {
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "situations": [
   {
-   "id": "ukraine-war",
-   "title": "The war in Ukraine: the front, the talks and the truce",
+   "id": "lebanon-hezbollah-israel",
+   "title": "Lebanon: Hezbollah, Israel and a truce with holes",
    "status": "active",
-   "region": "europe",
-   "startedAt": "2022-02-24",
-   "updatedAt": "2026-12-27T11:08:00Z",
-   "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and about an hour later missiles fell on Kyiv, where more than 3,000 blocks of flats have no heating. Volodymyr Zelensky warns of a massive strike a few days before New Year; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
-   "path": "situations/ukraine-war.json"
-  },
-  {
-   "id": "sudan-war",
-   "title": "Sudan: the war, the hunger and the displaced",
-   "status": "active",
-   "region": "africa",
-   "startedAt": "2023-04-15",
-   "updatedAt": "2026-12-27T11:08:00Z",
-   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia: Khartoum speaks of a declaration of war, and Addis Ababa rejects the blame. The UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
-   "path": "situations/sudan-war.json"
+   "region": "middle-east",
+   "startedAt": "2026-03-02",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "summary": "Israel has killed Hezbollah’s military chief near Beirut and bombed the Bekaa valley, eight months after the fighting stopped. Hezbollah warns of consequences and protests against its own government, and the UN’s peacekeepers lose their mandate on 31 December.",
+   "path": "situations/lebanon-hezbollah-israel.json"
   },
   {
    "id": "iran-hormuz-energy",
@@ -27,9 +17,49 @@
    "status": "active",
    "region": "middle-east",
    "startedAt": "2026-03-02",
-   "updatedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
    "path": "situations/iran-hormuz-energy.json"
+  },
+  {
+   "id": "sudan-war",
+   "title": "Sudan: the war, the hunger and the displaced",
+   "status": "active",
+   "region": "africa",
+   "startedAt": "2023-04-15",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and on 25 December the fighting reached the border with Ethiopia: almost 5,000 people fled one town in a day. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
+   "path": "situations/sudan-war.json"
+  },
+  {
+   "id": "ukraine-war",
+   "title": "The war in Ukraine: the front, the talks and the truce",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2022-02-24",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and about an hour later missiles fell on Kyiv, where more than 3,000 blocks of flats have no heating. Volodymyr Zelensky warns of a massive strike a few days before New Year; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
+   "path": "situations/ukraine-war.json"
+  },
+  {
+   "id": "italy-votes-2027",
+   "title": "Italy votes in 2027",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2026-10-08",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
+   "path": "situations/italy-votes-2027.json"
+  },
+  {
+   "id": "black-sea-shipping",
+   "title": "The Black Sea: merchant ships under fire",
+   "status": "calming",
+   "region": "europe",
+   "startedAt": "2026-07-06",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "summary": "Drones have hit hundreds of merchant ships in the Black Sea since July, first in a Ukrainian campaign against Russian ports and then mostly in Russian attacks. Traffic through the Bosporus has almost halved, and Ukraine’s deep water ports have seen no large merchant ship since 22 July.",
+   "path": "situations/black-sea-shipping.json"
   },
   {
    "id": "el-nino-2026",
@@ -60,26 +90,6 @@
    "updatedAt": "2026-12-26T17:17:00Z",
    "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
    "path": "situations/gaza-aid-ceasefire.json"
-  },
-  {
-   "id": "italy-votes-2027",
-   "title": "Italy votes in 2027",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-10-08",
-   "updatedAt": "2026-12-25T05:00:00Z",
-   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
-   "path": "situations/italy-votes-2027.json"
-  },
-  {
-   "id": "black-sea-shipping",
-   "title": "The Black Sea: merchant ships under fire",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-07-06",
-   "updatedAt": "2026-12-23T11:15:00Z",
-   "summary": "Drones have hit hundreds of merchant ships in the Black Sea since July, first in a Ukrainian campaign against Russian ports and then mostly in Russian attacks. Traffic through the Bosporus has almost halved, and Ukraine’s deep water ports have seen no large merchant ship since 22 July.",
-   "path": "situations/black-sea-shipping.json"
   }
  ]
 }

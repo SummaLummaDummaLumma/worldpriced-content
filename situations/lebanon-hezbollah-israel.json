@@ -1,0 +1,259 @@
+{
+ "id": "lebanon-hezbollah-israel",
+ "title": "Lebanon: Hezbollah, Israel and a truce with holes",
+ "status": "active",
+ "region": "middle-east",
+ "startedAt": "2026-03-02",
+ "summary": "Israel has killed Hezbollah’s military chief near Beirut and bombed the Bekaa valley, eight months after the fighting stopped. Hezbollah warns of consequences and protests against its own government, and the UN’s peacekeepers lose their mandate on 31 December.",
+ "places": [
+  {
+   "name": "Dohat al Hoss",
+   "lat": 33.78,
+   "lng": 35.48
+  },
+  {
+   "name": "Nabi Sheet",
+   "lat": 33.87,
+   "lng": 36.11
+  },
+  {
+   "name": "Naqoura",
+   "lat": 33.12,
+   "lng": 35.14
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "An Israeli strike just south of Beirut killed Mohammad Ali Sharaf, known as Abu Issa, on 26 December. He led Hezbollah’s fighters. Hezbollah and Israel both confirm it.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, on Al Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-will-strike-hezbollah-bekaa-after-killing-groups"
+   }
+  },
+  {
+   "text": "Three people died in that strike and two were wounded, a child and his mother, by the final count of Lebanon’s health ministry.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+   }
+  },
+  {
+   "text": "Hezbollah says that the killing “opens a new phase” with “dangerous consequences”. It has not said what it will do.",
+   "confirmed": true,
+   "source": {
+    "outlet": "AFP, on Ahram Online",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  },
+  {
+   "text": "Israel struck the Bekaa valley more than 15 times on 27 December. Two members of the civil defence were wounded.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty"
+   }
+  },
+  {
+   "text": "Israel says that it hit a military site and a weapons store. Al Jazeera writes that it gave no evidence.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+   }
+  },
+  {
+   "text": "Hezbollah refuses to disarm, as the plan of June asks. Israel, which was to hand back the south step by step, has left one town.",
+   "confirmed": true,
+   "source": {
+    "outlet": "The Times of Israel",
+    "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+   }
+  },
+  {
+   "text": "Hezbollah’s supporters have protested for more than three weeks against Lebanon’s government, and blocked the roads to Beirut’s airport for 18 hours on 26 December.",
+   "confirmed": true,
+   "source": {
+    "outlet": "AFP, on Ahram Online",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  },
+  {
+   "text": "The mandate of the UN’s peacekeepers in the south ends on 31 December, and they leave in the course of 2027. Italy offers to go on helping.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Middle East Monitor, with Anadolu",
+    "url": "https://www.middleeastmonitor.com/20261223-lebanon-welcomes-italys-readiness-to-support-post-unifil-security-arrangements/"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Hezbollah buries Abu Issa and warns of “dangerous consequences”.",
+   "source": {
+    "outlet": "AFP, on Ahram Online",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "Israel tells people to leave part of Nabi Sheet, its first such warning in months, and bombs the Bekaa valley.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+   }
+  },
+  {
+   "time": "2026-12-26",
+   "text": "A strike on a block of flats in Dohat al Hoss kills three people, among them Hezbollah’s military chief.",
+   "source": {
+    "outlet": "Asharq Al Awsat",
+    "url": "https://english.aawsat.com/arab-world/5357290-lebanon-says-3-dead-strike-killed-hezbollah-commander-israel-hits-bekaa"
+   }
+  },
+  {
+   "time": "2026-12-26",
+   "text": "Hezbollah’s supporters block the roads to Beirut’s airport.",
+   "source": {
+    "outlet": "L’Orient Today",
+    "url": "https://today.lorientlejour.com/article/1558909/hezbollah-suspends-beirut-airport-blockade-to-allow-military-chiefs-funeral.html"
+   }
+  },
+  {
+   "time": "2026-06-26",
+   "text": "Lebanon and Israel agree on a plan brokered by America. Hezbollah rejects it.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+   }
+  },
+  {
+   "time": "2026-04-17",
+   "text": "A truce begins in the night, first for ten days. It is extended twice.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+   }
+  },
+  {
+   "time": "2026-03-02",
+   "text": "Hezbollah fires at Israel, two days into the war with Iran. Israel answers with strikes that reach Beirut.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+   }
+  },
+  {
+   "time": "2025-11-23",
+   "text": "Israel kills Haytham Ali Tabatabai, then Hezbollah’s military chief, in Beirut.",
+   "source": {
+    "outlet": "Wikipedia, on Wikiwand",
+    "url": "https://www.wikiwand.com/en/articles/Haytham_Ali_Tabatabai"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Killed in Lebanon in the war of 2026, Lebanon’s count",
+   "value": "more than 4,300",
+   "unit": "people",
+   "asOf": "2026-12-27",
+   "before": "more than 3,000 on 18 May",
+   "source": {
+    "title": "AFP, on Ahram Online, 27 December 2026",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  },
+  {
+   "label": "Still displaced",
+   "value": "about 300,000",
+   "unit": "people",
+   "asOf": "2026-12-27",
+   "before": "more than a million at the height of the war",
+   "source": {
+    "title": "Al Jazeera, 27 December 2026",
+    "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty"
+   }
+  },
+  {
+   "label": "Southern Lebanon that Israel occupied",
+   "value": "about 700",
+   "unit": "square kilometres",
+   "asOf": "2026-12-27",
+   "before": null,
+   "source": {
+    "title": "Al Jazeera, 27 December 2026",
+    "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Naim Qassem",
+   "role": "Leader of Hezbollah"
+  },
+  {
+   "name": "Ali Damous",
+   "role": "Head of Hezbollah’s executive council"
+  },
+  {
+   "name": "Joseph Aoun",
+   "role": "President of Lebanon"
+  },
+  {
+   "name": "Nawaf Salam",
+   "role": "Prime minister of Lebanon"
+  },
+  {
+   "name": "Gadi Eisenkot",
+   "role": "Prime minister of Israel since 10 December"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Israel’s army",
+   "says": "The strike removed an immediate threat to Israeli civilians and soldiers, and Israel remains committed to the ceasefire.",
+   "source": {
+    "outlet": "Reuters, on Al Monitor",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-will-strike-hezbollah-bekaa-after-killing-groups"
+   }
+  },
+  {
+   "name": "Hezbollah",
+   "says": "The killing “opens a new phase”, with “dangerous consequences and repercussions” for Lebanon and the region.",
+   "source": {
+    "outlet": "AFP, on Ahram Online",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  },
+  {
+   "name": "Lebanon’s president",
+   "says": "The strikes are a “dangerous escalation and a flagrant violation of Lebanon’s sovereignty”.",
+   "source": {
+    "outlet": "AFP, on Ahram Online",
+    "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586797"
+   }
+  }
+ ],
+ "wallet": null,
+ "keywords": [
+  "hezbollah",
+  "lebanon",
+  "abu issa",
+  "nabi sheet",
+  "bekaa",
+  "beirut",
+  "unifil",
+  "naim qassem",
+  "aoun",
+  "eisenkot",
+  "south lebanon"
+ ],
+ "wiki": "2026_Lebanon_war",
+ "versions": [
+  "lebanon-hezbollah-chief-killed-december-2026"
+ ],
+ "updatedAt": "2026-12-27T17:22:00Z"
+}

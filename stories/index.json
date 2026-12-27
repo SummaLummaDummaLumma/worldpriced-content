@@ -1,11 +1,105 @@
 {
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
  "stories": [
+  {
+   "id": "italy-pensions-january-2027",
+   "kicker": "Pensions",
+   "headline": "Pensions rise by 3.2% in January, and prices in Italy are up by 5.4%",
+   "dek": "The first payments come on 4 and 5 January. The budget that the Senate votes on Tuesday gives less to pensions above €2,447 a month, and about 3.5m people have one.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome",
+    "country": "IT",
+    "lat": 41.903,
+    "lng": 12.496,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The 3.2% is official; the smaller raise above €2,447 becomes law only with the budget",
+    "unknown": [
+     "Whether the January payment of larger pensions will follow the old rule or the new one; a correction would come later."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-27T17:22:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "pensioni",
+    "rivalutazione",
+    "perequazione",
+    "cedolino",
+    "inps",
+    "pensions",
+    "trattamento minimo",
+    "manovra 2027",
+    "spi cgil",
+    "istat",
+    "italy budget"
+   ],
+   "path": "stories/italy-pensions-january-2027.json"
+  },
+  {
+   "id": "nigeria-christmas-crushes-december-2026",
+   "kicker": "Nigeria",
+   "headline": "At least 39 people die in two crowds for Christmas food in Nigeria",
+   "dek": "In Calabar 19 people died on Christmas Day after word went round that rice would be given away, and in Bauchi at least 20 a day later. The country elects a president on 16 January.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "NG"
+   ],
+   "place": {
+    "name": "Bauchi",
+    "country": "NG",
+    "lat": 10.31,
+    "lng": 9.84,
+    "tz": "Africa/Lagos"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The deaths are confirmed; the exact number in Bauchi is not",
+    "unknown": [
+     "The final number in Bauchi: the governor says at least 20, and the police have given none."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-27T17:22:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "calabar",
+    "bauchi",
+    "nigeria stampede",
+    "nigeria",
+    "tinubu",
+    "city boy movement",
+    "peter obi",
+    "amnesty international",
+    "food prices",
+    "ibadan",
+    "hunger"
+   ],
+   "path": "stories/nigeria-christmas-crushes-december-2026.json"
+  },
   {
    "id": "lebanon-hezbollah-chief-killed-december-2026",
    "kicker": "Lebanon",
-   "headline": "Israel kills Hezbollah’s military chief near Beirut, and bombs the Bekaa valley",
-   "dek": "Three people died, says Lebanon’s health ministry, in the strike closest to the capital since the agreement of June. The president speaks of a dangerous escalation, and on Thursday the UN’s peacekeepers lose their mandate.",
+   "headline": "Hezbollah buries its military chief and warns of “dangerous consequences”",
+   "dek": "It does not say what it will do. Israel bombed the Bekaa valley more than 15 times on Sunday, and on Thursday the UN’s peacekeepers lose their mandate.",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -21,7 +115,7 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "Both sides confirm the death; what Hezbollah will do is not known",
+    "label": "Both sides confirm the death; Hezbollah has not said what it will do",
     "unknown": [
      "Whether Hezbollah will strike back."
     ]
@@ -31,18 +125,18 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T11:08:00Z",
-   "updatedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "readMinutes": 2,
-   "room": null,
+   "room": "lebanon-hezbollah-israel",
    "keywords": [
     "hezbollah",
     "abu issa",
     "sharaf",
+    "ali damous",
     "dohat al hoss",
     "nabi sheet",
     "bekaa",
     "beirut airport",
-    "tabatabai",
     "aoun",
     "eisenkot",
     "unifil",
@@ -243,8 +337,8 @@
   {
    "id": "serbia-presidential-election-2026",
    "kicker": "Serbia",
-   "headline": "Serbia is voting: 5% had turned up by 10:00, against almost 20% in October",
-   "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asks its voters to stay at home. Polling stations close at 20:00.",
+   "headline": "Serbia elects a president without a rush: 25% by 16:00, 56% in October",
+   "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asked its voters to stay at home. Polling stations close at 20:00.",
    "altitude": "europe",
    "topic": "politics",
    "countries": [
@@ -259,9 +353,9 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "The turnout until 10:00 is official; the rest of the day is open",
+    "label": "The turnout until 16:00 is official; the result comes tonight",
     "unknown": [
-     "How many people will vote by 20:00."
+     "How many people will have voted by 20:00."
     ]
    },
    "price": {
@@ -269,7 +363,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T17:17:00Z",
-   "updatedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -291,8 +385,8 @@
   {
    "id": "sudan-ethiopia-gallabat-december-2026",
    "kicker": "Sudan and Ethiopia",
-   "headline": "Sudan calls an attack from Ethiopian soil a declaration of war",
-   "dek": "Paramilitary fighters came over the border at dawn on Christmas Day, says Sudan’s army. Ethiopia rejects the blame and offers to mediate; the UN Security Council meets on Monday.",
+   "headline": "Nearly 5,000 flee a Sudanese border town in a day, and the UN meets on Monday",
+   "dek": "The fighting at Gallabat puts more than 200,000 people at risk who had already fled once, says the UN’s humanitarian office. The Security Council takes up Sudan’s complaint against Ethiopia on Monday evening.",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -308,9 +402,9 @@
    },
    "certainty": {
     "level": "disputed",
-    "label": "There was fighting at Gallabat; who holds it, and who helped, is disputed",
+    "label": "People are fleeing; who holds Gallabat, and who helped, is disputed",
     "unknown": [
-     "Who controls the crossing tonight."
+     "Who controls Gallabat tonight."
     ]
    },
    "price": {
@@ -318,7 +412,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T17:17:00Z",
-   "updatedAt": "2026-12-26T17:17:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "readMinutes": 2,
    "room": "sudan-war",
    "keywords": [
@@ -637,8 +731,8 @@
   {
    "id": "tankers-oman-basra-sailors-december-2026",
    "kicker": "The Gulf",
-   "headline": "Iran says mines hit 14 tankers in two days, and America calls it a lie",
-   "dek": "Nobody outside Iran has confirmed a single mine; experts and a review by AFP point to drones and missiles. Two Indian sailors are still missing off Oman, and oil ended the week almost where it began.",
+   "headline": "Another tanker burns in the Gulf, and Iran’s own oil exports are near zero",
+   "dek": "Iran blames mines again, and a review of about 200 attacks finds no sign of any. Oil trades again in London on Monday, for the first time since Christmas Eve.",
    "altitude": "world",
    "topic": "energy",
    "countries": [
@@ -656,9 +750,9 @@
    },
    "certainty": {
     "level": "disputed",
-    "label": "The missing men are official; what hit the other ships is disputed",
+    "label": "The fires are confirmed; mines are not",
     "unknown": [
-     "Which ships Iran means: it names none of them."
+     "Who fired at the tanker off Jubail."
     ]
    },
    "price": {
@@ -666,21 +760,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-25T05:00:00Z",
-   "updatedAt": "2026-12-25T11:11:00Z",
-   "readMinutes": 3,
+   "updatedAt": "2026-12-27T17:22:00Z",
+   "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [
-    "al tarf",
+    "jubail",
     "naval mines",
-    "shinas",
-    "sohar",
-    "basra",
     "tanker attack",
-    "missing sailors",
     "ukmto",
     "hormuz",
-    "al shamal",
-    "bessent",
+    "kpler",
+    "iran exports",
+    "bimco",
+    "al tarf",
+    "basra",
     "brent",
     "oman"
    ],
@@ -977,8 +1070,8 @@
   {
    "id": "italy-eurofighters-ukraine-denial",
    "kicker": "Italy and Ukraine",
-   "headline": "Rome denies promising Ukraine 12 fighter jets, and keeps the list secret",
-   "dek": "Bloomberg says Italy’s newest aid package is worth up to €2bn and includes 12 old Eurofighters. The defence ministry denies the jets and leaves the rest unanswered. The permission to send arms ends with the year.",
+   "headline": "Rome decides on arms for Ukraine on Tuesday, and the League names its price",
+   "dek": "Italy’s permission to send Ukraine weapons ends on Thursday. Matteo Salvini would renew it, as long as nobody uses it before the elections of 2027.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -986,17 +1079,17 @@
     "UA"
    ],
    "place": {
-    "name": "Ministry of Defence, Rome",
+    "name": "Palazzo Chigi, Rome",
     "country": "IT",
-    "lat": 41.905,
-    "lng": 12.494,
+    "lat": 41.901,
+    "lng": 12.48,
     "tz": "Europe/Rome"
    },
    "certainty": {
-    "level": "disputed",
-    "label": "Bloomberg and the defence ministry contradict each other",
+    "level": "partly",
+    "label": "The date is set; what the League gets for its votes is not",
     "unknown": [
-     "What the package contains: the list is classified."
+     "Whether the promise that the League asks for will be written down."
     ]
    },
    "price": {
@@ -1004,20 +1097,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-23T05:02:00Z",
-   "updatedAt": "2026-12-23T05:02:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "readMinutes": 1,
    "room": "ukraine-war",
    "keywords": [
-    "eurofighter",
-    "crosetto",
-    "aiuti militari",
-    "tredicesimo pacchetto",
-    "copasir",
-    "bloomberg",
     "decreto ucraina",
-    "lega",
     "salvini",
+    "crosetto",
+    "tajani",
     "meloni",
+    "copasir",
+    "eurofighter",
+    "aiuti militari",
+    "consiglio dei ministri",
+    "lega",
     "ukraine"
    ],
    "path": "stories/italy-eurofighters-ukraine-denial.json"
@@ -1832,7 +1925,7 @@
    "id": "italy-budget-2027-confidence",
    "kicker": "Italy’s budget",
    "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
-   "dek": "The budget committee sits today, on a Sunday. If the Senate changes one word the text goes back to the Chamber, and the deadline is Thursday.",
+   "dek": "The budget committee sat today, on a Sunday, and nobody expects a change. If the Senate altered one word the text would go back to the Chamber, and the deadline is Thursday.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -1864,7 +1957,7 @@
     "on": "on your income tax"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T17:22:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [

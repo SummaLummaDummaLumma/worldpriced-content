@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -65,20 +65,24 @@
   },
   {
    "id": "it-cabinet-ukraine-aid-2026-12-28",
-   "date": "2026-12-28",
-   "time": null,
+   "date": "2026-12-29",
+   "time": "11:30",
    "tz": "Europe/Rome",
    "kind": "budget",
-   "title": "Italy’s cabinet may decide on military aid to Ukraine for 2027",
+   "title": "Italy’s cabinet decides on military aid to Ukraine for 2027",
    "place": "Rome",
-   "whatToWatch": "The present permission ends on 31 December. The League has said it will oppose a new one.",
+   "whatToWatch": "The present permission ends on 31 December. The League offers its votes if no new weapon is sent before the elections.",
    "walletLink": null,
    "callIt": null,
    "outcome": null,
    "sources": [
     {
-     "title": "Quotidiano Nazionale, 22 December 2026",
-     "url": "https://www.quotidiano.net/politica/via-libera-al-decreto-milleproroghe-lh7vekng"
+     "title": "ANSA: Consiglio dei ministri convocato il 29 dicembre, atteso il decreto Ucraina",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
+    },
+    {
+     "title": "Euronews: Ucraina, il decreto arriva in Cdm",
+     "url": "https://it.euronews.com/2026/12/24/ucraina-il-decreto-arriva-in-cdm-maggioranza-e-opposizioni-divise-sulle-armi"
     }
    ]
   },

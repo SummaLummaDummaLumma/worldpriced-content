@@ -157,6 +157,14 @@
  "timeline": [
   {
    "time": "2026-12-27",
+   "text": "Kyiv goes back to power cuts with a timetable, after four days of emergency cuts. At the worst moment almost 750,000 households had no electricity.",
+   "source": {
+    "outlet": "MY.UA, on the supplier DTEK",
+    "url": "https://my.ua/en/news/cluster/2026-12-27-kiev-vozvrashchaetsia-k-planovym-grafikam-posle-chetyrekh-dnei-ekstrennykh-otkliuchenii"
+   }
+  },
+  {
+   "time": "2026-12-27",
    "text": "Volodymyr Zelensky warns that Russia could launch a massive strike a few days before New Year.",
    "source": {
     "outlet": "AFP, in the Malay Mail",
@@ -386,14 +394,6 @@
     "outlet": "Kyiv Independent",
     "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
    }
-  },
-  {
-   "time": "2022-02-24",
-   "text": "Russia launches its full invasion of Ukraine.",
-   "source": {
-    "outlet": "United Nations",
-    "url": "https://ukraine.un.org/en/node/319320"
-   }
   }
  ],
  "keyNumbers": [
@@ -540,5 +540,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-27T11:08:00Z"
+ "updatedAt": "2026-12-27T17:22:00Z"
 }

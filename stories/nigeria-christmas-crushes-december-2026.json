@@ -1,0 +1,554 @@
+{
+ "id": "nigeria-christmas-crushes-december-2026",
+ "kicker": "Nigeria",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "NG"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "hunger-aid"
+ },
+ "place": {
+  "name": "Bauchi",
+  "country": "NG",
+  "lat": 10.31,
+  "lng": 9.84,
+  "tz": "Africa/Lagos"
+ },
+ "headline": "At least 39 people die in two crowds for Christmas food in Nigeria",
+ "dek": "In Calabar 19 people died on Christmas Day after word went round that rice would be given away, and in Bauchi at least 20 a day later. The country elects a president on 16 January.",
+ "certainty": {
+  "level": "partly",
+  "label": "The deaths are confirmed; the exact number in Bauchi is not",
+  "confirmedBy": [
+   "The police of Cross River State, for Calabar",
+   "The governor of Bauchi",
+   "Reuters and Al Jazeera"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "The final number in Bauchi: the governor says at least 20, and the police have given none.",
+   "Whether the number in Calabar will rise: some of the injured were still in hospital.",
+   "Who told people in Calabar that there would be rice."
+  ],
+  "settledBy": "The inquiries that the president and both governors have ordered."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No household in Europe pays for this. The story is here because of the people who died, and because the price of food is the reason why so many came."
+ },
+ "gist": [
+  {
+   "t": "On Christmas Day 19 people were killed and 12 injured in a crowd in Calabar, in the south of Nigeria, where people hoped for rice.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "A day later at least 20 women died at the gate of the governor’s residence in Bauchi, in the north, where the state gives food and presents to Christians every year.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "Before Bauchi, Amnesty International had counted at least 180 deaths in crowds for food in Nigeria since 2023.",
+   "src": [
+    1,
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Calabar there was no rice.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Word had spread that it would be given away at the offices of the City Boy Movement, a group that campaigns for a second term of President Bola Tinubu, and whole families went there.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Nineteen people were killed, 15 women and four men, and 12 were injured, say the police; one of the dead was a child.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The group says that its building was used and that it did not organise the event.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Amnesty International and Nigerian papers connect the rice with a senator, Asuquo Ekpenyong.",
+     "src": [
+      3,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Bauchi, a day later, there was a programme.",
+     "src": []
+    },
+    {
+     "t": "Since 2019 the state, most of whose people are Muslims, has given food and presents to its Christians at Christmas, as a sign of peace between the religions.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Thousands came to the governor’s residence.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Some forced the gate, and those who fell were trampled, say the police.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "At least 20 women died, says the governor, Bala Mohammed.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "The police speak of deaths and give no number.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The price of a meal"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Amnesty had counted at least 180 deaths in crowds for food since 2023, before the 20 of Bauchi.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In 2023 Mr Tinubu took office, ended the subsidy on fuel and let the currency float; prices jumped.",
+     "src": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Food inflation has slowed since, from a record 41% in 2024 to 18% in November.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Slower is not cheaper: food still costs 18% more than a year ago, on top of what it had already become.",
+     "src": []
+    },
+    {
+     "t": "Of every 100 Nigerians 63 live in poverty.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Three weeks before a vote"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Tinubu has ordered a “comprehensive investigation” of both disasters.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "“One death is one too many”, he said.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Bauchi has declared three days of mourning and set up an inquiry, and Cross River State pays for the injured.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On 16 January he asks the voters for a second term.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Peter Obi, one of his rivals, calls the deaths in Calabar “a national disgrace”.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Bauchi’s governor warns against “politicising this unfortunate tragedy”.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "An inquiry can find out who opened a gate and who spread a rumour.",
+     "src": []
+    },
+    {
+     "t": "When help comes on one day of the year and at one gate, everybody who needs it has to come at once.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "total",
+   "text": "At least {v} people died in two crowds for Christmas food in Nigeria on 25 and 26 December 2026",
+   "src": [
+    3
+   ],
+   "v": "39"
+  },
+  {
+   "id": "amnesty",
+   "text": "Amnesty International counted at least {v} deaths in crowds for food in Nigeria between 2023 and Christmas 2026",
+   "src": [
+    1,
+    4
+   ],
+   "v": "180"
+  },
+  {
+   "id": "inflation",
+   "text": "Food in Nigeria cost {v} more in November 2026 than a year before, against a record 41% in 2024",
+   "src": [
+    1
+   ],
+   "v": "18%"
+  },
+  {
+   "id": "poverty",
+   "text": "In Nigeria {v} of the people live in poverty",
+   "src": [
+    1
+   ],
+   "v": "63%"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Two years ago 35 children died at a Christmas fair in Ibadan; this time it is 39 people in two days.",
+   "src": [
+    1,
+    3,
+    6
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Bola Tinubu",
+   "role": "President of Nigeria",
+   "wants": "An investigation of both disasters, and safer public gatherings",
+   "date": "2027-01-16",
+   "dateLabel": "16 January, election day",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Bala Mohammed",
+   "role": "Governor of Bauchi",
+   "wants": "An inquiry of his own, and no politics about the dead",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "Bassey Otu",
+   "role": "Governor of Cross River State",
+   "wants": "To find out how the crowd was called together",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Al Jazeera and Reuters, on Yahoo",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.yahoo.com/news/world/articles/least-20-dead-nigeria-suffers-154343086.html",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "THISDAY, Nigeria",
+   "title": "After Calabar, 20 More Die in Bauchi Food Stampede, Tinubu Demands Probe",
+   "url": "https://www.thisdaylive.com/2026/12/27/after-calabar-20-more-die-in-bauchi-food-stampede-tinubu-demands-probe/",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "The Will, Nigeria",
+   "title": "Tinubu Orders Probe Into Calabar, Bauchi Stampedes As Death Toll Hits 39",
+   "url": "https://thewillnews.com/tinubu-orders-probe-into-calabar-bauchi-stampedes-as-death-toll-hits-39/",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "LBC",
+   "title": "Dozens killed in crowd crushes in Nigeria",
+   "url": "https://www.lbc.co.uk/article/dozens-killed-in-crowd-crushes-in-nigeria-5Hjdpwp_2/",
+   "date": "2026-12-26"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2024-12-18",
+   "text": "At a Christmas fair in Ibadan 35 children are killed in a crush",
+   "src": [
+    1,
+    6
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "text": "In Calabar 19 people die after a rumour about rice",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "text": "At least 20 women die at the governor’s gate in Bauchi",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "18 December 2024",
+  "title": "The fair in Ibadan",
+  "text": [
+   {
+    "t": "A free Christmas fair for children in Ibadan had promised cash and food.",
+    "src": [
+     6
+    ]
+   },
+   {
+    "t": "In the crush 35 children were killed.",
+    "src": [
+     1,
+     6
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The president ordered a full investigation, and the police arrested eight people.",
+    "src": [
+     6
+    ]
+   },
+   {
+    "t": "We have found no report of a verdict.",
+    "src": []
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Why did so many people come?",
+   "a": [
+    {
+     "t": "Because food is dear: it costs 18% more than a year ago, and 63% of the people live in poverty.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In Calabar there was a rumour as well, that rice was being given away.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Who was in charge?",
+   "a": [
+    {
+     "t": "In Bauchi the state’s government.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In Calabar that is disputed: the group whose offices were used says that it was not the organiser.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In Nigeria many people cannot afford enough food.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "At Christmas very large crowds came for free food, and in two cities people were crushed.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "t": "At least 39 died, and the president wants to know how it happened.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "question": "When help is handed out in public, who should answer for the safety of those who come for it?",
+ "scale": [
+  {
+   "t": "Amnesty’s count of at least 180 deaths since 2023 does not yet include the 20 of Bauchi.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "calabar",
+  "bauchi",
+  "nigeria stampede",
+  "nigeria",
+  "tinubu",
+  "city boy movement",
+  "peter obi",
+  "amnesty international",
+  "food prices",
+  "ibadan",
+  "hunger"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Al Jazeera and Reuters, on Yahoo",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.yahoo.com/news/world/articles/least-20-dead-nigeria-suffers-154343086.html",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "THISDAY, Nigeria",
+   "title": "After Calabar, 20 More Die in Bauchi Food Stampede, Tinubu Demands Probe",
+   "url": "https://www.thisdaylive.com/2026/12/27/after-calabar-20-more-die-in-bauchi-food-stampede-tinubu-demands-probe/",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "The Will, Nigeria",
+   "title": "Tinubu Orders Probe Into Calabar, Bauchi Stampedes As Death Toll Hits 39",
+   "url": "https://thewillnews.com/tinubu-orders-probe-into-calabar-bauchi-stampedes-as-death-toll-hits-39/",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Al Jazeera",
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "LBC",
+   "title": "Dozens killed in crowd crushes in Nigeria",
+   "url": "https://www.lbc.co.uk/article/dozens-killed-in-crowd-crushes-in-nigeria-5Hjdpwp_2/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "Ibadan Christmas funfair crowd crush",
+   "url": "https://en.wikipedia.org/wiki/Ibadan_Christmas_funfair_crowd_crush",
+   "date": "2026-09-04",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-27T17:22:00Z",
+ "readMinutes": 2,
+ "path": "stories/nigeria-christmas-crushes-december-2026.json"
+}
