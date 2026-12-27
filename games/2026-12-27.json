@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-27",
+ "questions": [
+  {
+   "prompt": "Where do the winter sales last longer?",
+   "a": {
+    "label": "Liguria",
+    "value": 45,
+    "unit": "days"
+   },
+   "b": {
+    "label": "Friuli Venezia Giulia",
+    "value": 86,
+    "unit": "days"
+   },
+   "source": "World Priced, from the dates in QuiFinanza, 21 December 2026",
+   "sourceUrl": "https://quifinanza.it/info-utili/saldi-invernali-2027-calendario/1028751/",
+   "explain": "Both begin on 5 January. Liguria stops on 18 February, Friuli Venezia Giulia on 31 March."
+  },
+  {
+   "prompt": "What has risen more in a year on world markets?",
+   "a": {
+    "label": "Sugar",
+    "value": 23.6,
+    "unit": "% in a year"
+   },
+   "b": {
+    "label": "Vegetable oils",
+    "value": 20.2,
+    "unit": "% in a year"
+   },
+   "source": "FAO Food Price Index, November 2026",
+   "sourceUrl": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "explain": "Sugar fell by almost 10% in November alone, and it is still ahead."
+  },
+  {
+   "prompt": "Where is food a bigger part of the official shopping basket?",
+   "a": {
+    "label": "In rich countries",
+    "value": 15,
+    "unit": "% of the basket"
+   },
+   "b": {
+    "label": "In emerging economies",
+    "value": 25,
+    "unit": "% of the basket"
+   },
+   "source": "OECD, in Arise News, 7 December 2026",
+   "sourceUrl": "https://www.arise.tv/oecd-warns-strong-el-nino-could-push-global-food-prices-higher-for-two-years/",
+   "explain": "That is why a bad harvest hurts most where people earn least."
+  },
+  {
+   "prompt": "What was worth more in 2025?",
+   "a": {
+    "label": "The rare earths that America imported",
+    "value": 165,
+    "unit": "$m"
+   },
+   "b": {
+    "label": "The rare earths that America mined",
+    "value": 240,
+    "unit": "$m"
+   },
+   "source": "US Geological Survey, Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+   "explain": "Digging is not America’s weak spot. Refining and magnets are."
+  },
+  {
+   "prompt": "Who has more rare earths in the ground?",
+   "a": {
+    "label": "The United States",
+    "value": 1.9,
+    "unit": "million tonnes"
+   },
+   "b": {
+    "label": "Brazil",
+    "value": 21,
+    "unit": "million tonnes"
+   },
+   "source": "US Geological Survey, Mineral Commodity Summaries 2026",
+   "sourceUrl": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+   "explain": "China has 44 million tonnes, about half of what is known in the world."
+  }
+ ]
+}

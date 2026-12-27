@@ -41,11 +41,12 @@
    ],
    "closesAt": "2026-12-23T22:00:00Z",
    "settledBy": "Statements by the two armies on 27 December.",
-   "outcome": null,
+   "outcome": "No",
    "storyId": "ukraine-christmas-truce-crimea-bridge",
-   "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
+   "headline": "More than 3,000 blocks of flats in Kyiv have no heating after the truce",
    "topic": "global",
-   "askedAt": "2026-12-22T05:17:00Z"
+   "askedAt": "2026-12-22T05:17:00Z",
+   "settledAt": "2026-12-27T05:00:00Z"
   },
   {
    "id": "serbia-turnout-above-half-2026-12-27",
@@ -61,6 +62,21 @@
    "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
    "topic": "politics",
    "askedAt": "2026-12-26T17:17:00Z"
+  },
+  {
+   "id": "hasina-in-bangladesh-2026-12-28",
+   "question": "Will Sheikh Hasina be in Bangladesh by the end of Monday 28 December 2026?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2026-12-28T00:00:00Z",
+   "settledBy": "A statement by Bangladesh’s government, or the reports of two news agencies.",
+   "outcome": null,
+   "storyId": "bangladesh-hasina-return-december-2026",
+   "headline": "Condemned to death, Sheikh Hasina says she will go home on Monday",
+   "topic": "politics",
+   "askedAt": "2026-12-27T05:00:00Z"
   },
   {
    "id": "italy-ukraine-aid-decree-by-2026-12-31",
@@ -103,7 +119,7 @@
    "settledBy": "The Senate’s final vote.",
    "outcome": null,
    "storyId": "italy-budget-2027-confidence",
-   "headline": "Italy’s budget passes the Chamber, and the Senate has nine days",
+   "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
    "topic": "politics",
    "askedAt": "2026-12-21T20:34:00Z"
   },
@@ -136,6 +152,21 @@
    "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
    "topic": "trade",
    "askedAt": "2026-12-22T05:17:00Z"
+  },
+  {
+   "id": "fao-food-index-december-2026",
+   "question": "Will the FAO’s world food price index for December 2026 be higher than the 132.0 points of November?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-07T17:00:00Z",
+   "settledBy": "The FAO’s release of 8 January 2027.",
+   "outcome": null,
+   "storyId": "el-nino-record-ecuador-food-2027",
+   "headline": "The strongest El Niño on record: 106 dead in Ecuador, dearer food ahead",
+   "topic": "global",
+   "askedAt": "2026-12-27T05:00:00Z"
   },
   {
    "id": "ttf-above-68-on-2027-01-15",
@@ -244,5 +275,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-26T17:17:00Z"
+ "updatedAt": "2026-12-27T05:00:00Z"
 }

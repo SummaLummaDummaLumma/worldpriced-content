@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "italy-winter-sales-2027",
+   "ukraine-christmas-truce-crimea-bridge",
+   "el-nino-record-ecuador-food-2027",
+   "italy-budget-2027-confidence"
+  ],
+  "country": [
+   "italy-winter-sales-2027",
+   "italy-budget-2027-confidence"
+  ],
+  "europe": [
+   "ukraine-christmas-truce-crimea-bridge"
+  ],
+  "world": [
+   "el-nino-record-ecuador-food-2027",
+   "bangladesh-hasina-return-december-2026"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "In Kyiv the radiators are cold in more than 3,000 blocks of flats, and in Ecuador the rains have killed 106 people. Serbia chooses a president today. At home the winter sales are nine days away."
+ },
+ "ahead": [
+  {
+   "at": "2026-12-27T06:00:00Z",
+   "label": "07:00",
+   "text": "Polling stations open in Serbia for the presidential election.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": "2026-12-27T12:00:00Z",
+   "label": "13:00",
+   "text": "The budget committee of Italy’s Senate meets to finish its work on the budget for 2027.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-27T19:00:00Z",
+   "label": "20:00",
+   "text": "Polling stations close in Serbia. The number to compare: almost 69% voted in October.",
+   "storyId": "serbia-presidential-election-2026"
+  },
+  {
+   "at": null,
+   "label": "Monday",
+   "text": "Sheikh Hasina says that she will cross into Bangladesh in the morning. The UN Security Council meets on Sudan and Ethiopia, and Italy’s cabinet may decide on military aid to Ukraine for 2027.",
+   "storyId": "bangladesh-hasina-return-december-2026"
+  },
+  {
+   "at": "2026-12-29T11:30:00Z",
+   "label": "Tuesday, 12:30",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-30T21:01:00Z",
+   "label": "Wednesday, 22:01",
+   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  }
+ ],
+ "longread": "2026-12-27-rare-earths-insurance",
+ "better": {
+  "text": "World food prices fell by 1.3% in November, and sugar by almost 10%. Overall they are still 5.4% higher than a year before.",
+  "asOf": "2026-12-04",
+  "source": {
+   "title": "FAO Food Price Index, 4 December 2026",
+   "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+  }
+ },
+ "table": {
+  "question": "Is something at half price a bargain if you would never have bought it at full price?",
+  "storyId": "italy-winter-sales-2027"
+ },
+ "chair": "fed-1979-10-06",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq sold Italy 6.1% of its crude in 2025. Drones hit three tankers south of Basra on Wednesday, and the oil ministry says that exports go on.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Global Oil Shock, 24 December 2026",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-27",
+ "id": "2026-12-27-morning",
+ "publishedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
+ "stories": [
+  "italy-winter-sales-2027",
+  "ukraine-christmas-truce-crimea-bridge",
+  "el-nino-record-ecuador-food-2027",
+  "italy-budget-2027-confidence",
+  "bangladesh-hasina-return-december-2026"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-27T17:30:00Z"
+ },
+ "game": "games/2026-12-27.json"
+}

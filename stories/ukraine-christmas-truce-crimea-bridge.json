@@ -18,15 +18,15 @@
   "lng": 30.6,
   "tz": "Europe/Kyiv"
  },
- "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
- "dek": "One person was killed and 13 are in hospital in the capital. Each army now counts thousands of breaches by the other in 48 hours, and the next pause begins on Wednesday night.",
+ "headline": "More than 3,000 blocks of flats in Kyiv have no heating after the truce",
+ "dek": "Russia fired 11 ballistic missiles and dozens of drones once the Christmas pause was over. At least three people were killed across Ukraine, and the next pause begins on Wednesday night.",
  "certainty": {
   "level": "partly",
   "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
   "confirmedBy": [
+   "AFP",
    "Associated Press",
-   "Meduza",
-   "Al Jazeera"
+   "Meduza"
   ],
   "disputedBy": [
    {
@@ -35,11 +35,11 @@
    },
    {
     "who": "Russia’s defence ministry",
-    "says": "Ukraine broke it 3,556 times by Friday morning. The strikes on Kyiv hit a power plant that serves Ukraine’s army."
+    "says": "Ukraine broke it 5,924 times. The strikes on Kyiv hit a power plant that serves Ukraine’s army."
    }
   ],
   "unknown": [
-   "How many missiles were fired: Ukraine’s air force has given a figure only for drones.",
+   "When the heating will be back in all the buildings.",
    "What lies behind the two counts: we have found no independent check.",
    "Whether the next pause will begin as agreed."
   ],
@@ -52,24 +52,23 @@
  },
  "gist": [
   {
-   "t": "The first Christmas pause between Russia and Ukraine ended on Friday at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv.",
+   "t": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes that followed the Christmas pause; on Christmas Eve it was more than 2,000.",
+   "src": [
+    8,
+    14
+   ]
+  },
+  {
+   "t": "Russia fired 11 ballistic missiles and dozens of drones, most of them at the capital, and at least three people were killed across Ukraine.",
+   "src": [
+    14
+   ]
+  },
+  {
+   "t": "Ukraine counts 7,383 Russian breaches in the 48 hours of the pause and Russia 5,924 Ukrainian ones; we have found no independent check of either figure.",
    "src": [
     12,
-    13
-   ]
-  },
-  {
-   "t": "One person was killed and 13 were taken to hospital in the capital, say the emergency services; on the last day before the pause at least 20 were killed across the country.",
-   "src": [
-    6,
-    12
-   ]
-  },
-  {
-   "t": "Ukraine counts 7,383 Russian breaches in the two days and Russia 3,556 Ukrainian ones; we have found no independent check of either figure.",
-   "src": [
-    10,
-    12
+    14
    ]
   }
  ],
@@ -78,33 +77,35 @@
    "type": "p",
    "s": [
     {
-     "t": "The quiet lasted as long as the contract said, and not much longer.",
-     "src": []
-    },
-    {
-     "t": "The pause ran out at 22:01 Rome time on Friday.",
+     "t": "The pause ended on Friday at 22:01 Rome time, and within about an hour missiles were flying towards Kyiv.",
      "src": [
       9,
-      12
-     ]
-    },
-    {
-     "t": "About an hour later the mayor of Kyiv, Vitali Klitschko, reported ballistic missiles over the city.",
-     "src": [
       12,
-      13
+      14
      ]
     },
     {
-     "t": "One person was killed and 13 were taken to hospital; a block of flats of five floors was hit in the Desnianskyi district.",
+     "t": "Russia fired 11 ballistic missiles and dozens of drones, most of them at the capital.",
      "src": [
-      12
+      14
      ]
     },
     {
-     "t": "Part of the city lost its electricity; the left bank of the Dnipro, and part of the right, lost its water.",
+     "t": "They hit power plants, the lines that carry the electricity and a pumping station for the city’s water, says Volodymyr Zelensky.",
      "src": [
-      13
+      14
+     ]
+    },
+    {
+     "t": "More than 3,000 blocks of flats have lost their heating, some of them in the attack before the pause.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "On Christmas Eve it was more than 2,000.",
+     "src": [
+      8
      ]
     }
    ]
@@ -113,40 +114,32 @@
    "type": "p",
    "s": [
     {
-     "t": "Russia says that it struck the Darnytsia heat and power plant, because it serves Ukraine’s army.",
+     "t": "One person was killed in the capital, one in Zaporizhzhia and one in the region of Kharkiv.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "In Kyiv 14 people were injured, four of them seriously, says the mayor, Vitali Klitschko.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "Drones flew at Odesa and at Ternopil too, where one partly destroyed a tall block of flats.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "t": "Russia says that it struck the Darnytsia heat and power plant because it serves Ukraine’s army.",
      "src": [
       13
      ]
     },
     {
-     "t": "A plant of that kind also heats homes, and on Christmas Eve more than 2,000 blocks of flats in Kyiv were already without heating.",
-     "src": [
-      8
-     ]
-    },
-    {
-     "t": "Ukraine’s air force says that Russia sent 73 drones in the night and that 56 were shot down; it did not say how many missiles came.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "In the Zaporizhzhia region one person was killed and two were injured.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "Russia says that it shot down 87 Ukrainian drones in the same night.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "On the last night before the pause Russia had sent 240 drones and 76 missiles, by Mr Zelensky’s count.",
-     "src": [
-      4
-     ]
+     "t": "In December a plant of that kind keeps homes warm, whatever else it does.",
+     "src": []
     }
    ]
   },
@@ -162,15 +155,15 @@
      "src": []
     },
     {
-     "t": "Ukraine’s general staff counts 7,383 Russian breaches on 24 and 25 December: 6,213 strikes by drone, 1,041 shellings and 129 assaults.",
+     "t": "Ukraine’s general staff counts 7,383 Russian breaches in the two days: 6,213 strikes by drone, 1,041 shellings and 129 assaults.",
      "src": [
       12
      ]
     },
     {
-     "t": "Russia’s last figure, on Friday morning, was 3,556 breaches by Ukraine.",
+     "t": "Russia counts 5,924 Ukrainian ones, and says that neither side fired missiles.",
      "src": [
-      10
+      14
      ]
     },
     {
@@ -178,10 +171,6 @@
      "src": [
       5
      ]
-    },
-    {
-     "t": "Hour by hour, Ukraine’s count runs at about the same pace as then.",
-     "src": []
     },
     {
      "t": "Put side by side, they describe not peace but a smaller war: drones and guns along the front, and no large attack from the air on the cities.",
@@ -265,20 +254,20 @@
   },
   {
    "id": "breaches",
-   "text": "Russia counted {v} Ukrainian breaches of the Christmas pause of 2026 by its last morning, and Ukraine 7,383 Russian ones in the two days",
+   "text": "Russia counted 5,924 Ukrainian breaches of the Christmas pause of 2026, and Ukraine {v} Russian ones",
    "src": [
-    10,
-    12
+    12,
+    14
    ],
-   "v": "3,556"
+   "v": "7,383"
   },
   {
    "id": "heating",
-   "text": "More than {v} blocks of flats in Kyiv had no heating on Christmas Eve 2026",
+   "text": "{v} blocks of flats in Kyiv had no heating on 26 December 2026, after the strikes that followed the Christmas pause",
    "src": [
-    8
+    14
    ],
-   "v": "2,000"
+   "v": "More than 3,000"
   },
   {
    "id": "bodies",
@@ -348,6 +337,12 @@
  ],
  "outlets": [
   {
+   "outlet": "AFP, in the Kuwait Times",
+   "title": "Thousands without heating in Kyiv as Russia resumes strikes",
+   "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
+   "date": "2026-12-26"
+  },
+  {
    "outlet": "Associated Press, on ABC News",
    "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
@@ -364,12 +359,6 @@
    "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
    "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
    "date": "2026-12-26"
-  },
-  {
-   "outlet": "NPR",
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "date": "2026-12-26"
   }
  ],
  "roots": [
@@ -378,13 +367,6 @@
    "text": "The Easter truce ends after 32 hours and thousands of reported breaches",
    "src": [
     5
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "text": "Mr Zelensky asks for one truce until 8 January",
-   "src": [
-    3
    ]
   },
   {
@@ -409,6 +391,13 @@
    "src": [
     12,
     13
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "text": "More than 3,000 blocks of flats in Kyiv are without heating",
+   "src": [
+    14
    ]
   }
  ],
@@ -498,9 +487,9 @@
    ]
   },
   {
-   "t": "When the two days were over, missiles fell on Kyiv again, and one person died.",
+   "t": "When the two days were over missiles fell on Kyiv again, and in thousands of buildings the radiators went cold.",
    "src": [
-    12
+    14
    ]
   },
   {
@@ -519,7 +508,7 @@
   ],
   "closesAt": "2026-12-23T22:00:00Z",
   "settledBy": "Statements by the two armies on 27 December.",
-  "outcome": null
+  "outcome": "No"
  },
  "further": {
   "action": null,
@@ -534,11 +523,15 @@
  "question": "If two armies can stop their missiles for 48 hours, what exactly stops them from doing it for 49?",
  "scale": [
   {
-   "t": "Added together, the two counts come to almost 11,000 breaches in two days, or nearly four a minute.",
+   "t": "Added together, the two counts come to more than 13,300 breaches in two days.",
    "src": [
-    10,
-    12
+    12,
+    14
    ]
+  },
+  {
+   "t": "That is between four and five a minute.",
+   "src": []
   }
  ],
  "money": null,
@@ -547,7 +540,6 @@
   "ceasefire",
   "kyiv",
   "klitschko",
-  "desnianskyi",
   "darnytsia",
   "zaporizhzhia",
   "zelensky",
@@ -556,7 +548,9 @@
   "porvoo",
   "stubb",
   "ukraine",
-  "russia"
+  "russia",
+  "heating",
+  "kharkiv"
  ],
  "sources": [
   {
@@ -572,22 +566,6 @@
    "outlet": "Associated Press, on PBS NewsHour",
    "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
    "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-   "date": "2026-12-24",
-   "official": false
-  },
-  {
-   "n": 3,
-   "outlet": "Meduza",
-   "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
-   "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
-   "date": "2026-12-18",
-   "official": false
-  },
-  {
-   "n": 4,
-   "outlet": "ABC News Australia",
-   "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
-   "url": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
    "date": "2026-12-24",
    "official": false
   },
@@ -654,12 +632,20 @@
    "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
    "date": "2026-12-26",
    "official": false
+  },
+  {
+   "n": 14,
+   "outlet": "AFP, in the Kuwait Times",
+   "title": "Thousands without heating in Kyiv as Russia resumes strikes",
+   "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
+   "date": "2026-12-26",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-26T11:19:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
  "readMinutes": 2,
  "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
 }

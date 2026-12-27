@@ -14,23 +14,22 @@
   "lng": 12.479,
   "tz": "Europe/Rome"
  },
- "headline": "Italy’s budget passes the Chamber, and the Senate has nine days",
- "dek": "Deputies approved it by 210 votes to 139 on Tuesday evening. One small car per person stops paying car tax for good; the income tax cut reaches only those above €50,000.",
+ "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
+ "dek": "The budget committee sits today, on a Sunday. If the Senate changes one word the text goes back to the Chamber, and the deadline is Thursday.",
  "certainty": {
   "level": "clear",
-  "label": "Confirmed by 4 outlets",
+  "label": "The timetable is set; the vote is still to come",
   "confirmedBy": [
+   "Notizie.it",
    "L’Unione Sarda",
-   "Firenze Post",
-   "alanews",
-   "The Social Post"
+   "Firenze Post"
   ],
   "disputedBy": [],
   "unknown": [
    "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber.",
    "Whether the ban on paying wages into joint accounts will survive until July."
   ],
-  "settledBy": "The vote in the Senate, which the government wants on 29 or 30 December."
+  "settledBy": "The final vote in the Senate, expected on Tuesday 29 December."
  },
  "price": {
   "impact": {
@@ -46,17 +45,16 @@
  },
  "gist": [
   {
-   "t": "Italy’s Chamber of Deputies passed the 2027 budget on Tuesday evening by 210 votes to 139, a day after the government won a confidence vote on it by 216 to 134.",
+   "t": "The budget committee of Italy’s Senate meets today at 13:00, and on Tuesday 29 December the whole house holds a confidence vote at about 12:30, then the final vote.",
    "src": [
-    9,
-    1
+    15
    ]
   },
   {
-   "t": "The Senate must pass the same text by 31 December, and the government wants it done on 29 or 30 December.",
+   "t": "The Chamber passed the budget for 2027 on 22 December by 210 votes to 139, and the Senate has to pass the same text by 31 December.",
    "src": [
     9,
-    3
+    2
    ]
   },
   {
@@ -72,28 +70,30 @@
    "type": "p",
    "s": [
     {
-     "t": "Italy’s budget is halfway home.",
+     "t": "Italy’s parliament is at work on the Sunday after Christmas.",
      "src": []
     },
     {
-     "t": "The Chamber passed it on Tuesday evening by 210 votes to 139.",
+     "t": "The Senate’s budget committee meets at 13:00 to finish with the budget for 2027.",
      "src": [
-      9,
-      10
+      15
      ]
     },
     {
-     "t": "A day earlier the government had tied its own survival to Article 1, a single article of 890 paragraphs, and won by 216 votes to 134 with 4 abstentions.",
+     "t": "Senators can hand in amendments until 9:00 on Monday, and the debate opens at 15:00.",
      "src": [
-      3,
-      1
+      15
      ]
     },
     {
-     "t": "The Senate now has nine days to approve the same text, word for word.",
+     "t": "On Tuesday the last speeches begin at about 11:00, live on television; the confidence vote follows at about 12:30, and the final vote after it.",
      "src": [
-      9
+      15
      ]
+    },
+    {
+     "t": "In practice nobody will discuss the amendments, because a confidence vote takes the text as it is or brings the government down.",
+     "src": []
     }
    ]
   },
@@ -101,11 +101,18 @@
    "type": "p",
    "s": [
     {
-     "t": "The road there was untidy.",
+     "t": "The Chamber did the same at the start of the week.",
      "src": []
     },
     {
-     "t": "The budget committee finished at seven on Saturday morning, and the text then went back for seven corrections, some of them because measures lacked full funding.",
+     "t": "It backed the government by 216 votes to 134, and passed the whole budget by 210 to 139.",
+     "src": [
+      1,
+      9
+     ]
+    },
+    {
+     "t": "The text had gone back to its committee for seven corrections, some of them because measures lacked full funding.",
      "src": [
       3
      ]
@@ -255,27 +262,28 @@
   },
   {
    "type": "h2",
-   "text": "What happens next"
+   "text": "If something goes wrong"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "The bill moves to the Senate, where the government wants final approval on 29 or 30 December.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "Any change there would send it back to the Chamber, because both houses must approve the same text.",
+     "t": "Both houses have to approve the same words, so any change would send the budget back to the Chamber.",
      "src": [
       2
      ]
     },
     {
-     "t": "Miss 31 December and Italy starts the year on a provisional budget.",
+     "t": "Without a budget on 31 December Italy would start the year on a provisional one, and each month the state could spend a twelfth of the yearly plan.",
      "src": [
-      2
+      2,
+      7
+     ]
+    },
+    {
+     "t": "That last happened in 1988.",
+     "src": [
+      7
      ]
     }
    ]
@@ -300,10 +308,10 @@
   },
   {
    "id": "senate",
-   "text": "Italy’s Senate is expected to vote on the budget on {v}",
-   "v": "29 or 30 December",
+   "text": "Italy’s Senate is due to hold its final vote on the budget for 2027 on {v}",
+   "v": "29 December",
    "src": [
-    3
+    15
    ]
   },
   {
@@ -329,10 +337,11 @@
   "world": null,
   "europe": null,
   "country": {
-   "text": "The Chamber has passed a budget of about €26bn; the Senate must pass the same words by 31 December.",
+   "text": "The Chamber has passed a budget of about €26bn, and the Senate is due to pass the same text on Tuesday.",
    "src": [
     9,
-    3
+    3,
+    15
    ]
   },
   "city": null,
@@ -344,6 +353,16 @@
  "ripple": null,
  "whoDecides": [
   {
+   "name": "Senate",
+   "role": "The upper house",
+   "wants": "Must pass the same text, word for word",
+   "date": "2026-12-29",
+   "dateLabel": "Tuesday, about 12:30",
+   "src": [
+    15
+   ]
+  },
+  {
    "name": "Chamber of Deputies",
    "role": "",
    "wants": "Passed the whole budget by 210 votes to 139",
@@ -351,16 +370,6 @@
    "dateLabel": "22 Dec",
    "src": [
     9
-   ]
-  },
-  {
-   "name": "Senate",
-   "role": "",
-   "wants": "Must pass the same text, word for word",
-   "date": "2026-12-30",
-   "dateLabel": "By 30 Dec",
-   "src": [
-    3
    ]
   },
   {
@@ -395,6 +404,12 @@
  },
  "outlets": [
   {
+   "outlet": "Notizie.it",
+   "title": "Manovra, rush finale al Senato: via libera atteso martedì 29",
+   "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/",
+   "date": "2026-12-24"
+  },
+  {
    "outlet": "L'Unione Sarda",
    "title": "La Camera approva la Manovra con 210 sì: il testo passa al Senato",
    "url": "https://www.unionesarda.it/politica/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato-hk6hw2e1",
@@ -411,18 +426,6 @@
    "title": "Legge di Bilancio, oggi voto finale alla Camera sulla Manovra 2027. Diretta news",
    "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
    "date": "2026-12-22"
-  },
-  {
-   "outlet": "alanews",
-   "title": "Manovra 2027, via libera della Camera con 210 sì: il testo passa al Senato",
-   "url": "https://www.alanews.it/2026/12/22/politica/camera-approva-manovra-210-testo-passa-senato",
-   "date": "2026-12-22"
-  },
-  {
-   "outlet": "ANSA, via Il Nord Est",
-   "title": "Il governo incassa la fiducia alla Camera sulla manovra, 216 i sì",
-   "url": "https://www.ilnordest.it/italia-ed-esteri/il-governo-incassa-la-fiducia-alla-camera-sulla-manovra-216-i-si-pmsuxoxn",
-   "date": "2026-12-21"
   }
  ],
  "roots": [
@@ -431,13 +434,6 @@
    "text": "The government approves the budget",
    "src": [
     6
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "text": "The budget committee finishes at seven in the morning",
-   "src": [
-    3
    ]
   },
   {
@@ -459,6 +455,13 @@
    "text": "The Chamber passes the whole budget by 210 votes to 139",
    "src": [
     9
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "text": "The Senate’s timetable is known: committee on Sunday, final vote on Tuesday",
+   "src": [
+    15
    ]
   }
  ],
@@ -574,9 +577,10 @@
    ]
   },
   {
-   "t": "One half of it has said yes; the other half must agree to the same words by the last day of December.",
+   "t": "One half of it has said yes, and the other half should say yes to the same words on Tuesday.",
    "src": [
-    9
+    9,
+    15
    ]
   },
   {
@@ -739,13 +743,16 @@
    "url": "https://tg24.sky.it/politica/2026/12/22/legge-di-bilancio-voto-camera-oggi-diretta",
    "date": "2026-12-22",
    "official": false
+  },
+  {
+   "n": 15,
+   "outlet": "Notizie.it",
+   "title": "Manovra, rush finale al Senato: via libera atteso martedì 29",
+   "url": "https://www.notizie.it/manovra-rush-finale-al-senato-via-libera-atteso-martedi-29/",
+   "date": "2026-12-24",
+   "official": false
   }
  ],
- "v": 2,
- "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
- "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-22T21:06:00Z",
- "readMinutes": 2,
  "scale": [
   {
    "t": "The whole budget is worth about €26bn.",
@@ -809,8 +816,13 @@
    }
   ]
  },
- "path": "stories/italy-budget-2027-confidence.json",
  "follow": {
   "topic": "italian-politics"
- }
+ },
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
+ "readMinutes": 2,
+ "path": "stories/italy-budget-2027-confidence.json"
 }

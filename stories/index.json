@@ -1,6 +1,150 @@
 {
- "updatedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
  "stories": [
+  {
+   "id": "italy-winter-sales-2027",
+   "kicker": "Winter sales",
+   "headline": "Italy’s winter sales start on 5 January, and Christmas offers count",
+   "dek": "Until the day before, promotions are banned in almost the whole country. The discount on the label has to be counted from the lowest price of the last 30 days, a Christmas offer included.",
+   "altitude": "country",
+   "topic": "trade",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Corso Buenos Aires, Milan",
+    "country": "IT",
+    "lat": 45.479,
+    "lng": 9.209,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The dates are set by the regions",
+    "unknown": [
+     "How much people will spend: we have not found an estimate for this winter yet."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "a saving, if you can wait until 5 January"
+   },
+   "publishedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T05:00:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "saldi invernali",
+    "winter sales",
+    "saldi",
+    "confcommercio",
+    "shops",
+    "discounts",
+    "black friday",
+    "clothes",
+    "epiphany",
+    "italy"
+   ],
+   "path": "stories/italy-winter-sales-2027.json"
+  },
+  {
+   "id": "el-nino-record-ecuador-food-2027",
+   "kicker": "El Niño",
+   "headline": "The strongest El Niño on record: 106 dead in Ecuador, dearer food ahead",
+   "dek": "The tropical Pacific should be 3.6°C warmer than normal this winter, the most since modern measurements began in 1950. Your supermarket has not noticed yet. The World Bank expects food to cost 7% more on world markets next year.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "EC",
+    "PE"
+   ],
+   "place": {
+    "name": "Esmeraldas",
+    "country": "EC",
+    "lat": 0.97,
+    "lng": -79.65,
+    "tz": "America/Guayaquil"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The deaths are counted; the warmth of this winter and the prices of 2027 are forecasts",
+    "unknown": [
+     "How much of the rise in food prices is due to the weather, and how much to the war in the Black Sea."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "nothing you can measure yet"
+   },
+   "publishedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T05:00:00Z",
+   "readMinutes": 2,
+   "room": "el-nino-2026",
+   "keywords": [
+    "el niño",
+    "el nino",
+    "ecuador",
+    "esmeraldas",
+    "manabí",
+    "food prices",
+    "fao",
+    "world meteorological organisation",
+    "sugar",
+    "rice",
+    "peru",
+    "drought",
+    "floods"
+   ],
+   "path": "stories/el-nino-record-ecuador-food-2027.json"
+  },
+  {
+   "id": "bangladesh-hasina-return-december-2026",
+   "kicker": "Bangladesh",
+   "headline": "Condemned to death, Sheikh Hasina says she will go home on Monday",
+   "dek": "The former prime minister of Bangladesh means to cross from India by land. The government says that it will arrest her, her party has called people into the streets, and at least 26 have died in clashes since November.",
+   "altitude": "world",
+   "topic": "politics",
+   "countries": [
+    "BD",
+    "IN"
+   ],
+   "place": {
+    "name": "Benapole",
+    "country": "BD",
+    "lat": 23.04,
+    "lng": 88.9,
+    "tz": "Asia/Dhaka"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "She has announced it; nobody can say whether she will come",
+    "unknown": [
+     "With which papers she would travel: Dhaka has refused her a new passport."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T05:00:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "sheikh hasina",
+    "hasina",
+    "awami league",
+    "benapole",
+    "tarique rahman",
+    "gopalganj",
+    "dhaka",
+    "bangladesh",
+    "faridpur",
+    "extradition",
+    "india"
+   ],
+   "path": "stories/bangladesh-hasina-return-december-2026.json"
+  },
   {
    "id": "italy-gas-charges-state-reserve-2027",
    "kicker": "Your gas bill",
@@ -1368,8 +1512,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "The truce in Ukraine ended at 22:01; an hour later missiles hit Kyiv",
-   "dek": "One person was killed and 13 are in hospital in the capital. Each army now counts thousands of breaches by the other in 48 hours, and the next pause begins on Wednesday night.",
+   "headline": "More than 3,000 blocks of flats in Kyiv have no heating after the truce",
+   "dek": "Russia fired 11 ballistic missiles and dozens of drones once the Christmas pause was over. At least three people were killed across Ukraine, and the next pause begins on Wednesday night.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -1387,7 +1531,7 @@
     "level": "partly",
     "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
     "unknown": [
-     "How many missiles were fired: Ukraine’s air force has given a figure only for drones."
+     "When the heating will be back in all the buildings."
     ]
    },
    "price": {
@@ -1395,7 +1539,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-27T05:00:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
@@ -1403,7 +1547,6 @@
     "ceasefire",
     "kyiv",
     "klitschko",
-    "desnianskyi",
     "darnytsia",
     "zaporizhzhia",
     "zelensky",
@@ -1412,7 +1555,9 @@
     "porvoo",
     "stubb",
     "ukraine",
-    "russia"
+    "russia",
+    "heating",
+    "kharkiv"
    ],
    "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
   },
@@ -1637,8 +1782,8 @@
   {
    "id": "italy-budget-2027-confidence",
    "kicker": "Italy’s budget",
-   "headline": "Italy’s budget passes the Chamber, and the Senate has nine days",
-   "dek": "Deputies approved it by 210 votes to 139 on Tuesday evening. One small car per person stops paying car tax for good; the income tax cut reaches only those above €50,000.",
+   "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
+   "dek": "The budget committee sits today, on a Sunday. If the Senate changes one word the text goes back to the Chamber, and the deadline is Thursday.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -1653,7 +1798,7 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "Confirmed by 4 outlets",
+    "label": "The timetable is set; the vote is still to come",
     "unknown": [
      "Whether the Senate will pass the text unchanged. Any change sends it back to the Chamber."
     ]
@@ -1670,7 +1815,7 @@
     "on": "on your income tax"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-22T21:06:00Z",
+   "updatedAt": "2026-12-27T05:00:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [

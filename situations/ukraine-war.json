@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv. Two more pauses of 48 hours are agreed, from 30 December and from 5 January, while a deal to end the war stays far off.",
+ "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and missiles fell on Kyiv again about an hour later. More than 3,000 blocks of flats there have no heating. The next pause of 48 hours begins on 30 December at 22:01 Rome time, and a deal to end the war stays far off.",
  "places": [
   {
    "name": "Kyiv",
@@ -42,19 +42,19 @@
    }
   },
   {
-   "text": "About an hour after the pause ended ballistic missiles hit Kyiv. One person was killed and 13 were taken to hospital, say the emergency services.",
+   "text": "Russia fired 11 ballistic missiles and dozens of drones once the pause was over. At least three people were killed, in Kyiv, in Zaporizhzhia and in the region of Kharkiv, and more than 3,000 blocks of flats in Kyiv are without heating.",
    "confirmed": true,
    "source": {
-    "outlet": "Associated Press, on ABC News",
-    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+    "outlet": "AFP, in the Kuwait Times",
+    "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/"
    }
   },
   {
-   "text": "Ukraine counts 7,383 Russian breaches on 24 and 25 December, and Russia counted 3,556 Ukrainian ones by Friday morning. We have found no independent check of either count.",
+   "text": "Ukraine counts 7,383 Russian breaches of the Christmas pause, and Russia 5,924 Ukrainian ones. We have found no independent check of either count.",
    "confirmed": false,
    "source": {
-    "outlet": "Associated Press, on ABC News",
-    "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+    "outlet": "AFP, in the Kuwait Times",
+    "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/"
    }
   },
   {
@@ -147,6 +147,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-26",
+   "text": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes, and 14 people are injured. On Christmas Eve it was more than 2,000 blocks.",
+   "source": {
+    "outlet": "AFP, in the Kuwait Times",
+    "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/"
+   }
+  },
   {
    "time": "2026-12-25T22:00:00Z",
    "text": "About an hour after the end of the pause ballistic missiles hit Kyiv. One person is killed and 13 are taken to hospital.",
@@ -516,5 +524,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-26T11:19:00Z"
+ "updatedAt": "2026-12-27T05:00:00Z"
 }

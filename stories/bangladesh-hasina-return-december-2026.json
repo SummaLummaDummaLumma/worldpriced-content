@@ -1,0 +1,562 @@
+{
+ "id": "bangladesh-hasina-return-december-2026",
+ "kicker": "Bangladesh",
+ "altitude": "world",
+ "topic": "politics",
+ "countries": [
+  "BD",
+  "IN"
+ ],
+ "room": null,
+ "follow": {
+  "topic": null,
+  "place": "Bangladesh",
+  "country": "BD"
+ },
+ "place": {
+  "name": "Benapole",
+  "country": "BD",
+  "lat": 23.04,
+  "lng": 88.9,
+  "tz": "Asia/Dhaka"
+ },
+ "headline": "Condemned to death, Sheikh Hasina says she will go home on Monday",
+ "dek": "The former prime minister of Bangladesh means to cross from India by land. The government says that it will arrest her, her party has called people into the streets, and at least 26 have died in clashes since November.",
+ "certainty": {
+  "level": "partly",
+  "label": "She has announced it; nobody can say whether she will come",
+  "confirmedBy": [
+   "Deutsche Welle",
+   "AFP",
+   "Al Jazeera"
+  ],
+  "disputedBy": [
+   {
+    "who": "Bangladesh’s government",
+    "says": "Without valid papers she cannot come in; India should hand her over, because she is a convicted fugitive."
+   },
+   {
+    "who": "Sheikh Hasina",
+    "says": "The trial was a “jurisprudential joke”, and she never ordered the crackdown."
+   }
+  ],
+  "unknown": [
+   "With which papers she would travel: Dhaka has refused her a new passport.",
+   "Whether India will let her reach the border.",
+   "How many supporters will come: an aide speaks of at least 20m, the police counted about 15,000 in one district on Saturday."
+  ],
+  "settledBy": "What happens at Benapole on Monday morning."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no effect on household prices. The story is here because a country of more than 175m people may be about to put its former ruler in the dock, or see her party take the streets."
+ },
+ "gist": [
+  {
+   "t": "Sheikh Hasina, who governed Bangladesh for more than 15 years and fled to India in 2024, says that she will come back on Monday morning by the land crossing at Benapole.",
+   "src": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "t": "A court sentenced her to death in her absence in November 2025, and the government says that it will arrest her when she arrives.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "At least 26 people have been killed in clashes between the parties since November, say police and rights groups.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Sheikh Hasina has named a day and a place.",
+     "src": []
+    },
+    {
+     "t": "On the morning of 28 December, says her party, the Awami League, she will cross into Bangladesh by land at Benapole, on the border with India.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "She is 79, and a court in Dhaka has sentenced her to death.",
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "A death warrant would not stop her, she said on Saturday.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "She has put the date off before: first it was to be 16 December, and then Saturday.",
+     "src": [
+      1,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The verdict came in November 2025, in her absence, for crimes against humanity.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "It concerns the crackdown on the uprising of 2024 that ended her rule; the UN estimates that up to 1,400 people were killed.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "She denies that she ordered it, and calls the trial a “jurisprudential joke”.",
+     "src": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Human Rights Watch has also questioned whether it was fair.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Between two borders"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The state has made itself ready.",
+     "src": []
+    },
+    {
+     "t": "Hundreds of armed guards patrol the crossing.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Around Gopalganj, where her supporters have been marching, the government has stopped the trains and switched off about 170,000 mobile money accounts, by local reports.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Police counted about 15,000 of her supporters in the district of Faridpur on Saturday; roads to the south west were blocked with sandbags and felled trees.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Her party has called a “lockdown” of the whole country until tonight.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Papers may matter more than guards.",
+     "src": []
+    },
+    {
+     "t": "Dhaka wants India to extradite her, and has refused her a new passport, Reuters reported.",
+     "src": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "India says that it is examining the request, and that she would need a travel document from Bangladesh.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "So she can hardly come without the consent of at least one of the two governments.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Two exiles"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Bangladesh exile has been a stage of the career more than its end.",
+     "src": []
+    },
+    {
+     "t": "Ms Hasina spent about six years in India before she came home in May 1981 to lead her party.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Tarique Rahman, the present prime minister, came back from his own exile on 25 December 2025, and within about two months he was governing.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "His party won 208 seats in the election of February 2026, from which the Awami League was banned.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "If she does come, both of them will have something to prove: he that his courts can try her in front of the world, and she that she will answer to one.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "date",
+   "text": "Sheikh Hasina has announced that she will return to Bangladesh on {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "28 December 2026"
+  },
+  {
+   "id": "clashes",
+   "text": "At least {v} people were killed in clashes between the parties in Bangladesh from November to 23 December 2026, say police and rights groups",
+   "src": [
+    3
+   ],
+   "v": "26"
+  },
+  {
+   "id": "uprising",
+   "text": "Up to {v} people were killed in the crackdown on Bangladesh’s uprising of 2024, by the UN’s estimate",
+   "src": [
+    3
+   ],
+   "v": "1,400"
+  },
+  {
+   "id": "seats",
+   "text": "The party of Tarique Rahman won {v} in Bangladesh’s election of February 2026",
+   "src": [
+    4
+   ],
+   "v": "208 seats"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "India has sheltered her since 2024, and Dhaka wants her handed over.",
+   "src": [
+    3,
+    4
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Sheikh Hasina",
+   "role": "Former prime minister, in exile in India",
+   "wants": "To cross the border on Monday",
+   "date": "2026-12-28",
+   "dateLabel": "Monday morning",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Tarique Rahman",
+   "role": "Prime minister of Bangladesh",
+   "wants": "Her extradition, and her arrest if she comes",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "India’s government",
+   "role": "Her host since 2024",
+   "wants": "Says that it is examining the request to hand her over",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Deutsche Welle, on Yahoo News UK",
+   "title": "Bangladesh braces for possible return of ex PM Sheikh Hasina",
+   "url": "https://uk.news.yahoo.com/bangladesh-braces-possible-return-ex-133400289.html",
+   "date": "2026-12-25"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Goa Chronicle, India",
+   "title": "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh",
+   "url": "https://goachronicle.com/hasina-says-death-sentence-will-not-deter-her-return-as-thousands-of-supporters-rally-across-bangladesh/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "AFP, in Dawn",
+   "title": "Bangladesh ex PM Hasina to return home on Saturday by land: aide",
+   "url": "https://www.dawn.com/news/2053283",
+   "date": "2026-12-23"
+  }
+ ],
+ "roots": [
+  {
+   "date": "1981-05-17",
+   "text": "Ms Hasina returns from exile in India to lead the Awami League",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2024-08-05",
+   "text": "After weeks of protests she flees to India",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2025-11-17",
+   "text": "A court in Dhaka sentences her to death in her absence",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2025-12-25",
+   "text": "Tarique Rahman returns from his own exile, and wins the election of February",
+   "src": [
+    4
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "text": "At least seven people are killed in clashes in Gopalganj and Madaripur",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "2007",
+  "title": "The last time she was told to stay away",
+  "text": [
+   {
+    "t": "In April 2007 a government backed by the army barred her from coming home, and an airline turned her away at Heathrow.",
+    "src": [
+     4
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The ban was lifted, she landed in Dhaka on 7 May, and in January 2009 she was prime minister.",
+    "src": [
+     4
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Would she be executed?",
+   "a": [
+    {
+     "t": "She has been sentenced to death, and the prosecutor told AFP that the time for an appeal is over.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The government says that it would arrest her on arrival.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Who governs Bangladesh now?",
+   "a": [
+    {
+     "t": "Tarique Rahman, whose Bangladesh Nationalist Party won the election of February 2026.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The Awami League’s activities are banned.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What does India say?",
+   "a": [
+    {
+     "t": "That it is examining the request to extradite her, and that she would need a travel document from Bangladesh to go.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Sheikh Hasina was the leader of Bangladesh, and she fled when people rose up against her.",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": "A court has sentenced her to death while she was away.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "Now she says that she will go home tomorrow, and many people are angry on both sides.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "question": "Should a country try its former ruler again, when the first trial was held without her in the room?",
+ "scale": [
+  {
+   "t": "At least 26 people have died in this quarrel in less than two months.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "That is about one every two days.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": {
+  "id": "hasina-in-bangladesh-2026-12-28",
+  "question": "Will Sheikh Hasina be in Bangladesh by the end of Monday 28 December 2026?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-28T00:00:00Z",
+  "settledBy": "A statement by Bangladesh’s government, or the reports of two news agencies.",
+  "outcome": null
+ },
+ "keywords": [
+  "sheikh hasina",
+  "hasina",
+  "awami league",
+  "benapole",
+  "tarique rahman",
+  "gopalganj",
+  "dhaka",
+  "bangladesh",
+  "faridpur",
+  "extradition",
+  "india"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Deutsche Welle, on Yahoo News UK",
+   "title": "Bangladesh braces for possible return of ex PM Sheikh Hasina",
+   "url": "https://uk.news.yahoo.com/bangladesh-braces-possible-return-ex-133400289.html",
+   "date": "2026-12-25",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Goa Chronicle",
+   "title": "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh",
+   "url": "https://goachronicle.com/hasina-says-death-sentence-will-not-deter-her-return-as-thousands-of-supporters-rally-across-bangladesh/",
+   "date": "2026-12-26",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "AFP, in Dawn",
+   "title": "Bangladesh ex PM Hasina to return home on Saturday by land: aide",
+   "url": "https://www.dawn.com/news/2053283",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Open",
+   "title": "Sheikh Hasina has fought her way back to Bangladesh before. What makes this homecoming different?",
+   "url": "https://openthemagazine.com/world/explained-sheikh-hasina-has-fought-her-way-back-to-bangladesh-before-what-makes-this-homecoming-different",
+   "date": "2026-12-23",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
+ "readMinutes": 2,
+ "path": "stories/bangladesh-hasina-return-december-2026.json"
+}

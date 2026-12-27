@@ -1,0 +1,352 @@
+{
+ "id": "2026-12-27-rare-earths-insurance",
+ "date": "2026-12-27",
+ "title": "The magnet insurance that almost nobody buys",
+ "dek": "China is weighing whether to cut off the metals that make a motor turn. A second source for the rest of the world would cost less than 1% of what a single year without them could destroy. The trouble is who pays while nothing happens.",
+ "byline": "World Priced",
+ "topic": "trade",
+ "region": "world",
+ "hero": {
+  "symbol": "mountain.2.fill",
+  "color": "orange"
+ },
+ "argument": "Rare earths are not rare. What is rare is somebody who goes on paying for a second supplier after the price has fallen and the fear has passed. The insurance is cheap beside the damage, and it will not be there when it is needed unless somebody pays for it in the quiet years.",
+ "keyPoints": [
+  "In 2024 China refined 91% of the metals for magnets and made 94% of the magnets. Around 2005 it made about half of them.",
+  "If China enforced every rule it has announced, $6.5trn of output a year would be at risk elsewhere. Building other supply chains would take about $60bn over ten years.",
+  "The metal cost $124 a kilogram on average in 2022, $55 in 2024 and $123 in February 2026. It is hard to build a mine on that.",
+  "America guarantees one company a price of $110 a kilogram. A paper from MIT finds the deal neither effective nor good value.",
+  "Japan has been paying since 2010. China’s share of its imports went from nearly 90% to about 60% in 13 years."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "In Narva, on the Estonian bank of the river that divides the EU from Russia, a factory began to make magnets for sale in September. [9][10] At full stretch it can turn out 2,000 tonnes a year, enough for more than one million electric cars. [9] Think of it as an insurance policy, and a small one: 90% of the permanent magnets that the EU needs come from China. [9]"
+  },
+  {
+   "type": "p",
+   "text": "The company that owns it was born from a policy that lapsed. Molycorp, an American miner, listed on the stock exchange at $14 a share in July 2010. [8] Two months later China stopped selling rare earths to Japan in a quarrel that began with a fishing boat, and within a year prices had risen tenfold. [7] Molycorp bought a plant in Estonia and borrowed heavily. [8] Then the scare passed, prices fell, and competition from China made its mine unprofitable. In June 2015 the company went to a bankruptcy court with $1.7bn of debt. [8] Its largest creditor took over what was left, without the mine, and renamed it Neo Performance Materials. [8] The factory in Narva belongs to Neo. [10]"
+  },
+  {
+   "type": "p",
+   "text": "That is the story of rare earths in one company. The metals are not rare: the known reserves come to more than 85m tonnes, which would last over two centuries at last year’s pace. [4] About half of them are outside China, with 21m tonnes in Brazil and 6.3m in Australia. [4] What is rare is somebody who will go on paying for a second supplier once the first one is cheap again."
+  },
+  {
+   "type": "h2",
+   "text": "A small thing that stops a big one"
+  },
+  {
+   "type": "p",
+   "text": "The name covers 17 metals, and China already limits the export of seven. [11] The ones that matter most go into permanent magnets, which turn the motors of electric cars and the generators of many wind turbines. Demand for these has doubled since 2015, and should grow by another third by 2030. [1] In 2024 China mined 60% of the ore for them, refined 91% of it and made 94% of the magnets. Around 2005 it made about half of the magnets. [1] Digging is the easy part. The further one goes from the mine, the fewer countries know how to do the work."
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "China’s share of each step, metals for magnets, 2024",
+    "unit": "%",
+    "source": "International Energy Agency, 2026.",
+    "series": [
+     {
+      "label": "% of the world total",
+      "points": [
+       {
+        "x": "Mining",
+        "y": 60
+       },
+       {
+        "x": "Refining",
+        "y": 91
+       },
+       {
+        "x": "Magnets",
+        "y": 94
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "Few people noticed how small the thing was until it went missing. In April 2025 China began to ask for export licences. In that month and the next its exports fell sharply, and some carmakers cut production or closed a plant for a time. [3][11] In Europe prices rose to as much as six times the Chinese ones. [3] And yet these metals are less than 1% of what a car is worth. [2] A car that is 99% finished is not a car."
+  },
+  {
+   "type": "p",
+   "text": "In October 2025 Beijing went further, and demanded a licence even for some goods made abroad with as little as 0.1% of its rare earths in them. [11] Then came a truce with America, and the rule was put on ice, at first for a year. [1][11] The ice now melts on 10 January. [11] On 23 December Reuters reported that China is weighing new limits, up to an outright ban, in answer to an American law on the machines that make chips. [11] Whether it has decided anything is not known. [11]"
+  },
+  {
+   "type": "h2",
+   "text": "The premium"
+  },
+  {
+   "type": "p",
+   "text": "The International Energy Agency has done the sums. If China enforced everything that it has announced, $6.5trn a year of output outside its borders would be at risk: more than $1.5trn each in America and Europe, and more than $3trn in the car industry alone. [1] Mines, refineries and magnet plants elsewhere would take about $60bn over ten years, nearly half of it for refining. [1] That is less than 1% of what one year could cost."
+  },
+  {
+   "type": "p",
+   "text": "A store is cheaper still. To keep enough metal to replace a year of the imports at risk would cost about $200m net. [1] That is a little more than the $165m that America paid in 2025 for all the rare earth compounds and metals it imported. [4]"
+  },
+  {
+   "type": "callout",
+   "title": "Your share",
+   "text": "Europe carries almost a quarter of the risk. [1] If it paid the same part of the $60bn, the bill would be about $3 a year for each person in the EU, for ten years. [1][12] The store would add about ten cents. [1][12] The sums are our own, and they share the bill out by population, which is not how bills are usually shared."
+  },
+  {
+   "type": "h2",
+   "text": "Why so few buy it"
+  },
+  {
+   "type": "p",
+   "text": "An insurance policy looks like waste in every year in which the house does not burn down. This one has a second weakness: the price of the thing insured depends largely on the country against which you are insuring yourself. A kilogram of the oxide of neodymium and praseodymium, the raw material of the strongest magnets, cost $124 on average in 2022 and $55 in 2024. [4] By February 2026 it was back at $123. [5] Demand was strong, and an analyst at Benchmark, a research firm, also spoke of “deliberate supply management in China”. [5]"
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "line",
+    "title": "Neodymium and praseodymium oxide, average price",
+    "unit": "$ a kilogram",
+    "source": "US Geological Survey, Mineral Commodity Summaries 2026. In February 2026 the price in China was $123, by Reuters.",
+    "series": [
+     {
+      "label": "Average of the year",
+      "points": [
+       {
+        "x": "2021",
+        "y": 92
+       },
+       {
+        "x": "2022",
+        "y": 124
+       },
+       {
+        "x": "2023",
+        "y": 75
+       },
+       {
+        "x": "2024",
+        "y": 55
+       },
+       {
+        "x": "2025",
+        "y": 69
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "A new mine takes about eight years. [3] It is hard to borrow for eight years against a price that can lose more than half its value in two. [4] In 2025, the year of the scare, investment in critical minerals did not rise. It fell by 9%, although the money promised by governments had more than quadrupled in two years, to $65bn. [2]"
+  },
+  {
+   "type": "p",
+   "text": "Then there is the neighbour. A second supplier protects every carmaker, including those that did not pay for it. So each one waits for a rival to sign the dearer contract, and each finance minister hopes that the country next door will build the plant. Economists call this a public good. Everybody else calls it somebody else’s problem."
+  },
+  {
+   "type": "h2",
+   "text": "America insures one company"
+  },
+  {
+   "type": "p",
+   "text": "The United States has tried to cut the knot by guaranteeing a price. For ten years from October 2025 MP Materials is sure of $110 a kilogram. [5][6] It works the mine in California that was once Molycorp’s. [6][8] As long as the market pays more, as it did in February, the promise costs the taxpayer nothing. [5]"
+  },
+  {
+   "type": "p",
+   "text": "A paper published by MIT in April is not impressed. It values the public support at between $0.9bn and $2.7bn. [6] For that America secures 10% to 15% of the world’s neodymium and praseodymium, but only 2% to 3% of its magnets. [6] The authors call the deal “not an effective or fiscally efficient deployment of government resources”. [6] Their title is shorter still: “Concentrating Risk Without Promoting Resilience”. [6]"
+  },
+  {
+   "type": "p",
+   "text": "The objection reaches beyond one company, because the weakest link is not the metal. “Magnet production remains the main bottleneck for supply diversification”, says the IEA. [1] If every project now on paper is built, the world outside China could cover about half of its needs in mining by 2035, a quarter in refining, and less than a fifth in magnets. [1] A floor under the price of the metal does not build a magnet plant."
+  },
+  {
+   "type": "h2",
+   "text": "Thirteen years in Japan"
+  },
+  {
+   "type": "p",
+   "text": "The best evidence that a policy can work comes from the country that was hit first. A month after the quarrel of 2010 the government in Tokyo had a supplementary budget of ¥100bn, about $1.2bn at the time. [7] It paid for ways to use less of the metals, to replace them and to recycle them, for a store, and for shares in mines abroad. [7] Nearly 90% of Japan’s imports of them came from China then. In 2023 it was 60%. [7] And it uses 30% less than in 2010. [1]"
+  },
+  {
+   "type": "p",
+   "text": "That is slow, and it is not finished. China still supplies the larger part, and in January it tightened its export controls for Japan once more. [1] But Japan did the dull thing that others did not. It went on paying after the fishing boat had been forgotten."
+  },
+  {
+   "type": "h2",
+   "text": "A threat that wears out"
+  },
+  {
+   "type": "p",
+   "text": "Beijing has its own reasons to hesitate. A threat works best when it is not carried out, because each time it is, somebody builds another plant. China refined more than 90% of the world’s rare earths in 2023 and 85% in 2025, and the figure would be 70% in 2035 if the projects open on time. [2] Narva is to grow to 5,000 tonnes a year, with up to €126m from the EU towards a cost of about €400m. [10]"
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "China refuses export licences, or lets them wait",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "Prices outside China leave the Chinese price behind, as in 2025",
+     "lagMonths": 1,
+     "confidence": "high"
+    },
+    {
+     "text": "The first factories stop for want of a part worth less than 1% of the product",
+     "lagMonths": 2,
+     "confidence": "medium"
+    },
+    {
+     "text": "Governments announce funds, stores and guaranteed prices",
+     "lagMonths": 6,
+     "confidence": "high"
+    },
+    {
+     "text": "A truce is signed, the price falls and private money goes home",
+     "lagMonths": 18,
+     "confidence": "medium"
+    },
+    {
+     "text": "The next plant outside China opens, or goes bankrupt",
+     "lagMonths": 48,
+     "confidence": "low"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to watch"
+  },
+  {
+   "type": "p",
+   "text": "Three things. On 10 January the suspension of the October rules runs out, unless it is extended. [11] By 23 December Donald Trump had not said whether he would sign the chip law that provoked the threat. [11] The third will make no headline: whether carmakers sign contracts for magnets from Narva at more than the Chinese price, in a month when nothing is burning."
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Pays: the taxpayer, for the store and the guarantees, and whoever buys a car or a turbine with a dearer magnet in it. Gains: everybody who works in a factory that cannot finish its product without one. Less obviously, China’s other customers gain as well, since a threat is worth less when there is somewhere else to shop."
+  },
+  {
+   "type": "p",
+   "text": "Molycorp did not fail because the world had no use for its metals. It failed because fear is a short contract and debt is a long one. The factory in Narva was built on the next fear. It will be safe when its customers pay out of habit."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "Rare Earth Elements: executive summary",
+   "publisher": "International Energy Agency",
+   "date": "2026-04-08",
+   "url": "https://iea.org/reports/rare-earth-elements/executive-summary"
+  },
+  {
+   "n": 2,
+   "label": "Supply concentration, export restrictions and declining investment put critical mineral security at risk",
+   "publisher": "International Energy Agency",
+   "date": "2026-07-16",
+   "url": "https://www.iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk"
+  },
+  {
+   "n": 3,
+   "label": "With new export controls on critical minerals, supply concentration risks become reality",
+   "publisher": "International Energy Agency",
+   "date": "2025-10-23",
+   "url": "https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality"
+  },
+  {
+   "n": 4,
+   "label": "Mineral Commodity Summaries 2026: rare earths",
+   "publisher": "US Geological Survey",
+   "date": "2026-02-01",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf"
+  },
+  {
+   "n": 5,
+   "label": "Rare earths surge above price floor given to MP Materials",
+   "publisher": "Reuters, in Mining.com",
+   "date": "2026-02-18",
+   "url": "https://www.mining.com/web/rare-earths-surge-above-price-floor-given-to-mp-materials"
+  },
+  {
+   "n": 6,
+   "label": "Concentrating Risk Without Promoting Resilience: What the MP Materials Deal Means for U.S. Critical Mineral Strategy",
+   "publisher": "MIT Center for Energy and Environmental Policy Research",
+   "date": "2026-04-01",
+   "url": "https://ceepr.mit.edu/wp-content/uploads/2026/04/MIT-CEEPR-RC-2026-02.pdf"
+  },
+  {
+   "n": 7,
+   "label": "How Japan solved its rare earth minerals dependency issue",
+   "publisher": "World Economic Forum",
+   "date": "2023-10-13",
+   "url": "https://weforum.org/agenda/2023/10/japan-rare-earth-minerals"
+  },
+  {
+   "n": 8,
+   "label": "Molycorp",
+   "publisher": "Wikipedia",
+   "date": "2026-12-27",
+   "url": "https://en.wikipedia.org/wiki/Molycorp"
+  },
+  {
+   "n": 9,
+   "label": "In Estonia, a new rare earth magnet plant powers Europe’s green transition",
+   "publisher": "Euronews, sponsored by the European Commission",
+   "date": "2025-09-15",
+   "url": "https://www.euronews.com/my-europe/2025/09/15/in-estonia-a-new-rare-earth-magnet-plant-powers-europes-green-transition"
+  },
+  {
+   "n": 10,
+   "label": "Neo secures €126m grant from EU Innovation Fund ahead of permanent magnet scale up",
+   "publisher": "Mining Weekly",
+   "date": "2026-10-20",
+   "url": "https://www.miningweekly.com/article/neo-secures-126m-grant-from-eu-innovation-fund-ahead-of-permanent-magnet-scale-up-2026-10-20"
+  },
+  {
+   "n": 11,
+   "label": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "publisher": "Reuters, on BNN Bloomberg",
+   "date": "2026-12-23",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+  },
+  {
+   "n": 12,
+   "label": "Population, total",
+   "publisher": "World Bank, in datasets/population",
+   "date": "2026-12-27",
+   "url": "https://github.com/datasets/population"
+  }
+ ],
+ "question": "Would you pay a little more for every car, for ever, so that nobody abroad can switch the factory off?",
+ "method": "Researched and written by World Priced on 27 December 2026 from the sources listed, with every figure checked against them on that date. How long the reserves would last, the comparison of the $60bn with the output at risk and the sums in “Your share” are World Priced calculations. The figures on the factory in Narva come from an article sponsored by the European Commission. This is not financial advice. World Priced uses AI to research and draft its articles.",
+ "goDeeper": [
+  {
+   "bookId": "chip-war",
+   "why": "The same quarrel seen from the other side of the table: how one small thing, made in very few places, came to hold up everything else."
+  },
+  {
+   "bookId": "energy-transition-geopolitics",
+   "why": "Who gains and who loses power when the world moves from oil and gas to motors and batteries, country by country. Free to read inside the app."
+  }
+ ],
+ "deeperKeywords": [
+  "rare earths",
+  "magnets",
+  "neodymium",
+  "praseodymium",
+  "China",
+  "export controls",
+  "Narva",
+  "Estonia",
+  "MP Materials",
+  "Molycorp",
+  "Japan",
+  "critical minerals",
+  "stockpile",
+  "electric cars"
+ ],
+ "wordCount": 1590,
+ "readMinutes": 7
+}

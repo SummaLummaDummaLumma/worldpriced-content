@@ -1,0 +1,240 @@
+{
+ "id": "el-nino-2026",
+ "title": "El Niño: the floods, the droughts and the price of food",
+ "status": "active",
+ "region": "world",
+ "startedAt": "2026-08-29",
+ "summary": "The strongest El Niño since modern measurements began in 1950 is flooding Ecuador and Peru and drying out countries from Colombia to Fiji. It will almost certainly last until March 2027, and the price of food is the way it could reach everybody else.",
+ "places": [
+  {
+   "name": "Esmeraldas",
+   "lat": 0.97,
+   "lng": -79.65
+  },
+  {
+   "name": "San Vicente",
+   "lat": -0.59,
+   "lng": -80.41
+  },
+  {
+   "name": "Guayaquil",
+   "lat": -2.19,
+   "lng": -79.89
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "The rains have killed 106 people in Ecuador, by the government’s count of 26 December, and three are missing. On 21 December the count was 86.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Vistazo, Ecuador",
+    "url": "https://www.vistazo.com/actualidad/2026-12-26-emergencias-esmeraldas-y-san-vicente-numero-fallecidos-nino-asciende-ecuador-EL11384808"
+   }
+  },
+  {
+   "text": "More than 373,000 people in Ecuador have been affected since 29 August, about one in fifty.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Vistazo, Ecuador",
+    "url": "https://www.vistazo.com/actualidad/2026-12-26-emergencias-esmeraldas-y-san-vicente-numero-fallecidos-nino-asciende-ecuador-EL11384808"
+   }
+  },
+  {
+   "text": "The whole of Ecuador has been in a state of emergency since 13 December.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Diario Extra, Ecuador",
+    "url": "https://www.extra.ec/noticia/ecuador/nuevo-balance-nino-ecuador-86-fallecidos-310-000-personas-afectadas-171602_amp.html"
+   }
+  },
+  {
+   "text": "From December to February the tropical Pacific should be 3.6°C warmer than normal, the most since 1950, says the World Meteorological Organisation. It gives a chance of 80% that El Niño goes on from March to May.",
+   "confirmed": true,
+   "source": {
+    "outlet": "World Meteorological Organisation",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
+   "text": "Peru has declared an emergency in hundreds of districts because of rain. El Salvador, Honduras, Colombia, Panama and Fiji have declared emergencies or disasters because of drought.",
+   "confirmed": true,
+   "source": {
+    "outlet": "World Meteorological Organisation",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
+   "text": "World food prices do not show it yet: they fell by 1.3% in November, and were 5.4% higher than a year before.",
+   "confirmed": true,
+   "source": {
+    "outlet": "FAO",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   }
+  },
+  {
+   "text": "The World Bank expects food to cost 7% more on world markets in 2027, after 10% more in 2026. It is a forecast, and the war in the Black Sea is part of the reason.",
+   "confirmed": false,
+   "source": {
+    "outlet": "World Bank",
+    "url": "https://blogs.worldbank.org/en/opendata/food-prices-climb-as-conflicts-and-el-nino-tighten-grain-supplie"
+   }
+  },
+  {
+   "text": "A strong El Niño could keep food prices higher for up to two years, says the OECD.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Arise News",
+    "url": "https://www.arise.tv/oecd-warns-strong-el-nino-could-push-global-food-prices-higher-for-two-years/"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-26",
+   "text": "The count of the dead in Ecuador reaches 106. Esmeraldas and San Vicente are in emergency.",
+   "source": {
+    "outlet": "Vistazo, Ecuador",
+    "url": "https://www.vistazo.com/actualidad/2026-12-26-emergencias-esmeraldas-y-san-vicente-numero-fallecidos-nino-asciende-ecuador-EL11384808"
+   }
+  },
+  {
+   "time": "2026-12-21",
+   "text": "The count stands at 86, with more than 310,000 people affected.",
+   "source": {
+    "outlet": "Diario Extra, Ecuador",
+    "url": "https://www.extra.ec/noticia/ecuador/nuevo-balance-nino-ecuador-86-fallecidos-310-000-personas-afectadas-171602_amp.html"
+   }
+  },
+  {
+   "time": "2026-12-13",
+   "text": "President Daniel Noboa declares a national emergency in Ecuador.",
+   "source": {
+    "outlet": "Diario Extra, Ecuador",
+    "url": "https://www.extra.ec/noticia/ecuador/nuevo-balance-nino-ecuador-86-fallecidos-310-000-personas-afectadas-171602_amp.html"
+   }
+  },
+  {
+   "time": "2026-12-04",
+   "text": "The FAO’s index of world food prices for November is 1.3% lower than in October.",
+   "source": {
+    "outlet": "FAO",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   }
+  },
+  {
+   "time": "2026-12-03",
+   "text": "The World Meteorological Organisation calls it the strongest El Niño on record.",
+   "source": {
+    "outlet": "World Meteorological Organisation",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
+   "time": "2026-11-12",
+   "text": "The World Bank expects the first smaller harvest of rice in ten years.",
+   "source": {
+    "outlet": "World Bank",
+    "url": "https://blogs.worldbank.org/en/opendata/food-prices-climb-as-conflicts-and-el-nino-tighten-grain-supplie"
+   }
+  },
+  {
+   "time": "2026-08-29",
+   "text": "Ecuador begins to count the damage of the rains.",
+   "source": {
+    "outlet": "Vistazo, Ecuador",
+    "url": "https://www.vistazo.com/actualidad/2026-12-26-emergencias-esmeraldas-y-san-vicente-numero-fallecidos-nino-asciende-ecuador-EL11384808"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Deaths in Ecuador, government count",
+   "value": 106,
+   "unit": "people",
+   "asOf": "2026-12-26",
+   "before": "86 on 21 December",
+   "source": {
+    "title": "Vistazo, 26 December 2026",
+    "url": "https://www.vistazo.com/actualidad/2026-12-26-emergencias-esmeraldas-y-san-vicente-numero-fallecidos-nino-asciende-ecuador-EL11384808"
+   }
+  },
+  {
+   "label": "Tropical Pacific, December to February",
+   "value": "3.6",
+   "unit": "°C above normal, forecast",
+   "asOf": "2026-12-03",
+   "source": {
+    "title": "World Meteorological Organisation, 3 December 2026",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
+   "label": "World food price index",
+   "value": "132.0",
+   "unit": "points in November",
+   "asOf": "2026-12-04",
+   "before": "1.3% higher in October",
+   "source": {
+    "title": "FAO Food Price Index",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
+   }
+  },
+  {
+   "label": "People who could fall into acute hunger by the end of 2027",
+   "value": "49m",
+   "unit": "people, a first UN estimate",
+   "asOf": "2026-12-03",
+   "source": {
+    "title": "World Meteorological Organisation, 3 December 2026",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Daniel Noboa",
+   "role": "President of Ecuador"
+  }
+ ],
+ "sides": [
+  {
+   "name": "United Nations",
+   "says": "“The strongest El Niño on record is turning an already overheated world into a planetary pressure cooker”, says its secretary general, António Guterres.",
+   "source": {
+    "outlet": "World Meteorological Organisation",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  },
+  {
+   "name": "World Bank",
+   "says": "Food prices were already climbing because of the attacks on ships and ports in the Black Sea. El Niño tightens the supply of grain further.",
+   "source": {
+    "outlet": "World Bank",
+    "url": "https://blogs.worldbank.org/en/opendata/food-prices-climb-as-conflicts-and-el-nino-tighten-grain-supplie"
+   }
+  }
+ ],
+ "wallet": {
+  "category": "food",
+  "note": "Nothing to see at an Italian till yet: food cost 2.5% more in November than a year earlier. Rice, sugar, coffee and cooking oil are the prices to watch in 2027."
+ },
+ "keywords": [
+  "el niño",
+  "el nino",
+  "ecuador floods",
+  "esmeraldas",
+  "manabí",
+  "noboa",
+  "food prices",
+  "world meteorological organisation",
+  "peru",
+  "ecuador",
+  "drought",
+  "fao"
+ ],
+ "wiki": "2026–2027_El_Niño_event",
+ "versions": [
+  "el-nino-record-ecuador-food-2027"
+ ],
+ "updatedAt": "2026-12-27T05:00:00Z"
+}

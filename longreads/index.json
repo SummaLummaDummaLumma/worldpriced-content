@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25T05:00:00Z",
+ "updated": "2026-12-27T05:00:00Z",
  "items": [
+  {
+   "id": "2026-12-27-rare-earths-insurance",
+   "date": "2026-12-27",
+   "title": "The magnet insurance that almost nobody buys",
+   "dek": "China is weighing whether to cut off the metals that make a motor turn. A second source for the rest of the world would cost less than 1% of what a single year without them could destroy. The trouble is who pays while nothing happens.",
+   "topic": "trade",
+   "region": "world",
+   "readMinutes": 7,
+   "hero": {
+    "symbol": "mountain.2.fill",
+    "color": "orange"
+   },
+   "path": "longreads/2026-12-27-rare-earths-insurance.json"
+  },
   {
    "id": "2026-12-25-wealth-tax-receipts",
    "date": "2026-12-25",

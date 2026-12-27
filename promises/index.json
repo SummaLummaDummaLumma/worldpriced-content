@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
  "note": "Promises with a date, and how we judge them. We add one only when a source shows who said it and by when.",
  "promises": [
   {
@@ -9,7 +9,7 @@
    "what": "Stop shooting for 48 hours over Christmas",
    "by": "2026-12-26",
    "byLabel": "From 23 to 25 December, 22:01 Rome time",
-   "status": "open",
+   "status": "partly",
    "altitude": "europe",
    "countries": [
     "UA",
@@ -26,11 +26,12 @@
    "judge": "What both armies and the towns along the front report on 27 December.",
    "progress": null,
    "latest": {
-    "date": "2026-12-26",
-    "text": "The pause ended on time, on Friday at 22:01 Rome time, and about an hour later missiles hit Kyiv. Ukraine counts 7,383 Russian breaches, Russia 3,556 Ukrainian ones.",
+    "date": "2026-12-27",
+    "text": "No large attack from the air on a city was reported in the 48 hours, but both armies went on shooting along the front: Ukraine counts 7,383 breaches and Russia 5,924. Missiles hit Kyiv about an hour after the end.",
     "src": [
      6,
-     7
+     7,
+     8
     ]
    },
    "storyId": "ukraine-christmas-truce-crimea-bridge",
@@ -64,6 +65,14 @@
      "outlet": "Associated Press, on ABC News",
      "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
      "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+     "date": "2026-12-26",
+     "official": false
+    },
+    {
+     "n": 8,
+     "outlet": "AFP, in the Kuwait Times",
+     "title": "Thousands without heating in Kyiv as Russia resumes strikes",
+     "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
      "date": "2026-12-26",
      "official": false
     }

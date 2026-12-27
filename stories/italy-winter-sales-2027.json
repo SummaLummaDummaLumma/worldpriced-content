@@ -1,0 +1,447 @@
+{
+ "id": "italy-winter-sales-2027",
+ "kicker": "Winter sales",
+ "altitude": "country",
+ "topic": "trade",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": "fashion"
+ },
+ "place": {
+  "name": "Corso Buenos Aires, Milan",
+  "country": "IT",
+  "lat": 45.479,
+  "lng": 9.209,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italy’s winter sales start on 5 January, and Christmas offers count",
+ "dek": "Until the day before, promotions are banned in almost the whole country. The discount on the label has to be counted from the lowest price of the last 30 days, a Christmas offer included.",
+ "certainty": {
+  "level": "clear",
+  "label": "The dates are set by the regions",
+  "confirmedBy": [
+   "QuiFinanza",
+   "Regione Lombardia"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How much people will spend: we have not found an estimate for this winter yet."
+  ],
+  "settledBy": "The first figures of the traders’ associations, in January."
+ },
+ "price": {
+  "impact": null,
+  "on": "a saving, if you can wait until 5 January",
+  "how": "No price has changed yet. The sales begin on 5 January in almost all of Italy, and the percentage on the label has to be counted from the lowest price of the last 30 days."
+ },
+ "gist": [
+  {
+   "t": "The winter sales begin on Tuesday 5 January in almost all of Italy; last time they began on Saturday 3 January.",
+   "src": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "t": "The discount has to be counted from the lowest price of the 30 days before, so from a Christmas offer if there was one.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Last winter Confcommercio, the traders’ association, expected 16m families to spend €4.9bn, about €137 a head.",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Whoever needs a coat should wait nine days.",
+     "src": []
+    },
+    {
+     "t": "The winter sales begin on Tuesday 5 January in almost every region, the last weekday before Epiphany.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Last time they began on Saturday 3 January.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Valle d’Aosta starts on 2 January, and in the province of Trento each shop picks its own dates.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In Liguria the sales are over on 18 February, in Emilia Romagna and Lombardy on 5 March, in Friuli Venezia Giulia on 31 March.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Until then almost the whole country bans promotions.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In Lombardy the ban began on 6 December.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "So a shop that advertises a “special price” this week is probably breaking a rule, not doing you a favour.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What “was €100” means"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The number to look at is the old price.",
+     "src": []
+    },
+    {
+     "t": "The discount is counted from the lowest price of the 30 days before.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Take a coat that cost €100 in the autumn, €80 in a Christmas offer and €60 in the sales: that is 25% off, not 40%.",
+     "src": []
+    },
+    {
+     "t": "Black Friday no longer counts, if the price went back up afterwards, because 27 November is more than 30 days away.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Lombardy the label has to show the old price and the percentage, and goods on sale have to be kept apart from the rest.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The guarantee of two years holds for them too, and a shop has to accept a card.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "If something is defective, the receipt gets you another one or your money back.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "If you simply change your mind it is up to the shop, so ask before you pay.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who needs them"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Last winter the research office of Confcommercio expected 16m families to buy something in the sales, for €4.9bn in all.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Shops want the money of January, and their customers want the prices of January.",
+     "src": []
+    },
+    {
+     "t": "The law only makes sure that both are talking about the same number.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "start",
+   "text": "In almost all of Italy the winter sales of 2027 begin on {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "5 January"
+  },
+  {
+   "id": "rule",
+   "text": "In Italy a discount in the sales is counted from the lowest price of the {v} before",
+   "src": [
+    1
+   ],
+   "v": "30 days"
+  },
+  {
+   "id": "spend",
+   "text": "Confcommercio expected Italians to spend {v} in the winter sales of 2026",
+   "src": [
+    3
+   ],
+   "v": "€4.9bn"
+  },
+  {
+   "id": "end",
+   "text": "In Emilia Romagna and Lombardy the winter sales of 2027 end on {v}",
+   "src": [
+    1,
+    2
+   ],
+   "v": "5 March"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "In almost every region the sales begin on 5 January.",
+   "src": [
+    1
+   ]
+  },
+  "city": null,
+  "home": {
+   "text": "What you would like to buy today may cost less in nine days, if your size is still there.",
+   "src": []
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "The regions",
+   "role": "They set the dates and the rules",
+   "wants": "The same start for almost everybody",
+   "date": "2027-01-05",
+   "dateLabel": "5 January",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "The shops",
+   "role": "They set the prices",
+   "wants": "Must be able to show that the old price is true",
+   "date": "2027-01-05",
+   "dateLabel": "5 January",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "QuiFinanza",
+   "title": "Saldi invernali, calendario completo Regione per Regione e regole su prezzi e diritti per chi compra",
+   "url": "https://quifinanza.it/info-utili/saldi-invernali-2027-calendario/1028751/",
+   "date": "2026-12-21"
+  },
+  {
+   "outlet": "Regione Lombardia",
+   "title": "Date e regole dei saldi",
+   "url": "https://www.regione.lombardia.it/attivita-produttive-imprese/commercio/commercio-al-dettaglio-in-sede-fissa/date-e-regole-dei-saldi",
+   "date": "2026-11-18"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-01-03",
+   "text": "The last winter sales begin in most of Italy",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "text": "Lombardy publishes the dates for 2027",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "text": "In Lombardy shops may no longer advertise promotions",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "When do they begin where I live?",
+   "a": [
+    {
+     "t": "On 5 January in every region but one: Valle d’Aosta starts on 2 January.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In Trento each shop chooses, and some tourist towns in the province of Bolzano wait until 13 February.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Can I change something that does not fit?",
+   "a": [
+    {
+     "t": "Only if the shop agrees, so ask first.",
+     "src": []
+    },
+    {
+     "t": "If the article is defective you can have another one or your money back, with the receipt.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is the old price on the label always true?",
+   "a": [
+    {
+     "t": "It has to be: in Lombardy the shop must be able to prove it to the inspectors.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "A photo of the label today is your own proof.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "On 5 January the shops in Italy lower their prices.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Until then they are not allowed to in most places.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The label has to say truly how much it cost before.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "question": "Should the law decide when a shop may lower its prices, or is that between the shop and you?",
+ "scale": [
+  {
+   "t": "The €4.9bn expected last winter is about €83 for each inhabitant of Italy.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "The dates and the rules",
+   "detail": "The page of the region of Lombardy",
+   "url": "https://www.regione.lombardia.it/attivita-produttive-imprese/commercio/commercio-al-dettaglio-in-sede-fissa/date-e-regole-dei-saldi"
+  },
+  "books": [
+   {
+    "bookId": "leisure-class",
+    "why": "Why people buy things to be seen with them: Veblen gave it a name in 1899. Free to read inside the app."
+   }
+  ],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "saldi invernali",
+  "winter sales",
+  "saldi",
+  "confcommercio",
+  "shops",
+  "discounts",
+  "black friday",
+  "clothes",
+  "epiphany",
+  "italy"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "QuiFinanza",
+   "title": "Saldi invernali, calendario completo Regione per Regione e regole su prezzi e diritti per chi compra",
+   "url": "https://quifinanza.it/info-utili/saldi-invernali-2027-calendario/1028751/",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Regione Lombardia",
+   "title": "Date e regole dei saldi",
+   "url": "https://www.regione.lombardia.it/attivita-produttive-imprese/commercio/commercio-al-dettaglio-in-sede-fissa/date-e-regole-dei-saldi",
+   "date": "2026-11-18",
+   "official": true
+  },
+  {
+   "n": 3,
+   "outlet": "ItaliaOggi",
+   "title": "Saldi invernali 2026 al via in tutta Italia. Giro d’affari di 4,9 miliardi di euro",
+   "url": "https://www.italiaoggi.it/economia-e-politica/saldi-invernali-2026-shopping-al-via-in-tutta-italia-giro-daffari-di-4-9-miliardi-di-euro-ak0058wu",
+   "date": "2026-01-01",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
+ "readMinutes": 1,
+ "path": "stories/italy-winter-sales-2027.json"
+}

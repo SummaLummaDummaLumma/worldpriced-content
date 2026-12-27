@@ -1,6 +1,26 @@
 {
- "updatedAt": "2026-12-26T17:17:00Z",
+ "updatedAt": "2026-12-27T05:00:00Z",
  "situations": [
+  {
+   "id": "el-nino-2026",
+   "title": "El Niño: the floods, the droughts and the price of food",
+   "status": "active",
+   "region": "world",
+   "startedAt": "2026-08-29",
+   "updatedAt": "2026-12-27T05:00:00Z",
+   "summary": "The strongest El Niño since modern measurements began in 1950 is flooding Ecuador and Peru and drying out countries from Colombia to Fiji. It will almost certainly last until March 2027, and the price of food is the way it could reach everybody else.",
+   "path": "situations/el-nino-2026.json"
+  },
+  {
+   "id": "ukraine-war",
+   "title": "The war in Ukraine: the front, the talks and the truce",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2022-02-24",
+   "updatedAt": "2026-12-27T05:00:00Z",
+   "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and missiles fell on Kyiv again about an hour later. More than 3,000 blocks of flats there have no heating. The next pause of 48 hours begins on 30 December at 22:01 Rome time, and a deal to end the war stays far off.",
+   "path": "situations/ukraine-war.json"
+  },
   {
    "id": "sudan-war",
    "title": "Sudan: the war, the hunger and the displaced",
@@ -40,16 +60,6 @@
    "updatedAt": "2026-12-26T17:17:00Z",
    "summary": "The truce of October 2025 ended the full war but not the killing: Gaza’s health ministry counts at least 1,808 deaths since. Israel holds about 65% of the strip, up from 53% when the truce began, and 1.4 million people are spending the winter in tents and makeshift shelters.",
    "path": "situations/gaza-aid-ceasefire.json"
-  },
-  {
-   "id": "ukraine-war",
-   "title": "The war in Ukraine: the front, the talks and the truce",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2022-02-24",
-   "updatedAt": "2026-12-26T11:19:00Z",
-   "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December at 22:01 Rome time, and about an hour later ballistic missiles hit Kyiv. Two more pauses of 48 hours are agreed, from 30 December and from 5 January, while a deal to end the war stays far off.",
-   "path": "situations/ukraine-war.json"
   },
   {
    "id": "italy-votes-2027",
