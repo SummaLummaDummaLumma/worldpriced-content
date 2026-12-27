@@ -18,11 +18,11 @@
   "lng": 30.6,
   "tz": "Europe/Kyiv"
  },
- "headline": "More than 3,000 blocks of flats in Kyiv have no heating after the truce",
- "dek": "Russia fired 11 ballistic missiles and dozens of drones once the Christmas pause was over. At least three people were killed across Ukraine, and the next pause begins on Wednesday night.",
+ "headline": "Zelensky warns of a massive strike before New Year, and Kyiv is already cold",
+ "dek": "Ukraine’s intelligence speaks of a Russian strike a few days before New Year. More than 3,000 blocks of flats in Kyiv have no heating, and the next pause begins on Wednesday night.",
  "certainty": {
   "level": "partly",
-  "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
+  "label": "The strikes and the cold are confirmed; the coming strike is a warning by Ukraine",
   "confirmedBy": [
    "AFP",
    "Associated Press",
@@ -39,11 +39,11 @@
    }
   ],
   "unknown": [
+   "Whether the massive strike will come: the warning is Ukraine’s own.",
    "When the heating will be back in all the buildings.",
-   "What lies behind the two counts: we have found no independent check.",
    "Whether the next pause will begin as agreed."
   ],
-  "settledBy": "What happens at 22:01 Rome time on 30 December, when the second pause is due."
+  "settledBy": "The nights until 22:01 Rome time on 30 December, when the second pause is due."
  },
  "price": {
   "impact": null,
@@ -52,14 +52,13 @@
  },
  "gist": [
   {
-   "t": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes that followed the Christmas pause; on Christmas Eve it was more than 2,000.",
+   "t": "Ukraine’s intelligence has “obtained clear information” that Russia could launch a massive strike a few days before New Year, says Volodymyr Zelensky.",
    "src": [
-    8,
-    14
+    15
    ]
   },
   {
-   "t": "Russia fired 11 ballistic missiles and dozens of drones, most of them at the capital, and at least three people were killed across Ukraine.",
+   "t": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes that followed the Christmas pause, and at least three people were killed across Ukraine.",
    "src": [
     14
    ]
@@ -73,6 +72,27 @@
   }
  ],
  "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Three nights lie between now and the next pause, and Volodymyr Zelensky fears that one of them will be bad.",
+     "src": []
+    },
+    {
+     "t": "Ukraine’s intelligence has “obtained clear information” that “there could be a massive strike a few days before New Year”, he says, and he asks people to be careful.",
+     "src": [
+      15
+     ]
+    },
+    {
+     "t": "Russia’s defence ministry says that its army is “continuing the special military operation” now that the pause is over.",
+     "src": [
+      15
+     ]
+    }
+   ]
+  },
   {
    "type": "p",
    "s": [
@@ -164,6 +184,12 @@
      "t": "Russia counts 5,924 Ukrainian ones, and says that neither side fired missiles.",
      "src": [
       14
+     ]
+    },
+    {
+     "t": "Russian attacks killed one civilian and several soldiers in those two days, says Ukraine.",
+     "src": [
+      15
      ]
     },
     {
@@ -337,6 +363,12 @@
  ],
  "outlets": [
   {
+   "outlet": "AFP, in the Malay Mail",
+   "title": "Zelensky warns of massive New Year attacks as Russia renews assault on Ukraine",
+   "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+   "date": "2026-12-27"
+  },
+  {
    "outlet": "AFP, in the Kuwait Times",
    "title": "Thousands without heating in Kyiv as Russia resumes strikes",
    "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
@@ -353,22 +385,9 @@
    "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
    "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
    "date": "2026-12-26"
-  },
-  {
-   "outlet": "Al Jazeera",
-   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-   "date": "2026-12-26"
   }
  ],
  "roots": [
-  {
-   "date": "2026-04-12",
-   "text": "The Easter truce ends after 32 hours and thousands of reported breaches",
-   "src": [
-    5
-   ]
-  },
   {
    "date": "2026-12-23",
    "text": "At least 20 people are killed in the last strikes; at 22:01 Rome time the pause begins",
@@ -398,6 +417,13 @@
    "text": "More than 3,000 blocks of flats in Kyiv are without heating",
    "src": [
     14
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Mr Zelensky warns of a massive strike a few days before New Year",
+   "src": [
+    15
    ]
   }
  ],
@@ -480,16 +506,15 @@
  ],
  "simple": [
   {
-   "t": "For two days Russia and Ukraine sent no large waves of missiles.",
+   "t": "After a pause of two days Russia attacked Kyiv again, and in thousands of buildings the radiators went cold.",
    "src": [
-    10,
-    11
+    14
    ]
   },
   {
-   "t": "When the two days were over missiles fell on Kyiv again, and in thousands of buildings the radiators went cold.",
+   "t": "Ukraine’s president warns that a bigger attack could come before New Year.",
    "src": [
-    14
+    15
    ]
   },
   {
@@ -640,12 +665,20 @@
    "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
    "date": "2026-12-26",
    "official": false
+  },
+  {
+   "n": 15,
+   "outlet": "AFP, in the Malay Mail",
+   "title": "Zelensky warns of massive New Year attacks as Russia renews assault on Ukraine",
+   "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T11:08:00Z",
  "readMinutes": 2,
  "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
 }

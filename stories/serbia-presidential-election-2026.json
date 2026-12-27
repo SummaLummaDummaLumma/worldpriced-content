@@ -17,22 +17,23 @@
   "lng": 20.46,
   "tz": "Europe/Belgrade"
  },
- "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
- "dek": "A chemistry professor chosen by the student movement is the favourite. The question is how many people come: almost 69% voted in October, and some projections for Sunday say 40% to 50%.",
+ "headline": "Serbia is voting: 5% had turned up by 10:00, against almost 20% in October",
+ "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asks its voters to stay at home. Polling stations close at 20:00.",
  "certainty": {
   "level": "clear",
-  "label": "The candidates and the rules are known; the result is not",
+  "label": "The turnout until 10:00 is official; the rest of the day is open",
   "confirmedBy": [
-   "Euronews",
-   "The New Union Post",
-   "Europe Elects"
+   "Serbia’s election commission",
+   "N1",
+   "021"
   ],
   "disputedBy": [],
   "unknown": [
-   "How many people will vote.",
+   "How many people will vote by 20:00.",
+   "Whether anybody wins more than half of the votes today.",
    "What caused the explosions at Barič on 12 December, after which the candidates stopped campaigning."
   ],
-  "settledBy": "The count of Serbia’s election commission."
+  "settledBy": "The count of Serbia’s election commission, from this evening."
  },
  "price": {
   "impact": null,
@@ -41,14 +42,13 @@
  },
  "gist": [
   {
-   "t": "Serbia elects a president on Sunday, two months after a list chosen by the student movement won 140 of the 250 seats in parliament.",
+   "t": "By 10:00 5.01% of Serbia’s voters had cast a ballot, says the election commission, against 19.72% at the same hour of the election for parliament in October.",
    "src": [
-    1,
-    4
+    9
    ]
   },
   {
-   "t": "The favourite is its candidate, the chemistry professor Radomir Saičić; the party of Aleksandar Vučić has no candidate and boycotts the vote.",
+   "t": "The favourite is the candidate of the students, the chemistry professor Radomir Saičić; the party of Aleksandar Vučić has no candidate and boycotts the vote.",
    "src": [
     1,
     2,
@@ -56,14 +56,59 @@
    ]
   },
   {
-   "t": "So the number to watch is the turnout: almost 69% in October, and 40% to 50% in some projections for Sunday.",
+   "t": "Polling stations close at 20:00, and if nobody wins more than half of the votes a second round follows, provisionally on 10 January.",
    "src": [
-    1,
-    5
+    1
    ]
   }
  ],
  "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In October Serbia hurried to the polls, and today it is taking its time.",
+     "src": []
+    },
+    {
+     "t": "By 10:00 5.01% of the voters had come, says the election commission.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "At the same hour of October’s election for parliament it was 19.72%, and in the presidential election of 2022 it was 9.59%.",
+     "src": [
+      9
+     ]
+    },
+    {
+     "t": "All the polling stations opened on time.",
+     "src": [
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The organisation CeSID, which observes elections, had expected as much, for three reasons: there was no real campaign, the outcome looks certain, and one side called for a boycott.",
+     "src": [
+      10
+     ]
+    },
+    {
+     "t": "A low number would still suit two stories at once.",
+     "src": []
+    },
+    {
+     "t": "The boycotters can say that Serbia stayed at home for them, and the winner that nobody needed persuading.",
+     "src": []
+    }
+   ]
+  },
   {
    "type": "p",
    "s": [
@@ -74,7 +119,7 @@
      ]
     },
     {
-     "t": "On Sunday the country chooses his successor, and he asks his voters to stay at home.",
+     "t": "Today the country chooses his successor, and he asks his voters to stay at home.",
      "src": [
       5
      ]
@@ -254,6 +299,14 @@
     2
    ],
    "v": "20"
+  },
+  {
+   "id": "morning",
+   "text": "By 10:00 on 27 December 2026 {v} of Serbia’s voters had voted for a president, against 19.72% at the same hour in October",
+   "src": [
+    9
+   ],
+   "v": "5.01%"
   }
  ],
  "ladder": {
@@ -274,7 +327,7 @@
    "role": "About 6.45m people",
    "wants": "Can choose between three candidates, or stay at home",
    "date": "2026-12-27",
-   "dateLabel": "Sunday, 07:00 to 20:00",
+   "dateLabel": "Today, until 20:00",
    "src": [
     1
    ]
@@ -284,7 +337,7 @@
    "role": "Candidate of the student list",
    "wants": "Needs more than half of the votes to win at once",
    "date": "2026-12-27",
-   "dateLabel": "Sunday",
+   "dateLabel": "Today",
    "src": [
     1
    ]
@@ -294,7 +347,7 @@
    "role": "Former president, who leads the SNS",
    "wants": "Asks voters to stay at home",
    "date": null,
-   "dateLabel": "Sunday",
+   "dateLabel": "Today",
    "src": [
     5
    ]
@@ -302,6 +355,18 @@
  ],
  "sides": null,
  "outlets": [
+  {
+   "outlet": "N1, Serbia",
+   "title": "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
+   "url": "https://n1info.rs/vesti/rik-objavio-kolika-je-izlaznost-do-10-casova",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+   "date": "2026-12-27"
+  },
   {
    "outlet": "Euronews, on Yahoo News UK",
    "title": "Serbia holds presidential elections after factory blast and political shift",
@@ -313,18 +378,6 @@
    "title": "Serbia: Preview of Presidential Elections",
    "url": "https://europeelects.eu/2026/12/26/serbia-presidential-elections/",
    "date": "2026-12-26"
-  },
-  {
-   "outlet": "Al Jazeera",
-   "title": "What to expect as Serbia heads to key presidential election?",
-   "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
-   "date": "2026-12-26"
-  },
-  {
-   "outlet": "The New Union Post",
-   "title": "All you need to know about Serbia’s (almost decided) presidential election",
-   "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/",
-   "date": "2026-12-22"
   }
  ],
  "roots": [
@@ -354,6 +407,13 @@
    "text": "Explosions in Barič kill 20 people, and the candidates stop campaigning",
    "src": [
     2
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Serbia votes for a president; by 10:00 about 5% have come",
+   "src": [
+    9
    ]
   }
  ],
@@ -438,7 +498,7 @@
  ],
  "simple": [
   {
-   "t": "On Sunday people in Serbia choose a new president.",
+   "t": "Today people in Serbia choose a new president.",
    "src": [
     1
    ]
@@ -451,9 +511,10 @@
    ]
   },
   {
-   "t": "The man who used to rule asks his voters to stay at home.",
+   "t": "In the morning few people went to vote, because the man who used to rule asked his supporters to stay at home.",
    "src": [
-    5
+    5,
+    9
    ]
   }
  ],
@@ -496,7 +557,7 @@
   "karić",
   "novi sad",
   "belgrade",
-  "serbia"
+  "turnout"
  ],
  "sources": [
   {
@@ -562,12 +623,28 @@
    "url": "https://en.wikipedia.org/wiki/2004_Serbian_presidential_election",
    "date": "2026-09-04",
    "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "N1, Serbia",
+   "title": "RIK objavio kolika je izlaznost do 10 časova u odnosu na prethodne predsedničke izbore",
+   "url": "https://n1info.rs/vesti/rik-objavio-kolika-je-izlaznost-do-10-casova",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 10,
+   "outlet": "021, Novi Sad",
+   "title": "Uživo blog: Srbija bira predsednika",
+   "url": "https://www.021.rs/info/srbija/466030/uzivo-blog-srbija-bira-predsednika-glasali-dacic-saicic-i-srdanovic-prva-procena-izlaznosti-rik-a-oko-11h",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T17:17:00Z",
- "updatedAt": "2026-12-26T17:17:00Z",
- "readMinutes": 1,
+ "updatedAt": "2026-12-27T11:08:00Z",
+ "readMinutes": 2,
  "path": "stories/serbia-presidential-election-2026.json"
 }

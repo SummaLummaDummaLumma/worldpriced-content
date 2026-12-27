@@ -13,22 +13,24 @@
    "italy-budget-2027-confidence"
   ],
   "europe": [
+   "serbia-presidential-election-2026",
    "ukraine-christmas-truce-crimea-bridge"
   ],
   "world": [
-   "el-nino-record-ecuador-food-2027",
-   "bangladesh-hasina-return-december-2026"
+   "lebanon-hezbollah-chief-killed-december-2026",
+   "bangladesh-hasina-return-december-2026",
+   "el-nino-record-ecuador-food-2027"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "In Kyiv the radiators are cold in more than 3,000 blocks of flats, and in Ecuador the rains have killed 106 people. Serbia chooses a president today. At home the winter sales are nine days away."
+  "text": "Israel has killed Hezbollah’s military chief near Beirut, and Ukraine fears a massive strike before New Year. Serbia votes, and few people came in the morning. At home the winter sales are nine days away."
  },
  "ahead": [
   {
    "at": "2026-12-27T06:00:00Z",
    "label": "07:00",
-   "text": "Polling stations open in Serbia for the presidential election.",
+   "text": "Polling stations opened in Serbia. By 10:00 5% of the voters had come, against almost 20% in October.",
    "storyId": "serbia-presidential-election-2026"
   },
   {
@@ -36,6 +38,12 @@
    "label": "13:00",
    "text": "The budget committee of Italy’s Senate meets to finish its work on the budget for 2027.",
    "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-27T12:30:00Z",
+   "label": "13:30",
+   "text": "Hezbollah buries its military chief in the southern suburbs of Beirut.",
+   "storyId": "lebanon-hezbollah-chief-killed-december-2026"
   },
   {
    "at": "2026-12-27T19:00:00Z",
@@ -101,19 +109,21 @@
   }
  ],
  "date": "2026-12-27",
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-27T17:30:00Z"
+ },
+ "game": "games/2026-12-27.json",
  "id": "2026-12-27-morning",
  "publishedAt": "2026-12-27T05:00:00Z",
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T11:08:00Z",
  "stories": [
   "italy-winter-sales-2027",
   "ukraine-christmas-truce-crimea-bridge",
   "el-nino-record-ecuador-food-2027",
   "italy-budget-2027-confidence",
+  "serbia-presidential-election-2026",
+  "lebanon-hezbollah-chief-killed-december-2026",
   "bangladesh-hasina-return-december-2026"
- ],
- "next": {
-  "slot": "evening",
-  "at": "2026-12-27T17:30:00Z"
- },
- "game": "games/2026-12-27.json"
+ ]
 }

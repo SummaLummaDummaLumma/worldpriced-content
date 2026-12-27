@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T11:08:00Z",
  "editions": [
   {
    "id": "2026-12-27-morning",
@@ -7,7 +7,7 @@
    "date": "2026-12-27",
    "publishedAt": "2026-12-27T05:00:00Z",
    "cover": "Italy’s winter sales start on 5 January, and Christmas offers count",
-   "stories": 5,
+   "stories": 7,
    "path": "edition/2026-12-27-morning.json"
   },
   {

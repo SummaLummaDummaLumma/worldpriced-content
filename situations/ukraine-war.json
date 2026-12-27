@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and missiles fell on Kyiv again about an hour later. More than 3,000 blocks of flats there have no heating. The next pause of 48 hours begins on 30 December at 22:01 Rome time, and a deal to end the war stays far off.",
+ "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and about an hour later missiles fell on Kyiv, where more than 3,000 blocks of flats have no heating. Volodymyr Zelensky warns of a massive strike a few days before New Year; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
  "places": [
   {
    "name": "Kyiv",
@@ -47,6 +47,14 @@
    "source": {
     "outlet": "AFP, in the Kuwait Times",
     "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/"
+   }
+  },
+  {
+   "text": "Ukraine’s intelligence has “obtained clear information” about a possible massive strike a few days before New Year, says Volodymyr Zelensky.",
+   "confirmed": false,
+   "source": {
+    "outlet": "AFP, in the Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
    }
   },
   {
@@ -147,6 +155,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Volodymyr Zelensky warns that Russia could launch a massive strike a few days before New Year.",
+   "source": {
+    "outlet": "AFP, in the Malay Mail",
+    "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
+   }
+  },
   {
    "time": "2026-12-26",
    "text": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes, and 14 people are injured. On Christmas Eve it was more than 2,000 blocks.",
@@ -524,5 +540,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-27T05:00:00Z"
+ "updatedAt": "2026-12-27T11:08:00Z"
 }

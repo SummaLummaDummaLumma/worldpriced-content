@@ -20,30 +20,30 @@
   "lng": 88.9,
   "tz": "Asia/Dhaka"
  },
- "headline": "Condemned to death, Sheikh Hasina says she will go home on Monday",
- "dek": "The former prime minister of Bangladesh means to cross from India by land. The government says that it will arrest her, her party has called people into the streets, and at least 26 have died in clashes since November.",
+ "headline": "Bangladesh fortifies its border the day before Sheikh Hasina plans to return",
+ "dek": "Sandbags, 43 checkpoints and bamboo poles against helicopters await the former prime minister, who has been sentenced to death. India says that it cannot give her the papers she would need.",
  "certainty": {
   "level": "partly",
-  "label": "She has announced it; nobody can say whether she will come",
+  "label": "The preparations are real; nobody can say whether she will come",
   "confirmedBy": [
-   "Deutsche Welle",
-   "AFP",
-   "Al Jazeera"
+   "National Herald",
+   "Al Jazeera",
+   "AFP"
   ],
   "disputedBy": [
    {
     "who": "Bangladesh’s government",
-    "says": "Without valid papers she cannot come in; India should hand her over, because she is a convicted fugitive."
+    "says": "She can come only through extradition by India, and as a convicted fugitive she will be arrested at once."
    },
    {
     "who": "Sheikh Hasina",
-    "says": "The trial was a “jurisprudential joke”, and she never ordered the crackdown."
+    "says": "A death warrant does not frighten her. The trial was a “jurisprudential joke”, and she never ordered the crackdown."
    }
   ],
   "unknown": [
-   "With which papers she would travel: Dhaka has refused her a new passport.",
-   "Whether India will let her reach the border.",
-   "How many supporters will come: an aide speaks of at least 20m, the police counted about 15,000 in one district on Saturday."
+   "With which papers she would travel: Dhaka refused her a new passport, and India says that it cannot issue one.",
+   "Whether she will really come: analysts quoted by Al Jazeera doubt it.",
+   "How many supporters will turn up: an aide speaks of at least 20m, the police counted about 15,000 in one district on Saturday."
   ],
   "settledBy": "What happens at Benapole on Monday morning."
  },
@@ -62,15 +62,18 @@
    ]
   },
   {
-   "t": "A court sentenced her to death in her absence in November 2025, and the government says that it will arrest her when she arrives.",
+   "t": "Bangladesh’s police have set up 43 checkpoints around it, and the chief prosecutor said on Sunday that she would be arrested at once: a court sentenced her to death in her absence in 2025.",
    "src": [
-    4
+    4,
+    5,
+    6
    ]
   },
   {
    "t": "At least 26 people have been killed in clashes between the parties since November, say police and rights groups.",
    "src": [
-    3
+    3,
+    6
    ]
   }
  ],
@@ -94,12 +97,6 @@
      "src": [
       3,
       4
-     ]
-    },
-    {
-     "t": "A death warrant would not stop her, she said on Saturday.",
-     "src": [
-      2
      ]
     },
     {
@@ -149,31 +146,38 @@
    "type": "p",
    "s": [
     {
-     "t": "The state has made itself ready.",
+     "t": "Bangladesh is getting ready as if for a siege.",
      "src": []
     },
     {
-     "t": "Hundreds of armed guards patrol the crossing.",
+     "t": "Around Benapole the police have set up 43 checkpoints, with sandbags and barbed wire on the road.",
      "src": [
-      2
+      5
      ]
     },
     {
-     "t": "Around Gopalganj, where her supporters have been marching, the government has stopped the trains and switched off about 170,000 mobile money accounts, by local reports.",
+     "t": "In the open fields stand bamboo poles, so that no helicopter can land.",
+     "src": [
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Trade across the border is suspended for two days from Sunday, and buses and trains in the border districts have stopped.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "The government has reportedly switched off about 170,000 mobile money accounts around Gopalganj, where her supporters have been marching.",
      "src": [
       1
      ]
     },
     {
-     "t": "Police counted about 15,000 of her supporters in the district of Faridpur on Saturday; roads to the south west were blocked with sandbags and felled trees.",
+     "t": "Thousands of them have been arrested since November.",
      "src": [
-      2
-     ]
-    },
-    {
-     "t": "Her party has called a “lockdown” of the whole country until tonight.",
-     "src": [
-      2
+      6
      ]
     }
    ]
@@ -182,25 +186,39 @@
    "type": "p",
    "s": [
     {
-     "t": "Papers may matter more than guards.",
+     "t": "Papers may matter more than sandbags.",
      "src": []
     },
     {
-     "t": "Dhaka wants India to extradite her, and has refused her a new passport, Reuters reported.",
+     "t": "India says that it cannot issue a travel document for her: that is up to Bangladesh’s mission in Delhi.",
      "src": [
-      1,
-      4
+      5
      ]
     },
     {
-     "t": "India says that it is examining the request, and that she would need a travel document from Bangladesh.",
+     "t": "Dhaka has refused her a new passport, and wants her handed over instead.",
      "src": [
-      4
+      4,
+      6
      ]
     },
     {
-     "t": "So she can hardly come without the consent of at least one of the two governments.",
-     "src": []
+     "t": "She can come home only by extradition, “in handcuffs, and under strict surveillance”, says Humaiun Kobir, a minister of state for foreign affairs.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "Analysts quoted by Al Jazeera suspect that she would rather revive her career from exile than face the court.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "She puts it differently: “A death warrant does not frighten me.”",
+     "src": [
+      6
+     ]
     }
    ]
   },
@@ -273,6 +291,14 @@
     4
    ],
    "v": "208 seats"
+  },
+  {
+   "id": "checkpoints",
+   "text": "Bangladesh’s police set up {v} checkpoints around the crossing of Benapole before 28 December 2026",
+   "src": [
+    5
+   ],
+   "v": "43"
   }
  ],
  "ladder": {
@@ -307,40 +333,41 @@
    "date": null,
    "dateLabel": "No date",
    "src": [
-    1,
-    4
+    4,
+    6
    ]
   },
   {
    "name": "India’s government",
    "role": "Her host since 2024",
-   "wants": "Says that it is examining the request to hand her over",
+   "wants": "Examines the request to hand her over, and says that it cannot give her papers",
    "date": null,
    "dateLabel": "No date",
    "src": [
-    4
+    4,
+    5
    ]
   }
  ],
  "sides": null,
  "outlets": [
   {
+   "outlet": "National Herald, India",
+   "title": "Suspense mounts over Hasina’s return: Media, troops gather at border",
+   "url": "https://www.nationalheraldindia.com/international/sheikh-hasina-return-bangladesh-india-border-awami-league",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Al Jazeera",
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+   "date": "2026-12-27"
+  },
+  {
    "outlet": "Deutsche Welle, on Yahoo News UK",
    "title": "Bangladesh braces for possible return of ex PM Sheikh Hasina",
    "url": "https://uk.news.yahoo.com/bangladesh-braces-possible-return-ex-133400289.html",
    "date": "2026-12-25"
-  },
-  {
-   "outlet": "Al Jazeera",
-   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-   "date": "2026-12-26"
-  },
-  {
-   "outlet": "Goa Chronicle, India",
-   "title": "Hasina says death sentence will not deter her return as thousands of supporters rally across Bangladesh",
-   "url": "https://goachronicle.com/hasina-says-death-sentence-will-not-deter-her-return-as-thousands-of-supporters-rally-across-bangladesh/",
-   "date": "2026-12-26"
   },
   {
    "outlet": "AFP, in Dawn",
@@ -350,13 +377,6 @@
   }
  ],
  "roots": [
-  {
-   "date": "1981-05-17",
-   "text": "Ms Hasina returns from exile in India to lead the Awami League",
-   "src": [
-    4
-   ]
-  },
   {
    "date": "2024-08-05",
    "text": "After weeks of protests she flees to India",
@@ -385,6 +405,14 @@
    "src": [
     4
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Bangladesh’s police set up checkpoints on the roads to Benapole; the prosecutor announces her arrest if she comes",
+   "src": [
+    5,
+    6
+   ]
   }
  ],
  "lastTime": {
@@ -412,15 +440,15 @@
    "q": "Would she be executed?",
    "a": [
     {
-     "t": "She has been sentenced to death, and the prosecutor told AFP that the time for an appeal is over.",
+     "t": "She has been sentenced to death, and the prosecutor says that the time for an appeal is over.",
      "src": [
       4
      ]
     },
     {
-     "t": "The government says that it would arrest her on arrival.",
+     "t": "The press officer of Bangladesh’s mission in Delhi says that “all measures will be taken to carry out her sentence”.",
      "src": [
-      4
+      6
      ]
     }
    ]
@@ -446,9 +474,10 @@
    "q": "What does India say?",
    "a": [
     {
-     "t": "That it is examining the request to extradite her, and that she would need a travel document from Bangladesh to go.",
+     "t": "That it is examining the request to extradite her, and that the papers for the journey are up to Bangladesh.",
      "src": [
-      4
+      4,
+      5
      ]
     }
    ]
@@ -551,12 +580,28 @@
    "url": "https://openthemagazine.com/world/explained-sheikh-hasina-has-fought-her-way-back-to-bangladesh-before-what-makes-this-homecoming-different",
    "date": "2026-12-23",
    "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "National Herald, India",
+   "title": "Suspense mounts over Hasina’s return: Media, troops gather at border",
+   "url": "https://www.nationalheraldindia.com/international/sheikh-hasina-return-bangladesh-india-border-awami-league",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Al Jazeera",
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-27T05:00:00Z",
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T11:08:00Z",
  "readMinutes": 2,
  "path": "stories/bangladesh-hasina-return-december-2026.json"
 }

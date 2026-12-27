@@ -1,6 +1,55 @@
 {
- "updatedAt": "2026-12-27T05:00:00Z",
+ "updatedAt": "2026-12-27T11:08:00Z",
  "stories": [
+  {
+   "id": "lebanon-hezbollah-chief-killed-december-2026",
+   "kicker": "Lebanon",
+   "headline": "Israel kills Hezbollah’s military chief near Beirut, and bombs the Bekaa valley",
+   "dek": "Three people died, says Lebanon’s health ministry, in the strike closest to the capital since the agreement of June. The president speaks of a dangerous escalation, and on Thursday the UN’s peacekeepers lose their mandate.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "LB",
+    "IL"
+   ],
+   "place": {
+    "name": "Dohat al Hoss",
+    "country": "LB",
+    "lat": 33.78,
+    "lng": 35.48,
+    "tz": "Asia/Beirut"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "Both sides confirm the death; what Hezbollah will do is not known",
+    "unknown": [
+     "Whether Hezbollah will strike back."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-27T11:08:00Z",
+   "readMinutes": 2,
+   "room": null,
+   "keywords": [
+    "hezbollah",
+    "abu issa",
+    "sharaf",
+    "dohat al hoss",
+    "nabi sheet",
+    "bekaa",
+    "beirut airport",
+    "tabatabai",
+    "aoun",
+    "eisenkot",
+    "unifil",
+    "lebanon"
+   ],
+   "path": "stories/lebanon-hezbollah-chief-killed-december-2026.json"
+  },
   {
    "id": "italy-winter-sales-2027",
    "kicker": "Winter sales",
@@ -100,8 +149,8 @@
   {
    "id": "bangladesh-hasina-return-december-2026",
    "kicker": "Bangladesh",
-   "headline": "Condemned to death, Sheikh Hasina says she will go home on Monday",
-   "dek": "The former prime minister of Bangladesh means to cross from India by land. The government says that it will arrest her, her party has called people into the streets, and at least 26 have died in clashes since November.",
+   "headline": "Bangladesh fortifies its border the day before Sheikh Hasina plans to return",
+   "dek": "Sandbags, 43 checkpoints and bamboo poles against helicopters await the former prime minister, who has been sentenced to death. India says that it cannot give her the papers she would need.",
    "altitude": "world",
    "topic": "politics",
    "countries": [
@@ -117,9 +166,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "She has announced it; nobody can say whether she will come",
+    "label": "The preparations are real; nobody can say whether she will come",
     "unknown": [
-     "With which papers she would travel: Dhaka has refused her a new passport."
+     "With which papers she would travel: Dhaka refused her a new passport, and India says that it cannot issue one."
     ]
    },
    "price": {
@@ -127,7 +176,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T05:00:00Z",
-   "updatedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T11:08:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -194,8 +243,8 @@
   {
    "id": "serbia-presidential-election-2026",
    "kicker": "Serbia",
-   "headline": "Serbia elects a president on Sunday, and Vučić’s party asks for a boycott",
-   "dek": "A chemistry professor chosen by the student movement is the favourite. The question is how many people come: almost 69% voted in October, and some projections for Sunday say 40% to 50%.",
+   "headline": "Serbia is voting: 5% had turned up by 10:00, against almost 20% in October",
+   "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asks its voters to stay at home. Polling stations close at 20:00.",
    "altitude": "europe",
    "topic": "politics",
    "countries": [
@@ -210,9 +259,9 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "The candidates and the rules are known; the result is not",
+    "label": "The turnout until 10:00 is official; the rest of the day is open",
     "unknown": [
-     "How many people will vote."
+     "How many people will vote by 20:00."
     ]
    },
    "price": {
@@ -220,8 +269,8 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T17:17:00Z",
-   "updatedAt": "2026-12-26T17:17:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-27T11:08:00Z",
+   "readMinutes": 2,
    "room": null,
    "keywords": [
     "saičić",
@@ -235,7 +284,7 @@
     "karić",
     "novi sad",
     "belgrade",
-    "serbia"
+    "turnout"
    ],
    "path": "stories/serbia-presidential-election-2026.json"
   },
@@ -1512,8 +1561,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "More than 3,000 blocks of flats in Kyiv have no heating after the truce",
-   "dek": "Russia fired 11 ballistic missiles and dozens of drones once the Christmas pause was over. At least three people were killed across Ukraine, and the next pause begins on Wednesday night.",
+   "headline": "Zelensky warns of a massive strike before New Year, and Kyiv is already cold",
+   "dek": "Ukraine’s intelligence speaks of a Russian strike a few days before New Year. More than 3,000 blocks of flats in Kyiv have no heating, and the next pause begins on Wednesday night.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -1529,9 +1578,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "The strikes are confirmed; the counts of breaches are claims of the two armies",
+    "label": "The strikes and the cold are confirmed; the coming strike is a warning by Ukraine",
     "unknown": [
-     "When the heating will be back in all the buildings."
+     "Whether the massive strike will come: the warning is Ukraine’s own."
     ]
    },
    "price": {
@@ -1539,7 +1588,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-27T05:00:00Z",
+   "updatedAt": "2026-12-27T11:08:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
