@@ -4,8 +4,8 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-28T05:11:00Z",
- "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
+ "updatedAt": "2026-12-28T11:16:00Z",
+ "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February, and Europe’s gas still costs more than twice what it did a year ago. A letter from Washington asks for direct talks “within days”; Iran says that the strait stays closed until America lifts its naval blockade and pays reparations.",
  "places": [
   {
    "name": "Strait of Hormuz"
@@ -35,6 +35,22 @@
    "source": {
     "outlet": "Gulf News",
     "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651"
+   }
+  },
+  {
+   "text": "America’s vice president, JD Vance, and its treasury secretary, Scott Bessent, wrote to Iran on 5 December and asked for direct talks “within days”, without mediators.",
+   "confirmed": true,
+   "source": {
+    "outlet": "The National",
+    "url": "https://thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war"
+   }
+  },
+  {
+   "text": "Whether Iran has answered is disputed: the news agency Fars, close to the Revolutionary Guards, says that it ignored the letter, and a senior official told Reuters that Tehran has yet to respond.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Free Press Kashmir, on Reuters and Axios",
+    "url": "https://freepresskashmir.news/2026/12/28/us-urges-iran-to-hold-direct-talks-within-days-to-avert-escalation/"
    }
   },
   {
@@ -159,6 +175,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-28",
+   "text": "The letter of 5 December, in which Washington asks Iran for direct talks “within days”, becomes public. Mr Trump says that he will decide on the next steps in the new year.",
+   "source": {
+    "outlet": "The National",
+    "url": "https://thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "Masoud Pezeshkian presents Iran’s budget: more for the army, 40% more basic pay for public employees, and credit from the central bank.",
@@ -390,14 +414,6 @@
     "outlet": "The Times of Israel",
     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
    }
-  },
-  {
-   "time": "2026-11-03",
-   "text": "Oil prices fall after Trump says the US will stop providing billions in annual military aid to Israel.",
-   "source": {
-    "outlet": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-   }
   }
  ],
  "keyNumbers": [
@@ -533,6 +549,10 @@
   {
    "name": "Masoud Pezeshkian",
    "role": "President of Iran"
+  },
+  {
+   "name": "JD Vance",
+   "role": "Vice president of the United States"
   }
  ],
  "sides": [

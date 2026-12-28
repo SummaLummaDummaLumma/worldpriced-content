@@ -63,11 +63,11 @@
    }
   },
   {
-   "text": "Sudan’s defence council, led by Abdel Fattah Burhan, declared Ethiopia an aggressor state on 27 December and named no measure. Ethiopia rejects the blame and asks for an immediate ceasefire.",
+   "text": "Sudan has called Ethiopia an aggressor state, recalled its ambassador and closed the crossing between Gallabat and Metema. Ethiopia rejects the blame, and accuses Sudan’s army of arming rebels against it.",
    "confirmed": true,
    "source": {
     "outlet": "Sudan Tribune",
-    "url": "https://sudantribune.com/article/322797"
+    "url": "https://sudantribune.com/article/322831"
    }
   },
   {
@@ -152,6 +152,22 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Sudan recalls its ambassador from Ethiopia “for consultations” and closes the crossing between Gallabat and Metema.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322831"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "Sudan invokes its right to defend itself before the UN Security Council, which meets on 28 December.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322825"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "Sudan’s defence council declares Ethiopia an aggressor state. It says that there is enough evidence, and announces no concrete step.",
@@ -458,5 +474,5 @@
   "sudan-nyala-market-drone-strike",
   "sudan-ethiopia-gallabat-december-2026"
  ],
- "updatedAt": "2026-12-28T05:11:00Z"
+ "updatedAt": "2026-12-28T11:16:00Z"
 }

@@ -180,6 +180,14 @@
  ],
  "timeline": [
   {
+   "time": "2026-12-28",
+   "text": "Drones attack Kyiv before dawn. Fires break out in two districts, and the emergency service reports no casualties.",
+   "source": {
+    "outlet": "The Kyiv Independent",
+    "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
+   }
+  },
+  {
    "time": "2026-12-27",
    "text": "In an interview with state television Vladimir Putin says of peace: “The sooner, the better.”",
    "source": {
@@ -410,14 +418,6 @@
     "outlet": "Al Jazeera",
     "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
    }
-  },
-  {
-   "time": "2026-12-09",
-   "text": "The UN reports 2,087 civilians killed from June to November on the land Ukraine controls.",
-   "source": {
-    "outlet": "Kyiv Independent",
-    "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
-   }
   }
  ],
  "keyNumbers": [
@@ -564,5 +564,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-28T05:11:00Z"
+ "updatedAt": "2026-12-28T11:16:00Z"
 }

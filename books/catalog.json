@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-28",
  "books": [
   {
    "id": "the-prize",
@@ -629,6 +629,26 @@
     "licence": "CC BY 4.0",
     "note": "Free to read on the OAPEN library"
    }
+  },
+  {
+   "id": "cuba-american-history",
+   "title": "Cuba: An American History",
+   "author": "Ada Ferrer",
+   "year": 2021,
+   "topics": [
+    "global",
+    "politics"
+   ],
+   "level": "deep",
+   "why": "Five centuries of Cuba and of its uneasy closeness to America. It won the Pulitzer Prize for history in 2022.",
+   "keywords": [
+    "Cuba",
+    "Havana",
+    "Caribbean",
+    "Castro",
+    "embargo",
+    "Bay of Pigs"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T11:16:00Z",
  "stories": [
   {
    "id": "italy-vote-away-from-home-2027",
@@ -432,8 +432,8 @@
   {
    "id": "bangladesh-hasina-return-december-2026",
    "kicker": "Bangladesh",
-   "headline": "Sheikh Hasina sets off for Bangladesh, where a death sentence awaits her",
-   "dek": "The former prime minister flew from Delhi to Kolkata this morning and headed for the border, Reuters reports. The crossing is closed, the army is out, and a police officer was shot dead on Sunday.",
+   "headline": "Bangladesh shuts the gate on Sheikh Hasina, and she turns back",
+   "dek": "The former prime minister got as far as the line between India and Bangladesh. At least seven people were killed in the clashes around her return, and she and her son already disagree on whether she will try again.",
    "altitude": "world",
    "topic": "politics",
    "countries": [
@@ -448,10 +448,10 @@
     "tz": "Asia/Dhaka"
    },
    "certainty": {
-    "level": "partly",
-    "label": "Reuters reports that she is on her way; nobody can say whether she will cross",
+    "level": "clear",
+    "label": "Both sides say that she did not get through",
     "unknown": [
-     "Where she is at this moment: one of her party’s leaders says in West Bengal, on the way to the border; a spokesman told an Indian broadcaster that she was still in Delhi, and India has confirmed nothing."
+     "How many people died: Reuters counts at least seven, the Press Trust of India at least five since Saturday."
     ]
    },
    "price": {
@@ -459,7 +459,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T05:00:00Z",
-   "updatedAt": "2026-12-28T05:11:00Z",
+   "updatedAt": "2026-12-28T11:16:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -469,12 +469,12 @@
     "petrapole",
     "awami league",
     "jashore",
-    "kolkata",
+    "gopalganj",
     "tarique rahman",
+    "sajeeb wazed",
     "dhaka",
     "bangladesh",
-    "extradition",
-    "india"
+    "extradition"
    ],
    "path": "stories/bangladesh-hasina-return-december-2026.json"
   },
@@ -719,8 +719,8 @@
   {
    "id": "cuba-us-warship-december-2026",
    "kicker": "Cuba",
-   "headline": "Trump is to decide on force against Cuba in the “next couple of weeks”",
-   "dek": "He wants to know whether the island is making weapons. An American warship has been filmed 12 km from its coast, hundreds of soldiers are on their way to Guantánamo, and China tells Washington to stop its threats.",
+   "headline": "America bombs the port of Havana and warns Cuba not to answer",
+   "dek": "Jets struck four warehouses in which, says Washington, Cuba kept attack drones. Nobody is reported dead or injured. Cuba calls it aggression, and America’s Congress had not approved it.",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -728,17 +728,17 @@
     "US"
    ],
    "place": {
-    "name": "Playa Covarrubias, Cuba",
+    "name": "Port of Havana, Cuba",
     "country": "CU",
-    "lat": 21.4,
-    "lng": -76.9,
+    "lat": 23.13,
+    "lng": -82.34,
     "tz": "America/Havana"
    },
    "certainty": {
     "level": "partly",
-    "label": "He has said when he will decide, not what",
+    "label": "Both sides confirm the strike; what it hit nobody independent has seen",
     "unknown": [
-     "Whether Cuba is making such weapons at all: Mr Trump says that he does not know."
+     "Whether anyone was hurt: no dead or injured had been reported by 11:45 Rome time, and neither government has published a count."
     ]
    },
    "price": {
@@ -746,23 +746,22 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T11:19:00Z",
-   "updatedAt": "2026-12-26T17:17:00Z",
-   "readMinutes": 2,
-   "room": null,
+   "updatedAt": "2026-12-28T11:16:00Z",
+   "readMinutes": 3,
+   "room": "cuba-us-2026",
    "keywords": [
     "cuba",
     "havana",
-    "hershel woody williams",
-    "playa covarrubias",
-    "diaz canel",
+    "port of havana",
     "díaz canel",
+    "diaz canel",
+    "hegseth",
+    "attack drones",
+    "war powers",
     "guantanamo",
-    "oil blockade",
-    "rubio",
+    "cuban",
     "caribbean",
-    "trump",
-    "marines",
-    "volendam"
+    "trump"
    ],
    "path": "stories/cuba-us-warship-december-2026.json"
   },

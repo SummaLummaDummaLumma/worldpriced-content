@@ -1,0 +1,296 @@
+{
+ "id": "cuba-us-2026",
+ "title": "Cuba and America: the strike on Havana and the blockade",
+ "status": "active",
+ "region": "world",
+ "startedAt": "2026-01-03",
+ "summary": "American jets bombed four warehouses in the port of Havana on 28 December, after a year in which Washington cut the island off from its oil. Nobody had been reported dead by late morning; Cuba calls it aggression, and Donald Trump threatens a much stronger attack if Havana answers.",
+ "places": [
+  {
+   "name": "Port of Havana",
+   "lat": 23.13,
+   "lng": -82.34
+  },
+  {
+   "name": "Guantánamo Bay",
+   "lat": 19.9,
+   "lng": -75.15
+  },
+  {
+   "name": "Playa Covarrubias",
+   "lat": 21.4,
+   "lng": -76.9
+  }
+ ],
+ "whatWeKnow": [
+  {
+   "text": "American F35 jets struck the port of Havana on 28 December at about 08:00 Rome time. Donald Trump says that a military site and a shipyard were destroyed; officials speak of four warehouses with drones.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   }
+  },
+  {
+   "text": "No dead or injured had been reported by 11:45 Rome time that day. The blast damaged homes nearby, and the area was closed.",
+   "confirmed": true,
+   "source": {
+    "outlet": "EFE, in Listín Diario",
+    "url": "https://listindiario.com/las-mundiales/20261228/cuba-califica-ataque-eeuu-acto-agresion-injustificado-e-ilegal_935252.html"
+   }
+  },
+  {
+   "text": "Washington says that Cuba built, stored and tested attack drones in the port. The only pictures come from the American government, and Australia’s public broadcaster could not verify them.",
+   "confirmed": false,
+   "source": {
+    "outlet": "ABC News, Australia",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   }
+  },
+  {
+   "text": "The strike was limited and no other is planned, two officials told CBS News. Mr Trump promises “a much more powerful and severe attack” if Cuba makes any offensive move.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   }
+  },
+  {
+   "text": "Cuba’s foreign ministry calls the strike “an unjustified act of aggression”. The president, Miguel Díaz Canel, had not been heard by 11:25 Rome time.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Diario de Cuba",
+    "url": "https://diariodecuba.com/cuba/1798452837_70450.html"
+   }
+  },
+  {
+   "text": "America’s Congress had not approved the strike. In April the Senate stopped a resolution against military action in Cuba, by 51 votes to 47. The new Congress, which the Democrats will control, sits from 3 January.",
+   "confirmed": true,
+   "source": {
+    "outlet": "A News, with agencies",
+    "url": "https://www.anews.com.tr/americas/2026/04/29/us-senate-blocks-bid-to-rein-in-trumps-war-powers-on-cuba"
+   }
+  },
+  {
+   "text": "About 600 Italians live on the island. Italy’s foreign minister has no worrying news of them, and asks Washington to stop.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Fanpage",
+    "url": "https://fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre"
+   }
+  },
+  {
+   "text": "Venezuela’s oil stopped reaching Cuba in January, and only private firms may bring in small amounts. The government expects the economy to shrink by 12% in 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "AFP, on Yahoo News Singapore",
+    "url": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html"
+   }
+  },
+  {
+   "text": "Hundreds of American soldiers, most of them Marines, have been sent to the American base at Guantánamo.",
+   "confirmed": true,
+   "source": {
+    "outlet": "The Hawk",
+    "url": "https://www.thehawk.in/news/world/america/trump-says-us-will-decide-within-weeks-whether-military-action-against-cuba-is-necessary"
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "time": "2026-12-28",
+   "text": "Russia speaks of “an unprovoked act of aggression”. America bars its own airlines from the airspace of Havana.",
+   "source": {
+    "outlet": "ABC News, Australia",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   }
+  },
+  {
+   "time": "2026-12-28T07:00:00Z",
+   "text": "American jets bomb four warehouses in the port of Havana. Mr Trump calls the strike completely successful.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "The Caribbean community, 15 countries, offers to mediate between Havana and Washington.",
+   "source": {
+    "outlet": "The Journal, Ireland",
+    "url": "https://www.thejournal.ie/trump-us-military-strike-cuba-7270179-Dec2026/"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "Democrats and some Republicans tell Mr Trump that he may not attack Cuba without Congress.",
+   "source": {
+    "outlet": "Reuters, in Arab News",
+    "url": "https://www.arabnews.pk/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba-3011228"
+   }
+  },
+  {
+   "time": "2026-12-26",
+   "text": "Mr Trump says that “over the next couple of weeks” he will find out whether military action is necessary.",
+   "source": {
+    "outlet": "The Hawk",
+    "url": "https://www.thehawk.in/news/world/america/trump-says-us-will-decide-within-weeks-whether-military-action-against-cuba-is-necessary"
+   }
+  },
+  {
+   "time": "2026-12-24",
+   "text": "Passengers of a cruise ship film an American warship about 12 kilometres off the coast.",
+   "source": {
+    "outlet": "Reuters, in Business Recorder",
+    "url": "https://www.brecorder.com/news/40455388/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount"
+   }
+  },
+  {
+   "time": "2026-12-21",
+   "text": "American forces train at sea near Guantánamo.",
+   "source": {
+    "outlet": "Saudi Gazette, with agencies",
+    "url": "https://saudigazette.com.sa/article/667144/world/us-military-holds-drills-near-guantanamo-bay-in-cuba-as-tensions-rise"
+   }
+  },
+  {
+   "time": "2026-12-18",
+   "text": "Havana says that the economy will shrink by 12% this year and that prices will rise by more than 34%.",
+   "source": {
+    "outlet": "AFP, on Yahoo News Singapore",
+    "url": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html"
+   }
+  },
+  {
+   "time": "2026-04-28",
+   "text": "The Senate stops a resolution against military action in Cuba, by 51 votes to 47.",
+   "source": {
+    "outlet": "A News, with agencies",
+    "url": "https://www.anews.com.tr/americas/2026/04/29/us-senate-blocks-bid-to-rein-in-trumps-war-powers-on-cuba"
+   }
+  },
+  {
+   "time": "2026-01-29",
+   "text": "Mr Trump threatens tariffs on whoever sends Cuba oil.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+   }
+  },
+  {
+   "time": "2026-01-03",
+   "text": "American forces remove Nicolás Maduro in Venezuela, and its oil stops reaching Cuba.",
+   "source": {
+    "outlet": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2026_Cuban_crisis"
+   }
+  }
+ ],
+ "keyNumbers": [
+  {
+   "label": "Fall in Cuba’s economy expected for 2026",
+   "value": 12,
+   "unit": "%",
+   "asOf": "2026-12-18",
+   "before": "10.9% in the pandemic year 2020",
+   "source": {
+    "title": "AFP, on Yahoo News Singapore, 18 December 2026",
+    "url": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html"
+   }
+  },
+  {
+   "label": "Cuba’s hotels that are closed",
+   "value": 73,
+   "unit": "%",
+   "asOf": "2026-12-18",
+   "before": null,
+   "source": {
+    "title": "AFP, on Yahoo News Singapore, 18 December 2026",
+    "url": "https://sg.news.yahoo.com/cuban-gdp-collapses-us-piles-185413639.html"
+   }
+  },
+  {
+   "label": "People who live in Cuba",
+   "value": "9.4m",
+   "unit": "people",
+   "asOf": "2025-12-31",
+   "before": null,
+   "source": {
+    "title": "Al Jazeera, on Cuba’s statistics office, 28 December 2026",
+    "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts"
+   }
+  }
+ ],
+ "whoIsWho": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States"
+  },
+  {
+   "name": "Miguel Díaz Canel",
+   "role": "President of Cuba and leader of its Communist Party"
+  },
+  {
+   "name": "Manuel Marrero Cruz",
+   "role": "Prime minister of Cuba"
+  },
+  {
+   "name": "Pete Hegseth",
+   "role": "America’s secretary of defence"
+  },
+  {
+   "name": "Marco Rubio",
+   "role": "America’s secretary of state"
+  },
+  {
+   "name": "Hakeem Jeffries",
+   "role": "Leader of the Democrats in the House, due to become its speaker"
+  }
+ ],
+ "sides": [
+  {
+   "name": "Donald Trump",
+   "says": "Cuba was building and testing attack drones, and had piled up so many weapons that they had to be taken out.",
+   "source": {
+    "outlet": "ABC News, Australia",
+    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+   }
+  },
+  {
+   "name": "Cuba’s foreign ministry",
+   "says": "Cuba is no threat to America or to any other country, and the strike breaks international law.",
+   "source": {
+    "outlet": "Fanpage",
+    "url": "https://fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre"
+   }
+  },
+  {
+   "name": "Critics in Congress",
+   "says": "The president needs the approval of Congress. Nobody has shown that Cuba is a significant risk, says the Republican Bill Cassidy.",
+   "source": {
+    "outlet": "Reuters, in Arab News",
+    "url": "https://www.arabnews.pk/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba-3011228"
+   }
+  }
+ ],
+ "wallet": null,
+ "keywords": [
+  "havana",
+  "cuba",
+  "díaz canel",
+  "diaz canel",
+  "cuban",
+  "guantanamo",
+  "hegseth",
+  "rubio",
+  "blockade",
+  "drones",
+  "trump",
+  "caribbean"
+ ],
+ "wiki": "2026_Cuban_crisis",
+ "versions": [
+  "cuba-us-warship-december-2026"
+ ],
+ "updatedAt": "2026-12-28T11:16:00Z"
+}

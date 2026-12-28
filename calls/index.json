@@ -75,7 +75,7 @@
    "settledBy": "A statement by Bangladesh’s government, or the reports of two news agencies.",
    "outcome": null,
    "storyId": "bangladesh-hasina-return-december-2026",
-   "headline": "Sheikh Hasina sets off for Bangladesh, where a death sentence awaits her",
+   "headline": "Bangladesh shuts the gate on Sheikh Hasina, and she turns back",
    "topic": "politics",
    "askedAt": "2026-12-27T05:00:00Z"
   },
@@ -168,6 +168,21 @@
    "headline": "Italians far from home have until Thursday to sign up to vote where they live",
    "topic": "politics",
    "askedAt": "2026-12-28T05:11:00Z"
+  },
+  {
+   "id": "us-congress-cuba-vote-by-2027-01-31",
+   "question": "Will either house of America’s Congress pass a resolution against military action in Cuba by 31 January 2027?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-03T17:00:00Z",
+   "settledBy": "The roll call of the House or the Senate.",
+   "outcome": null,
+   "storyId": "cuba-us-warship-december-2026",
+   "headline": "America bombs the port of Havana and warns Cuba not to answer",
+   "topic": "global",
+   "askedAt": "2026-12-26T11:19:00Z"
   },
   {
    "id": "fao-food-index-december-2026",
@@ -291,5 +306,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-28T05:11:00Z"
+ "updatedAt": "2026-12-28T11:16:00Z"
 }

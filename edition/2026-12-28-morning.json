@@ -3,11 +3,11 @@
  "slot": "morning",
  "altitudes": {
   "home": [
+   "cuba-us-warship-december-2026",
    "italy-vote-away-from-home-2027",
-   "serbia-presidential-election-2026",
    "bangladesh-hasina-return-december-2026",
-   "ukraine-christmas-truce-crimea-bridge",
-   "iran-wartime-budget-2027"
+   "serbia-presidential-election-2026",
+   "ukraine-christmas-truce-crimea-bridge"
   ],
   "city": [
    "parma-vote-away-from-home-2027"
@@ -20,6 +20,7 @@
    "ukraine-christmas-truce-crimea-bridge"
   ],
   "world": [
+   "cuba-us-warship-december-2026",
    "bangladesh-hasina-return-december-2026",
    "iran-wartime-budget-2027",
    "cameroon-concert-crush-december-2026"
@@ -27,13 +28,13 @@
  },
  "weather": {
   "level": "heavy",
-  "text": "Sheikh Hasina is on her way to a border where an arrest awaits her, and Ukraine reports at least 13 dead on the day on which Mr Putin spoke of peace. Serbia has a new president. At home there is time until Thursday to sign up to vote where you live."
+  "text": "America has bombed the port of Havana and threatens more if Cuba answers. Bangladesh has turned Sheikh Hasina away at the border, and at least seven people died in the clashes. At home there is time until Thursday to sign up to vote where you live."
  },
  "ahead": [
   {
    "at": null,
    "label": "Today",
-   "text": "Sheikh Hasina is expected at the crossing of Benapole, on the border between India and Bangladesh.",
+   "text": "Sheikh Hasina was turned back at the crossing of Benapole and left again. The end of the day settles our question about her.",
    "storyId": "bangladesh-hasina-return-december-2026"
   },
   {
@@ -59,6 +60,12 @@
    "label": "15:00",
    "text": "Italy’s Senate opens its debate on the budget for 2027.",
    "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-28T19:00:00Z",
+   "label": "20:00",
+   "text": "America’s ban on its own airlines in the airspace of Cuba runs out, unless it is extended.",
+   "storyId": "cuba-us-warship-december-2026"
   },
   {
    "at": "2026-12-28T19:30:00Z",
@@ -95,6 +102,12 @@
    "label": "Thursday",
    "text": "The last day to sign up to vote away from home in Italy.",
    "storyId": "italy-vote-away-from-home-2027"
+  },
+  {
+   "at": "2027-01-03T17:00:00Z",
+   "label": "Sunday",
+   "text": "America’s new Congress takes its seats, with the Democrats in control. It could take up the strike on Cuba.",
+   "storyId": "cuba-us-warship-december-2026"
   }
  ],
  "longread": "2026-12-28-pensions-two-thermostats",
@@ -136,21 +149,22 @@
   }
  ],
  "date": "2026-12-28",
- "id": "2026-12-28-morning",
- "publishedAt": "2026-12-28T05:11:00Z",
- "updatedAt": "2026-12-28T05:11:00Z",
- "stories": [
-  "italy-vote-away-from-home-2027",
-  "serbia-presidential-election-2026",
-  "bangladesh-hasina-return-december-2026",
-  "ukraine-christmas-truce-crimea-bridge",
-  "iran-wartime-budget-2027",
-  "cameroon-concert-crush-december-2026",
-  "parma-vote-away-from-home-2027"
- ],
  "next": {
   "slot": "evening",
   "at": "2026-12-28T17:30:00Z"
  },
- "game": "games/2026-12-28.json"
+ "game": "games/2026-12-28.json",
+ "id": "2026-12-28-morning",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T11:16:00Z",
+ "stories": [
+  "cuba-us-warship-december-2026",
+  "italy-vote-away-from-home-2027",
+  "bangladesh-hasina-return-december-2026",
+  "serbia-presidential-election-2026",
+  "ukraine-christmas-truce-crimea-bridge",
+  "iran-wartime-budget-2027",
+  "cameroon-concert-crush-december-2026",
+  "parma-vote-away-from-home-2027"
+ ]
 }

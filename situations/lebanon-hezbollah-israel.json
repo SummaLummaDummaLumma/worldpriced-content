@@ -56,6 +56,14 @@
    }
   },
   {
+   "text": "Three explosions shook the southern suburbs of Beirut in the night to 28 December. Hezbollah’s Ibrahim al Mousawi blames a chemical reaction in a shoe factory, and Israel denies a strike. Security sources had at first suspected one.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+   }
+  },
+  {
    "text": "Israel says that it hit a military site and a weapons store. Al Jazeera writes that it gave no evidence.",
    "confirmed": false,
    "source": {
@@ -89,6 +97,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27T23:21:00Z",
+   "text": "Three explosions in Madi, in the southern suburbs of Beirut. A chemical reaction in a shoe factory, says a member of parliament for Hezbollah; Israel denies any part in it.",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "Hezbollah buries Abu Issa and warns of “dangerous consequences”.",
@@ -255,5 +271,5 @@
  "versions": [
   "lebanon-hezbollah-chief-killed-december-2026"
  ],
- "updatedAt": "2026-12-27T17:22:00Z"
+ "updatedAt": "2026-12-28T11:16:00Z"
 }
