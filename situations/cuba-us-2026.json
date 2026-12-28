@@ -4,7 +4,7 @@
  "status": "active",
  "region": "world",
  "startedAt": "2026-01-03",
- "summary": "American jets bombed four warehouses in the port of Havana on 28 December, after a year in which Washington cut the island off from its oil. Nobody had been reported dead by late morning; Cuba calls it aggression, and Donald Trump threatens a much stronger attack if Havana answers.",
+ "summary": "American jets bombed the port of Havana on 28 December, and on the same day Cuba broke off diplomatic relations with the United States. One person was injured, says Cuba’s president. Donald Trump says that talks are under way and that he may go further; Havana denies the talks.",
  "places": [
   {
    "name": "Port of Havana",
@@ -24,19 +24,43 @@
  ],
  "whatWeKnow": [
   {
-   "text": "American F35 jets struck the port of Havana on 28 December at about 08:00 Rome time. Donald Trump says that a military site and a shipyard were destroyed; officials speak of four warehouses with drones.",
+   "text": "Cuba has broken off diplomatic relations with the United States. American diplomats have to leave by a “strict deadline”, for which no date has been reported, and the flights that bring Cuban migrants home are paused. Havana asks for urgent meetings of the UN’s Security Council and General Assembly.",
    "confirmed": true,
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    "outlet": "UPI, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-u-162046480.html"
    }
   },
   {
-   "text": "No dead or injured had been reported by 11:45 Rome time that day. The blast damaged homes nearby, and the area was closed.",
+   "text": "Four American F35 jets bombed the port of Havana on 28 December at 02:57 local time, 07:57 in Rome. Washington speaks of a shipyard and of four warehouses with attack drones; Cuba says that a site of the company run by its armed forces was hit.",
    "confirmed": true,
    "source": {
-    "outlet": "EFE, in Listín Diario",
-    "url": "https://listindiario.com/las-mundiales/20261228/cuba-califica-ataque-eeuu-acto-agresion-injustificado-e-ilegal_935252.html"
+    "outlet": "The Singju Post, transcript of Donald Trump’s press conference",
+    "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
+   }
+  },
+  {
+   "text": "One person was injured and a small fire was put out, says Miguel Díaz Canel. We have found no report of a death.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/cuba-warns-respond-forcefully-further-130358273.html"
+   }
+  },
+  {
+   "text": "Mr Trump says that the two governments are talking, and that Marco Rubio had spoken with Cuban leaders on the day before the strike. Bruno Rodríguez, Cuba’s foreign minister, denies any talks before, during or after the attack.",
+   "confirmed": false,
+   "source": {
+    "outlet": "UPI, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-u-162046480.html"
+   }
+  },
+  {
+   "text": "The UN’s secretary general, António Guterres, calls the strike a violation of international law, and asks for no further military action.",
+   "confirmed": true,
+   "source": {
+    "outlet": "SBS News, South Korea",
+    "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913456"
    }
   },
   {
@@ -56,19 +80,19 @@
    }
   },
   {
-   "text": "Cuba’s foreign ministry calls the strike “an unjustified act of aggression”. The president, Miguel Díaz Canel, had not been heard by 11:25 Rome time.",
+   "text": "Mr Díaz Canel calls the attack “limited but completely unjustified”. He says that Cuba has no offensive weapons for an attack on America, and that it will “respond forcefully to any aggression”.",
    "confirmed": true,
    "source": {
-    "outlet": "Diario de Cuba",
-    "url": "https://diariodecuba.com/cuba/1798452837_70450.html"
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
    }
   },
   {
-   "text": "America’s Congress had not approved the strike. In April the Senate stopped a resolution against military action in Cuba, by 51 votes to 47. The new Congress, which the Democrats will control, sits from 3 January.",
+   "text": "America’s Congress had not approved the strike, and was told “just prior” to it, says Mr Trump. In April the Senate stopped a resolution against military action in Cuba by 51 votes to 47; from 3 January the Democrats control both houses.",
    "confirmed": true,
    "source": {
-    "outlet": "A News, with agencies",
-    "url": "https://www.anews.com.tr/americas/2026/04/29/us-senate-blocks-bid-to-rein-in-trumps-war-powers-on-cuba"
+    "outlet": "Politico, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/dems-vow-rein-trump-foolish-160616469.html"
    }
   },
   {
@@ -99,6 +123,38 @@
  "timeline": [
   {
    "time": "2026-12-28",
+   "text": "Kaja Kallas sees “serious doubts” about the legal basis of the strike. The EU as a whole has not taken a position: that needs all 27 governments.",
+   "source": {
+    "outlet": "Demócrata, Spain",
+    "url": "https://www.democrata.es/en/europe/kallas-questions-trump-s-attack-on-cuba-and-calls-for-avoiding-at-all-costs-a-military-escalation/"
+   }
+  },
+  {
+   "time": "2026-12-28",
+   "text": "Cuba breaks off diplomatic relations with the United States and asks for urgent meetings at the UN.",
+   "source": {
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+   }
+  },
+  {
+   "time": "2026-12-28",
+   "text": "At a press conference in Florida Mr Trump says that talks are under way, and also: “We’re not finished.” More American forces go to Guantánamo.",
+   "source": {
+    "outlet": "The Singju Post, transcript",
+    "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
+   }
+  },
+  {
+   "time": "2026-12-28",
+   "text": "Mr Díaz Canel speaks for the first time since the strike. One person was injured, he says.",
+   "source": {
+    "outlet": "NBC Miami",
+    "url": "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/"
+   }
+  },
+  {
+   "time": "2026-12-28",
    "text": "Russia speaks of “an unprovoked act of aggression”. America bars its own airlines from the airspace of Havana.",
    "source": {
     "outlet": "ABC News, Australia",
@@ -106,11 +162,11 @@
    }
   },
   {
-   "time": "2026-12-28T07:00:00Z",
-   "text": "American jets bomb four warehouses in the port of Havana. Mr Trump calls the strike completely successful.",
+   "time": "2026-12-28T06:57:00Z",
+   "text": "At 02:57 in Havana American jets bomb the city’s port. Mr Trump calls the strike completely successful.",
    "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    "outlet": "The Singju Post, transcript",
+    "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
    }
   },
   {
@@ -235,6 +291,10 @@
    "role": "Prime minister of Cuba"
   },
   {
+   "name": "Bruno Rodríguez",
+   "role": "Foreign minister of Cuba"
+  },
+  {
    "name": "Pete Hegseth",
    "role": "America’s secretary of defence"
   },
@@ -250,26 +310,34 @@
  "sides": [
   {
    "name": "Donald Trump",
-   "says": "Cuba was building and testing attack drones, and had piled up so many weapons that they had to be taken out.",
+   "says": "Cuba was a direct threat, and there was proof for about two months. If Havana does not give the right answers, he is not finished.",
    "source": {
-    "outlet": "ABC News, Australia",
-    "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
+    "outlet": "The Singju Post, transcript",
+    "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
    }
   },
   {
-   "name": "Cuba’s foreign ministry",
-   "says": "Cuba is no threat to America or to any other country, and the strike breaks international law.",
+   "name": "Miguel Díaz Canel",
+   "says": "Cuba has no offensive weapons for an attack on America and wants none. The strike rests on a pretext that is false.",
    "source": {
-    "outlet": "Fanpage",
-    "url": "https://fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre"
+    "outlet": "Axios",
+    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
    }
   },
   {
    "name": "Critics in Congress",
-   "says": "The president needs the approval of Congress. Nobody has shown that Cuba is a significant risk, says the Republican Bill Cassidy.",
+   "says": "No evidence that would justify a strike has been shown to Congress, says Hakeem Jeffries, the leader of the Democrats in the House.",
    "source": {
-    "outlet": "Reuters, in Arab News",
-    "url": "https://www.arabnews.pk/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba-3011228"
+    "outlet": "Politico, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/dems-vow-rein-trump-foolish-160616469.html"
+   }
+  },
+  {
+   "name": "Italy’s government",
+   "says": "International law has to be respected, and there should be no further military action.",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html"
    }
   }
  ],
@@ -280,10 +348,10 @@
   "díaz canel",
   "diaz canel",
   "cuban",
+  "bruno rodríguez",
   "guantanamo",
-  "hegseth",
   "rubio",
-  "blockade",
+  "hegseth",
   "drones",
   "trump",
   "caribbean"
@@ -292,5 +360,5 @@
  "versions": [
   "cuba-us-warship-december-2026"
  ],
- "updatedAt": "2026-12-28T11:16:00Z"
+ "updatedAt": "2026-12-28T17:19:00Z"
 }

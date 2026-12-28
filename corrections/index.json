@@ -1,7 +1,19 @@
 {
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
  "note": "What we got wrong and when we fixed it, and our own prices checked against what happened.",
  "corrections": [
+  {
+   "id": "2026-12-28-havana-hour",
+   "date": "2026-12-28",
+   "storyId": "cuba-us-warship-december-2026",
+   "was": "The jets bombed the port at about two in the morning in Havana.",
+   "now": "It was almost three in the morning there: 02:57.",
+   "why": "Because of its shortage of electricity Cuba has not put its clocks back this winter, and until March it is an hour ahead of Miami and Washington. We had used the usual difference.",
+   "source": {
+    "title": "Periódico Cubano: Miami y Cuba dejarán de tener la misma hora por primera vez en años",
+    "url": "https://www.periodicocubano.com/miami-y-cuba-dejaran-de-tener-la-misma-hora-por-primera-vez-en-anos-asi-cambiaran-las-llamadas-los-viajes-y-las-remesas/"
+   }
+  },
   {
    "id": "2026-12-27-cabinet-date",
    "date": "2026-12-27",

@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-28T11:16:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
  "stories": [
+  {
+   "id": "iran-us-direct-talks-letter-december-2026",
+   "kicker": "Iran",
+   "headline": "America asks Iran for direct talks, and Iran wants the blockade lifted first",
+   "dek": "A letter of 5 December, signed by the vice president and the treasury secretary, has become public. It wants no more intermediaries. Tehran calls it pressure and names its conditions.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "IR",
+    "US"
+   ],
+   "place": {
+    "name": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39,
+    "tz": "Asia/Tehran"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The letter is public; a formal answer is not known",
+    "unknown": [
+     "Whether Iran has answered: a senior source told Amwaj that it has not yet, and the news agency Fars says that the letter was ignored."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-28T17:19:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "baghaei",
+    "iran talks",
+    "vance letter",
+    "direct talks",
+    "qalibaf",
+    "bessent",
+    "naval blockade",
+    "strait of hormuz",
+    "hormuz",
+    "tehran",
+    "iran"
+   ],
+   "path": "stories/iran-us-direct-talks-letter-december-2026.json"
+  },
   {
    "id": "italy-vote-away-from-home-2027",
    "kicker": "Italy",
@@ -240,25 +288,25 @@
   {
    "id": "nigeria-christmas-crushes-december-2026",
    "kicker": "Nigeria",
-   "headline": "At least 39 people die in two crowds for Christmas food in Nigeria",
-   "dek": "In Calabar 19 people died on Christmas Day after word went round that rice would be given away, and in Bauchi at least 20 a day later. The country elects a president on 16 January.",
+   "headline": "A third crush in Nigeria in two days brings the dead to at least 51",
+   "dek": "In the south east at least 12 people died on Saturday in a crowd that had come to welcome a prominent man home. The other two crowds had come for food. The country elects a president on 16 January.",
    "altitude": "world",
    "topic": "global",
    "countries": [
     "NG"
    ],
    "place": {
-    "name": "Bauchi",
+    "name": "Ebonyi State",
     "country": "NG",
-    "lat": 10.31,
-    "lng": 9.84,
+    "lat": 6.25,
+    "lng": 8.08,
     "tz": "Africa/Lagos"
    },
    "certainty": {
     "level": "partly",
-    "label": "The deaths are confirmed; the exact number in Bauchi is not",
+    "label": "The deaths are confirmed; the exact number is not",
     "unknown": [
-     "The final number in Bauchi: the governor says at least 20, and the police have given none."
+     "The final number: in Bauchi and in Ohaukwu the authorities say “at least”."
     ]
    },
    "price": {
@@ -266,16 +314,17 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T17:22:00Z",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "readMinutes": 2,
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "readMinutes": 1,
    "room": null,
    "keywords": [
+    "ohaukwu",
+    "ebonyi",
     "calabar",
     "bauchi",
     "nigeria stampede",
     "nigeria",
     "tinubu",
-    "city boy movement",
     "peter obi",
     "amnesty international",
     "food prices",
@@ -459,7 +508,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T05:00:00Z",
-   "updatedAt": "2026-12-28T11:16:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -719,8 +768,8 @@
   {
    "id": "cuba-us-warship-december-2026",
    "kicker": "Cuba",
-   "headline": "America bombs the port of Havana and warns Cuba not to answer",
-   "dek": "Jets struck four warehouses in which, says Washington, Cuba kept attack drones. Nobody is reported dead or injured. Cuba calls it aggression, and America’s Congress had not approved it.",
+   "headline": "Cuba breaks off relations with America after the strike on Havana",
+   "dek": "American diplomats have to leave, and Cuba’s president speaks of one injured. The UN’s secretary general sees a violation of international law. Donald Trump says: “We may go all the way.”",
    "altitude": "world",
    "topic": "global",
    "countries": [
@@ -736,9 +785,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "Both sides confirm the strike; what it hit nobody independent has seen",
+    "label": "The strike and the break are confirmed; what was hit is not",
     "unknown": [
-     "Whether anyone was hurt: no dead or injured had been reported by 11:45 Rome time, and neither government has published a count."
+     "What was in the warehouses: the pictures come from the American government alone."
     ]
    },
    "price": {
@@ -746,7 +795,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T11:19:00Z",
-   "updatedAt": "2026-12-28T11:16:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
    "readMinutes": 3,
    "room": "cuba-us-2026",
    "keywords": [
@@ -755,12 +804,12 @@
     "port of havana",
     "díaz canel",
     "diaz canel",
-    "hegseth",
-    "attack drones",
-    "war powers",
+    "bruno rodríguez",
+    "diplomatic relations",
+    "guterres",
     "guantanamo",
+    "war powers",
     "cuban",
-    "caribbean",
     "trump"
    ],
    "path": "stories/cuba-us-warship-december-2026.json"
@@ -1262,8 +1311,8 @@
   {
    "id": "italy-eurofighters-ukraine-denial",
    "kicker": "Italy and Ukraine",
-   "headline": "Rome decides on arms for Ukraine on Tuesday, and the League names its price",
-   "dek": "Italy’s permission to send Ukraine weapons ends on Thursday. Matteo Salvini would renew it, as long as nobody uses it before the elections of 2027.",
+   "headline": "Rome decides on arms for Ukraine, and the League wants the stop written down",
+   "dek": "On Tuesday at 11:30 the cabinet is due to renew a permission that ends on Thursday. Matteo Salvini would vote for it if the minutes say that no new weapon leaves before the elections.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -1281,7 +1330,7 @@
     "level": "partly",
     "label": "The date is set; what the League gets for its votes is not",
     "unknown": [
-     "Whether the promise that the League asks for will be written down."
+     "Whether the stop that the League asks for will be written into the minutes, and whether anybody outside will be able to read it."
     ]
    },
    "price": {
@@ -1289,8 +1338,8 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-23T05:02:00Z",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
     "decreto ucraina",
@@ -1897,8 +1946,8 @@
   {
    "id": "us-chip-export-law-nvidia",
    "kicker": "America and chips",
-   "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
-   "dek": "Congress voted without a single no to keep the best chips from China. Beijing promises “countermeasures”, and it makes 94% of the strongest magnets in the world, for cars, wind turbines and weapons.",
+   "headline": "Trump refuses to sign the chip law, which takes effect without him",
+   "dek": "On Christmas Eve he had promised to sign it. Now he calls it “misguided” and lets it pass: on 1 January America’s limits on chips for China become law. On the way he called Taiwan China.",
    "altitude": "world",
    "topic": "trade",
    "countries": [
@@ -1915,10 +1964,10 @@
     "tz": "America/New_York"
    },
    "certainty": {
-    "level": "partly",
-    "label": "The votes are recorded and the promise is public; the signature is not there yet",
+    "level": "clear",
+    "label": "He says so himself, and the date follows from the constitution",
     "unknown": [
-     "Whether Donald Trump has signed: we have found no announcement by midday on 26 December."
+     "Whether he changes his mind once more: until 1 January he could still sign or veto."
     ]
    },
    "price": {
@@ -1926,23 +1975,22 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-26T11:19:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
     "nvidia",
-    "asml",
     "chip export",
-    "export control",
+    "export controls",
+    "asml",
+    "taiwan",
+    "megaspeed",
     "rare earths",
-    "magnets",
-    "yttrium",
-    "dysprosium",
-    "match act",
-    "jetten",
+    "blackwell",
     "semiconductor",
     "chips",
-    "china"
+    "china",
+    "trump"
    ],
    "path": "stories/us-chip-export-law-nvidia.json"
   },
@@ -2115,8 +2163,8 @@
   {
    "id": "italy-budget-2027-confidence",
    "kicker": "Italy’s budget",
-   "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
-   "dek": "The budget committee sat today, on a Sunday, and nobody expects a change. If the Senate altered one word the text would go back to the Chamber, and the deadline is Thursday.",
+   "headline": "Italy’s budget is one vote from law, and the Senate casts it on Tuesday",
+   "dek": "The opposition brought about 1,200 amendments and the majority not one. The confidence vote begins at about 12:30, the final vote comes straight after it, and Wednesday is kept in reserve.",
    "altitude": "country",
    "topic": "politics",
    "countries": [
@@ -2148,7 +2196,7 @@
     "on": "on your income tax"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-27T17:22:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -2171,8 +2219,8 @@
   {
    "id": "europe-gas-falls-bills-rise",
    "kicker": "Europe’s gas",
-   "headline": "Gas falls by a quarter in a month, and bills are still heading up",
-   "dek": "Record American cargoes have pushed wholesale prices to their lowest in about three and a half months. What households pay follows late, and only in part.",
+   "headline": "Gas turns up with the cold, after a year that cost Italian families €367 more",
+   "dek": "After weeks of falling prices a megawatt hour costs just over €66 again. Europe’s stores are little more than half full, and in Emilia Romagna the year’s rise in the bills was the highest in Italy.",
    "altitude": "europe",
    "topic": "energy",
    "countries": [
@@ -2189,37 +2237,41 @@
     "tz": "Europe/Amsterdam"
    },
    "certainty": {
-    "level": "clear",
-    "label": "Confirmed by market prices",
+    "level": "partly",
+    "label": "The prices are the market’s; what families paid is an estimate",
     "unknown": [
-     "How much of the autumn rise suppliers will pass on."
+     "How cold January will be, and for how long."
     ]
    },
    "price": {
     "impact": {
      "kind": "average",
-     "value": 18.4,
+     "value": 30.6,
      "unit": "EUR per month",
-     "note": "IEEFA estimate for an average EU household using 10,000 kWh of gas a year: €1,324 in 2027 against €1,103, or €221 more.",
+     "note": "CGIA of Mestre, 10 December 2026: an average Italian family pays €367 more for electricity and gas in 2026 than in 2025.",
      "confidence": "medium",
-     "startsInMonths": 1,
+     "startsInMonths": 0,
      "durationMonths": 12
     },
-    "on": "on an average gas bill in 2027"
+    "on": "on an Italian family’s electricity and gas in 2026, on average"
    },
    "publishedAt": "2026-12-21T20:34:00Z",
-   "updatedAt": "2026-12-21T20:34:00Z",
-   "readMinutes": 1,
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "readMinutes": 2,
    "room": "iran-hormuz-energy",
    "keywords": [
     "gas prices",
     "ttf",
-    "lng",
-    "gas",
-    "storage",
+    "gas storage",
     "energy bills",
-    "qatar",
-    "edison"
+    "cgia",
+    "bollette",
+    "stoccaggi",
+    "prezzo del gas",
+    "lng",
+    "emilia romagna",
+    "cold",
+    "gas"
    ],
    "path": "stories/europe-gas-falls-bills-rise.json"
   },

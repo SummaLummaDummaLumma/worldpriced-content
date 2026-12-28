@@ -4,8 +4,8 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-28T11:16:00Z",
- "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February, and Europe’s gas still costs more than twice what it did a year ago. A letter from Washington asks for direct talks “within days”; Iran says that the strait stays closed until America lifts its naval blockade and pays reparations.",
+ "updatedAt": "2026-12-28T17:19:00Z",
+ "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February, and Europe’s gas still costs more than twice what it did a year ago. Washington asks for direct talks “within days”; Tehran wants the sanctions, the naval blockade and the war to end first.",
  "places": [
   {
    "name": "Strait of Hormuz"
@@ -46,11 +46,19 @@
    }
   },
   {
-   "text": "Whether Iran has answered is disputed: the news agency Fars, close to the Revolutionary Guards, says that it ignored the letter, and a senior official told Reuters that Tehran has yet to respond.",
+   "text": "Iran has not formally answered, a senior official told Reuters. The news agency Fars, close to the Revolutionary Guards, says that it ignored the letter.",
    "confirmed": false,
    "source": {
-    "outlet": "Free Press Kashmir, on Reuters and Axios",
-    "url": "https://freepresskashmir.news/2026/12/28/us-urges-iran-to-hold-direct-talks-within-days-to-avert-escalation/"
+    "outlet": "The National",
+    "url": "https://thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war"
+   }
+  },
+  {
+   "text": "Iran’s foreign ministry says that sanctions, the naval blockade and the war on all fronts have to end first. State television speaks of seven conditions, for talks and for the reopening of the Strait of Hormuz.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/iran-rules-out-us-talks-unless-sanctions-naval-blockade-lifted-3235425"
    }
   },
   {
@@ -175,6 +183,22 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-28",
+   "text": "Esmaeil Baghaei, the spokesman of Iran’s foreign ministry, calls the American offer “not diplomacy”, and says that sanctions, blockade and war have to end first.",
+   "source": {
+    "outlet": "Türkiye Today",
+    "url": "https://www.turkiyetoday.com/region/iran-rules-out-us-talks-unless-sanctions-naval-blockade-lifted-3235425"
+   }
+  },
+  {
+   "time": "2026-12-28",
+   "text": "Gas in Europe rises by 3.8% to just over €66 a megawatt hour, because colder days are forecast.",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html"
+   }
+  },
   {
    "time": "2026-12-28",
    "text": "The letter of 5 December, in which Washington asks Iran for direct talks “within days”, becomes public. Mr Trump says that he will decide on the next steps in the new year.",
@@ -398,34 +422,29 @@
     "outlet": "European Central Bank",
     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
    }
-  },
-  {
-   "time": "2026-12-15",
-   "text": "Trump says Israel’s new prime minister will not allow Iran a nuclear weapon, ahead of their meeting in Florida.",
-   "source": {
-    "outlet": "Al-Monitor",
-    "url": "https://www.al-monitor.com/originals/2026/12/trump-says-eisenkot-equal-netanyahu-irans-nuclear-threat"
-   }
-  },
-  {
-   "time": "2026-12-10",
-   "text": "Gadi Eisenkot’s government is sworn in, replacing Benjamin Netanyahu’s.",
-   "source": {
-    "outlet": "The Times of Israel",
-    "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/"
-   }
   }
  ],
  "keyNumbers": [
   {
    "label": "Wholesale gas in Europe",
-   "value": 68.2,
+   "value": 66,
    "unit": "€ per MWh",
-   "asOf": "2026-12-23",
-   "before": "€28 a year ago",
+   "asOf": "2026-12-28",
+   "before": "€28 a year ago, and €88.93 in November",
    "source": {
-    "title": "Trading Economics: EU Natural Gas",
-    "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
+    "title": "ANSA: Prezzo del gas oltre 66 euro, 28 December 2026",
+    "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html"
+   }
+  },
+  {
+   "label": "Gas stores in the EU",
+   "value": 54.8,
+   "unit": "% full",
+   "asOf": "2026-12-27",
+   "before": "73% on average at this time of year",
+   "source": {
+    "title": "OilPrice, on Gas Infrastructure Europe, 28 December 2026",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html"
    }
   },
   {
@@ -553,6 +572,10 @@
   {
    "name": "JD Vance",
    "role": "Vice president of the United States"
+  },
+  {
+   "name": "Mohammad Bagher Qalibaf",
+   "role": "Speaker of Iran’s parliament, who officially leads its talks with America"
   }
  ],
  "sides": [

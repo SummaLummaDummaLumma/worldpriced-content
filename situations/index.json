@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:16:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
  "situations": [
   {
    "id": "cuba-us-2026",
@@ -7,8 +7,8 @@
    "status": "active",
    "region": "world",
    "startedAt": "2026-01-03",
-   "updatedAt": "2026-12-28T11:16:00Z",
-   "summary": "American jets bombed four warehouses in the port of Havana on 28 December, after a year in which Washington cut the island off from its oil. Nobody had been reported dead by late morning; Cuba calls it aggression, and Donald Trump threatens a much stronger attack if Havana answers.",
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "summary": "American jets bombed the port of Havana on 28 December, and on the same day Cuba broke off diplomatic relations with the United States. One person was injured, says Cuba’s president. Donald Trump says that talks are under way and that he may go further; Havana denies the talks.",
    "path": "situations/cuba-us-2026.json"
   },
   {
@@ -17,8 +17,8 @@
    "status": "active",
    "region": "middle-east",
    "startedAt": "2026-03-02",
-   "updatedAt": "2026-12-28T11:16:00Z",
-   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February, and Europe’s gas still costs more than twice what it did a year ago. A letter from Washington asks for direct talks “within days”; Iran says that the strait stays closed until America lifts its naval blockade and pays reparations.",
+   "updatedAt": "2026-12-28T17:19:00Z",
+   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February, and Europe’s gas still costs more than twice what it did a year ago. Washington asks for direct talks “within days”; Tehran wants the sanctions, the naval blockade and the war to end first.",
    "path": "situations/iran-hormuz-energy.json"
   },
   {
@@ -27,7 +27,7 @@
    "status": "active",
    "region": "europe",
    "startedAt": "2022-02-24",
-   "updatedAt": "2026-12-28T11:16:00Z",
+   "updatedAt": "2026-12-28T17:19:00Z",
    "summary": "Strikes in seven regions of Ukraine killed at least 13 people, the authorities said on 27 December, two days after the first holiday pause ended. Vladimir Putin says that peace should come “the sooner, the better” and names no new terms; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
    "path": "situations/ukraine-war.json"
   },

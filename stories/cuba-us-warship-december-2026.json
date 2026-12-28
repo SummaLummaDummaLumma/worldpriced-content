@@ -20,53 +20,60 @@
   "lng": -82.34,
   "tz": "America/Havana"
  },
- "headline": "America bombs the port of Havana and warns Cuba not to answer",
- "dek": "Jets struck four warehouses in which, says Washington, Cuba kept attack drones. Nobody is reported dead or injured. Cuba calls it aggression, and America’s Congress had not approved it.",
+ "headline": "Cuba breaks off relations with America after the strike on Havana",
+ "dek": "American diplomats have to leave, and Cuba’s president speaks of one injured. The UN’s secretary general sees a violation of international law. Donald Trump says: “We may go all the way.”",
  "certainty": {
   "level": "partly",
-  "label": "Both sides confirm the strike; what it hit nobody independent has seen",
+  "label": "The strike and the break are confirmed; what was hit is not",
   "confirmedBy": [
-   "Al Jazeera",
-   "ABC News, Australia",
-   "EFE"
+   "Axios",
+   "UPI",
+   "Al Jazeera"
   ],
   "disputedBy": [
    {
-    "who": "Cuba’s foreign ministry",
-    "says": "Cuba is no threat to America or to anyone else, and the strike breaks international law."
+    "who": "Miguel Díaz Canel, Cuba’s president",
+    "says": "Cuba has no offensive weapons for an attack on America, and will not acquire any."
+   },
+   {
+    "who": "Bruno Rodríguez, Cuba’s foreign minister",
+    "says": "There were no talks with Washington before, during or after the attack."
    }
   ],
   "unknown": [
-   "Whether anyone was hurt: no dead or injured had been reported by 11:45 Rome time, and neither government has published a count.",
    "What was in the warehouses: the pictures come from the American government alone.",
-   "Whether and how Cuba will answer. Its president had not been heard by 11:25."
+   "By when American diplomats have to be gone: no date has been reported.",
+   "Whether and when the UN Security Council will meet on Cuba."
   ],
-  "settledBy": "Pictures from independent sources, and what Cuba does next."
+  "settledBy": "Pictures from independent sources, and the date that Havana gives the diplomats."
  },
  "price": {
   "impact": null,
   "on": "no direct cost",
-  "how": "We found no measurable effect on household prices in Europe. Within an hour of the strike a barrel of Brent cost $91.96, 1.3% more than at the close of Christmas Eve."
+  "how": "We found no measurable effect on household prices in Europe. At 08:52 Rome time, an hour after the strike, a barrel of Brent cost $91.96, 1.3% more than at the close of Christmas Eve."
  },
  "gist": [
   {
-   "t": "American jets bombed the port of Havana on Monday at about 08:00 Rome time, and Donald Trump says that they destroyed a military site and a shipyard where Cuba built and tested attack drones.",
+   "t": "Cuba broke off diplomatic relations with the United States on Monday, the day on which American jets bombed the port of Havana, and American diplomats have to leave.",
    "src": [
-    10,
-    11
+    22,
+    23
    ]
   },
   {
-   "t": "No dead or injured had been reported by late morning, though the blast damaged homes nearby.",
+   "t": "One person was injured, says President Miguel Díaz Canel, who calls the attack “completely unjustified”; Washington says that attack drones were built there.",
    "src": [
-    13
+    10,
+    22,
+    24
    ]
   },
   {
-   "t": "Cuba calls the strike “an unjustified act of aggression”, and Mr Trump promises “a much more powerful and severe attack” if it makes any offensive move.",
+   "t": "Donald Trump says that the two sides are talking and that “we may go all the way”; Cuba’s foreign minister denies any talks.",
    "src": [
-    10,
-    11
+    23,
+    26,
+    34
    ]
   }
  ],
@@ -75,206 +82,156 @@
    "type": "p",
    "s": [
     {
-     "t": "On Christmas Eve Donald Trump did not know.",
+     "t": "The last time that Cuba and America broke with each other, it took them more than 54 years to make up.",
+     "src": [
+      32
+     ]
+    },
+    {
+     "t": "In 1961 it was Washington that closed its embassy; this time it was Havana that ended relations.",
+     "src": [
+      22,
+      32
+     ]
+    },
+    {
+     "t": "“I declare the severance of diplomatic relations with the government of the United States of America,” said Bruno Rodríguez, the foreign minister, on Monday.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "American diplomats face a “strict deadline”, for which no date has been reported.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "The flights that bring Cuban migrants home are paused.",
+     "src": [
+      22
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The reason lies in the port.",
      "src": []
     },
     {
-     "t": "“We don’t know if they are making weapons or anything, but we’ll figure it out,” he said of Cuba.",
+     "t": "At 02:57 in Havana, 07:57 in Rome, four American F35 jets had bombed it, says General Dan Caine.",
+     "src": [
+      26
+     ]
+    },
+    {
+     "t": "Nobody shot at the aircraft or at the ships, he adds.",
+     "src": [
+      26
+     ]
+    },
+    {
+     "t": "Mr Díaz Canel speaks of one injured and of a small fire that has been put out.",
+     "src": [
+      24
+     ]
+    },
+    {
+     "t": "The target, he says, belonged to the company that the armed forces run.",
+     "src": [
+      24
+     ]
+    },
+    {
+     "t": "Washington speaks of a shipyard and of four warehouses in which Cuba built and tested attack drones.",
+     "src": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "We have found no independent confirmation of either version.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The proof"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On Christmas Eve Mr Trump said of the Cubans: “We don’t know if they are making weapons or anything, but we’ll figure it out.”",
      "src": [
       8
      ]
     },
     {
-     "t": "As late as 26 December he gave himself “the next couple of weeks”.",
+     "t": "On Monday he said: “We got proof, probably 2 months ago.”",
      "src": [
-      7
+      26
      ]
     },
     {
-     "t": "On the 28th, at about two in the morning in Havana and eight in Rome, American F35 jets bombed the city’s port.",
-     "src": [
-      10,
-      11
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The target was four warehouses in which Cuba kept drones for the air and for the water, officials told CBS News.",
-     "src": [
-      10,
-      11
-     ]
-    },
-    {
-     "t": "Mr Trump writes that a military site and a shipyard have been destroyed.",
-     "src": [
-      10,
-      11
-     ]
-    },
-    {
-     "t": "Nobody independent has confirmed it.",
-     "src": [
-      18
-     ]
-    },
-    {
-     "t": "He told Fox News that 32 guided bombs were dropped “over the skies of Cuba”; the officials say that the jets never entered Cuban airspace.",
-     "src": [
-      16
-     ]
-    },
-    {
-     "t": "He and his defence secretary have published pictures said to show drones in a warehouse, and ABC, Australia’s public broadcaster, could not verify them.",
-     "src": [
-      11
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "No dead or injured had been reported by late morning, writes the news agency EFE.",
-     "src": [
-      13
-     ]
-    },
-    {
-     "t": "People nearby heard loud explosions, and the blast damaged some of their homes.",
-     "src": [
-      13
-     ]
-    },
-    {
-     "t": "Police, soldiers, firemen and medical staff went there, and the area was closed.",
-     "src": [
-      13
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Who has to be asked"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "Washington now says that it knows.",
+     "t": "The two sentences do not go together.",
      "src": []
     },
     {
-     "t": "“We know Cuba has been covertly procuring, assembling, storing, and testing these attack drones,” writes Pete Hegseth, the defence secretary.",
+     "t": "“No evidence to justify a military strike against Cuba has been presented to Congress,” says Hakeem Jeffries, who leads the Democrats in the House.",
      "src": [
-      11
+      27
      ]
     },
     {
-     "t": "He gave no evidence that Cuba was building them, Al Jazeera notes.",
+     "t": "Congress was told “just prior” to the strike, says the president.",
      "src": [
-      10
+      27
      ]
     },
     {
-     "t": "Michael Green, who runs a centre for American studies in Sydney, thinks it plausible that Cuba had received drones from Iran.",
-     "src": [
-      11
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The constitution asks Congress to approve military action, a rule that is seldom followed, says John Barron of ABC.",
-     "src": [
-      11
-     ]
-    },
-    {
-     "t": "Over the holidays members of both parties had warned Mr Trump that he needed its approval.",
-     "src": [
-      10,
-      12
-     ]
-    },
-    {
-     "t": "“There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S.,” wrote Bill Cassidy, a senator of the president’s own party, on Christmas Day.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "In April the Senate had stopped a resolution to hold Mr Trump back, by 51 votes to 47.",
+     "t": "In April the Senate had stopped a resolution to hold him back, by 51 votes to 47.",
      "src": [
       14
      ]
     },
     {
-     "t": "On 3 January a new Congress takes its seats, and the Democrats will control it.",
+     "t": "From 3 January the Democrats control Congress, and Tim Kaine, one of their senators, expects it to pass such resolutions.",
      "src": [
-      10
+      10,
+      27
      ]
     }
    ]
   },
   {
    "type": "h2",
-   "text": "What Havana does next"
+   "text": "A world that does not agree"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "Cuba’s foreign ministry speaks of “an unjustified act of aggression and a flagrant violation of international law”.",
+     "t": "“I condemn this attack, which is a violation of international law,” says António Guterres, the UN’s secretary general.",
      "src": [
-      11
+      29
      ]
     },
     {
-     "t": "The island threatens nobody, it says.",
+     "t": "Cuba asks for urgent meetings of the Security Council and of the General Assembly.",
      "src": [
-      15
+      23
      ]
     },
     {
-     "t": "Miguel Díaz Canel, the president, had not been heard by 11:25 Rome time.",
+     "t": "Russia, China, Mexico and Brazil condemn the strike; the presidents of Argentina and Colombia back it.",
      "src": [
-      17
-     ]
-    },
-    {
-     "t": "His government had been warned a few hours before the strike, says Mr Trump.",
-     "src": [
-      15
-     ]
-    },
-    {
-     "t": "He calls the Cubans “ready to talk”, and told The New York Times that he has people in mind who would do a good job of leading the country.",
-     "src": [
-      11,
-      16
-     ]
-    },
-    {
-     "t": "No more strikes are planned, two officials told CBS.",
-     "src": [
-      10,
-      11
-     ]
-    },
-    {
-     "t": "If Cuba makes “any offensive moves”, though, “a much more powerful and severe attack will be thrust upon them”, writes the president.",
-     "src": [
-      10
+      22,
+      23
      ]
     }
    ]
@@ -283,31 +240,101 @@
    "type": "p",
    "s": [
     {
-     "t": "Russia calls the strike “an unprovoked act of aggression” that could affect its relations with Washington “to some degree”.",
+     "t": "Europe has doubts and no common voice.",
+     "src": []
+    },
+    {
+     "t": "Emmanuel Macron says that the strike violated international law, and Germany’s government has not seen enough evidence to justify it.",
      "src": [
-      11
+      30
      ]
     },
     {
-     "t": "José Guimarães, a minister in Brazil’s government, sees an attack on the sovereignty of all Latin America.",
+     "t": "The use of force “raises serious doubts about its legal basis under international law”, writes Kaja Kallas, who speaks for the EU abroad.",
+     "src": [
+      31
+     ]
+    },
+    {
+     "t": "A common position would need all 27 governments.",
+     "src": [
+      30
+     ]
+    },
+    {
+     "t": "Italy’s asks for respect of international law and for no further military action.",
+     "src": [
+      28
+     ]
+    },
+    {
+     "t": "About 600 Italians live on the island.",
      "src": [
       15
      ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Further, or back"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Trump leaves both ways open.",
+     "src": []
     },
     {
-     "t": "Italy asks America to stop.",
+     "t": "“We’re having discussions with Cuba right now,” he said in Florida, and also: “If they don’t come up with the right answers, we’re not finished.”",
      "src": [
-      15
+      26
      ]
     },
     {
-     "t": "About 600 Italians live on the island, and Antonio Tajani, the foreign minister, says that he has no worrying news of them.",
+     "t": "Marco Rubio, the secretary of state, had spoken with Cuban leaders on Sunday, he says.",
      "src": [
-      15
+      23
      ]
     },
     {
-     "t": "Oil moved little: at 08:52 Rome time a barrel of Brent cost $91.96, 1.3% more than at the last close.",
+     "t": "Mr Rodríguez denies any talks “before, during or after the attack”.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "America has sent more forces to its base at Guantánamo, for defence, says General Caine.",
+     "src": [
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Díaz Canel promises to “respond forcefully to any aggression”.",
+     "src": [
+      22
+     ]
+    },
+    {
+     "t": "He tells the Americans that their government “is trying to drag them into another war”.",
+     "src": [
+      25
+     ]
+    },
+    {
+     "t": "The American embassy asks its citizens on the island to stay where they are and to keep a low profile, and has closed its ordinary services until Friday.",
+     "src": [
+      23
+     ]
+    },
+    {
+     "t": "Oil hardly noticed: an hour after the strike a barrel of Brent cost $91.96, 1.3% more than at the last close.",
      "src": [
       21
      ]
@@ -318,20 +345,11 @@
    "type": "p",
    "s": [
     {
-     "t": "In Venezuela, too, it began with ships and a blockade, and it ended on 3 January with the president taken away.",
-     "src": [
-      3
-     ]
+     "t": "Embassies are most useful on the days on which two governments cannot stand each other.",
+     "src": []
     },
     {
-     "t": "Cuba has been without Venezuela’s oil since then, and expects its economy to shrink by 12% this year.",
-     "src": [
-      2,
-      3
-     ]
-    },
-    {
-     "t": "A limited strike has one weak point: whether it stays limited is up to the side that was hit.",
+     "t": "Those are also the days on which they close.",
      "src": []
     }
    ]
@@ -348,6 +366,23 @@
    "v": "four warehouses"
   },
   {
+   "id": "injured",
+   "text": "{v} was injured in the American strike on the port of Havana of 28 December 2026, says Cuba’s president",
+   "src": [
+    22,
+    24
+   ],
+   "v": "One person"
+  },
+  {
+   "id": "lastbreak",
+   "text": "Cuba and the United States had already been without diplomatic relations for {v}, from January 1961 to July 2015",
+   "src": [
+    32
+   ],
+   "v": "more than 54 years"
+  },
+  {
    "id": "senate",
    "text": "In April 2026 America’s Senate stopped a resolution against military action in Cuba by {v}",
    "src": [
@@ -356,47 +391,33 @@
    "v": "51 votes to 47"
   },
   {
-   "id": "italians",
-   "text": "About {v} Italians lived in Cuba in December 2026, says Italy’s foreign minister",
-   "src": [
-    15
-   ],
-   "v": "600"
-  },
-  {
    "id": "gdp",
    "text": "Cuba’s government expects its economy to shrink by {v} in 2026, against 10.9% in the pandemic",
    "src": [
     2
    ],
    "v": "12%"
-  },
-  {
-   "id": "people",
-   "text": "About {v} people live in Cuba",
-   "src": [
-    2
-   ],
-   "v": "9.4 million"
   }
  ],
  "ladder": {
   "world": {
-   "text": "Russia and Iran have condemned the strike on Havana.",
+   "text": "The UN’s secretary general calls the strike a violation of international law; the presidents of Argentina and Colombia back it.",
    "src": [
-    11
+    23,
+    29
    ]
   },
   "europe": {
-   "text": "By mid morning the EU had not spoken with one voice.",
+   "text": "France speaks of a breach of international law and Germany of too little evidence; a common position needs all 27.",
    "src": [
-    19
+    30
    ]
   },
   "country": {
-   "text": "About 600 Italians live in Cuba, and Italy’s government asks Washington to stop.",
+   "text": "Italy’s government asks for no further military action; about 600 Italians live in Cuba.",
    "src": [
-    15
+    15,
+    28
    ]
   },
   "city": null,
@@ -406,23 +427,22 @@
   {
    "name": "Donald Trump",
    "role": "President of the United States",
-   "wants": "A Cuba without drones that could reach America, and with other leaders; says that Havana is ready to talk",
+   "wants": "“The right answers” from Havana, or else he is “not finished”; says that talks are under way",
    "date": null,
    "dateLabel": "At any time",
    "src": [
-    11,
-    16
+    26
    ]
   },
   {
    "name": "Miguel Díaz Canel",
    "role": "President of Cuba",
-   "wants": "Has said that Cuba does not want a war and does not fear one; has to choose between an answer and talks",
+   "wants": "That the UN acts; will answer any new attack, he says",
    "date": null,
-   "dateLabel": "No word yet",
+   "dateLabel": "No date",
    "src": [
-    11,
-    17
+    22,
+    24
    ]
   },
   {
@@ -432,7 +452,8 @@
    "date": "2027-01-03",
    "dateLabel": "From 3 January",
    "src": [
-    10
+    10,
+    27
    ]
   }
  ],
@@ -443,7 +464,7 @@
    "text": "A government need not wait until the drones are in the air.",
    "points": [
     "Attack drones in Havana would be about 150 kilometres from Florida.",
-    "The strike hit four warehouses, was limited to them, and nobody is reported hurt.",
+    "The strike hit one site in the port, and by Cuba’s own account one person was hurt.",
     "Cuba’s leaders were warned a few hours before, says Mr Trump."
    ]
   },
@@ -459,27 +480,27 @@
  },
  "outlets": [
   {
-   "outlet": "Al Jazeera",
-   "title": "US launches strike against Cuba, Trump says",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "outlet": "Axios",
+   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
    "date": "2026-12-28"
   },
   {
-   "outlet": "ABC News, Australia",
-   "title": "Live: US launches ‘precision strike’ against Cuba",
-   "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+   "outlet": "UPI, on Yahoo News",
+   "title": "Cuba severs diplomatic ties with U.S. after military attack",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-u-162046480.html",
    "date": "2026-12-28"
   },
   {
-   "outlet": "EFE, in Listín Diario",
-   "title": "Cuba califica el ataque de EEUU como “un acto de agresión injustificado” e ilegal",
-   "url": "https://listindiario.com/las-mundiales/20261228/cuba-califica-ataque-eeuu-acto-agresion-injustificado-e-ilegal_935252.html",
+   "outlet": "Al Jazeera, on Yahoo News",
+   "title": "Cuba warns it will respond forcefully to any further US attacks",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-warns-respond-forcefully-further-130358273.html",
    "date": "2026-12-28"
   },
   {
-   "outlet": "Diario de Cuba",
-   "title": "¿Dónde está Díaz-Canel tras el ataque de EEUU?",
-   "url": "https://diariodecuba.com/cuba/1798452837_70450.html",
+   "outlet": "ANSA",
+   "title": "Palazzo Chigi: ‘Per Cuba si rispetti il diritto internazionale, evitare l’escalation’",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html",
    "date": "2026-12-28"
   }
  ],
@@ -507,43 +528,43 @@
    ]
   },
   {
-   "date": "2026-12-26",
-   "text": "He speaks of a decision in “the next couple of weeks”",
+   "date": "2026-12-28",
+   "text": "American jets bomb the port of Havana at 02:57 local time",
    "src": [
-    7
+    26
    ]
   },
   {
    "date": "2026-12-28",
-   "text": "American jets bomb four warehouses in the port of Havana",
+   "text": "Cuba breaks off diplomatic relations with the United States",
    "src": [
-    10,
-    11
+    22,
+    23
    ]
   }
  ],
  "lastTime": {
-  "when": "January 2026",
-  "title": "Venezuela",
+  "when": "3 January 1961",
+  "title": "The first break",
   "text": [
    {
-    "t": "In December 2025 America seized tankers and declared a blockade of Venezuela’s oil.",
+    "t": "The United States broke off relations with Cuba and closed its embassy in Havana on 3 January 1961.",
     "src": [
-     3
+     32
+    ]
+   },
+   {
+    "t": "Only in 1977 did each side open an office in the other’s capital again.",
+    "src": [
+     32
     ]
    }
   ],
   "howItEnded": [
    {
-    "t": "On 3 January its forces removed the president, Nicolás Maduro.",
+    "t": "The two embassies opened again on 20 July 2015, after more than 54 years.",
     "src": [
-     3
-    ]
-   },
-   {
-    "t": "Venezuela’s oil stopped reaching Cuba.",
-    "src": [
-     3
+     32
     ]
    }
   ]
@@ -553,31 +574,29 @@
    "q": "Was anyone hurt?",
    "a": [
     {
-     "t": "No dead or injured had been reported by 11:45 Rome time, says EFE.",
+     "t": "One person was injured, says Cuba’s president.",
      "src": [
-      13
+      22,
+      24
      ]
     },
     {
-     "t": "That may change: the port is closed off, and neither government has published a count.",
+     "t": "We have found no report of a death.",
      "src": []
     }
    ]
   },
   {
-   "q": "Is this a war?",
+   "q": "Can the two still talk to each other?",
    "a": [
     {
-     "t": "Washington speaks of one limited strike, without soldiers on the ground, and plans no other.",
-     "src": [
-      10,
-      11
-     ]
+     "t": "Yes, through a third country or at the UN.",
+     "src": []
     },
     {
-     "t": "Cuba’s ambassador to Qatar says that his country will “take steps and measures”, and not which.",
+     "t": "After 1961 it took 16 years until each had an office in the other’s capital again.",
      "src": [
-      10
+      32
      ]
     }
    ]
@@ -586,13 +605,13 @@
    "q": "Can planes still fly to Cuba?",
    "a": [
     {
-     "t": "America has barred its own airlines and pilots from Cuban airspace until 20:00 Rome time.",
+     "t": "America barred its own airlines and pilots from Cuban airspace until 20:00 Rome time on Monday.",
      "src": [
       15
      ]
     },
     {
-     "t": "We have found no ban for the others: ask your airline before you leave.",
+     "t": "We have found no word of an extension, and no ban for the others: ask your airline before you leave.",
      "src": []
     }
    ]
@@ -600,26 +619,27 @@
  ],
  "simple": [
   {
-   "t": "American planes bombed the harbour of Havana, the capital of Cuba, early this morning.",
+   "t": "Cuba is sending America’s diplomats home, because American planes bombed the harbour of its capital.",
    "src": [
-    10
+    22,
+    23
    ]
   },
   {
-   "t": "America says that Cuba kept drones there for attacks, and Cuba says that it threatens nobody.",
+   "t": "America says that drones for attacks were built there, and Cuba says that it has no such weapons.",
    "src": [
     11,
-    15
+    24
    ]
   },
   {
-   "t": "So far nobody is reported hurt, and everyone is waiting to see whether Cuba answers.",
+   "t": "The head of the UN says that the attack broke the rules between countries.",
    "src": [
-    13
+    29
    ]
   }
  ],
- "question": "How much should a government have to prove before it bombs another country?",
+ "question": "When a country has been bombed, should it keep an embassy open to the one that did it?",
  "scale": [
   {
    "t": "At the closest point Cuba lies about 150 kilometres from Florida.",
@@ -638,7 +658,7 @@
   "books": [
    {
     "bookId": "cuba-american-history",
-    "reason": "Five centuries of an island and its big neighbour, for whoever wants to know why this quarrel is so old."
+    "why": "Five centuries of an island and its big neighbour, for whoever wants to know why this quarrel is so old."
    }
   ],
   "longread": null
@@ -660,12 +680,12 @@
   "port of havana",
   "díaz canel",
   "diaz canel",
-  "hegseth",
-  "attack drones",
-  "war powers",
+  "bruno rodríguez",
+  "diplomatic relations",
+  "guterres",
   "guantanamo",
+  "war powers",
   "cuban",
-  "caribbean",
   "trump"
  ],
  "wiki": "2026_Cuban_crisis",
@@ -695,14 +715,6 @@
    "official": false
   },
   {
-   "n": 7,
-   "outlet": "The Hawk",
-   "title": "Trump Says US Will Decide Within Weeks Whether Military Action Against Cuba Is Necessary",
-   "url": "https://www.thehawk.in/news/world/america/trump-says-us-will-decide-within-weeks-whether-military-action-against-cuba-is-necessary",
-   "date": "2026-12-26",
-   "official": false
-  },
-  {
    "n": 8,
    "outlet": "The Express Gazette",
    "title": "US warship spotted near Cuba as Trump warns he will decide on military action within weeks",
@@ -727,22 +739,6 @@
    "official": false
   },
   {
-   "n": 12,
-   "outlet": "Reuters, in Arab News",
-   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-   "url": "https://www.arabnews.pk/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba-3011228",
-   "date": "2026-12-27",
-   "official": false
-  },
-  {
-   "n": 13,
-   "outlet": "EFE, in Listín Diario",
-   "title": "Cuba califica el ataque de EEUU como “un acto de agresión injustificado” e ilegal",
-   "url": "https://listindiario.com/las-mundiales/20261228/cuba-califica-ataque-eeuu-acto-agresion-injustificado-e-ilegal_935252.html",
-   "date": "2026-12-28",
-   "official": false
-  },
-  {
    "n": 14,
    "outlet": "A News, with agencies",
    "title": "US Senate blocks bid to rein in Trump’s war powers on Cuba",
@@ -755,38 +751,6 @@
    "outlet": "Fanpage",
    "title": "USA-Cuba, news in diretta. La Russia condanna l’attacco di Trump e avvisa: “Valuteremo una risposta”, L’Avana: “Patria o morte, vinceremo”",
    "url": "https://fanpage.it/live/url-usa-attacco-cuba-raid-avana-news-in-diretta-28-dicembre",
-   "date": "2026-12-28",
-   "official": false
-  },
-  {
-   "n": 16,
-   "outlet": "Clash Report",
-   "title": "Trump Says 32 Bombs Hit Cuba as U.S. Officials Dispute Jets’ Overflight",
-   "url": "https://clashreport.com/world/articles/trump-says-32-bombs-hit-cuba-as-u-s-officials-dispute-jets-overflight-twhmboa4rci",
-   "date": "2026-12-28",
-   "official": false
-  },
-  {
-   "n": 17,
-   "outlet": "Diario de Cuba",
-   "title": "¿Dónde está Díaz-Canel tras el ataque de EEUU?",
-   "url": "https://diariodecuba.com/cuba/1798452837_70450.html",
-   "date": "2026-12-28",
-   "official": false
-  },
-  {
-   "n": 18,
-   "outlet": "Politis",
-   "title": "Breaking News: US Strikes Cuba: What We Know About the Attack on the Port of Havana",
-   "url": "https://en.politis.com.cy/news/1089899/breaking-news-us-strikes-cuba-what-we-know-about-the-attack-on-the-port-of-havana",
-   "date": "2026-12-28",
-   "official": false
-  },
-  {
-   "n": 19,
-   "outlet": "NJ Today",
-   "title": "Global condemnation and reactions to US strike on Cuba",
-   "url": "https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/",
    "date": "2026-12-28",
    "official": false
   },
@@ -805,12 +769,108 @@
    "url": "https://tass.com/economy/2242029",
    "date": "2026-12-28",
    "official": false
+  },
+  {
+   "n": 22,
+   "outlet": "Axios",
+   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 23,
+   "outlet": "UPI, on Yahoo News",
+   "title": "Cuba severs diplomatic ties with U.S. after military attack",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-severs-diplomatic-ties-u-162046480.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 24,
+   "outlet": "Al Jazeera, on Yahoo News",
+   "title": "Cuba warns it will respond forcefully to any further US attacks",
+   "url": "https://www.yahoo.com/news/politics/articles/cuba-warns-respond-forcefully-further-130358273.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 25,
+   "outlet": "NBC Miami",
+   "title": "Díaz-Canel responds to U.S. strike on Cuba that left 1 hurt: ‘Completely unjustified’",
+   "url": "https://www.nbcmiami.com/news/local/cuba/miguel-diaz-canel-responds-us-strike-havana-cuba/3904752/",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 26,
+   "outlet": "The Singju Post",
+   "title": "Full Transcript of President Trump’s Press Conference on Strikes in Cuba",
+   "url": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 27,
+   "outlet": "Politico, on Yahoo News",
+   "title": "Dems vow to rein in Trump after ‘foolish and illegal’ Cuba strikes",
+   "url": "https://www.yahoo.com/news/politics/articles/dems-vow-rein-trump-foolish-160616469.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 28,
+   "outlet": "ANSA",
+   "title": "Palazzo Chigi: ‘Per Cuba si rispetti il diritto internazionale, evitare l’escalation’",
+   "url": "https://www.ansa.it/sito/notizie/politica/2026/12/28/palazzo-chigi-per-cuba-si-rispetti-il-diritto-internazionale-evitare-lescalation_c7652dba-7837-4c32-802e-f72513026926.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 29,
+   "outlet": "SBS News, South Korea",
+   "title": "UN Chief Condemns U.S. Attack on Cuba as Violation of International Law, Urges No Further Military Action",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008913456",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 30,
+   "outlet": "Nacionale",
+   "title": "Why hasn’t the EU condemned the US strike on Cuba? A split bloc and a rule that needs all 27",
+   "url": "https://www.nacionale.com/en/articles/why-hasnt-eu-condemned-us-strike-on-cuba-kallas-unanimity-member-states-split",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 31,
+   "outlet": "Demócrata, Spain",
+   "title": "Kallas questions Trump’s attack on Cuba and calls for avoiding “at all costs” a military escalation",
+   "url": "https://www.democrata.es/en/europe/kallas-questions-trump-s-attack-on-cuba-and-calls-for-avoiding-at-all-costs-a-military-escalation/",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 32,
+   "outlet": "Wikipedia",
+   "title": "Cuba–United States relations",
+   "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 34,
+   "outlet": "The Company Chronicle",
+   "title": "Cuba cuts ties with the US; Trump on further action: ‘We may go all the way’",
+   "url": "https://thecompanychronicle.com/story/cuba-severs-diplomatic-relations-us-trump-december-28-2026",
+   "date": "2026-12-28",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T11:19:00Z",
- "updatedAt": "2026-12-28T11:16:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
  "readMinutes": 3,
  "path": "stories/cuba-us-warship-december-2026.json"
 }

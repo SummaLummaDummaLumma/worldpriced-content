@@ -181,6 +181,22 @@
  "timeline": [
   {
    "time": "2026-12-28",
+   "text": "The Kremlin says that the Christmas truce “took place”, with “minor” breaches, and that Russia is preparing for the next pause, from 22:01 Rome time on 30 December.",
+   "source": {
+    "outlet": "Euromaidan Press, on TASS",
+    "url": "https://euromaidanpress.com/2026/12/28/kremlin-claims-christmas-truce-took-place-though-ukraine-counted-7383-russian-violations-in-48-hours-next-pause-starts-30-december/"
+   }
+  },
+  {
+   "time": "2026-12-28",
+   "text": "In Rome the League asks that the minutes of Tuesday’s cabinet record a stop on new weapons for Ukraine until the elections of 2027.",
+   "source": {
+    "outlet": "Open",
+    "url": "https://www.open.online/2026/12/28/cdm-armi-ucraina-decreto-meloni-salvini/"
+   }
+  },
+  {
+   "time": "2026-12-28",
    "text": "Drones attack Kyiv before dawn. Fires break out in two districts, and the emergency service reports no casualties.",
    "source": {
     "outlet": "The Kyiv Independent",
@@ -402,22 +418,6 @@
     "outlet": "Al Jazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
    }
-  },
-  {
-   "time": "2026-12-12",
-   "text": "The dead from strikes on two buses in the city of Zaporizhzhia rise to 27, five of them children, says Ukraine’s interior ministry.",
-   "source": {
-    "outlet": "Institute for the Study of War",
-    "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-12-2026"
-   }
-  },
-  {
-   "time": "2026-12-11",
-   "text": "Mr Trump says Mr Putin has agreed to pauses at New Year and at Orthodox Christmas.",
-   "source": {
-    "outlet": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war"
-   }
   }
  ],
  "keyNumbers": [
@@ -564,5 +564,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-28T11:16:00Z"
+ "updatedAt": "2026-12-28T17:19:00Z"
 }

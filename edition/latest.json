@@ -1,83 +1,63 @@
 {
  "v": 1,
- "slot": "morning",
+ "slot": "evening",
  "altitudes": {
   "home": [
    "cuba-us-warship-december-2026",
-   "italy-vote-away-from-home-2027",
-   "bangladesh-hasina-return-december-2026",
-   "serbia-presidential-election-2026",
-   "ukraine-christmas-truce-crimea-bridge"
-  ],
-  "city": [
-   "parma-vote-away-from-home-2027"
+   "europe-gas-falls-bills-rise",
+   "italy-budget-2027-confidence",
+   "italy-eurofighters-ukraine-denial",
+   "us-chip-export-law-nvidia"
   ],
   "country": [
-   "italy-vote-away-from-home-2027"
+   "italy-budget-2027-confidence",
+   "italy-eurofighters-ukraine-denial"
   ],
   "europe": [
-   "serbia-presidential-election-2026",
-   "ukraine-christmas-truce-crimea-bridge"
+   "europe-gas-falls-bills-rise",
+   "italy-eurofighters-ukraine-denial"
   ],
   "world": [
    "cuba-us-warship-december-2026",
-   "bangladesh-hasina-return-december-2026",
-   "iran-wartime-budget-2027",
-   "cameroon-concert-crush-december-2026"
+   "us-chip-export-law-nvidia",
+   "iran-us-direct-talks-letter-december-2026",
+   "nigeria-christmas-crushes-december-2026"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "America has bombed the port of Havana and threatens more if Cuba answers. Bangladesh has turned Sheikh Hasina away at the border, and at least seven people died in the clashes. At home there is time until Thursday to sign up to vote where you live."
+  "text": "Cuba breaks off relations with America after the strike on Havana, and Iran names what has to end before it talks to Washington. At home the Senate votes on the budget tomorrow, the cabinet decides on arms for Ukraine, and gas turns up with the cold."
  },
  "ahead": [
   {
-   "at": null,
-   "label": "Today",
-   "text": "Sheikh Hasina was turned back at the crossing of Benapole and left again. The end of the day settles our question about her.",
-   "storyId": "bangladesh-hasina-return-december-2026"
-  },
-  {
-   "at": "2026-12-28T08:00:00Z",
-   "label": "09:00",
-   "text": "The deadline for the last amendments to Italy’s budget in the Senate.",
-   "storyId": "italy-budget-2027-confidence"
-  },
-  {
-   "at": "2026-12-28T09:00:00Z",
-   "label": "10:00",
-   "text": "The women’s World Cup giant slalom in Gosau, free to watch on Rai Sport. The second run is at 13:00.",
-   "storyId": null
-  },
-  {
-   "at": "2026-12-28T10:30:00Z",
-   "label": "11:30",
-   "text": "The men’s World Cup downhill in Bormio, free to watch on Rai 2.",
-   "storyId": null
-  },
-  {
-   "at": "2026-12-28T14:00:00Z",
-   "label": "15:00",
-   "text": "Italy’s Senate opens its debate on the budget for 2027.",
-   "storyId": "italy-budget-2027-confidence"
-  },
-  {
    "at": "2026-12-28T19:00:00Z",
-   "label": "20:00",
+   "label": "Tonight, 20:00",
    "text": "America’s ban on its own airlines in the airspace of Cuba runs out, unless it is extended.",
    "storyId": "cuba-us-warship-december-2026"
   },
   {
    "at": "2026-12-28T19:30:00Z",
-   "label": "20:30",
+   "label": "Tonight, 20:30",
    "text": "Brent closes for the day in London. On Christmas Eve it stood at $90.80.",
    "storyId": "tankers-oman-basra-sailors-december-2026"
   },
   {
    "at": "2026-12-28T20:00:00Z",
-   "label": "21:00",
+   "label": "Tonight, 21:00",
    "text": "The UN Security Council meets on Sudan and Ethiopia, which Khartoum now calls an aggressor.",
    "storyId": "sudan-ethiopia-gallabat-december-2026"
+  },
+  {
+   "at": "2026-12-29T09:00:00Z",
+   "label": "Tuesday, 10:00",
+   "text": "The women’s World Cup slalom in Gosau, free to watch on Rai. The second run is at 13:00.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-29T10:00:00Z",
+   "label": "Tuesday, 11:00",
+   "text": "The last speeches on Italy’s budget in the Senate, live on television.",
+   "storyId": "italy-budget-2027-confidence"
   },
   {
    "at": "2026-12-29T10:30:00Z",
@@ -86,9 +66,15 @@
    "storyId": "italy-eurofighters-ukraine-denial"
   },
   {
+   "at": "2026-12-29T10:30:00Z",
+   "label": "Tuesday, 11:30",
+   "text": "The men’s World Cup super G in Bormio, free to watch on Rai.",
+   "storyId": null
+  },
+  {
    "at": "2026-12-29T11:30:00Z",
    "label": "Tuesday, 12:30",
-   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote straight after it.",
    "storyId": "italy-budget-2027-confidence"
   },
   {
@@ -104,24 +90,24 @@
    "storyId": "italy-vote-away-from-home-2027"
   },
   {
-   "at": "2027-01-03T17:00:00Z",
-   "label": "Sunday",
-   "text": "America’s new Congress takes its seats, with the Democrats in control. It could take up the strike on Cuba.",
-   "storyId": "cuba-us-warship-december-2026"
+   "at": "2026-12-31T23:00:00Z",
+   "label": "Friday",
+   "text": "America’s law on chip exports takes effect without its president’s signature, and Europe stops buying Russian liquefied gas.",
+   "storyId": "us-chip-export-law-nvidia"
   }
  ],
  "longread": "2026-12-28-pensions-two-thermostats",
  "better": {
-  "text": "By 16:00 on election day independent observers had recorded no pressure on voters at Serbia’s polling stations. At the same hour in October they had seen it at 29% of them.",
-  "asOf": "2026-12-27",
+  "text": "Even after today’s rise gas in Europe costs a quarter less than in November: just over €66 a megawatt hour, against almost €89.",
+  "asOf": "2026-12-28",
   "source": {
-   "title": "N1, on the observers of CRTA, 27 December 2026",
-   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta"
+   "title": "ANSA, 28 December 2026; Sky TG24, 18 December 2026",
+   "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html"
   }
  },
  "table": {
-  "question": "Should someone who lives far from home vote for the place where they live, or for the one that they come from?",
-  "storyId": "italy-vote-away-from-home-2027"
+  "question": "If you could have tried to stop something and only let it happen, is it partly yours?",
+  "storyId": "us-chip-export-law-nvidia"
  },
  "chair": "fed-2027-01-27",
  "lines": [
@@ -149,22 +135,21 @@
   }
  ],
  "date": "2026-12-28",
- "next": {
-  "slot": "evening",
-  "at": "2026-12-28T17:30:00Z"
- },
- "game": "games/2026-12-28.json",
- "id": "2026-12-28-morning",
- "publishedAt": "2026-12-28T05:11:00Z",
- "updatedAt": "2026-12-28T11:16:00Z",
+ "id": "2026-12-28-evening",
+ "publishedAt": "2026-12-28T17:19:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
  "stories": [
   "cuba-us-warship-december-2026",
-  "italy-vote-away-from-home-2027",
-  "bangladesh-hasina-return-december-2026",
-  "serbia-presidential-election-2026",
-  "ukraine-christmas-truce-crimea-bridge",
-  "iran-wartime-budget-2027",
-  "cameroon-concert-crush-december-2026",
-  "parma-vote-away-from-home-2027"
- ]
+  "europe-gas-falls-bills-rise",
+  "italy-budget-2027-confidence",
+  "italy-eurofighters-ukraine-denial",
+  "us-chip-export-law-nvidia",
+  "iran-us-direct-talks-letter-december-2026",
+  "nigeria-christmas-crushes-december-2026"
+ ],
+ "next": {
+  "slot": "morning",
+  "at": "2026-12-29T05:00:00Z"
+ },
+ "game": "games/2026-12-28.json"
 }

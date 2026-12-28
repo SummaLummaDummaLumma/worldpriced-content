@@ -73,11 +73,12 @@
    ],
    "closesAt": "2026-12-28T00:00:00Z",
    "settledBy": "A statement by Bangladesh’s government, or the reports of two news agencies.",
-   "outcome": null,
+   "outcome": "No",
    "storyId": "bangladesh-hasina-return-december-2026",
    "headline": "Bangladesh shuts the gate on Sheikh Hasina, and she turns back",
    "topic": "politics",
-   "askedAt": "2026-12-27T05:00:00Z"
+   "askedAt": "2026-12-27T05:00:00Z",
+   "settledAt": "2026-12-28T17:19:00Z"
   },
   {
    "id": "brent-above-90-on-2026-12-28",
@@ -105,7 +106,7 @@
    "settledBy": "The communiqué of Italy’s Council of Ministers.",
    "outcome": null,
    "storyId": "italy-eurofighters-ukraine-denial",
-   "headline": "Rome decides on arms for Ukraine on Tuesday, and the League names its price",
+   "headline": "Rome decides on arms for Ukraine, and the League wants the stop written down",
    "topic": "politics",
    "askedAt": "2026-12-23T05:02:00Z"
   },
@@ -120,7 +121,7 @@
    "settledBy": "The Senate’s final vote.",
    "outcome": null,
    "storyId": "italy-budget-2027-confidence",
-   "headline": "Italy’s budget reaches its last stop: the Senate votes on Tuesday",
+   "headline": "Italy’s budget is one vote from law, and the Senate casts it on Tuesday",
    "topic": "politics",
    "askedAt": "2026-12-21T20:34:00Z"
   },
@@ -150,7 +151,7 @@
    "settledBy": "An announcement by the White House, or the record at congress.gov.",
    "outcome": null,
    "storyId": "us-chip-export-law-nvidia",
-   "headline": "Trump says he will sign the chip law, and China weighs a ban on rare earths",
+   "headline": "Trump refuses to sign the chip law, which takes effect without him",
    "topic": "trade",
    "askedAt": "2026-12-22T05:17:00Z"
   },
@@ -180,7 +181,7 @@
    "settledBy": "The roll call of the House or the Senate.",
    "outcome": null,
    "storyId": "cuba-us-warship-december-2026",
-   "headline": "America bombs the port of Havana and warns Cuba not to answer",
+   "headline": "Cuba breaks off relations with America after the strike on Havana",
    "topic": "global",
    "askedAt": "2026-12-26T11:19:00Z"
   },
@@ -230,6 +231,21 @@
    "askedAt": "2026-12-21T20:34:00Z"
   },
   {
+   "id": "us-iran-direct-talks-by-2027-01-31",
+   "question": "Will America and Iran both confirm direct talks with each other by 31 January 2027?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "closesAt": "2027-01-15T17:00:00Z",
+   "settledBy": "Statements by both governments.",
+   "outcome": null,
+   "storyId": "iran-us-direct-talks-letter-december-2026",
+   "headline": "America asks Iran for direct talks, and Iran wants the blockade lifted first",
+   "topic": "global",
+   "askedAt": "2026-12-28T17:19:00Z"
+  },
+  {
    "id": "meta-glasses-netherlands-by-2027-01-18",
    "question": "Will Meta have stopped selling its smart glasses in the Netherlands by 18 January 2027?",
    "options": [
@@ -255,7 +271,7 @@
    "settledBy": "The front month TTF price shown by Trading Economics.",
    "outcome": null,
    "storyId": "europe-gas-falls-bills-rise",
-   "headline": "Gas falls by a quarter in a month, and bills are still heading up",
+   "headline": "Gas turns up with the cold, after a year that cost Italian families €367 more",
    "topic": "energy",
    "askedAt": "2026-12-21T20:34:00Z"
   },
@@ -306,5 +322,5 @@
    "askedAt": "2026-12-22T11:37:00Z"
   }
  ],
- "updatedAt": "2026-12-28T11:16:00Z"
+ "updatedAt": "2026-12-28T17:19:00Z"
 }

@@ -17,55 +17,54 @@
   "lng": 4.14,
   "tz": "Europe/Amsterdam"
  },
- "headline": "Gas falls by a quarter in a month, and bills are still heading up",
- "dek": "Record American cargoes have pushed wholesale prices to their lowest in about three and a half months. What households pay follows late, and only in part.",
+ "headline": "Gas turns up with the cold, after a year that cost Italian families €367 more",
+ "dek": "After weeks of falling prices a megawatt hour costs just over €66 again. Europe’s stores are little more than half full, and in Emilia Romagna the year’s rise in the bills was the highest in Italy.",
  "certainty": {
-  "level": "clear",
-  "label": "Confirmed by market prices",
+  "level": "partly",
+  "label": "The prices are the market’s; what families paid is an estimate",
   "confirmedBy": [
-   "Trading Economics",
-   "Yeni Şafak",
-   "Sky TG24, citing IEEFA"
+   "ANSA",
+   "OilPrice, on Gas Infrastructure Europe",
+   "CGIA of Mestre"
   ],
   "disputedBy": [],
   "unknown": [
-   "How much of the autumn rise suppliers will pass on.",
-   "Whether a cold January will empty the stores."
+   "How cold January will be, and for how long.",
+   "How much of the autumn’s rise suppliers will still pass on.",
+   "What a family really paid: the CGIA works with averages."
   ],
-  "settledBy": "Household gas prices for the first half of 2027, which Eurostat will publish later in the year."
+  "settledBy": "The level of the stores at the end of March, and the household prices that Eurostat will publish in 2027."
  },
  "price": {
   "impact": {
    "kind": "average",
-   "value": 18.4,
+   "value": 30.6,
    "unit": "EUR per month",
-   "note": "IEEFA estimate for an average EU household using 10,000 kWh of gas a year: €1,324 in 2027 against €1,103, or €221 more.",
+   "note": "CGIA of Mestre, 10 December 2026: an average Italian family pays €367 more for electricity and gas in 2026 than in 2025.",
    "confidence": "medium",
-   "startsInMonths": 1,
+   "startsInMonths": 0,
    "durationMonths": 12
   },
-  "on": "on an average gas bill in 2027",
-  "how": "The think tank IEEFA assumes a household that uses 10,000 kWh a year and suppliers that pass on half of the rise in wholesale prices since the summer. That takes the average EU gas bill from €1,103 to €1,324, which is €221 a year or about €18 a month. It is an average, not your own bill."
+  "on": "on an Italian family’s electricity and gas in 2026, on average",
+  "how": "The CGIA of Mestre estimates that Italian families will spend €53.8bn on electricity and gas in 2026, €9.8bn more than in 2025. That is €367 for each family, or about €31 a month. It is an average and not your own bill: in Emilia Romagna it comes to €463, in Sardinia to €220."
  },
  "gist": [
   {
-   "t": "European gas fell to between €67 and €69 a megawatt hour on Monday, its lowest in about three and a half months.",
+   "t": "Gas in Europe cost just over €66 a megawatt hour on Monday afternoon, 3.8% more than at the last close, because colder days are forecast.",
    "src": [
-    1,
-    2
+    6
    ]
   },
   {
-   "t": "Record cargoes of liquefied gas, most of them American, are the reason.",
+   "t": "The stores were 54.8% full on 27 December, against 73% on average at this time of year.",
    "src": [
-    1,
-    2
+    7
    ]
   },
   {
-   "t": "Bills lag behind: the think tank IEEFA expects an average household to pay €221 more a year for gas in 2027.",
+   "t": "Italian families will have paid €9.8bn more for electricity and gas this year than last, estimates the CGIA of Mestre: €367 each on average, and €463 in Emilia Romagna.",
    "src": [
-    3
+    8
    ]
   }
  ],
@@ -74,24 +73,32 @@
    "type": "p",
    "s": [
     {
-     "t": "Wholesale gas in Europe nearly doubled between June and November, from €44.74 to €88.93 a megawatt hour.",
+     "t": "In the morning gas in Europe was still close to its lowest price since the middle of August.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "By the afternoon it had turned.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "A megawatt hour went for just over €66, 3.8% more than at the last close, because colder days are expected in parts of Europe.",
+     "src": [
+      6
+     ]
+    },
+    {
+     "t": "That is no shock: in November it cost €88.93.",
      "src": [
       3
      ]
     },
     {
-     "t": "Since then it has turned: €80.14 in early December, and between €67 and €69 on Monday.",
-     "src": [
-      3,
-      1,
-      2
-     ]
-    },
-    {
-     "t": "That is about a quarter less than a month ago, and still about 140% more than a year ago.",
-     "src": [
-      1
-     ]
+     "t": "But it shows how little it takes.",
+     "src": []
     }
    ]
   },
@@ -99,83 +106,111 @@
    "type": "p",
    "s": [
     {
-     "t": "Ships explain most of it.",
+     "t": "Behind the price stand the stores.",
      "src": []
     },
     {
-     "t": "Demand in Asia is weak, so Europe has become the better customer and exporters on the American Gulf Coast have redirected their cargoes.",
+     "t": "On 27 December they were 54.8% full in the EU, almost 20 points below the average of the past five years, and in Germany 45.4%.",
+     "src": [
+      7
+     ]
+    },
+    {
+     "t": "A week before it had been just under 56%.",
      "src": [
       1,
       2
      ]
     },
     {
-     "t": "Shipments from the Persian Gulf are recovering as well, though attacks on vessels in the Strait of Hormuz still threaten them.",
+     "t": "Record cargoes of liquefied gas from America and a mild December have kept them from emptying faster.",
      "src": [
-      1
+      7
      ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
+    },
     {
-     "t": "The cushion is thin.",
+     "t": "Now the mild part may be over.",
      "src": []
     },
     {
-     "t": "European stores were less than 56% full on 20 December, well below normal for the season.",
+     "t": "By the end of March less than 15bn cubic metres could be left, say the analysts of Timera Energy, which is little cover against a cold end of winter.",
      "src": [
-      1,
-      2
+      7
      ]
     },
     {
-     "t": "Analysts warn that Europe could leave winter with depleted stocks and have to buy heavily in spring, which would push prices up again.",
+     "t": "On Friday the EU’s ban on Russian liquefied gas begins as well.",
      "src": [
-      1,
-      2
+      9
      ]
     }
    ]
   },
   {
    "type": "h2",
-   "text": "Why your bill does not follow"
+   "text": "What the year has cost"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "Gas itself is only part of a gas bill.",
+     "t": "Italian families will have spent €53.8bn on electricity and gas in 2026, against €44bn the year before, estimates the research office of the CGIA, an association of craftsmen and small firms in Mestre.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "That is 22.2% more, or €367 for each family on average.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "In Emilia Romagna it comes to €463, the most of any region, and in Sardinia to €220, the least.",
+     "src": [
+      8,
+      12
+     ]
+    },
+    {
+     "t": "The price is the same for everybody; the winter is not.",
      "src": []
-    },
-    {
-     "t": "Between 2022 and 2025 wholesale prices fell by 71%, yet what consumers paid rose by 24%, almost all of it because of taxes, levies and network charges, according to IEEFA.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "If suppliers pass on half of the rise since the summer, the average household’s yearly bill goes from €1,103 to €1,324.",
-     "src": [
-      3
-     ]
     }
    ]
   },
   {
+   "type": "h2",
+   "text": "What comes next"
+  },
+  {
    "type": "p",
    "s": [
     {
-     "t": "Italy’s regulator wants to soften that for the 2.3m customers it classes as vulnerable, by cutting what suppliers may charge for commercial costs from about €52 to €39 a year from April.",
+     "t": "A colder week does not reach the bill at once.",
+     "src": []
+    },
+    {
+     "t": "Whoever has a contract tied to the market pays for it within weeks, and whoever has a fixed price only when it runs out.",
+     "src": []
+    },
+    {
+     "t": "The think tank IEEFA expects gas to cost an average household in the EU €221 more in 2027.",
      "src": [
       3
      ]
     },
     {
-     "t": "That saves €13, or about 6% of the rise.",
+     "t": "In Italy something pulls the other way: from 1 January the state puts €1.06bn into lower charges on gas bills.",
+     "src": [
+      10
+     ]
+    },
+    {
+     "t": "Spread evenly that would be about 1.6 cents a cubic metre.",
+     "src": []
+    },
+    {
+     "t": "The bill for this winter will arrive in spring, when Europe has to buy the gas for the next one.",
      "src": []
     }
    ]
@@ -184,78 +219,92 @@
  "facts": [
   {
    "id": "ttf",
-   "text": "European gas trades at about {v} a megawatt hour",
-   "v": "€68",
+   "text": "European gas cost {v} a megawatt hour on the afternoon of 28 December 2026",
    "src": [
-    1,
-    2
-   ]
+    6
+   ],
+   "v": "just over €66"
   },
   {
    "id": "storage",
-   "text": "European gas stores are {v} full",
-   "v": "just under 56%",
+   "text": "European gas stores were {v} full on 27 December 2026, against 73% on average at that time of year",
    "src": [
-    1,
-    2
-   ]
+    7
+   ],
+   "v": "54.8%"
+  },
+  {
+   "id": "cgia",
+   "text": "Italian families paid {v} more on average for electricity and gas in 2026 than in 2025, estimates the CGIA of Mestre",
+   "src": [
+    8
+   ],
+   "v": "€367"
+  },
+  {
+   "id": "emilia",
+   "text": "In Emilia Romagna electricity and gas cost a family {v} more in 2026 than in 2025, the highest rise of any region, estimates the CGIA of Mestre",
+   "src": [
+    8,
+    12
+   ],
+   "v": "€463"
   },
   {
    "id": "bill",
-   "text": "An average gas bill could rise by {v} in 2027",
-   "v": "€221",
+   "text": "An average gas bill in the EU could rise by {v} in 2027, says the think tank IEEFA",
    "src": [
     3
-   ]
+   ],
+   "v": "€221"
   }
  ],
  "ladder": {
   "world": {
-   "text": "American exporters are sending record cargoes to Europe because Asia is buying less.",
+   "text": "American exporters are sending record cargoes of liquefied gas to Europe.",
    "src": [
-    1,
-    2
+    7
    ]
   },
   "europe": {
-   "text": "Gas costs a quarter less than a month ago and about 140% more than a year ago.",
+   "text": "The stores are 54.8% full, almost 20 points below the average of the past five years.",
    "src": [
-    1
+    7
    ]
   },
   "country": {
-   "text": "The regulator plans to take €13 a year off the gas bills of 2.3m vulnerable customers from April.",
+   "text": "Families pay €9.8bn more for electricity and gas than in 2025, estimates the CGIA of Mestre.",
    "src": [
-    3
+    8
    ]
   },
   "city": null,
   "home": {
-   "text": "An average household could pay €221 more for gas in 2027, says IEEFA.",
+   "text": "That is €367 for an average Italian family, and €463 in Emilia Romagna.",
    "src": [
-    3
+    8
    ]
   }
  },
- "rippleStart": "2026-12-01",
+ "rippleStart": "2026-12-28",
  "ripple": [
   {
-   "text": "Record American cargoes reach Europe",
+   "text": "Colder days are forecast for parts of Europe",
    "lagMonths": 0,
    "confidence": "high"
   },
   {
-   "text": "Wholesale gas falls by about a quarter",
+   "text": "Wholesale gas rises to just over €66",
    "lagMonths": 0,
    "confidence": "high"
   },
   {
-   "text": "Contracts tied to the market index follow",
+   "text": "Contracts tied to the market follow",
    "lagMonths": 1,
    "confidence": "medium"
   },
   {
-   "text": "Italy’s cut for vulnerable customers starts",
+   "text": "Europe has to fill almost empty stores again",
    "lagMonths": 4,
    "confidence": "medium"
   }
@@ -268,17 +317,28 @@
    "date": null,
    "dateLabel": "No date",
    "src": [
-    1
+    1,
+    7
+   ]
+  },
+  {
+   "name": "European Union",
+   "role": "",
+   "wants": "No more Russian liquefied gas",
+   "date": "2027-01-01",
+   "dateLabel": "Friday",
+   "src": [
+    9
    ]
   },
   {
    "name": "ARERA",
    "role": "Italy’s energy regulator",
-   "wants": "Lower commercial charges for vulnerable customers",
-   "date": null,
-   "dateLabel": "April",
+   "wants": "Has to turn €1.06bn into lower charges on gas bills",
+   "date": "2027-01-01",
+   "dateLabel": "January",
    "src": [
-    3
+    10
    ]
   }
  ],
@@ -289,46 +349,39 @@
    "text": "An imported shock is not the fault of the family that pays for it.",
    "points": [
     "A cap protects households at once, while wholesale prices take months to reach a bill.",
-    "Between 2022 and 2025 bills kept rising even as gas fell by 71%, so waiting for the market is no plan."
+    "An Italian family paid €367 more for energy in 2026, estimates the CGIA of Mestre, and could not have avoided most of it."
    ]
   },
   "b": {
    "title": "No, let prices work",
    "text": "Borrowed money moves the bill to next year; it does not remove it.",
    "points": [
-    "Gas has already fallen by about a quarter in a month without a cap.",
-    "IEEFA reckons a household would need to use about 17% less gas to avoid the increase, and a cap removes the reason to try."
+    "Wholesale gas cost a quarter less at the end of December 2026 than in November, without a cap.",
+    "A cap also helps those who could pay, and it removes a reason to use less."
    ]
   }
  },
  "outlets": [
   {
-   "outlet": "Yeni Şafak",
-   "title": "European gas prices plunge over 7% as record LNG supplies arrive",
-   "url": "https://en.yenisafak.com/economy/european-gas-prices-plunge-over-7-as-record-lng-supplies-arrive-3726978",
-   "date": "2026-12-21"
+   "outlet": "ANSA",
+   "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
+   "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
+   "date": "2026-12-28"
   },
   {
-   "outlet": "Sky TG24",
-   "title": "Bollette gas 2027, nuovi aumenti in arrivo: Arera prepara tagli per clienti vulnerabili",
-   "url": "https://tg24.sky.it/economia/2026/12/18/bollette-gas-2027-aumenti-arera-taglio-vulnerabili",
-   "date": "2026-12-18"
+   "outlet": "OilPrice",
+   "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+   "date": "2026-12-28"
   },
   {
-   "outlet": "Oil and Gas Journal",
-   "title": "Qatar LNG recovery, strong European imports improve gas supply outlook",
-   "url": "https://www.ogj.com/general-interest/economics-markets/news/55425289/qatar-lng-recovery-strong-european-imports-improve-gas-supply-outlook",
-   "date": "2026-12-15"
+   "outlet": "CGIA Mestre",
+   "title": "Bollette, il conto di fine anno: 10 miliardi in più per le famiglie",
+   "url": "https://www.cgiamestre.com/bollette-il-conto-di-fine-anno-10-miliardi-in-piu-per-le-famiglie/",
+   "date": "2026-12-10"
   }
  ],
  "roots": [
-  {
-   "date": "2026-03-02",
-   "text": "Qatar stops producing liquefied gas after attacks on Ras Laffan",
-   "src": [
-    4
-   ]
-  },
   {
    "date": "2026-11",
    "text": "Wholesale gas reaches €88.93 a megawatt hour",
@@ -337,18 +390,25 @@
    ]
   },
   {
-   "date": "2026-12-17",
-   "text": "Qatar plans a second cargo for Italy’s Edison in January",
-   "src": [
-    4
-   ]
-  },
-  {
    "date": "2026-12-21",
-   "text": "Prices touch a low of about three and a half months",
+   "text": "Prices fall to their lowest in about three and a half months",
    "src": [
     1,
     2
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "The stores of the EU are 54.8% full",
+   "src": [
+    7
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Colder forecasts push the price up by 3.8% to just over €66",
+   "src": [
+    6
    ]
   }
  ],
@@ -384,68 +444,66 @@
  },
  "asks": [
   {
-   "q": "Should I fix my gas price now?",
+   "q": "Could Europe run out of gas this winter?",
    "a": [
     {
-     "t": "Nobody knows where the price goes next, and we don’t give personal advice.",
+     "t": "Nobody whom we have read expects that.",
      "src": []
     },
     {
-     "t": "What we can say: the market has fallen by about a quarter in a month, and stores are emptier than usual for December.",
+     "t": "The worry is the end of March: less than 15bn cubic metres could be left then, say the analysts of Timera Energy, and all of it has to be bought back for the next winter.",
      "src": [
-      1
+      7
      ]
+    }
+   ]
+  },
+  {
+   "q": "Why is Emilia Romagna at the top?",
+   "a": [
+    {
+     "t": "The CGIA’s summary does not explain it.",
+     "src": [
+      8
+     ]
+    },
+    {
+     "t": "Our reading: long cold winters and homes that heat with gas make the same price weigh more.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "q": "Should I fix my gas price now?",
+   "a": [
+    {
+     "t": "Nobody knows where the price goes next, and we give no personal advice.",
+     "src": []
     },
     {
      "t": "The regulator’s site shows every offer side by side.",
      "src": []
     }
    ]
-  },
-  {
-   "q": "Is Qatar selling to Italy again?",
-   "a": [
-    {
-     "t": "Slowly.",
-     "src": []
-    },
-    {
-     "t": "Edison expected one cargo in December and another in early January, its first since March, and about two thirds of its contract in 2027.",
-     "src": [
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "q": "Why do bills rise when gas falls?",
-   "a": [
-    {
-     "t": "Because most of the recent increase came from taxes, levies and network charges, not from gas.",
-     "src": [
-      3
-     ]
-    }
-   ]
   }
  ],
  "simple": [
   {
-   "t": "Big ships have brought a lot of gas to Europe, so gas got cheaper in the last month.",
+   "t": "It is getting colder, so people need more gas, and gas costs a little more today.",
    "src": [
-    1
+    6
    ]
   },
   {
-   "t": "It still costs more than twice as much as a year ago.",
+   "t": "Europe’s gas stores are only a bit more than half full.",
    "src": [
-    1
+    7
    ]
   },
   {
-   "t": "Bills change slowly, so homes won’t feel it straight away.",
+   "t": "In Italy a family has paid €367 more for light and heating this year than last year.",
    "src": [
-    3
+    8
    ]
   }
  ],
@@ -474,16 +532,20 @@
   ],
   "longread": "2026-12-21-energy-crisis-rate-hike"
  },
- "question": "If gas gets cheaper and bills do not, is the problem the market, or everything governments have added to the bill?",
+ "question": "Who should pay to fill Europe’s gas stores again in spring: whoever burns the gas, or everybody through their taxes?",
  "keywords": [
   "gas prices",
   "ttf",
-  "lng",
-  "gas",
-  "storage",
+  "gas storage",
   "energy bills",
-  "qatar",
-  "edison"
+  "cgia",
+  "bollette",
+  "stoccaggi",
+  "prezzo del gas",
+  "lng",
+  "emilia romagna",
+  "cold",
+  "gas"
  ],
  "sources": [
   {
@@ -511,38 +573,83 @@
    "official": false
   },
   {
-   "n": 4,
-   "outlet": "ChemAnalyst",
-   "title": "QatarEnergy Resumes LNG Supplies to Italy as Deliveries Recover",
-   "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/qatarenergy-resumes-lng-supplies-to-italy-as-deliveries-45989",
-   "date": "2026-12-17",
-   "official": false
-  },
-  {
    "n": 5,
    "outlet": "Argus Media",
    "title": "A year on: The TTF returns from the stratosphere",
    "url": "https://www.argusmedia.com/en/news-and-insights/market-opinion-and-analysis-blog/a-year-on-the-ttf-returns-from-the-stratosphere",
    "date": "2023-08-28",
    "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "ANSA",
+   "title": "Prezzo del gas oltre 66 euro con temperature più fredde nei prossimi giorni",
+   "url": "https://ansa.it/sito/notizie/economia/2026/12/28/prezzo-del-gas-oltre-66-euro-con-temperature-piu-fredde-nei_0b43ab61-fdf7-4a04-915d-dff9c2ffec87.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "OilPrice",
+   "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 8,
+   "outlet": "CGIA Mestre",
+   "title": "Bollette, il conto di fine anno: 10 miliardi in più per le famiglie",
+   "url": "https://www.cgiamestre.com/bollette-il-conto-di-fine-anno-10-miliardi-in-piu-per-le-famiglie/",
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "n": 9,
+   "outlet": "EU External Action Service",
+   "title": "Russian gas imports: Council gives final greenlight to a stepwise ban",
+   "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en?s=232",
+   "date": "2026-01-26",
+   "official": true
+  },
+  {
+   "n": 10,
+   "outlet": "Affaritaliani",
+   "title": "Decreto Bollette, la Camera dà il via libera: oltre un miliardo per il gas, ecco che cosa cambia dal 2027",
+   "url": "https://www.affaritaliani.it/politica/decreto-bollette-la-camera-da-il-via-libera-oltre-un-miliardo-per-il-gas-ecco-che-cosa-cambia-dal-2027.html",
+   "date": "2026-12-23",
+   "official": false
+  },
+  {
+   "n": 11,
+   "outlet": "Corriere Nazionale, with DIRE",
+   "title": "Manovra, Governo pone la fiducia su Maxiemendamento da 890 commi",
+   "url": "https://www.corrierenazionale.it/2026/12/21/manovra-governo-pone-la-fiducia-su-maxiemendamento-da-890-commi",
+   "date": "2026-12-21",
+   "official": false
+  },
+  {
+   "n": 12,
+   "outlet": "Politica7, on the CGIA’s study",
+   "title": "Le cinque top-news di lunedì 28 dicembre",
+   "url": "https://politica7.it/le-cinque-top-news-di-lunedi-28-dicembre",
+   "date": "2026-12-28",
+   "official": false
   }
  ],
- "v": 2,
- "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
- "publishedAt": "2026-12-21T20:34:00Z",
- "updatedAt": "2026-12-21T20:34:00Z",
- "readMinutes": 1,
  "scale": [
   {
-   "t": "Today’s price is about a fifth of the peak of €319 in August 2022.",
+   "t": "The price of today is about a fifth of the peak of €319 in August 2022.",
    "src": [
-    5
+    5,
+    6
    ]
   },
   {
-   "t": "It is also well over twice what it was a year ago.",
+   "t": "The rise of a year, €9.8bn, is more than a third of the state’s whole budget law for 2027, about €26bn.",
    "src": [
-    1
+    8,
+    11
    ]
   }
  ],
@@ -550,24 +657,36 @@
   "gains": [
    {
     "who": "American exporters",
-    "how": "Europe pays more than Asia, so record cargoes come here.",
+    "how": "Their record cargoes find a buyer that has to fill its stores.",
     "src": [
-     1
+     7
     ]
    }
   ],
   "pays": [
    {
-    "who": "European households",
-    "how": "The average gas bill could rise by €221 in 2027, says IEEFA.",
+    "who": "Italian families",
+    "how": "€9.8bn more for electricity and gas in 2026 than in 2025, by the CGIA’s estimate.",
     "src": [
-     3
+     8
+    ]
+   },
+   {
+    "who": "Whoever fills the stores in spring",
+    "how": "Has to buy more than usual, at the price of that moment.",
+    "src": [
+     7
     ]
    }
   ]
  },
- "path": "stories/europe-gas-falls-bills-rise.json",
  "follow": {
   "topic": "energy-bills"
- }
+ },
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-21T20:34:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
+ "readMinutes": 2,
+ "path": "stories/europe-gas-falls-bills-rise.json"
 }

@@ -1,0 +1,571 @@
+{
+ "id": "iran-us-direct-talks-letter-december-2026",
+ "kicker": "Iran",
+ "topic": "global",
+ "altitude": "world",
+ "countries": [
+  "IR",
+  "US"
+ ],
+ "place": {
+  "name": "Tehran",
+  "country": "IR",
+  "lat": 35.69,
+  "lng": 51.39,
+  "tz": "Asia/Tehran"
+ },
+ "headline": "America asks Iran for direct talks, and Iran wants the blockade lifted first",
+ "dek": "A letter of 5 December, signed by the vice president and the treasury secretary, has become public. It wants no more intermediaries. Tehran calls it pressure and names its conditions.",
+ "room": "iran-hormuz-energy",
+ "certainty": {
+  "level": "partly",
+  "label": "The letter is public; a formal answer is not known",
+  "confirmedBy": [
+   "The National",
+   "Türkiye Today",
+   "Amwaj.media"
+  ],
+  "disputedBy": [
+   {
+    "who": "Esmaeil Baghaei, spokesman of Iran’s foreign ministry",
+    "says": "It is not a letter but a message, and its publication is psychological warfare."
+   }
+  ],
+  "unknown": [
+   "Whether Iran has answered: a senior source told Amwaj that it has not yet, and the news agency Fars says that the letter was ignored.",
+   "All seven of Iran’s conditions: the reports name four.",
+   "What Donald Trump will do in the new year."
+  ],
+  "settledBy": "A meeting that both governments confirm, or Mr Trump’s decision in the new year."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "A letter does not move a price that we could calculate for your household. What depends on it does: as long as the Strait of Hormuz is far from normal, oil and gas stay dear in Europe."
+ },
+ "gist": [
+  {
+   "t": "JD Vance and Scott Bessent wrote to Iran on 5 December that America will no longer speak through mediators and wants direct contact “within days”.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Iran’s foreign ministry said on Monday that sanctions, the naval blockade and the war on all fronts have to end first.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Donald Trump says that he will decide on his next steps in the new year.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "“The United States will no longer communicate through mediators,” says the letter.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "“There needs to be direct contact within days if the two sides hope to avoid escalation.”",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "JD Vance, the vice president, and Scott Bessent, the treasury secretary, signed it on 5 December in the name of the government, and it reached Iran about five days later.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Three weeks have passed, and no such talks are known.",
+     "src": []
+    },
+    {
+     "t": "The letter became public on Sunday, and on Monday Tehran spoke.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The offer is “not diplomacy”, says Esmaeil Baghaei, the spokesman of the foreign ministry.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "He names what has to come first: an end to the sanctions, to the naval blockade and to the war on all fronts.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Iran’s state television speaks of seven conditions, among them the release of Iranian money that is frozen abroad.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Once they are met talks would begin, it says, and the Strait of Hormuz would open again.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "A senior source told Amwaj, a site that covers the region, that Iran has not answered yet.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Another official told Reuters the same.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Fars, a news agency close to the Revolutionary Guards, writes that the letter came with a number to call, and that Iran ignored it.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who goes first"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The letter rules out “immediate, upfront relief on the sanctions or blockade”, writes Amwaj.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "So Washington offers talks in order to end the pressure, and Tehran wants the pressure to end before there are talks.",
+     "src": []
+    },
+    {
+     "t": "America blockaded Iran’s ports in April, lifted the blockade in June after a first deal, and brought it back in July when the deal fell apart.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Iran’s exports of crude oil have fallen to almost nothing, by the count of the data firm Kpler.",
+     "src": [
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Who speaks for Iran"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The letter took four roads to Tehran.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Two led to the foreign ministry, one to Mohammad Bagher Qalibaf, the speaker of parliament, and one to the Revolutionary Guards.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Mr Qalibaf led Iran’s side in April, when he met Mr Vance in Islamabad, and officially he still does.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Whoever sends one letter to four desks wants to know which of them answers.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Mr Trump will decide on his next steps in the new year, and does not seem to be in a hurry to go back to war.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "“Any new villainy at any level” would meet a “more crushing response than before”, says Mr Baghaei.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Yet each side describes the talks that it would accept.",
+     "src": []
+    },
+    {
+     "t": "What is missing is somebody who takes the first step without being able to call it a victory.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "letter",
+   "text": "In a letter dated {v} America asked Iran for direct talks, without mediators",
+   "src": [
+    1,
+    2
+   ],
+   "v": "5 December 2026"
+  },
+  {
+   "id": "conditions",
+   "text": "Iran’s state television names {v} for talks with America and for the reopening of the Strait of Hormuz",
+   "src": [
+    2
+   ],
+   "v": "seven conditions"
+  },
+  {
+   "id": "blockade",
+   "text": "America brought back its naval blockade of Iran’s ports in {v}, after a first deal had fallen apart",
+   "src": [
+    2
+   ],
+   "v": "July 2026"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Whether the Strait of Hormuz opens again depends on who takes the first step.",
+   "src": [
+    2
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "wants": "Direct talks, and no relief in advance",
+   "date": null,
+   "dateLabel": "In the new year",
+   "src": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Mohammad Bagher Qalibaf",
+   "role": "Speaker of Iran’s parliament, who officially leads the talks",
+   "wants": "Received the letter on a channel of his own",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    3
+   ]
+  },
+  {
+   "name": "Iran’s foreign ministry",
+   "role": "",
+   "wants": "An end to sanctions, blockade and war before any talks",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Iran talk to America before the naval blockade ends?",
+  "a": {
+   "title": "Yes, talk now",
+   "text": "A blockade ends at a table, and nobody has to give anything away by sitting down.",
+   "points": [
+    "Mediators have carried messages for months, and the deal of June 2026 lasted only until July.",
+    "Iran’s exports of crude oil have fallen to almost nothing, so every week of waiting costs it more than it costs America."
+   ]
+  },
+  "b": {
+   "title": "No, lift it first",
+   "text": "Whoever negotiates under a blockade negotiates under a threat.",
+   "points": [
+    "America lifted the blockade in June 2026 and brought it back in July, so a promise alone is worth little.",
+    "The letter of 5 December rules out any relief in advance."
+   ]
+  }
+ },
+ "lastTime": {
+  "when": "June 2026",
+  "title": "The deal that did not last the summer",
+  "text": [
+   {
+    "t": "America lifted its blockade of Iran’s ports after a first deal.",
+    "src": [
+     2
+    ]
+   },
+   {
+    "t": "The two sides had met in Islamabad in April.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "The deal fell apart, and in July the blockade came back.",
+    "src": [
+     2
+    ]
+   }
+  ]
+ },
+ "roots": [
+  {
+   "date": "2026-04",
+   "text": "America blockades Iran’s ports; Mr Vance and Mr Qalibaf meet in Islamabad",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-06",
+   "text": "The blockade is lifted after a first deal",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-07",
+   "text": "The deal falls apart, and the blockade comes back",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Mr Vance and Mr Bessent sign the letter",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Iran’s foreign ministry names what has to come first",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "q": "Has Iran said no?",
+   "a": [
+    {
+     "t": "Not formally, as far as is known.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Its foreign ministry names conditions that the letter has already ruled out.",
+     "src": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why does it matter for Europe?",
+   "a": [
+    {
+     "t": "Because Iran ties the reopening of the Strait of Hormuz to its conditions.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Before the war about a fifth of the world’s oil went through it.",
+     "src": [
+      6
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "America wants to speak with Iran directly, and not through other countries any more.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Iran says that American ships must first stop blocking its harbours.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Each waits for the other to begin.",
+   "src": []
+  }
+ ],
+ "scale": [
+  {
+   "t": "The letter asked for contact within days, and 23 have gone by since its date.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "money": null,
+ "question": "When each side wants the other to go first, who should?",
+ "call": {
+  "id": "us-iran-direct-talks-by-2027-01-31",
+  "question": "Will America and Iran both confirm direct talks with each other by 31 January 2027?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2027-01-15T17:00:00Z",
+  "settledBy": "Statements by both governments.",
+  "outcome": null
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "iran-modern-history",
+    "why": "Why a letter from Washington is read in Tehran with two centuries of foreign pressure in mind."
+   }
+  ],
+  "longread": null
+ },
+ "follow": {
+  "topic": "iran-hormuz"
+ },
+ "outlets": [
+  {
+   "outlet": "The National",
+   "title": "Trump’s secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
+   "url": "https://thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war",
+   "date": "2026-12-28"
+  },
+  {
+   "outlet": "Türkiye Today",
+   "title": "Iran rules out US talks unless sanctions, naval blockade lifted",
+   "url": "https://www.turkiyetoday.com/region/iran-rules-out-us-talks-unless-sanctions-naval-blockade-lifted-3235425",
+   "date": "2026-12-28"
+  },
+  {
+   "outlet": "Amwaj.media",
+   "title": "Inside story: Tehran yet to answer US letter seeking direct talks",
+   "url": "https://amwaj.media/en/article/inside-story-tehran-yet-to-answer-us-letter-seeking-direct-talks",
+   "date": "2026-12-28"
+  }
+ ],
+ "keywords": [
+  "baghaei",
+  "iran talks",
+  "vance letter",
+  "direct talks",
+  "qalibaf",
+  "bessent",
+  "naval blockade",
+  "strait of hormuz",
+  "hormuz",
+  "tehran",
+  "iran"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "The National",
+   "title": "Trump’s secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
+   "url": "https://thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Türkiye Today",
+   "title": "Iran rules out US talks unless sanctions, naval blockade lifted",
+   "url": "https://www.turkiyetoday.com/region/iran-rules-out-us-talks-unless-sanctions-naval-blockade-lifted-3235425",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Amwaj.media",
+   "title": "Inside story: Tehran yet to answer US letter seeking direct talks",
+   "url": "https://amwaj.media/en/article/inside-story-tehran-yet-to-answer-us-letter-seeking-direct-talks",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Free Press Kashmir, on Reuters and Axios",
+   "title": "US urges Iran to hold direct talks within days to avert escalation",
+   "url": "https://freepresskashmir.news/2026/12/28/us-urges-iran-to-hold-direct-talks-within-days-to-avert-escalation/",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "Rudaw, on data from Kpler",
+   "title": "Iran says oil tankers hit mines near Hormuz as crude exports approach zero",
+   "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 6,
+   "outlet": "Wikipedia",
+   "title": "2026 Iran war fuel crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis",
+   "date": "2026-12-28",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-28T17:19:00Z",
+ "updatedAt": "2026-12-28T17:19:00Z",
+ "readMinutes": 2,
+ "path": "stories/iran-us-direct-talks-letter-december-2026.json"
+}
