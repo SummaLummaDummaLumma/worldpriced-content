@@ -1,0 +1,408 @@
+{
+ "id": "parma-vote-away-from-home-2027",
+ "kicker": "Parma",
+ "altitude": "city",
+ "city": "Parma",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": null,
+ "follow": {
+  "topic": null,
+  "place": "Parma",
+  "country": "IT"
+ },
+ "place": {
+  "name": "DUC, Parma",
+  "country": "IT",
+  "lat": 44.807,
+  "lng": 10.339,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Students from other regions have until Thursday to sign up to vote in Parma",
+ "dek": "Almost a third of the university’s new students come from other parts of Italy. The Comune takes applications online or at the DUC, and whoever signs up votes for Parma’s candidates for parliament, not for those of home.",
+ "certainty": {
+  "level": "clear",
+  "label": "The Comune’s own page says who can apply, where and until when",
+  "confirmedBy": [
+   "Comune di Parma",
+   "University of Parma"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "How many people in Parma have applied so far: we found no figure.",
+   "Whether the DUC keeps its usual hours on New Year’s Eve: the page does not say."
+  ],
+  "settledBy": "The first list of applications, which every Comune sends to Rome by 31 January."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "The Comune’s page names no fee. What signing up can save is the fare home on the day of the vote."
+ },
+ "gist": [
+  {
+   "t": "People who study or work in Parma and are registered in another region can ask the Comune until 31 December to vote here in 2027.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They can do it online, or in person at the DUC in Largo Torello de’ Strada.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "In 2024/25 31.8% of the first year students at the University of Parma came from other regions of Italy, against 34.9% a year before.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Every autumn thousands of people move to Parma without appearing on its electoral rolls.",
+     "src": []
+    },
+    {
+     "t": "In 2024/25 the university counted 7,655 first year students, and 31.8% of them came from other regions of Italy.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "A year earlier it was 34.9% of 7,055.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "In both years that makes more than 2,400 people.",
+     "src": []
+    },
+    {
+     "t": "Not all of them have the right to vote in Italy, and the count does not say how many do.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Those who do have until Thursday to ask for a vote here.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The condition is that they stay in Parma for at least nine months, for study or work.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "For treatment, or to look after a relative, three months are enough, and the deadline is 45 days before the vote.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where, when and with what"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The Comune has an online service for it.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "In person the place is the DUC, in Largo Torello de’ Strada 11/a, one floor down.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It is open on Monday and Thursday from 8:15 to 17:30, and on Tuesday, Wednesday, Friday and Saturday from 8:15 to 13:30.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The page says nothing about New Year’s Eve, so it is wise to call first, on 0521 40521.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Bring an identity document and a proof of why you are in Parma, or a declaration of your own.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Two things are worth knowing before you sign.",
+     "src": []
+    },
+    {
+     "t": "The vote moves with you: you choose among Parma’s candidates, and no longer among those of home.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "And if Italy elects its parliament and its mayors on one day, you could not vote for the mayor at home.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The place on the list lasts a year, and has to be asked for again.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "share",
+   "text": "In 2024/25 {v} of the first year students at the University of Parma came from other regions of Italy, against 34.9% a year before",
+   "src": [
+    2
+   ],
+   "v": "31.8%"
+  },
+  {
+   "id": "deadline",
+   "text": "Whoever studies or works in Parma and is registered in another region can ask to vote there until {v}",
+   "src": [
+    1
+   ],
+   "v": "31 December 2026"
+  },
+  {
+   "id": "students",
+   "text": "The University of Parma counted {v} first year students in 2024/25, against 7,055 a year before",
+   "src": [
+    2
+   ],
+   "v": "7,655"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": null,
+  "country": {
+   "text": "The right to vote away from home has been permanent throughout Italy since October.",
+   "src": [
+    3
+   ]
+  },
+  "city": {
+   "text": "In Parma you sign up online or at the DUC.",
+   "src": [
+    1
+   ]
+  },
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "People from other regions who live in Parma",
+   "role": "Students, workers, patients and those who look after them",
+   "wants": "Have to choose where their vote counts for a year",
+   "date": "2026-12-31",
+   "dateLabel": "Thursday",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Comune di Parma",
+   "role": "Keeps the list",
+   "wants": "Sends Rome a first count of the applications",
+   "date": "2027-01-31",
+   "dateLabel": "By 31 January",
+   "src": [
+    3
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "ANSA",
+   "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l’election day",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Il Politico Web",
+   "title": "Voto fuorisede 2027: domanda entro il 31 dicembre, come fare",
+   "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/",
+   "date": "2026-12-19"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2026-10-09",
+   "text": "A law makes the right to vote away from home permanent",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "text": "The Comune brings its page with the instructions up to date",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": null,
+ "asks": [
+  {
+   "q": "Can I vote for Parma’s mayor as well?",
+   "a": [
+    {
+     "t": "No.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "The right does not exist for local elections.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "I already live in Emilia Romagna. Does it apply to me?",
+   "a": [
+    {
+     "t": "No: you have to be registered in a different region from the one in which you live now.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Many people study in Parma and are registered somewhere else.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Now they can vote in Parma, if they ask for it by Thursday.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "They can ask on the internet, or go to the office with an identity card.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "question": "After how many months in a city should it be yours to vote in?",
+ "scale": [
+  {
+   "t": "In a lecture hall with 100 first year students about 32 come from another region of Italy.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "A year earlier it was 35.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "Sign up with the Comune di Parma",
+   "detail": "The online service, the form and the opening hours",
+   "url": "https://www.comune.parma.it/it/servizi/anagrafe-stato-civile-ed-elettorale/iscrizione-elenco-elettori-fuori-sede"
+  },
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "fuorisede parma",
+  "elettori fuori sede",
+  "voto fuori sede",
+  "comune di parma",
+  "duc",
+  "università di parma",
+  "studenti",
+  "elezioni 2027",
+  "parma"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Comune di Parma",
+   "title": "Iscrizione elenco elettori fuori sede",
+   "url": "https://www.comune.parma.it/it/servizi/anagrafe-stato-civile-ed-elettorale/iscrizione-elenco-elettori-fuori-sede",
+   "date": "2026-12-22",
+   "official": true
+  },
+  {
+   "n": 2,
+   "outlet": "University of Parma",
+   "title": "Iscrizioni ai corsi di studio, dati a.a. 2024/25",
+   "url": "https://smv.unipr.it/sites/smv/files/2024-12/DEFSlide%20iscritti%202024-25.pdf",
+   "date": "2024-12-16",
+   "official": true
+  },
+  {
+   "n": 3,
+   "outlet": "Il Politico Web",
+   "title": "Voto fuorisede 2027: domanda entro il 31 dicembre, come fare",
+   "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "ANSA",
+   "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l’election day",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
+   "date": "2026-12-27",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "readMinutes": 1,
+ "path": "stories/parma-vote-away-from-home-2027.json"
+}

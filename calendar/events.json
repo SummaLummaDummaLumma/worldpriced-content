@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "note": "Dates that can move prices and bills. Times are Rome time; null means no fixed time.",
  "events": [
   {
@@ -55,7 +55,9 @@
    "whatToWatch": "The turnout. Aleksandar Vučić’s party asks its voters to stay at home, and almost 69% came in October. Polling stations close at 20:00.",
    "walletLink": null,
    "callIt": null,
-   "outcome": null,
+   "outcome": {
+    "text": "Radomir Saičić won in the first round with about 85% of the votes. About 33% of the voters came."
+   },
    "sources": [
     {
      "title": "The New Union Post: All you need to know about Serbia’s (almost decided) presidential election",
@@ -131,6 +133,29 @@
     {
      "title": "InvestireOggi: la manovra 2027 allarga il secondo scaglione a 55.000 euro",
      "url": "https://www.investireoggi.it/taglio-irpef-la-manovra-2027-allarga-il-secondo-scaglione-a-55000-euro/"
+    }
+   ]
+  },
+  {
+   "id": "it-vote-away-deadline-2026-12-31",
+   "date": "2026-12-31",
+   "time": null,
+   "tz": "Europe/Rome",
+   "kind": "election",
+   "title": "Last day to sign up to vote away from home in Italy",
+   "place": "Rome",
+   "whatToWatch": "Whoever studies or works in another region has to ask the Comune where they live now. The list holds for a year, and Italy elects a new parliament in 2027.",
+   "walletLink": null,
+   "callIt": null,
+   "outcome": null,
+   "sources": [
+    {
+     "title": "Il Politico Web: Voto fuorisede 2027, domanda entro il 31 dicembre, come fare",
+     "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/"
+    },
+    {
+     "title": "ANSA: Voto fuorisede, in arrivo finestra per la revoca se ci sarà l’election day",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html"
     }
    ]
   },

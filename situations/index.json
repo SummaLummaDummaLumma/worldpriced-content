@@ -1,6 +1,56 @@
 {
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "situations": [
+  {
+   "id": "ukraine-war",
+   "title": "The war in Ukraine: the front, the talks and the truce",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2022-02-24",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "summary": "Strikes in seven regions of Ukraine killed at least 13 people, the authorities said on 27 December, two days after the first holiday pause ended. Vladimir Putin says that peace should come “the sooner, the better” and names no new terms; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
+   "path": "situations/ukraine-war.json"
+  },
+  {
+   "id": "iran-hormuz-energy",
+   "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
+   "status": "active",
+   "region": "middle-east",
+   "startedAt": "2026-03-02",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
+   "path": "situations/iran-hormuz-energy.json"
+  },
+  {
+   "id": "serbia-baric-blast",
+   "title": "The Barič blast and suspected Russian sabotage in Europe",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2026-12-12",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December and injured nearly 1,800. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. Radomir Saičić, elected president on 27 December, wants everything about them investigated.",
+   "path": "situations/serbia-baric-blast.json"
+  },
+  {
+   "id": "sudan-war",
+   "title": "Sudan: the war, the hunger and the displaced",
+   "status": "active",
+   "region": "africa",
+   "startedAt": "2023-04-15",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia, which Sudan’s defence council has now declared an aggressor state. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
+   "path": "situations/sudan-war.json"
+  },
+  {
+   "id": "italy-votes-2027",
+   "title": "Italy votes in 2027",
+   "status": "active",
+   "region": "europe",
+   "startedAt": "2026-10-08",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
+   "path": "situations/italy-votes-2027.json"
+  },
   {
    "id": "lebanon-hezbollah-israel",
    "title": "Lebanon: Hezbollah, Israel and a truce with holes",
@@ -10,46 +60,6 @@
    "updatedAt": "2026-12-27T17:22:00Z",
    "summary": "Israel has killed Hezbollah’s military chief near Beirut and bombed the Bekaa valley, eight months after the fighting stopped. Hezbollah warns of consequences and protests against its own government, and the UN’s peacekeepers lose their mandate on 31 December.",
    "path": "situations/lebanon-hezbollah-israel.json"
-  },
-  {
-   "id": "iran-hormuz-energy",
-   "title": "Iran, the Strait of Hormuz and Europe’s energy shock",
-   "status": "active",
-   "region": "middle-east",
-   "startedAt": "2026-03-02",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
-   "path": "situations/iran-hormuz-energy.json"
-  },
-  {
-   "id": "sudan-war",
-   "title": "Sudan: the war, the hunger and the displaced",
-   "status": "active",
-   "region": "africa",
-   "startedAt": "2023-04-15",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and on 25 December the fighting reached the border with Ethiopia: almost 5,000 people fled one town in a day. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
-   "path": "situations/sudan-war.json"
-  },
-  {
-   "id": "ukraine-war",
-   "title": "The war in Ukraine: the front, the talks and the truce",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2022-02-24",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and about an hour later missiles fell on Kyiv, where more than 3,000 blocks of flats have no heating. Volodymyr Zelensky warns of a massive strike a few days before New Year; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
-   "path": "situations/ukraine-war.json"
-  },
-  {
-   "id": "italy-votes-2027",
-   "title": "Italy votes in 2027",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-10-08",
-   "updatedAt": "2026-12-27T17:22:00Z",
-   "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
-   "path": "situations/italy-votes-2027.json"
   },
   {
    "id": "black-sea-shipping",
@@ -70,16 +80,6 @@
    "updatedAt": "2026-12-27T05:00:00Z",
    "summary": "The strongest El Niño since modern measurements began in 1950 is flooding Ecuador and Peru and drying out countries from Colombia to Fiji. It will almost certainly last until March 2027, and the price of food is the way it could reach everybody else.",
    "path": "situations/el-nino-2026.json"
-  },
-  {
-   "id": "serbia-baric-blast",
-   "title": "The Barič blast and suspected Russian sabotage in Europe",
-   "status": "active",
-   "region": "europe",
-   "startedAt": "2026-12-12",
-   "updatedAt": "2026-12-26T17:17:00Z",
-   "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. All three candidates for president stopped campaigning after the blast; Serbia votes on 27 December.",
-   "path": "situations/serbia-baric-blast.json"
   },
   {
    "id": "gaza-aid-ceasefire",

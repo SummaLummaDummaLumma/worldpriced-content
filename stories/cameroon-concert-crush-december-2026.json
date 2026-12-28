@@ -1,0 +1,485 @@
+{
+ "id": "cameroon-concert-crush-december-2026",
+ "kicker": "Cameroon",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "CM"
+ ],
+ "room": null,
+ "follow": {
+  "topic": null,
+  "place": "Cameroon",
+  "country": "CM"
+ },
+ "place": {
+  "name": "Ngoa Ekelle, Yaoundé",
+  "country": "CM",
+  "lat": 3.86,
+  "lng": 11.5,
+  "tz": "Africa/Douala"
+ },
+ "headline": "At least 21 die at a concert gate in Yaoundé, the third deadly crush in two days",
+ "dek": "The crowd pressed towards narrow entrances before a show by the French rapper Tiakola. His concert in Abidjan six days earlier had been cut short after surges in the crowd.",
+ "certainty": {
+  "level": "partly",
+  "label": "The deaths are given by the prime minister’s office; the cause is under investigation",
+  "confirmedBy": [
+   "The office of Cameroon’s prime minister",
+   "Associated Press"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "Why so few people could get in at a time.",
+   "How many people had come: more, it seems, than the 15,000 who were expected.",
+   "Who approved the plan for the evening, and on what conditions."
+  ],
+  "settledBy": "The investigation in Yaoundé, and the review that the prime minister has asked for."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "No household in Europe pays for this. The story is here because of the people who died, and because it is the third disaster of this kind in the region in two days."
+ },
+ "gist": [
+  {
+   "t": "At least 21 people were killed and 31 injured on Saturday evening before a concert at a stadium in Yaoundé, the capital of Cameroon, says the office of the prime minister.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "About 15,000 people were expected, and tickets were checked one at a time at narrow entrances, say witnesses.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "On the day before and on the same day at least 39 people had died in two crowds in Nigeria, next door.",
+   "src": [
+    4
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "At about 19:00 on Saturday people began to push towards the entrances of the military stadium of Ngoa Ekelle, in Yaoundé.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "They had come for Tiakola, a French rapper on a tour of Africa.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "At least 21 of them were killed and 31 injured, says the office of the prime minister; the injured are out of danger.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The organisers had expected about 15,000, and more seem to have come.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Witnesses say that tickets were checked one at a time, and that the way in was narrow.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The production company, M3lo World, says that it is “deeply shaken”.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "“No one should lose their life going to a concert”, it writes, and it has cancelled the rest of the tour in Africa.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "An investigation has begun.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The prime minister, Joseph Dion Ngute, also wants to know how the evening came to be authorised.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Two warnings"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The first was six days old.",
+     "src": []
+    },
+    {
+     "t": "On 20 December Tiakola’s concert in Abidjan, in Ivory Coast, was cut short after surges in the crowd.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The second was almost five years old, and from the same city.",
+     "src": []
+    },
+    {
+     "t": "In January 2022 eight people were killed and 38 injured at the gates of the Olembe stadium, before a match of the Africa Cup of Nations.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "The sports minister blamed a “reckless” decision to open a gate, and admitted that there had not been enough security agents.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Checks farther from the stadium and more guards were to prevent it from happening again.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "That was a promise for football, and a concert has the same gates.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Three places, one mechanism"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In Calabar 19 people died on Christmas Day and in Bauchi at least 20 on Saturday, both in Nigeria.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "There people had come for food, and in Yaoundé for music.",
+     "src": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "The reasons differ, and the danger is the same: too many people in front of too little space.",
+     "src": []
+    },
+    {
+     "t": "A crowd has no brakes; those at the back do not see what is happening at the front.",
+     "src": []
+    },
+    {
+     "t": "That is why the number of gates is decided days before, by people who will not be standing at them.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "dead",
+   "text": "At least {v} people were killed in a crush before a concert in Yaoundé, the capital of Cameroon, on 26 December 2026",
+   "src": [
+    1
+   ],
+   "v": "21"
+  },
+  {
+   "id": "injured",
+   "text": "The crush before a concert in Yaoundé on 26 December 2026 injured {v} people",
+   "src": [
+    1
+   ],
+   "v": "31"
+  },
+  {
+   "id": "expected",
+   "text": "About {v} people were expected at the concert in Yaoundé on 26 December 2026, and tickets were checked one at a time",
+   "src": [
+    2
+   ],
+   "v": "15,000"
+  },
+  {
+   "id": "olembe",
+   "text": "In January 2022 a crush at the Olembe stadium in Yaoundé killed {v} people",
+   "src": [
+    3
+   ],
+   "v": "eight"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "With the two disasters in Nigeria at least 60 people died in three crowds in two days.",
+   "src": [
+    1,
+    4
+   ]
+  },
+  "europe": {
+   "text": "The singer is French, and the rest of his tour in Africa is cancelled.",
+   "src": [
+    1
+   ]
+  },
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Joseph Dion Ngute",
+   "role": "Prime minister of Cameroon",
+   "wants": "A review of how the concert was authorised",
+   "date": null,
+   "dateLabel": "Now",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "The investigators in Yaoundé",
+   "role": "Look for the cause",
+   "wants": "To find out what happened at the entrances",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  },
+  {
+   "name": "M3lo World",
+   "role": "The production company",
+   "wants": "Has cancelled the rest of the tour in Africa",
+   "date": null,
+   "dateLabel": "Done",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Associated Press, on PBS News",
+   "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+   "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Euronews",
+   "title": "At least 21 killed in crowd crush outside stadium ahead of concert in Cameroon",
+   "url": "https://www.euronews.com/2026/12/27/at-least-nine-killed-in-crowd-crush-outside-stadium-ahead-of-concert-in-cameroon",
+   "date": "2026-12-27"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2022-01-24",
+   "text": "Eight people are killed at the gates of the Olembe stadium in Yaoundé",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "text": "A concert of the same tour in Abidjan is cut short after surges in the crowd",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "text": "At least 21 people are killed before the concert in Yaoundé",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "January 2022",
+  "title": "The gate at Olembe",
+  "text": [
+   {
+    "t": "Before Cameroon played the Comoros eight people were killed in a crush at the Olembe stadium.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "The minister blamed the opening of a gate, people with used tickets and too few guards.",
+    "src": [
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "A quarter final was moved to another stadium, and the government announced more guards and checks farther away.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "The president ordered an investigation.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Had anything gone wrong on this tour before?",
+   "a": [
+    {
+     "t": "Yes.",
+     "src": []
+    },
+    {
+     "t": "In Abidjan, on 20 December, the concert was cut short after surges in the crowd.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Who gives the number of the dead?",
+   "a": [
+    {
+     "t": "The office of the prime minister: 21 dead and 31 injured.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In Yaoundé, the capital of Cameroon, very many people wanted to get into a stadium for a concert.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The entrances were narrow, and people were crushed.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "At least 21 of them died, and the government wants to know how the evening was organised.",
+   "src": [
+    1,
+    2
+   ]
+  }
+ ],
+ "question": "Who should be able to stop a concert at the last minute: the organiser, the police or the artist?",
+ "scale": [
+  {
+   "t": "The crush at the Olembe stadium in 2022 killed eight people, and this one at least 21.",
+   "src": [
+    1,
+    3
+   ]
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": null,
+  "books": [],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "tiakola",
+  "yaoundé",
+  "yaounde",
+  "ngoa ekelle",
+  "dion ngute",
+  "cameroon",
+  "olembe",
+  "concert",
+  "crowd crush",
+  "abidjan",
+  "calabar",
+  "bauchi"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Associated Press, on PBS News",
+   "title": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon",
+   "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Wikipedia",
+   "title": "Tiakola concert crowd crush",
+   "url": "https://en.wikipedia.org/wiki/Tiakola_concert_crowd_crush",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Africanews",
+   "title": "AFCON: stadium deadly crush caused by “reckless” decision, minister says",
+   "url": "https://www.africanews.com/2022/01/29/afcon-stadium-deadly-crush-caused-by-reckless-decision-minister-says/",
+   "date": "2022-01-29",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "The Will, Nigeria",
+   "title": "Tinubu Orders Probe Into Calabar, Bauchi Stampedes As Death Toll Hits 39",
+   "url": "https://thewillnews.com/tinubu-orders-probe-into-calabar-bauchi-stampedes-as-death-toll-hits-39/",
+   "date": "2026-12-27",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "readMinutes": 1,
+ "path": "stories/cameroon-concert-crush-december-2026.json"
+}

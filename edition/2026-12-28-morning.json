@@ -1,0 +1,156 @@
+{
+ "v": 1,
+ "slot": "morning",
+ "altitudes": {
+  "home": [
+   "italy-vote-away-from-home-2027",
+   "serbia-presidential-election-2026",
+   "bangladesh-hasina-return-december-2026",
+   "ukraine-christmas-truce-crimea-bridge",
+   "iran-wartime-budget-2027"
+  ],
+  "city": [
+   "parma-vote-away-from-home-2027"
+  ],
+  "country": [
+   "italy-vote-away-from-home-2027"
+  ],
+  "europe": [
+   "serbia-presidential-election-2026",
+   "ukraine-christmas-truce-crimea-bridge"
+  ],
+  "world": [
+   "bangladesh-hasina-return-december-2026",
+   "iran-wartime-budget-2027",
+   "cameroon-concert-crush-december-2026"
+  ]
+ },
+ "weather": {
+  "level": "heavy",
+  "text": "Sheikh Hasina is on her way to a border where an arrest awaits her, and Ukraine reports at least 13 dead on the day on which Mr Putin spoke of peace. Serbia has a new president. At home there is time until Thursday to sign up to vote where you live."
+ },
+ "ahead": [
+  {
+   "at": null,
+   "label": "Today",
+   "text": "Sheikh Hasina is expected at the crossing of Benapole, on the border between India and Bangladesh.",
+   "storyId": "bangladesh-hasina-return-december-2026"
+  },
+  {
+   "at": "2026-12-28T08:00:00Z",
+   "label": "09:00",
+   "text": "The deadline for the last amendments to Italy’s budget in the Senate.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "label": "10:00",
+   "text": "The women’s World Cup giant slalom in Gosau, free to watch on Rai Sport. The second run is at 13:00.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-28T10:30:00Z",
+   "label": "11:30",
+   "text": "The men’s World Cup downhill in Bormio, free to watch on Rai 2.",
+   "storyId": null
+  },
+  {
+   "at": "2026-12-28T14:00:00Z",
+   "label": "15:00",
+   "text": "Italy’s Senate opens its debate on the budget for 2027.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-28T19:30:00Z",
+   "label": "20:30",
+   "text": "Brent closes for the day in London. On Christmas Eve it stood at $90.80.",
+   "storyId": "tankers-oman-basra-sailors-december-2026"
+  },
+  {
+   "at": "2026-12-28T20:00:00Z",
+   "label": "21:00",
+   "text": "The UN Security Council meets on Sudan and Ethiopia, which Khartoum now calls an aggressor.",
+   "storyId": "sudan-ethiopia-gallabat-december-2026"
+  },
+  {
+   "at": "2026-12-29T10:30:00Z",
+   "label": "Tuesday, 11:30",
+   "text": "Italy’s cabinet decides whether the country may go on sending Ukraine weapons in 2027.",
+   "storyId": "italy-eurofighters-ukraine-denial"
+  },
+  {
+   "at": "2026-12-29T11:30:00Z",
+   "label": "Tuesday, 12:30",
+   "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-30T21:01:00Z",
+   "label": "Wednesday, 22:01",
+   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  },
+  {
+   "at": "2026-12-31T22:59:00Z",
+   "label": "Thursday",
+   "text": "The last day to sign up to vote away from home in Italy.",
+   "storyId": "italy-vote-away-from-home-2027"
+  }
+ ],
+ "longread": "2026-12-28-pensions-two-thermostats",
+ "better": {
+  "text": "By 16:00 on election day independent observers had recorded no pressure on voters at Serbia’s polling stations. At the same hour in October they had seen it at 29% of them.",
+  "asOf": "2026-12-27",
+  "source": {
+   "title": "N1, on the observers of CRTA, 27 December 2026",
+   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta"
+  }
+ },
+ "table": {
+  "question": "Should someone who lives far from home vote for the place where they live, or for the one that they come from?",
+  "storyId": "italy-vote-away-from-home-2027"
+ },
+ "chair": "fed-2027-01-27",
+ "lines": [
+  {
+   "good": "petrol",
+   "status": "watch",
+   "origin": "IQ",
+   "text": "Iraq supplied 6.1% of the crude that Italy imported in 2025. Its government says that 13 drone attacks on ships with its oil have cost it more than $700m.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "Rudaw, 27 December 2026",
+    "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
+   }
+  },
+  {
+   "good": "gas",
+   "status": "thin",
+   "origin": "QA",
+   "text": "Qatar supplied about 8% of Italy’s gas in 2025. One of its gas carriers, the Al Shamal, was damaged by a strike in the Gulf on 22 December.",
+   "storyId": "tankers-oman-basra-sailors-december-2026",
+   "source": {
+    "title": "The National, 24 December 2026",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   }
+  }
+ ],
+ "date": "2026-12-28",
+ "id": "2026-12-28-morning",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "stories": [
+  "italy-vote-away-from-home-2027",
+  "serbia-presidential-election-2026",
+  "bangladesh-hasina-return-december-2026",
+  "ukraine-christmas-truce-crimea-bridge",
+  "iran-wartime-budget-2027",
+  "cameroon-concert-crush-december-2026",
+  "parma-vote-away-from-home-2027"
+ ],
+ "next": {
+  "slot": "evening",
+  "at": "2026-12-28T17:30:00Z"
+ },
+ "game": "games/2026-12-28.json"
+}

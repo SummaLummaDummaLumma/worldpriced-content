@@ -4,7 +4,7 @@
  "status": "active",
  "region": "africa",
  "startedAt": "2023-04-15",
- "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023, and on 25 December the fighting reached the border with Ethiopia: almost 5,000 people fled one town in a day. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
+ "summary": "Sudan’s army and the paramilitary Rapid Support Forces have been at war since April 2023. On 25 December the fighting reached the border with Ethiopia, which Sudan’s defence council has now declared an aggressor state. The UN Security Council meets on 28 December; the UN counts 11.4 million people driven from their homes, and about 19.5 million are short of food.",
  "places": [
   {
    "name": "Gallabat",
@@ -63,11 +63,11 @@
    }
   },
   {
-   "text": "Sudan’s foreign minister called the attack “a declaration of war on Sudan” on 26 December. Ethiopia rejects the blame, asks for an immediate ceasefire and offers its good offices.",
+   "text": "Sudan’s defence council, led by Abdel Fattah Burhan, declared Ethiopia an aggressor state on 27 December and named no measure. Ethiopia rejects the blame and asks for an immediate ceasefire.",
    "confirmed": true,
    "source": {
     "outlet": "Sudan Tribune",
-    "url": "https://sudantribune.com/article/322751"
+    "url": "https://sudantribune.com/article/322797"
    }
   },
   {
@@ -152,6 +152,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Sudan’s defence council declares Ethiopia an aggressor state. It says that there is enough evidence, and announces no concrete step.",
+   "source": {
+    "outlet": "Sudan Tribune",
+    "url": "https://sudantribune.com/article/322797"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "The UN’s humanitarian office warns that a wider war would mean “an expansion of the suffering and the trauma”.",
@@ -450,5 +458,5 @@
   "sudan-nyala-market-drone-strike",
   "sudan-ethiopia-gallabat-december-2026"
  ],
- "updatedAt": "2026-12-27T17:22:00Z"
+ "updatedAt": "2026-12-28T05:11:00Z"
 }

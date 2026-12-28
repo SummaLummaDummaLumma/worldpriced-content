@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-10-08",
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "summary": "Italy must elect a new parliament by December 2027, under rules that give the winning coalition extra seats if it passes 42%. In the last polling average of 2026 the centre left stood at 44.6% and the centre right at 42.5%, so both would clear the bar and the larger one would take the bonus.",
  "places": [
   {
@@ -85,9 +85,25 @@
     "outlet": "El Itagnol",
     "url": "https://www.itagnol.com/2026/12/quando-si-vota-in-italia-nel-2027-le-ipotesi-sulla-data-e-gli-ultimi-sondaggi/"
    }
+  },
+  {
+   "text": "Whoever studies or works in another region can vote there, for the candidates of that place, after signing up with its Comune by 31 December 2026.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Il Politico Web",
+    "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/"
+   }
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "The majority asks for a window of seven days in which people who signed up to vote away from home could withdraw, in case local elections fall on the same day.",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html"
+   }
+  },
   {
    "time": "2026-12-24",
    "text": "Matteo Salvini offers the League’s votes for a new decree on military aid to Ukraine, if no new weapon is sent before the elections. The cabinet meets on 29 December.",

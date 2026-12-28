@@ -1,68 +1,76 @@
 {
  "v": 1,
- "slot": "evening",
+ "slot": "morning",
  "altitudes": {
   "home": [
-   "italy-pensions-january-2027",
+   "italy-vote-away-from-home-2027",
    "serbia-presidential-election-2026",
-   "lebanon-hezbollah-chief-killed-december-2026",
-   "nigeria-christmas-crushes-december-2026",
-   "italy-eurofighters-ukraine-denial"
+   "bangladesh-hasina-return-december-2026",
+   "ukraine-christmas-truce-crimea-bridge",
+   "iran-wartime-budget-2027"
+  ],
+  "city": [
+   "parma-vote-away-from-home-2027"
   ],
   "country": [
-   "italy-pensions-january-2027",
-   "italy-eurofighters-ukraine-denial"
+   "italy-vote-away-from-home-2027"
   ],
   "europe": [
-   "serbia-presidential-election-2026"
+   "serbia-presidential-election-2026",
+   "ukraine-christmas-truce-crimea-bridge"
   ],
   "world": [
-   "lebanon-hezbollah-chief-killed-december-2026",
-   "nigeria-christmas-crushes-december-2026",
-   "sudan-ethiopia-gallabat-december-2026",
-   "tankers-oman-basra-sailors-december-2026"
+   "bangladesh-hasina-return-december-2026",
+   "iran-wartime-budget-2027",
+   "cameroon-concert-crush-december-2026"
   ]
  },
  "weather": {
   "level": "heavy",
-  "text": "Hezbollah buries its military chief and warns of consequences, and thousands flee on Sudan’s border with Ethiopia. Serbia votes, and fewer people came than in October. At home pensions rise by 3.2% in January, less than prices."
+  "text": "Sheikh Hasina is on her way to a border where an arrest awaits her, and Ukraine reports at least 13 dead on the day on which Mr Putin spoke of peace. Serbia has a new president. At home there is time until Thursday to sign up to vote where you live."
  },
  "ahead": [
   {
-   "at": "2026-12-27T19:00:00Z",
-   "label": "Tonight, 20:00",
-   "text": "Polling stations close in Serbia. By 16:00 25% of the voters had come, against 56% in October.",
-   "storyId": "serbia-presidential-election-2026"
-  },
-  {
-   "at": "2026-12-28T05:00:00Z",
-   "label": "Monday morning",
-   "text": "Sheikh Hasina says that she will cross from India into Bangladesh at Benapole, where an arrest awaits her.",
+   "at": null,
+   "label": "Today",
+   "text": "Sheikh Hasina is expected at the crossing of Benapole, on the border between India and Bangladesh.",
    "storyId": "bangladesh-hasina-return-december-2026"
   },
   {
+   "at": "2026-12-28T08:00:00Z",
+   "label": "09:00",
+   "text": "The deadline for the last amendments to Italy’s budget in the Senate.",
+   "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-28T09:00:00Z",
+   "label": "10:00",
+   "text": "The women’s World Cup giant slalom in Gosau, free to watch on Rai Sport. The second run is at 13:00.",
+   "storyId": null
+  },
+  {
    "at": "2026-12-28T10:30:00Z",
-   "label": "Monday, 11:30",
+   "label": "11:30",
    "text": "The men’s World Cup downhill in Bormio, free to watch on Rai 2.",
    "storyId": null
   },
   {
    "at": "2026-12-28T14:00:00Z",
-   "label": "Monday, 15:00",
+   "label": "15:00",
    "text": "Italy’s Senate opens its debate on the budget for 2027.",
    "storyId": "italy-budget-2027-confidence"
   },
   {
-   "at": "2026-12-28T20:00:00Z",
-   "label": "Monday, 21:00",
-   "text": "The UN Security Council meets on Sudan and Ethiopia.",
-   "storyId": "sudan-ethiopia-gallabat-december-2026"
+   "at": "2026-12-28T19:30:00Z",
+   "label": "20:30",
+   "text": "Brent closes for the day in London. On Christmas Eve it stood at $90.80.",
+   "storyId": "tankers-oman-basra-sailors-december-2026"
   },
   {
-   "at": null,
-   "label": "Monday",
-   "text": "Oil trades again in London, for the first time since Christmas Eve. Brent stood at $90.80.",
-   "storyId": "tankers-oman-basra-sailors-december-2026"
+   "at": "2026-12-28T20:00:00Z",
+   "label": "21:00",
+   "text": "The UN Security Council meets on Sudan and Ethiopia, which Khartoum now calls an aggressor.",
+   "storyId": "sudan-ethiopia-gallabat-december-2026"
   },
   {
    "at": "2026-12-29T10:30:00Z",
@@ -75,22 +83,34 @@
    "label": "Tuesday, 12:30",
    "text": "Italy’s Senate holds its confidence vote on the budget, and the final vote after it.",
    "storyId": "italy-budget-2027-confidence"
+  },
+  {
+   "at": "2026-12-30T21:01:00Z",
+   "label": "Wednesday, 22:01",
+   "text": "The second pause of 48 hours between Russia and Ukraine is due to begin.",
+   "storyId": "ukraine-christmas-truce-crimea-bridge"
+  },
+  {
+   "at": "2026-12-31T22:59:00Z",
+   "label": "Thursday",
+   "text": "The last day to sign up to vote away from home in Italy.",
+   "storyId": "italy-vote-away-from-home-2027"
   }
  ],
- "longread": "2026-12-27-rare-earths-insurance",
+ "longread": "2026-12-28-pensions-two-thermostats",
  "better": {
-  "text": "Kyiv has a timetable for its power cuts again, after four days of emergency cuts. At the worst moment almost 750,000 households had no electricity.",
+  "text": "By 16:00 on election day independent observers had recorded no pressure on voters at Serbia’s polling stations. At the same hour in October they had seen it at 29% of them.",
   "asOf": "2026-12-27",
   "source": {
-   "title": "MY.UA, on the supplier DTEK, 27 December 2026",
-   "url": "https://my.ua/en/news/cluster/2026-12-27-kiev-vozvrashchaetsia-k-planovym-grafikam-posle-chetyrekh-dnei-ekstrennykh-otkliuchenii"
+   "title": "N1, on the observers of CRTA, 27 December 2026",
+   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta"
   }
  },
  "table": {
-  "question": "If prices rise for everybody, is it fair that only the smaller pensions keep up with them?",
-  "storyId": "italy-pensions-january-2027"
+  "question": "Should someone who lives far from home vote for the place where they live, or for the one that they come from?",
+  "storyId": "italy-vote-away-from-home-2027"
  },
- "chair": "fed-1979-10-06",
+ "chair": "fed-2027-01-27",
  "lines": [
   {
    "good": "petrol",
@@ -115,22 +135,22 @@
    }
   }
  ],
- "date": "2026-12-27",
- "id": "2026-12-27-evening",
- "publishedAt": "2026-12-27T17:22:00Z",
- "updatedAt": "2026-12-27T17:22:00Z",
+ "date": "2026-12-28",
+ "id": "2026-12-28-morning",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "stories": [
-  "italy-pensions-january-2027",
+  "italy-vote-away-from-home-2027",
   "serbia-presidential-election-2026",
-  "lebanon-hezbollah-chief-killed-december-2026",
-  "nigeria-christmas-crushes-december-2026",
-  "italy-eurofighters-ukraine-denial",
-  "sudan-ethiopia-gallabat-december-2026",
-  "tankers-oman-basra-sailors-december-2026"
+  "bangladesh-hasina-return-december-2026",
+  "ukraine-christmas-truce-crimea-bridge",
+  "iran-wartime-budget-2027",
+  "cameroon-concert-crush-december-2026",
+  "parma-vote-away-from-home-2027"
  ],
  "next": {
-  "slot": "morning",
-  "at": "2026-12-28T05:00:00Z"
+  "slot": "evening",
+  "at": "2026-12-28T17:30:00Z"
  },
- "game": "games/2026-12-27.json"
+ "game": "games/2026-12-28.json"
 }

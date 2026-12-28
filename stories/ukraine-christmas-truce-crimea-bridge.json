@@ -12,36 +12,36 @@
   "topic": "ukraine"
  },
  "place": {
-  "name": "Desnianskyi district, Kyiv",
+  "name": "Kremenchuk",
   "country": "UA",
-  "lat": 50.52,
-  "lng": 30.6,
+  "lat": 49.07,
+  "lng": 33.42,
   "tz": "Europe/Kyiv"
  },
- "headline": "Zelensky warns of a massive strike before New Year, and Kyiv is already cold",
- "dek": "Ukraine’s intelligence speaks of a Russian strike a few days before New Year. More than 3,000 blocks of flats in Kyiv have no heating, and the next pause begins on Wednesday night.",
+ "headline": "Putin says of peace “the sooner, the better”, on a day with 13 dead in Ukraine",
+ "dek": "By Ukraine’s count Russia sent 229 drones in one night, and more than 50,000 customers in Zaporizhzhia lost their power. In an interview Vladimir Putin named no new terms. The next pause begins on Wednesday night.",
  "certainty": {
   "level": "partly",
-  "label": "The strikes and the cold are confirmed; the coming strike is a warning by Ukraine",
+  "label": "The deaths are reported region by region; the counts of weapons are Ukraine’s own",
   "confirmedBy": [
-   "AFP",
-   "Associated Press",
-   "Meduza"
+   "Governors and mayors in Ukraine",
+   "Al Jazeera and the Associated Press",
+   "Kyiv Post"
   ],
   "disputedBy": [
    {
     "who": "Ukraine’s general staff",
-    "says": "Russia broke the pause 7,383 times on 24 and 25 December, 6,213 of them with drones."
+    "says": "Russia broke the Christmas pause 7,383 times in 48 hours."
    },
    {
     "who": "Russia’s defence ministry",
-    "says": "Ukraine broke it 5,924 times. The strikes on Kyiv hit a power plant that serves Ukraine’s army."
+    "says": "Ukraine broke it 5,924 times."
    }
   ],
   "unknown": [
-   "Whether the massive strike will come: the warning is Ukraine’s own.",
-   "When the heating will be back in all the buildings.",
-   "Whether the next pause will begin as agreed."
+   "What Russia would accept: Mr Putin named no new terms.",
+   "Whether the massive strike that Ukraine expects before New Year will come.",
+   "Whether the pause of Wednesday will begin as agreed."
   ],
   "settledBy": "The nights until 22:01 Rome time on 30 December, when the second pause is due."
  },
@@ -52,22 +52,23 @@
  },
  "gist": [
   {
-   "t": "Ukraine’s intelligence has “obtained clear information” that Russia could launch a massive strike a few days before New Year, says Volodymyr Zelensky.",
+   "t": "Russian attacks killed at least 13 people across Ukraine, the authorities of seven regions said on Sunday: four in the region of Donetsk, four in that of Kharkiv and one in each of five others.",
    "src": [
-    15
+    16
    ]
   },
   {
-   "t": "More than 3,000 blocks of flats in Kyiv are without heating after the strikes that followed the Christmas pause, and at least three people were killed across Ukraine.",
+   "t": "Vladimir Putin told state television that peace should come “the sooner, the better”, and that he trusts Donald Trump; he named no new terms.",
    "src": [
-    14
+    18,
+    19
    ]
   },
   {
-   "t": "Ukraine counts 7,383 Russian breaches in the 48 hours of the pause and Russia 5,924 Ukrainian ones; we have found no independent check of either figure.",
+   "t": "In the past week, which included a pause of 48 hours, Russia sent more than 1,750 attack drones and nearly 1,000 guided bombs, says Volodymyr Zelensky.",
    "src": [
-    12,
-    14
+    16,
+    17
    ]
   }
  ],
@@ -76,19 +77,31 @@
    "type": "p",
    "s": [
     {
-     "t": "Three nights lie between now and the next pause, and Volodymyr Zelensky fears that one of them will be bad.",
+     "t": "Vladimir Putin spoke of peace on Sunday, and Ukraine counted its dead.",
      "src": []
     },
     {
-     "t": "Ukraine’s intelligence has “obtained clear information” that “there could be a massive strike a few days before New Year”, he says, and he asks people to be careful.",
+     "t": "Four people were killed in the region of Donetsk and four in that of Kharkiv, say the regional authorities.",
      "src": [
-      15
+      16
      ]
     },
     {
-     "t": "Russia’s defence ministry says that its army is “continuing the special military operation” now that the pause is over.",
+     "t": "In Mykolaiv a Russian air strike killed a pregnant woman, says the mayor.",
      "src": [
-      15
+      16
+     ]
+    },
+    {
+     "t": "In Kremenchuk one person died and at least 26 were injured, and the regions of Kyiv, Zaporizhzhia and Ivano Frankivsk each reported one death.",
+     "src": [
+      16
+     ]
+    },
+    {
+     "t": "That makes at least 13.",
+     "src": [
+      16
      ]
     }
    ]
@@ -97,127 +110,80 @@
    "type": "p",
    "s": [
     {
-     "t": "The pause ended on Friday at 22:01 Rome time, and within about an hour missiles were flying towards Kyiv.",
+     "t": "Ukraine says that 229 drones came in one night, and that it stopped 192.",
      "src": [
-      9,
-      12,
-      14
+      17
      ]
     },
     {
-     "t": "Russia fired 11 ballistic missiles and dozens of drones, most of them at the capital.",
+     "t": "In Zaporizhzhia more than 50,000 customers were without electricity, and a large part of Kryvyi Rih was cut off.",
      "src": [
-      14
+      17
      ]
     },
     {
-     "t": "They hit power plants, the lines that carry the electricity and a pumping station for the city’s water, says Volodymyr Zelensky.",
+     "t": "In the region of Odesa a drone partly destroyed a warehouse of the Red Cross, says Mr Zelensky.",
      "src": [
-      14
+      16
      ]
     },
     {
-     "t": "More than 3,000 blocks of flats have lost their heating, some of them in the attack before the pause.",
+     "t": "Ukraine struck back: it hit a Russian plant that makes parts for Iskander and Kinzhal missiles, he says, for the first time with nothing but missiles of its own.",
      "src": [
-      14
-     ]
-    },
-    {
-     "t": "On Christmas Eve it was more than 2,000.",
-     "src": [
-      8
+      16
      ]
     }
    ]
   },
   {
+   "type": "h2",
+   "text": "What Mr Putin said"
+  },
+  {
    "type": "p",
    "s": [
     {
-     "t": "One person was killed in the capital, one in Zaporizhzhia and one in the region of Kharkiv.",
+     "t": "“There is a certain chemistry between us”, he told a reporter of state television about Donald Trump, whom he says he trusts.",
      "src": [
-      14
+      18
      ]
     },
     {
-     "t": "In Kyiv 14 people were injured, four of them seriously, says the mayor, Vitali Klitschko.",
+     "t": "With Europe he is ready to restore full relations as soon as the EU is, he added.",
      "src": [
-      14
+      18
      ]
     },
     {
-     "t": "Drones flew at Odesa and at Ternopil too, where one partly destroyed a tall block of flats.",
+     "t": "On peace his answer was “the sooner, the better”.",
      "src": [
-      14
+      18,
+      19
      ]
     },
     {
-     "t": "Russia says that it struck the Darnytsia heat and power plant because it serves Ukraine’s army.",
+     "t": "He named no new terms.",
      "src": [
-      13
+      18
      ]
     },
     {
-     "t": "In December a plant of that kind keeps homes warm, whatever else it does.",
+     "t": "Everybody in this war says that he wants peace; what has been missing for almost five years is a line on the map that both sides would sign.",
      "src": []
     }
    ]
   },
   {
    "type": "h2",
-   "text": "Two counts of one truce"
+   "text": "Wednesday, 22:01"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "Both armies have done their sums, and the sums do not meet.",
+     "t": "The next test has a date.",
      "src": []
     },
-    {
-     "t": "Ukraine’s general staff counts 7,383 Russian breaches in the two days: 6,213 strikes by drone, 1,041 shellings and 129 assaults.",
-     "src": [
-      12
-     ]
-    },
-    {
-     "t": "Russia counts 5,924 Ukrainian ones, and says that neither side fired missiles.",
-     "src": [
-      14
-     ]
-    },
-    {
-     "t": "Russian attacks killed one civilian and several soldiers in those two days, says Ukraine.",
-     "src": [
-      15
-     ]
-    },
-    {
-     "t": "At Easter, in a pause of 32 hours, the counts stood at 2,299 and 1,971 by Sunday morning, less than a day after it had begun.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "Put side by side, they describe not peace but a smaller war: drones and guns along the front, and no large attack from the air on the cities.",
-     "src": [
-      10,
-      11
-     ]
-    },
-    {
-     "t": "For the people who live in those cities, that was a good deal.",
-     "src": []
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What comes next"
-  },
-  {
-   "type": "p",
-   "s": [
     {
      "t": "Two more pauses of 48 hours are agreed, from 22:01 Rome time on 30 December and on 5 January.",
      "src": [
@@ -225,16 +191,27 @@
      ]
     },
     {
-     "t": "Mr Zelensky had asked for one truce without a break until 8 January, and the leaders of France, Germany, Italy, Poland, Britain and the EU backed him.",
+     "t": "The first one, at Christmas, ended with two counts that do not meet: 7,383 Russian breaches by Ukraine’s count, and 5,924 Ukrainian ones by Russia’s.",
      "src": [
-      1,
-      6
+      12,
+      14
      ]
     },
     {
-     "t": "The Kremlin said on Friday that nobody had sent it “any concrete proposals”.",
+     "t": "Yet by noon on Christmas Day neither army had reported a large attack from the air.",
      "src": [
-      10
+      10,
+      11
+     ]
+    },
+    {
+     "t": "For those who live in the cities that was worth a lot.",
+     "src": []
+    },
+    {
+     "t": "When it was over the strikes came back, and more than 3,000 blocks of flats in Kyiv were without heating.",
+     "src": [
+      14
      ]
     }
    ]
@@ -243,33 +220,29 @@
    "type": "p",
    "s": [
     {
-     "t": "The war also brushed against its neighbours.",
+     "t": "Before Wednesday Ukraine fears a hard night.",
      "src": []
     },
     {
-     "t": "Finland suspects that a Russian military plane crossed its airspace off Porvoo on the evening of Christmas Day, says its defence minister, Antti Häkkänen.",
+     "t": "Its intelligence has “obtained clear information” that “there could be a massive strike a few days before New Year”, says Mr Zelensky.",
      "src": [
-      12
+      15
      ]
     },
     {
-     "t": "An object that the Finns shot down on Wednesday was “highly likely” a Russian cruise missile with explosives on board, and President Alexander Stubb sees “no reason to believe” that it was sent on purpose.",
+     "t": "The war also keeps falling on the neighbours.",
+     "src": []
+    },
+    {
+     "t": "In the north of Moldova a drone crashed in the village of Mihaileni, and Poland says that one that came down in its south east was probably Russian, and had been pushed off course by Ukraine’s defences.",
      "src": [
-      12
+      16
      ]
     }
    ]
   }
  ],
  "facts": [
-  {
-   "id": "night",
-   "text": "At least {v} people were killed in Ukraine on the last day before the Christmas pause of 2026",
-   "src": [
-    6
-   ],
-   "v": "20"
-  },
   {
    "id": "truce",
    "text": "The first Christmas pause in Ukraine ran from {v}",
@@ -296,26 +269,35 @@
    "v": "More than 3,000"
   },
   {
-   "id": "bodies",
-   "text": "Ukraine received the bodies of {v} people, presumed to be its soldiers, in an exchange at Christmas 2026, and Russia 22",
+   "id": "sunday",
+   "text": "Russian attacks killed at least {v} people across Ukraine, by the reports of 27 December 2026",
    "src": [
-    8
+    16
    ],
-   "v": "251"
+   "v": "13"
+  },
+  {
+   "id": "week",
+   "text": "Russia sent {v} at Ukraine in the week to 27 December 2026, says Ukraine, although that week had a pause of 48 hours",
+   "src": [
+    16,
+    17
+   ],
+   "v": "more than 1,750 attack drones"
   }
  ],
  "ladder": {
   "world": {
-   "text": "American officers collect the reports of breaches, with intelligence officers from both sides in one group, says Ukraine.",
+   "text": "Mr Putin says that he trusts Mr Trump, who brokered the three pauses.",
    "src": [
     1,
-    6
+    18
    ]
   },
   "europe": {
-   "text": "Five European capitals and Brussels, among them Rome, ask for one truce until 8 January.",
+   "text": "Drones have come down in Moldova and in Poland.",
    "src": [
-    1
+    16
    ]
   },
   "country": {
@@ -331,12 +313,11 @@
   {
    "name": "Vladimir Putin",
    "role": "President of Russia",
-   "wants": "Three separate pauses of 48 hours, and no longer one so far",
+   "wants": "Peace “the sooner, the better”, without naming new terms",
    "date": "2026-12-30",
    "dateLabel": "30 December, 22:01",
    "src": [
-    8,
-    10
+    18
    ]
   },
   {
@@ -363,28 +344,28 @@
  ],
  "outlets": [
   {
-   "outlet": "AFP, in the Malay Mail",
-   "title": "Zelensky warns of massive New Year attacks as Russia renews assault on Ukraine",
-   "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
+   "outlet": "Al Jazeera, with the Associated Press",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
    "date": "2026-12-27"
   },
   {
-   "outlet": "AFP, in the Kuwait Times",
-   "title": "Thousands without heating in Kyiv as Russia resumes strikes",
-   "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/",
-   "date": "2026-12-26"
+   "outlet": "Kyiv Post",
+   "title": "Russian Strikes Kill Civilians, Cut Power Across Ukraine",
+   "url": "https://www.kyivpost.com/post/94048",
+   "date": "2026-12-27"
   },
   {
-   "outlet": "Associated Press, on ABC News",
-   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
-   "date": "2026-12-26"
+   "outlet": "Kyiv Post",
+   "title": "Putin Says He Has ‘Certain Chemistry’ With Trump",
+   "url": "https://www.kyivpost.com/post/94057",
+   "date": "2026-12-27"
   },
   {
-   "outlet": "Meduza",
-   "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
-   "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
-   "date": "2026-12-26"
+   "outlet": "ANSA",
+   "title": "Ucraina, Putin: ‘Prima arriva la pace meglio è, mi fido di Trump’",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+   "date": "2026-12-27"
   }
  ],
  "roots": [
@@ -398,15 +379,7 @@
   },
   {
    "date": "2026-12-25",
-   "text": "The Kremlin says that nobody has sent it a concrete proposal to extend it; at 22:01 the pause ends",
-   "src": [
-    9,
-    10
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "text": "About an hour later ballistic missiles hit Kyiv",
+   "text": "The first pause ends at 22:01, and about an hour later ballistic missiles hit Kyiv",
    "src": [
     12,
     13
@@ -421,9 +394,10 @@
   },
   {
    "date": "2026-12-27",
-   "text": "Mr Zelensky warns of a massive strike a few days before New Year",
+   "text": "At least 13 people are reported killed; Mr Putin speaks of peace on television",
    "src": [
-    15
+    16,
+    18
    ]
   }
  ],
@@ -506,19 +480,19 @@
  ],
  "simple": [
   {
-   "t": "After a pause of two days Russia attacked Kyiv again, and in thousands of buildings the radiators went cold.",
+   "t": "In Ukraine at least 13 people were killed by Russian attacks, the regions reported on Sunday.",
    "src": [
-    14
+    16
    ]
   },
   {
-   "t": "Ukraine’s president warns that a bigger attack could come before New Year.",
+   "t": "On the same day Russia’s president said that he wants peace soon, but not under which conditions.",
    "src": [
-    15
+    18
    ]
   },
   {
-   "t": "On Wednesday night a new pause of two days should begin.",
+   "t": "On Wednesday night the two armies should stop for two days.",
    "src": [
     9
    ]
@@ -537,25 +511,20 @@
  },
  "further": {
   "action": null,
-  "books": [
-   {
-    "bookId": "ukraine-recovery",
-    "why": "What it would take to rebuild the country once a pause turns into peace. Free to read inside the app."
-   }
-  ],
+  "books": [],
   "longread": "2026-12-22-black-sea-other-strait"
  },
- "question": "If two armies can stop their missiles for 48 hours, what exactly stops them from doing it for 49?",
+ "question": "What would a leader at war have to do, beyond saying that he wants peace, before you believed it?",
  "scale": [
   {
-   "t": "Added together, the two counts come to more than 13,300 breaches in two days.",
+   "t": "Russia sent more than 1,750 attack drones in the week, although two of its days belonged to the pause.",
    "src": [
-    12,
-    14
+    16,
+    17
    ]
   },
   {
-   "t": "That is between four and five a minute.",
+   "t": "That is 250 a day.",
    "src": []
   }
  ],
@@ -563,19 +532,18 @@
  "keywords": [
   "christmas truce",
   "ceasefire",
-  "kyiv",
-  "klitschko",
-  "darnytsia",
-  "zaporizhzhia",
-  "zelensky",
   "putin",
-  "finland",
-  "porvoo",
-  "stubb",
+  "zelensky",
+  "kharkiv",
+  "kremenchuk",
+  "mykolaiv",
+  "zaporizhzhia",
+  "kryvyi rih",
+  "zarubin",
+  "kyiv",
   "ukraine",
   "russia",
-  "heating",
-  "kharkiv"
+  "heating"
  ],
  "sources": [
   {
@@ -607,14 +575,6 @@
    "outlet": "Reuters, in the Cyprus Mail",
    "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
    "url": "https://cyprus-mail.com/2026/12/24/ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
-   "date": "2026-12-24",
-   "official": false
-  },
-  {
-   "n": 8,
-   "outlet": "AFP, in The Standard",
-   "title": "Ukraine and Russia say Christmas truce holds despite violations",
-   "url": "https://www.thestandard.com.hk/world/article/352310/Ukraine-and-Russia-say-Christmas-truce-holds-despite-violations",
    "date": "2026-12-24",
    "official": false
   },
@@ -673,12 +633,44 @@
    "url": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604",
    "date": "2026-12-27",
    "official": false
+  },
+  {
+   "n": 16,
+   "outlet": "Al Jazeera, with the Associated Press",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 17,
+   "outlet": "Kyiv Post",
+   "title": "Russian Strikes Kill Civilians, Cut Power Across Ukraine",
+   "url": "https://www.kyivpost.com/post/94048",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 18,
+   "outlet": "Kyiv Post",
+   "title": "Putin Says He Has ‘Certain Chemistry’ With Trump",
+   "url": "https://www.kyivpost.com/post/94057",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 19,
+   "outlet": "ANSA",
+   "title": "Ucraina, Putin: ‘Prima arriva la pace meglio è, mi fido di Trump’",
+   "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
+   "date": "2026-12-27",
+   "official": false
   }
  ],
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-22T05:17:00Z",
- "updatedAt": "2026-12-27T11:08:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "readMinutes": 2,
  "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
 }

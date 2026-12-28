@@ -1,0 +1,378 @@
+{
+ "id": "2026-12-28-pensions-two-thermostats",
+ "date": "2026-12-28",
+ "title": "Hands on the thermostat",
+ "dek": "On 1 January Italy’s pensions rise by 3.2% and the retirement age by one month. Both rules were written to work without politicians. Parliament has bent the first in 13 of the 16 years since 2012, and now it is bending the second as well.",
+ "byline": "World Priced",
+ "topic": "politics",
+ "region": "europe",
+ "hero": {
+  "symbol": "thermometer.medium",
+  "color": "orange"
+ },
+ "argument": "An automatic rule is worth something only if it also works in the years when it hurts. Italy overrides the rule that raises pensions in order to save money, and the rule that raises the retirement age at the cost of money. In 2027 the second exception costs more than the first brings in, and nobody can plan a life on either.",
+ "keyPoints": [
+  "Pensions rise by 3.2% in January; in November prices were 5.4% higher than a year before. Above €2,447 a month the raise will be smaller.",
+  "By our count the ordinary rule for that raise has applied in three of the 16 years from 2012 to 2027.",
+  "Life expectancy called for three more months of work from 2027. Parliament allowed one, and put the other two off to 2028.",
+  "By our sum the delay costs about €2.2bn in 2027. The smaller raise saves €1.32bn.",
+  "Pensions cost 15.3% of GDP in 2024 and should reach 17.1% in 2041. The fall that comes after it assumes that productivity grows almost nine times as fast as in the last ten years."
+ ],
+ "body": [
+  {
+   "type": "p",
+   "text": "Two Italians will feel the first of January in different ways. The first is retired on €3,500 a month before tax, and will get €67.20 more; under the ordinary rule it would have been €106.52. [2][4] The second was born in February 1960 and turns 67 in a few weeks. The pension will come a month later than the same birthday would have brought it this year. [9] Neither change will ruin anybody. Together they show what is wrong with a bill that takes more than 15% of everything Italy produces. [11]"
+  },
+  {
+   "type": "p",
+   "text": "Both changes come from rules that were meant to run by themselves. One raises pensions with prices, so that inflation does not eat them. The other raises the retirement age with life expectancy, so that longer lives do not empty the till. Think of two thermostats. Somebody chooses the temperature once, and after that nobody has to get up. In Italy somebody always gets up."
+  },
+  {
+   "type": "h2",
+   "text": "The first thermostat"
+  },
+  {
+   "type": "p",
+   "text": "The rule for the raise is simple. Since 2001 it has had three bands: the full rise in prices on the first part of a pension, 90% of it on the next and 75% on the rest. [7] It has seldom been left alone. In 1998 and 2008 the raise was stopped for the largest pensions. [7] In 2012 and 2013 it was stopped for everybody above three times the minimum, or about €1,405 a month, until the constitutional court struck that down in 2015 and part of the money was paid back. [7] From 2014 to 2021 a meaner scale applied, and in 2023 and 2024 another. [7] The ordinary rule came back in 2022, 2025 and 2026. [7] That makes three years out of 16."
+  },
+  {
+   "type": "p",
+   "text": "The budget that the Senate votes on tomorrow makes 2027 an exception once more. The raise is 3.2%, and prices in November were 5.4% higher than a year before; the raise follows the average of the whole year, which was calmer than its end. [1][3] Up to €2,447 a month a pension keeps all of it. Above that the share falls in five steps from 90% to 32%, and it applies to the whole pension and not only to the part above the line. [2][4] So a pension of €2,400 gains €76.80 and one of €3,500 gains €67.20. [2]"
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "bar",
+    "title": "What January adds to a pension, before tax",
+    "unit": "€ a month",
+    "source": "PMI.it, 22 December 2026; aPensione, 26 November 2026.",
+    "series": [
+     {
+      "label": "Ordinary rule",
+      "points": [
+       {
+        "x": "€1,500",
+        "y": 48
+       },
+       {
+        "x": "€2,400",
+        "y": 76.8
+       },
+       {
+        "x": "€3,000",
+        "y": 94.23
+       },
+       {
+        "x": "€3,500",
+        "y": 106.52
+       }
+      ]
+     },
+     {
+      "label": "Budget for 2027",
+      "points": [
+       {
+        "x": "€1,500",
+        "y": 48
+       },
+       {
+        "x": "€2,400",
+        "y": 76.8
+       },
+       {
+        "x": "€3,000",
+        "y": 86.4
+       },
+       {
+        "x": "€3,500",
+        "y": 67.2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "The state saves €1.32bn, or €786m once the tax that it loses is taken off. [5] About 3.5m people pay for it. [5] The constitutional court has drawn a line of its own. It threw out the freeze of 2012, and in 2025 it accepted a later cut, because that one left the smaller pensions whole. [6][7] The new one does too."
+  },
+  {
+   "type": "h2",
+   "text": "The second thermostat"
+  },
+  {
+   "type": "p",
+   "text": "The rule on age has the same shape. When life expectancy rises, the age at which one may retire rises by about as much, at first every three years and now every two. [10] It gave three months in 2013, four in 2016 and five in 2019, which brought the age to 67. [10][13] Then the pandemic shortened lives, and until now the age has stayed where it was. [10][13]"
+  },
+  {
+   "type": "p",
+   "text": "Now lives are getting longer again: 81.7 years for men and 85.7 for women. [12] By the formula the gap has grown to about eight months, and a law of 2017 lets no more than three through at a time. [10] In the budget of a year ago parliament let one through. From 1 January the age is 67 years and one month, and only in 2028 will it be 67 years and three months. [8] People in heavy jobs are exempt. [8] The League, a party of the government, wanted to stop that one month too, and the budget leaves it in place. [9]"
+  },
+  {
+   "type": "h2",
+   "text": "Two hands, one purse"
+  },
+  {
+   "type": "p",
+   "text": "Each hand has its friends. A smaller raise takes from people who have already retired, and it saves money. A delayed age gives to people who are about to retire, and it costs money. Put the two side by side and the sum is odd. To leave the age where it was for the whole of 2027 would have cost €3.3bn, says the Osservatorio CPI at Milan’s Catholic University. [10] One month is worth about €1.1bn. [9] So the two months that parliament put off cost about €2.2bn in 2027, against €1.32bn that the smaller raise brings in. [5] One hand gives away two thirds more than the other takes."
+  },
+  {
+   "type": "callout",
+   "title": "Once, or for ever",
+   "text": "For somebody with a pension of €1,500 a month, a month’s wait costs one payment, once. A raise of €67.20 instead of €106.52 costs €511 a year over 13 payments, and it goes on, because every later raise starts from the lower sum. [2][4] The sums are our own, and before tax."
+  },
+  {
+   "type": "h2",
+   "text": "What the forecasts take for granted"
+  },
+  {
+   "type": "p",
+   "text": "The stakes are large. Italy spent 15.5% of its GDP on public pensions when the OECD last compared its members, the most of all; their average was 8.8%. [11] Part of that comes back as tax, and once it is taken off Italy is second, behind Greece. [11] An average pension is worth 69% of an average wage, against 43% in the EU. [11] And pensions last: 20.7 years for a man and 25 for a woman, about two years longer than in the average rich country. [11]"
+  },
+  {
+   "type": "p",
+   "text": "The state’s accountants expect the bill to climb from 15.3% of GDP in 2024 to 17.1% in 2041, and then to fall to 14% by 2070. [12] The climb is arithmetic. In 2025 Italy counted 355,000 births and 652,000 deaths. [12] The fall is hope. It rests on productivity growing by 1.04% a year for 45 years, almost nine times as fast as in the last ten. [11]"
+  },
+  {
+   "type": "chart",
+   "chart": {
+    "kind": "line",
+    "title": "What Italy expects to spend on pensions",
+    "unit": "% of GDP",
+    "source": "State accounting office, in Itinerari Previdenziali, 5 October 2026.",
+    "series": [
+     {
+      "label": "Forecast",
+      "points": [
+       {
+        "x": "2024",
+        "y": 15.3
+       },
+       {
+        "x": "2041",
+        "y": 17.1
+       },
+       {
+        "x": "2050",
+        "y": 16.2
+       },
+       {
+        "x": "2070",
+        "y": 14
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "p",
+   "text": "It also rests on the second thermostat. Without any further rise in the age the bill would be higher by 0.89 points of GDP in 2040 and by 1.16 in 2070. [10] By 2041 the public debt would stand at 139% of GDP instead of 119%, says the parliament’s budget office. [10] A month here and there does not do that. A habit does."
+  },
+  {
+   "type": "h2",
+   "text": "The thermostat that nobody touches"
+  },
+  {
+   "type": "p",
+   "text": "There is a third one, and it is seldom mentioned. The formula that turns a lifetime of contributions into a monthly pension is adjusted to life expectancy every two years as well. [11] It works quietly, and mostly on people who are still at work. Somebody who retires in 2030 after 38 years as an employee can expect 71.9% of the last wage. Somebody who retires in 2070 can expect 58.5%. [11] Nobody gets up in December for that one. The people whom it touches are at work or at school, and many of them do not know that it is there."
+  },
+  {
+   "type": "p",
+   "text": "That is the quiet injustice of an exception. It is made for those who are close enough to notice, and it is paid for by those who are not."
+  },
+  {
+   "type": "h2",
+   "text": "In defence of the hands"
+  },
+  {
+   "type": "p",
+   "text": "There is a case for getting up. A rule that follows the average treats the roofer and the notary alike, although their bodies do not age alike. A full raise on €6,000 a month, paid by workers who earn a third of that, is not obviously just either. And 67 is not what people really do: in 2024 they retired at 64 years and seven months on average. [10] Many leave after a long working life; from January that takes 42 years and 11 months of contributions for men, and a year less for women. [8]"
+  },
+  {
+   "type": "p",
+   "text": "Those are reasons for a better rule. The British, too, are arguing about theirs. Their state pension rises by 3.9% in April because wages did, their pension age is on its way from 66 to 67, and one proposal would end the link with wages in 2030. [14] That is a quarrel about where to set the dial, with years of notice. Italy’s is about who gets up this winter."
+  },
+  {
+   "type": "ripple",
+   "steps": [
+    {
+     "text": "The budget trims the raise for pensions above €2,447 a month",
+     "lagMonths": 0,
+     "confidence": "high"
+    },
+    {
+     "text": "People born from January 1960 wait one month longer for their pension",
+     "lagMonths": 1,
+     "confidence": "high"
+    },
+    {
+     "text": "INPS corrects the first payments of the year, if they went out under the old rule",
+     "lagMonths": 3,
+     "confidence": "medium"
+    },
+    {
+     "text": "The age rises by the two months that were put off",
+     "lagMonths": 12,
+     "confidence": "high"
+    },
+    {
+     "text": "The next review brings it to 67 years and six months, if the forecasts hold",
+     "lagMonths": 24,
+     "confidence": "medium"
+    },
+    {
+     "text": "The bill reaches its peak, near 17% of GDP",
+     "lagMonths": 168,
+     "confidence": "low"
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to watch"
+  },
+  {
+   "type": "p",
+   "text": "Tomorrow’s vote in the Senate, which turns the smaller raise into law. Then the election of 2027, because every party can be asked whether it would stop the next step. That step is expected in 2029, to 67 years and six months, and another in 2031, to 67 years and eight months. [12] The last thing to watch makes no noise at all. In 2024 Italy had 1.48 people at work for each pensioner, more than ever since the count began. [12] If that number went on rising, both thermostats could be left alone. The forecasts expect the opposite: by 2050 there would be 0.95 pensions for each person at work, almost 0.2 more than now. [11]"
+  },
+  {
+   "type": "callout",
+   "title": "Who pays, who gains",
+   "text": "Pays: about 3.5m people with more than €2,447 a month, this year and in every year after it. [5] And whoever is at work in 2041, when the bill is at its highest. Gains: those who turn 67 in 2027 and wait one month instead of three. The treasury gains less than it seems."
+  },
+  {
+   "type": "p",
+   "text": "The pensioner on €3,500 and the neighbour born in February 1960 have one thing in common. Two years ago neither could have known what this January would bring. A pension is a promise about a time when one can no longer do much about one’s income. The amount matters, and so does being able to believe it."
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "label": "Cedolino pensione gennaio 2027, date di pagamento e aumenti",
+   "publisher": "QuiFinanza",
+   "date": "2026-12-23",
+   "url": "https://quifinanza.it/pensioni/cedolino-pensione-gennaio-2027-date-pagamento-aumenti/1028767/"
+  },
+  {
+   "n": 2,
+   "label": "Rivalutazione pensioni 2027, gli aumenti in Manovra: tabelle con importi netti e lordi",
+   "publisher": "PMI.it",
+   "date": "2026-12-22",
+   "url": "https://www.pmi.it/economia/lavoro/481281/rivalutazione-pensioni-stime-perequazione.html"
+  },
+  {
+   "n": 3,
+   "label": "Prezzi al consumo, dati definitivi, novembre 2026",
+   "publisher": "Istat",
+   "date": "2026-12-16",
+   "url": "https://www.istat.it/wp-content/uploads/2026/12/CS_Prezzi-al-consumo_Def_Novembre2026.pdf"
+  },
+  {
+   "n": 4,
+   "label": "Pensioni 2027, rivalutazione provvisoria al 3,2%: aumenti, fasce della manovra e conguaglio",
+   "publisher": "aPensione",
+   "date": "2026-11-26",
+   "url": "https://www.apensione.it/pensioni-2027-rivalutazione-provvisoria-al-32-aumenti-fasce-della-manovra-e-conguaglio/"
+  },
+  {
+   "n": 5,
+   "label": "Pensionati, autonomi e dipendenti. Ecco chi vince e chi perde con la Manovra 2027",
+   "publisher": "Riparte l’Italia, on figures of the Chamber’s budget office",
+   "date": "2026-12-22",
+   "url": "https://www.ripartelitalia.it/manovra-2027-autonomi-pensionati-magistrati/"
+  },
+  {
+   "n": 6,
+   "label": "Press release on judgment 19 of 2025",
+   "publisher": "Italy’s constitutional court",
+   "date": "2025-02-14",
+   "url": "https://cortecostituzionale.it/documenti/comunicatistampa/CC_CS_20250214133611.pdf"
+  },
+  {
+   "n": 7,
+   "label": "Come funziona la rivalutazione delle pensioni nel 2026",
+   "publisher": "PensioniOggi",
+   "date": "2026-12-28",
+   "url": "https://www.pensionioggi.it/dizionario/la-perequazione/amp"
+  },
+  {
+   "n": 8,
+   "label": "Pensioni, dal 2027 l’aumento dei requisiti",
+   "publisher": "Itinerari Previdenziali",
+   "date": "2026-03-23",
+   "url": "https://www.itinerariprevidenziali.it/il-punto/pensioni-2027-aumento-requisiti/"
+  },
+  {
+   "n": 9,
+   "label": "Età pensionabile 2027, un mese in più da gennaio: lo stop della Lega fuori dal ddl",
+   "publisher": "PMI.it",
+   "date": "2026-11-02",
+   "url": "https://www.pmi.it/economia/lavoro/479686/eta-pensionabile-blocco-aumento-manovra.html"
+  },
+  {
+   "n": 10,
+   "label": "Quanto costerebbe non adeguare l’età di pensionamento alla speranza di vita?",
+   "publisher": "Osservatorio CPI, Università Cattolica",
+   "date": "2025-09-25",
+   "url": "https://osservatoriocpi.unicatt.it/ocpi-pubblicazioni-quanto-costerebbe-non-adeguare-l-eta-di-pensionamento-alla-speranza-di-vita"
+  },
+  {
+   "n": 11,
+   "label": "Spesa pensionistica verso il 17% del Pil, ma il calo dopo il 2040 è tutto da verificare",
+   "publisher": "Osservatorio CPI, Università Cattolica",
+   "date": "2026-02-27",
+   "url": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-pensionistica-verso-il-17-del-pil-ma-il-calo-dopo-il-2040-e-tutto-da-verificare.html"
+  },
+  {
+   "n": 12,
+   "label": "Pensioni, dal 2029 verso i 67 anni e 6 mesi: le nuove stime della Ragioneria Generale",
+   "publisher": "Itinerari Previdenziali",
+   "date": "2026-10-05",
+   "url": "https://www.itinerariprevidenziali.it/il-punto/pensioni-dal-2029-verso-i-67-anni-e-6-mesi/"
+  },
+  {
+   "n": 13,
+   "label": "Pensioni, ecco da quando e come si adeguano all’aspettativa di vita",
+   "publisher": "Il Sole 24 Ore",
+   "date": "2025-01-11",
+   "url": "https://en.ilsole24ore.com/art/pensioni-ecco-quando-e-come-si-adeguano-all-aspettativa-vita-AGtGy9DC"
+  },
+  {
+   "n": 14,
+   "label": "Five changes happening to the state pension in 2027",
+   "publisher": "Which?",
+   "date": "2026-12-19",
+   "url": "https://www.which.co.uk/news/article/five-changes-happening-to-the-state-pension-in-2027-aOzge5c1dILx"
+  }
+ ],
+ "question": "Would you rather live with a stricter rule that never changes, or with a kinder one that is rewritten every December?",
+ "method": "Researched and written by World Priced on 28 December 2026 from the sources listed, with every figure checked against them on that date. The count of the years in which the ordinary rule applied, the €2.2bn for the two months that were put off, the comparison of the two sums and the loss of €511 a year are World Priced calculations. The smaller raise becomes law only with the final vote on the budget, expected on 29 December. This is not financial or pension advice. World Priced uses AI to research and draft its articles.",
+ "goDeeper": [
+  {
+   "bookId": "economics-users-guide",
+   "why": "What a pension really is: a claim on the work of people who are still at school. A clear guide to the schools of thought that quarrel over it."
+  },
+  {
+   "bookId": "capital-21st-century",
+   "why": "Who holds what, at which age, over three centuries. Useful before deciding whether a pension of €3,500 is a privilege."
+  }
+ ],
+ "deeperKeywords": [
+  "pensions",
+  "retirement age",
+  "life expectancy",
+  "inflation",
+  "indexation",
+  "INPS",
+  "budget",
+  "Italy",
+  "GDP",
+  "debt",
+  "productivity",
+  "constitutional court",
+  "triple lock"
+ ],
+ "wordCount": 1586,
+ "readMinutes": 7
+}

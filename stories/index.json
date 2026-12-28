@@ -1,6 +1,195 @@
 {
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "stories": [
+  {
+   "id": "italy-vote-away-from-home-2027",
+   "kicker": "Italy",
+   "headline": "Italians far from home have until Thursday to sign up to vote where they live",
+   "dek": "The right to vote away from home is permanent for the first time. It does not cover local elections, so whoever signs up could lose the vote for their mayor if Italy votes for everything on one day.",
+   "altitude": "country",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "Rome, the Senate",
+    "country": "IT",
+    "lat": 41.899,
+    "lng": 12.474,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The rules and the deadline are official; the way out is only a plan",
+    "unknown": [
+     "When Italy votes: no date has been set."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-28T05:11:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "readMinutes": 2,
+   "room": "italy-votes-2027",
+   "keywords": [
+    "voto fuorisede",
+    "fuorisede",
+    "fuori sede",
+    "elettori fuori sede",
+    "election day",
+    "de priamo",
+    "roscani",
+    "braga",
+    "elezioni 2027",
+    "studenti",
+    "referendum",
+    "comune"
+   ],
+   "path": "stories/italy-vote-away-from-home-2027.json"
+  },
+  {
+   "id": "parma-vote-away-from-home-2027",
+   "kicker": "Parma",
+   "headline": "Students from other regions have until Thursday to sign up to vote in Parma",
+   "dek": "Almost a third of the university’s new students come from other parts of Italy. The Comune takes applications online or at the DUC, and whoever signs up votes for Parma’s candidates for parliament, not for those of home.",
+   "altitude": "city",
+   "city": "Parma",
+   "topic": "politics",
+   "countries": [
+    "IT"
+   ],
+   "place": {
+    "name": "DUC, Parma",
+    "country": "IT",
+    "lat": 44.807,
+    "lng": 10.339,
+    "tz": "Europe/Rome"
+   },
+   "certainty": {
+    "level": "clear",
+    "label": "The Comune’s own page says who can apply, where and until when",
+    "unknown": [
+     "How many people in Parma have applied so far: we found no figure."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-28T05:11:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "fuorisede parma",
+    "elettori fuori sede",
+    "voto fuori sede",
+    "comune di parma",
+    "duc",
+    "università di parma",
+    "studenti",
+    "elezioni 2027",
+    "parma"
+   ],
+   "path": "stories/parma-vote-away-from-home-2027.json"
+  },
+  {
+   "id": "iran-wartime-budget-2027",
+   "kicker": "Iran",
+   "headline": "Iran offers a 60% pay rise, and prices there have risen by 91%",
+   "dek": "The president has given parliament a budget for a second year of war: record spending on the army, more credit from the central bank, and an income from oil that no tanker is bringing in.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "IR"
+   ],
+   "place": {
+    "name": "Parliament, Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.42,
+    "tz": "Asia/Tehran"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The plan is public; whether its income exists is doubtful",
+    "unknown": [
+     "How much parliament will change."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-28T05:11:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "readMinutes": 2,
+   "room": "iran-hormuz-energy",
+   "keywords": [
+    "pezeshkian",
+    "iran budget",
+    "rial",
+    "guardian council",
+    "irna",
+    "iranian economy",
+    "tehran",
+    "vortexa",
+    "kpler",
+    "iran",
+    "inflation"
+   ],
+   "path": "stories/iran-wartime-budget-2027.json"
+  },
+  {
+   "id": "cameroon-concert-crush-december-2026",
+   "kicker": "Cameroon",
+   "headline": "At least 21 die at a concert gate in Yaoundé, the third deadly crush in two days",
+   "dek": "The crowd pressed towards narrow entrances before a show by the French rapper Tiakola. His concert in Abidjan six days earlier had been cut short after surges in the crowd.",
+   "altitude": "world",
+   "topic": "global",
+   "countries": [
+    "CM"
+   ],
+   "place": {
+    "name": "Ngoa Ekelle, Yaoundé",
+    "country": "CM",
+    "lat": 3.86,
+    "lng": 11.5,
+    "tz": "Africa/Douala"
+   },
+   "certainty": {
+    "level": "partly",
+    "label": "The deaths are given by the prime minister’s office; the cause is under investigation",
+    "unknown": [
+     "Why so few people could get in at a time."
+    ]
+   },
+   "price": {
+    "impact": null,
+    "on": "no direct cost"
+   },
+   "publishedAt": "2026-12-28T05:11:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
+   "readMinutes": 1,
+   "room": null,
+   "keywords": [
+    "tiakola",
+    "yaoundé",
+    "yaounde",
+    "ngoa ekelle",
+    "dion ngute",
+    "cameroon",
+    "olembe",
+    "concert",
+    "crowd crush",
+    "abidjan",
+    "calabar",
+    "bauchi"
+   ],
+   "path": "stories/cameroon-concert-crush-december-2026.json"
+  },
   {
    "id": "italy-pensions-january-2027",
    "kicker": "Pensions",
@@ -243,8 +432,8 @@
   {
    "id": "bangladesh-hasina-return-december-2026",
    "kicker": "Bangladesh",
-   "headline": "Bangladesh fortifies its border the day before Sheikh Hasina plans to return",
-   "dek": "Sandbags, 43 checkpoints and bamboo poles against helicopters await the former prime minister, who has been sentenced to death. India says that it cannot give her the papers she would need.",
+   "headline": "Sheikh Hasina sets off for Bangladesh, where a death sentence awaits her",
+   "dek": "The former prime minister flew from Delhi to Kolkata this morning and headed for the border, Reuters reports. The crossing is closed, the army is out, and a police officer was shot dead on Sunday.",
    "altitude": "world",
    "topic": "politics",
    "countries": [
@@ -260,9 +449,9 @@
    },
    "certainty": {
     "level": "partly",
-    "label": "The preparations are real; nobody can say whether she will come",
+    "label": "Reuters reports that she is on her way; nobody can say whether she will cross",
     "unknown": [
-     "With which papers she would travel: Dhaka refused her a new passport, and India says that it cannot issue one."
+     "Where she is at this moment: one of her party’s leaders says in West Bengal, on the way to the border; a spokesman told an Indian broadcaster that she was still in Delhi, and India has confirmed nothing."
     ]
    },
    "price": {
@@ -270,19 +459,20 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-27T05:00:00Z",
-   "updatedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
     "sheikh hasina",
     "hasina",
-    "awami league",
     "benapole",
+    "petrapole",
+    "awami league",
+    "jashore",
+    "kolkata",
     "tarique rahman",
-    "gopalganj",
     "dhaka",
     "bangladesh",
-    "faridpur",
     "extradition",
     "india"
    ],
@@ -337,8 +527,8 @@
   {
    "id": "serbia-presidential-election-2026",
    "kicker": "Serbia",
-   "headline": "Serbia elects a president without a rush: 25% by 16:00, 56% in October",
-   "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asked its voters to stay at home. Polling stations close at 20:00.",
+   "headline": "Serbia elects a chemist with 85% of the votes, and two in three stay at home",
+   "dek": "Radomir Saičić, whom the student movement chose, won in the first round. About a third of the voters came, the lowest share in a presidential election since 1990, after the party of Aleksandar Vučić called a boycott.",
    "altitude": "europe",
    "topic": "politics",
    "countries": [
@@ -353,9 +543,9 @@
    },
    "certainty": {
     "level": "clear",
-    "label": "The turnout until 16:00 is official; the result comes tonight",
+    "label": "The winner is clear; the last polling stations were still being counted in the night",
     "unknown": [
-     "How many people will have voted by 20:00."
+     "The final turnout: the first counts say about 33%."
     ]
    },
    "price": {
@@ -363,7 +553,7 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-26T17:17:00Z",
-   "updatedAt": "2026-12-27T17:22:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
    "readMinutes": 2,
    "room": null,
    "keywords": [
@@ -378,6 +568,9 @@
     "karić",
     "novi sad",
     "belgrade",
+    "šoškić",
+    "soskic",
+    "barič",
     "turnout"
    ],
    "path": "stories/serbia-presidential-election-2026.json"
@@ -1654,8 +1847,8 @@
   {
    "id": "ukraine-christmas-truce-crimea-bridge",
    "kicker": "Ukraine",
-   "headline": "Zelensky warns of a massive strike before New Year, and Kyiv is already cold",
-   "dek": "Ukraine’s intelligence speaks of a Russian strike a few days before New Year. More than 3,000 blocks of flats in Kyiv have no heating, and the next pause begins on Wednesday night.",
+   "headline": "Putin says of peace “the sooner, the better”, on a day with 13 dead in Ukraine",
+   "dek": "By Ukraine’s count Russia sent 229 drones in one night, and more than 50,000 customers in Zaporizhzhia lost their power. In an interview Vladimir Putin named no new terms. The next pause begins on Wednesday night.",
    "altitude": "europe",
    "topic": "global",
    "countries": [
@@ -1663,17 +1856,17 @@
     "RU"
    ],
    "place": {
-    "name": "Desnianskyi district, Kyiv",
+    "name": "Kremenchuk",
     "country": "UA",
-    "lat": 50.52,
-    "lng": 30.6,
+    "lat": 49.07,
+    "lng": 33.42,
     "tz": "Europe/Kyiv"
    },
    "certainty": {
     "level": "partly",
-    "label": "The strikes and the cold are confirmed; the coming strike is a warning by Ukraine",
+    "label": "The deaths are reported region by region; the counts of weapons are Ukraine’s own",
     "unknown": [
-     "Whether the massive strike will come: the warning is Ukraine’s own."
+     "What Russia would accept: Mr Putin named no new terms."
     ]
    },
    "price": {
@@ -1681,25 +1874,24 @@
     "on": "no direct cost"
    },
    "publishedAt": "2026-12-22T05:17:00Z",
-   "updatedAt": "2026-12-27T11:08:00Z",
+   "updatedAt": "2026-12-28T05:11:00Z",
    "readMinutes": 2,
    "room": "ukraine-war",
    "keywords": [
     "christmas truce",
     "ceasefire",
-    "kyiv",
-    "klitschko",
-    "darnytsia",
-    "zaporizhzhia",
-    "zelensky",
     "putin",
-    "finland",
-    "porvoo",
-    "stubb",
+    "zelensky",
+    "kharkiv",
+    "kremenchuk",
+    "mykolaiv",
+    "zaporizhzhia",
+    "kryvyi rih",
+    "zarubin",
+    "kyiv",
     "ukraine",
     "russia",
-    "heating",
-    "kharkiv"
+    "heating"
    ],
    "path": "stories/ukraine-christmas-truce-crimea-bridge.json"
   },

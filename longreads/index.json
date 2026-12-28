@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-27T05:00:00Z",
+ "updated": "2026-12-28T05:11:00Z",
  "items": [
+  {
+   "id": "2026-12-28-pensions-two-thermostats",
+   "date": "2026-12-28",
+   "title": "Hands on the thermostat",
+   "dek": "On 1 January Italy’s pensions rise by 3.2% and the retirement age by one month. Both rules were written to work without politicians. Parliament has bent the first in 13 of the 16 years since 2012, and now it is bending the second as well.",
+   "topic": "politics",
+   "region": "europe",
+   "readMinutes": 7,
+   "hero": {
+    "symbol": "thermometer.medium",
+    "color": "orange"
+   },
+   "path": "longreads/2026-12-28-pensions-two-thermostats.json"
+  },
   {
    "id": "2026-12-27-rare-earths-insurance",
    "date": "2026-12-27",

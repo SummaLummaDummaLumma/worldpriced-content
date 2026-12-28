@@ -4,8 +4,8 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2026-12-12",
- "updatedAt": "2026-12-26T17:17:00Z",
- "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. All three candidates for president stopped campaigning after the blast; Serbia votes on 27 December.",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "summary": "Explosions at the Prva Iskra explosives plant near Belgrade killed 20 people on 12 December and injured nearly 1,800. American intelligence has reportedly tied them to Russia’s GRU, which Moscow denies, and the cause has not been established. Radomir Saičić, elected president on 27 December, wants everything about them investigated.",
  "places": [
   {
    "name": "Barič"
@@ -16,11 +16,11 @@
  ],
  "whatWeKnow": [
   {
-   "text": "Twenty people were killed, against 16 in the count of 18 December and 13 in the first, and more than 1,700 were injured.",
+   "text": "Twenty people were killed, against 16 in the count of 18 December and 13 in the first, and nearly 1,800 were injured.",
    "confirmed": true,
    "source": {
-    "outlet": "Euronews, on Yahoo News UK",
-    "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html"
+    "outlet": "IntelliNews, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html"
    }
   },
   {
@@ -57,6 +57,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Radomir Saičić is elected president of Serbia. All aspects of the disaster have to be cleared up, he says, including who is responsible.",
+   "source": {
+    "outlet": "IntelliNews, on Yahoo News",
+    "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html"
+   }
+  },
   {
    "time": "2026-12-26",
    "text": "On the eve of Serbia’s presidential election Euronews gives the number of the dead as 20.",
@@ -127,14 +135,15 @@
    }
   },
   {
-   "label": "People who needed medical attention",
-   "value": 1700,
+   "label": "Injured",
+   "value": "nearly 1,800",
    "unit": "people",
-   "asOf": "2026-12-18",
+   "asOf": "2026-12-27",
    "source": {
-    "title": "Demócrata: Moscú niega su implicación en la explosión de una fábrica de armamento en Serbia",
-    "url": "https://www.democrata.es/internacional/moscu-niega-su-implicacion-en-la-explosion-de-una-fabrica-de-armamento-en-serbia/"
-   }
+    "title": "IntelliNews, on Yahoo News, 27 December 2026",
+    "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html"
+   },
+   "before": "more than 1,700 on 18 December"
   },
   {
    "label": "Residents displaced",
@@ -158,6 +167,10 @@
   }
  ],
  "whoIsWho": [
+  {
+   "name": "Radomir Saičić",
+   "role": "Elected president of Serbia on 27 December"
+  },
   {
    "name": "Prva Iskra",
    "role": "The explosives maker at Barič"

@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-28",
+ "questions": [
+  {
+   "prompt": "What grows faster in Iran?",
+   "a": {
+    "label": "Basic pay in the new state budget",
+    "value": 40,
+    "unit": "% in a year"
+   },
+   "b": {
+    "label": "Consumer prices, November",
+    "value": 91,
+    "unit": "% in a year"
+   },
+   "source": "Reuters, in Business Day, 27 December 2026",
+   "sourceUrl": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
+   "explain": "With allowances the average rise in public pay comes to 60%, and it still does not catch up with prices."
+  },
+  {
+   "prompt": "Who spends more of the economy on public pensions?",
+   "a": {
+    "label": "Italy",
+    "value": 15.5,
+    "unit": "% of GDP"
+   },
+   "b": {
+    "label": "The average OECD country",
+    "value": 8.8,
+    "unit": "% of GDP"
+   },
+   "source": "Osservatorio CPI, 27 February 2026, on OECD figures",
+   "sourceUrl": "https://osservatoriocpi.unicatt.it/pubblicazioni/2026/spesa-pensionistica-verso-il-17-del-pil-ma-il-calo-dopo-il-2040-e-tutto-da-verificare.html",
+   "explain": "Italy is first in the OECD. Once the tax on pensions is taken off it is second, behind Greece."
+  },
+  {
+   "prompt": "When did more of Serbia’s voters come?",
+   "a": {
+    "label": "For the president, December 2026",
+    "value": 33,
+    "unit": "% of voters"
+   },
+   "b": {
+    "label": "For parliament, October 2026",
+    "value": 68.9,
+    "unit": "% of voters"
+   },
+   "source": "Serbia’s election commission, in Mondo, 28 December 2026",
+   "sourceUrl": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html",
+   "explain": "The party of Aleksandar Vučić had asked its voters to stay at home."
+  },
+  {
+   "prompt": "When did more Italians ask to vote away from home?",
+   "a": {
+    "label": "Referendums, June 2025",
+    "value": 67305,
+    "unit": "applications"
+   },
+   "b": {
+    "label": "European elections, June 2024",
+    "value": 23734,
+    "unit": "applications"
+   },
+   "source": "l’Universitario, 16 June 2025",
+   "sourceUrl": "https://www.luniversitario.it/2025/06/16/voto-fuori-sede-opportunita-o-fallimento/",
+   "explain": "Of those who applied in 2025 88.7% voted. From 2027 the right is permanent."
+  },
+  {
+   "prompt": "Whose state pensions rise more in 2027?",
+   "a": {
+    "label": "Italy’s, in January",
+    "value": 3.2,
+    "unit": "% more"
+   },
+   "b": {
+    "label": "Britain’s, in April",
+    "value": 3.9,
+    "unit": "% more"
+   },
+   "source": "Which?, 19 December 2026; QuiFinanza, 23 December 2026",
+   "sourceUrl": "https://www.which.co.uk/news/article/five-changes-happening-to-the-state-pension-in-2027-aOzge5c1dILx",
+   "explain": "Britain’s follow wages this time, and Italy’s follow prices."
+  }
+ ]
+}

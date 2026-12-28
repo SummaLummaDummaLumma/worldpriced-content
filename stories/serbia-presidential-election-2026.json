@@ -17,49 +17,49 @@
   "lng": 20.46,
   "tz": "Europe/Belgrade"
  },
- "headline": "Serbia elects a president without a rush: 25% by 16:00, 56% in October",
- "dek": "A chemistry professor chosen by the student movement is the favourite, and the party of Aleksandar Vučić asked its voters to stay at home. Polling stations close at 20:00.",
+ "headline": "Serbia elects a chemist with 85% of the votes, and two in three stay at home",
+ "dek": "Radomir Saičić, whom the student movement chose, won in the first round. About a third of the voters came, the lowest share in a presidential election since 1990, after the party of Aleksandar Vučić called a boycott.",
  "certainty": {
   "level": "clear",
-  "label": "The turnout until 16:00 is official; the result comes tonight",
+  "label": "The winner is clear; the last polling stations were still being counted in the night",
   "confirmedBy": [
    "Serbia’s election commission",
    "CRTA, which observes elections",
-   "N1"
+   "IntelliNews"
   ],
   "disputedBy": [],
   "unknown": [
-   "How many people will have voted by 20:00.",
-   "Whether anybody wins more than half of the votes today.",
-   "What caused the explosions at Barič on 12 December, after which the candidates stopped campaigning."
+   "The final turnout: the first counts say about 33%.",
+   "When the new government will take office.",
+   "What caused the explosions at Barič on 12 December."
   ],
-  "settledBy": "The count of Serbia’s election commission, from tonight."
+  "settledBy": "The final result of Serbia’s election commission."
  },
  "price": {
   "impact": null,
   "on": "no direct cost",
-  "how": "We found no effect on household prices. The story is here because a country that wants to join the European Union is choosing who comes after the man who dominated it for more than a decade."
+  "how": "We found no effect on household prices. The story is here because a country that wants to join the European Union has chosen who comes after the man who dominated it for more than a decade."
  },
  "gist": [
   {
-   "t": "By 16:00 24.98% of Serbia’s voters had cast a ballot, says the election commission, against 56.38% at the same hour of October’s election for parliament and 41.56% in the presidential election of 2022.",
+   "t": "With 98.5% of the polling stations counted Radomir Saičić has 84.75% of the votes, says the election commission; Ivica Dačić has 8.5% and Bogoljub Karić 4.2%.",
    "src": [
-    11
+    14
    ]
   },
   {
-   "t": "The favourite is the candidate of the students, the chemistry professor Radomir Saičić; the party of Aleksandar Vučić has no candidate and boycotts the vote.",
+   "t": "About 33% of the voters came, against 68.9% in October, and it is the lowest turnout in a presidential election since 1990.",
    "src": [
     1,
-    2,
-    5
+    14,
+    15
    ]
   },
   {
-   "t": "The law asks for no minimum turnout; if nobody wins more than half of the votes, a second round follows, provisionally on 10 January.",
+   "t": "The party of Aleksandar Vučić had no candidate and asked its voters to stay at home; he hopes, he says, that the winner will “try to unite Serbia”.",
    "src": [
-    1,
-    13
+    5,
+    16
    ]
   }
  ],
@@ -68,52 +68,29 @@
    "type": "p",
    "s": [
     {
-     "t": "In October Serbia hurried to the polls, and today it is taking its time.",
-     "src": []
-    },
-    {
-     "t": "By 16:00 24.98% of the voters had come, says the election commission.",
+     "t": "A professor of chemistry will be the next president of Serbia.",
      "src": [
-      11
+      14,
+      15
      ]
     },
     {
-     "t": "At the same hour of October’s election for parliament it was 56.38%, and in the presidential election of 2022 it was 41.56%.",
+     "t": "With 98.5% of the polling stations counted, Radomir Saičić has 1,785,564 votes, or 84.75%.",
      "src": [
-      11
+      14
      ]
     },
     {
-     "t": "Belgrade voted most, with 29.25%, and the south and east least, with 21.39%.",
+     "t": "Ivica Dačić, the leader of the Socialists, has 8.5%, and Bogoljub Karić, a businessman under European sanctions since 2022, 4.2%.",
      "src": [
-      11
-     ]
-    }
-   ]
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "The day was slow, and also calm.",
-     "src": []
-    },
-    {
-     "t": "By that hour in October the observers of CRTA, an independent organisation, had recorded pressure on voters at 29% of polling stations; this time they report none.",
-     "src": [
-      11
+      1,
+      14
      ]
     },
     {
-     "t": "Voters photographed their ballots at 4% of the stations, against 40% in October.",
+     "t": "More than half would have been enough, so there will be no second round.",
      "src": [
-      12
-     ]
-    },
-    {
-     "t": "In Novi Pazar five stations had not opened by 14:00, because the members of their boards had not come.",
-     "src": [
-      12
+      1
      ]
     }
    ]
@@ -122,15 +99,74 @@
    "type": "p",
    "s": [
     {
-     "t": "A low number suits two stories at once.",
+     "t": "The other number of the night is of those who did not come.",
      "src": []
     },
     {
-     "t": "The boycotters can say that Serbia stayed at home for them, and the winner that nobody needed persuading.",
+     "t": "About 2.1m people voted, some 33% of the electorate, against 68.9% in October.",
+     "src": [
+      1,
+      14
+     ]
+    },
+    {
+     "t": "Serbia has not seen a lower turnout in a presidential election since it began to vote with several parties in 1990.",
+     "src": [
+      15
+     ]
+    },
+    {
+     "t": "Mr Saičić drew over half a million votes fewer than the student list did in October, when it had 2.35m.",
+     "src": [
+      4,
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What a boycott can do"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Aleksandar Vučić, who dominated Serbia for more than a decade, had asked his voters to stay at home.",
+     "src": [
+      3,
+      5
+     ]
+    },
+    {
+     "t": "“We have never had lower turnout”, he said last night.",
+     "src": [
+      16
+     ]
+    },
+    {
+     "t": "The winners have the law on their side, he added; whether they are legitimate, the citizens should judge for themselves.",
+     "src": [
+      16
+     ]
+    },
+    {
+     "t": "The boycott hurt the number, and it helped the winner.",
      "src": []
     },
     {
-     "t": "For the law it makes no difference: Serbia gave up the minimum turnout in 2004.",
+     "t": "If the 1.73m people who chose Mr Vučić’s party in October had all come and voted for somebody else, Mr Saičić would have had about 47%, and a second round in January.",
+     "src": []
+    },
+    {
+     "t": "Under a rule that Serbia dropped in 2004 a vote with so few voters would have been void.",
+     "src": [
+      6,
+      13
+     ]
+    },
+    {
+     "t": "Now it stands.",
      "src": [
       13
      ]
@@ -138,128 +174,64 @@
    ]
   },
   {
-   "type": "p",
-   "s": [
-    {
-     "t": "Aleksandar Vučić dominated Serbia for more than a decade, as prime minister and then as president.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "Today the country chooses his successor, and he asks his voters to stay at home.",
-     "src": [
-      5
-     ]
-    },
-    {
-     "t": "His party, the SNS, speaks of “revolutionary terror”, now that some of its best known figures have been arrested or are under investigation on suspicion of corruption.",
-     "src": [
-      2
-     ]
-    }
-   ]
+   "type": "h2",
+   "text": "A president who plans to leave"
   },
   {
    "type": "p",
    "s": [
     {
-     "t": "It was his own gamble that brought this about.",
-     "src": []
-    },
-    {
-     "t": "In September he resigned as president, to lead his party into an early election for parliament.",
+     "t": "Mr Saičić is 65, and the movement that chose him was born when a canopy at the station of Novi Sad fell and killed 16 people in November 2024.",
      "src": [
-      1
+      1,
+      3
      ]
     },
     {
-     "t": "On 25 October a list put together by the student movement won 140 of the 250 seats, and his own 103.",
+     "t": "In October its list won 140 of the 250 seats in parliament.",
      "src": [
       4
      ]
     },
     {
-     "t": "The students’ list drew 2.35m votes, his 1.73m.",
+     "t": "“We want Serbia to be a country that everyone else will look up to”, he said last night, and he promised the same attention to those whose trust he still has to earn.",
      "src": [
-      4
+      17
+     ]
+    },
+    {
+     "t": "He calls his task temporary, and wants to go back to teaching.",
+     "src": [
+      15
      ]
     }
    ]
   },
   {
-   "type": "h2",
-   "text": "From a station roof to a palace"
-  },
-  {
    "type": "p",
    "s": [
     {
-     "t": "The movement was born in November 2024, when a canopy at the railway station of Novi Sad fell and killed 16 people.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "The protesters blamed corruption.",
-     "src": [
-      3
-     ]
-    },
-    {
-     "t": "Its candidate, Radomir Saičić, is 65 and teaches chemistry.",
-     "src": [
-      1,
-      2
-     ]
-    },
-    {
-     "t": "Against him run Ivica Dačić, the leader of the Socialists, whose party lost all its seats in October, and Bogoljub Karić, a businessman under European sanctions since 2022.",
-     "src": [
-      1,
-      2
-     ]
-    },
-    {
-     "t": "All three stopped campaigning after explosions at a factory in Barič, near Belgrade, killed 20 people on 12 December.",
-     "src": [
-      2
-     ]
-    },
-    {
-     "t": "Their cause has not been established.",
-     "src": [
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Why turnout matters"
-  },
-  {
-   "type": "p",
-   "s": [
-    {
-     "t": "A boycott turns every empty polling station into an argument.",
+     "t": "His first question is already on the table.",
      "src": []
     },
     {
-     "t": "Serbia knows this better than most.",
-     "src": []
-    },
-    {
-     "t": "In 2002 and 2003 three votes for president were declared void, because fewer than half of the voters came.",
+     "t": "On 12 December explosions at a factory in Barič, near Belgrade, killed 20 people and injured nearly 1,800.",
      "src": [
-      6,
-      7
+      2,
+      15
      ]
     },
     {
-     "t": "In June 2004 Boris Tadić was elected with a turnout of only 48%, and the result stood.",
+     "t": "Everything about them has to be investigated, he says, including who is responsible.",
      "src": [
-      8
+      15
+     ]
+    },
+    {
+     "t": "The cause has not been established, and Russia denies any part in it.",
+     "src": [
+      2,
+      15
      ]
     }
    ]
@@ -268,28 +240,33 @@
    "type": "p",
    "s": [
     {
-     "t": "The office is largely ceremonial on paper, and grew under Mr Vučić.",
+     "t": "On paper the office is largely ceremonial, and it grew under Mr Vučić.",
      "src": [
       1
      ]
     },
     {
-     "t": "The president commands the army, names the candidate for prime minister and can dissolve parliament if the government asks for it.",
+     "t": "The president commands the army and names the candidate for prime minister.",
      "src": [
       1
      ]
     },
     {
-     "t": "The new government, under Dejan Šoškić, a former governor of the central bank, is not expected before the middle of January; until then people whom Mr Vučić appointed hold the executive.",
+     "t": "That will be Dejan Šoškić, a former governor of the central bank, whose government is not expected before the middle of January.",
      "src": [
-      2
+      2,
+      15
      ]
     },
     {
-     "t": "If nobody wins more than half of the votes, a second round follows, provisionally on 10 January.",
+     "t": "Mr Saičić is expected to leave more of the governing to the government.",
      "src": [
-      1
+      15
      ]
+    },
+    {
+     "t": "It is rare for a man to be elected in order to do less than the one before him.",
+     "src": []
     }
    ]
   }
@@ -313,14 +290,6 @@
    "v": "68.9%"
   },
   {
-   "id": "voters",
-   "text": "About {v} people may vote in Serbia’s presidential election of 27 December 2026",
-   "src": [
-    1
-   ],
-   "v": "6.45 million"
-  },
-  {
    "id": "baric",
    "text": "Explosions at a factory in Barič, near Belgrade, killed {v} people on 12 December 2026",
    "src": [
@@ -329,12 +298,21 @@
    "v": "20"
   },
   {
-   "id": "morning",
-   "text": "By 16:00 on 27 December 2026 {v} of Serbia’s voters had voted for a president, against 56.38% at the same hour in October",
+   "id": "result",
+   "text": "Radomir Saičić was elected president of Serbia on 27 December 2026 with {v} of the votes, by the count of 98.5% of the polling stations",
    "src": [
-    11
+    14
    ],
-   "v": "24.98%"
+   "v": "84.75%"
+  },
+  {
+   "id": "presidentturnout",
+   "text": "{v} of Serbia’s voters took part in the presidential election of 27 December 2026, against 68.9% in October",
+   "src": [
+    1,
+    14
+   ],
+   "v": "About 33%"
   }
  ],
  "ladder": {
@@ -351,61 +329,62 @@
  },
  "whoDecides": [
   {
-   "name": "Serbia’s voters",
-   "role": "About 6.45m people",
-   "wants": "Can choose between three candidates, or stay at home",
-   "date": "2026-12-27",
-   "dateLabel": "Today, until 20:00",
+   "name": "Radomir Saičić",
+   "role": "Elected president, chosen by the student movement",
+   "wants": "A full inquiry into the explosions at Barič, and then to go back to teaching",
+   "date": null,
+   "dateLabel": "When he takes office",
    "src": [
-    1
+    15
    ]
   },
   {
-   "name": "Radomir Saičić",
-   "role": "Candidate of the student list",
-   "wants": "Needs more than half of the votes to win at once",
-   "date": "2026-12-27",
-   "dateLabel": "Tonight",
+   "name": "Dejan Šoškić",
+   "role": "Former governor of the central bank",
+   "wants": "To become prime minister",
+   "date": null,
+   "dateLabel": "Middle of January",
    "src": [
-    1
+    2,
+    15
    ]
   },
   {
    "name": "Aleksandar Vučić",
    "role": "Former president, who leads the SNS",
-   "wants": "Asked voters to stay at home",
+   "wants": "To change his party further, many of its local leaders included",
    "date": null,
-   "dateLabel": "Today",
+   "dateLabel": "No date",
    "src": [
-    5
+    16
    ]
   }
  ],
  "sides": null,
  "outlets": [
   {
-   "outlet": "N1, Serbia",
-   "title": "Serbia’s presidential election turnout at 24.98% by 4 pm, down sharply from previous elections",
-   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta",
+   "outlet": "Mondo, Serbia",
+   "title": "RIK obradio 98 odsto biračkih mesta: Evo koliko glasova su osvojili Saičić, Dačić i Karić",
+   "url": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html",
+   "date": "2026-12-28"
+  },
+  {
+   "outlet": "IntelliNews, on Yahoo News",
+   "title": "Serbia’s student-backed candidate wins presidential election",
+   "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
    "date": "2026-12-27"
   },
   {
-   "outlet": "Danas, Serbia",
-   "title": "BLOG UŽIVO Srbija bira predsednika: Do 16 časova na izbore izašlo 25 odsto građana, najveća izlaznost u Beogradu",
-   "url": "https://danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic",
+   "outlet": "Direktno, Serbia",
+   "title": "Vučić o pobedi Saičića: “Nadam se da će ujediniti Srbiju”",
+   "url": "https://direktno.rs/politika/763053/aleksandar-vucic-radomir-saicic-pobeda-izbori.html",
    "date": "2026-12-27"
   },
   {
-   "outlet": "Al Jazeera",
-   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+   "outlet": "TE2 Media, Serbia",
+   "title": "Saičić proglasio pobedu na predsedničkim izborima",
+   "url": "https://te2.rs/saicic-proglasio-pobedu-na-predsednickim-izborima/",
    "date": "2026-12-27"
-  },
-  {
-   "outlet": "Euronews, on Yahoo News UK",
-   "title": "Serbia holds presidential elections after factory blast and political shift",
-   "url": "https://uk.news.yahoo.com/serbia-holds-presidential-elections-factory-114440133.html",
-   "date": "2026-12-26"
   }
  ],
  "roots": [
@@ -439,9 +418,9 @@
   },
   {
    "date": "2026-12-27",
-   "text": "Serbia votes for a president; by 16:00 a quarter of the voters have come",
+   "text": "Radomir Saičić is elected president with about 85% of the votes",
    "src": [
-    11
+    14
    ]
   }
  ],
@@ -475,17 +454,20 @@
  },
  "asks": [
   {
-   "q": "When will the result be known?",
+   "q": "What happens next?",
    "a": [
     {
-     "t": "Polling stations close at 20:00, which is also 20:00 in Rome.",
+     "t": "The president names the candidate for prime minister.",
      "src": [
       1
      ]
     },
     {
-     "t": "The count of the election commission follows.",
-     "src": []
+     "t": "The student list, which has the majority, wants Dejan Šoškić, and his government is not expected before the middle of January.",
+     "src": [
+      2,
+      4
+     ]
     }
    ]
   },
@@ -526,33 +508,33 @@
  ],
  "simple": [
   {
-   "t": "Today people in Serbia choose a new president.",
+   "t": "Serbia has chosen a new president, a chemistry professor whom the students picked.",
    "src": [
-    1
+    14,
+    15
    ]
   },
   {
-   "t": "The favourite is a chemistry professor whom the students picked.",
+   "t": "Of every 100 people who voted, 85 voted for him.",
    "src": [
-    1,
-    2
+    14
    ]
   },
   {
-   "t": "Fewer people went to vote than in October, because the man who used to rule asked his supporters to stay at home.",
+   "t": "But only one person in three went to vote, because the man who used to rule had asked his supporters to stay at home.",
    "src": [
     5,
-    11
+    14
    ]
   }
  ],
  "question": "When a party asks its voters to stay at home, does an empty polling station count as a vote?",
  "scale": [
   {
-   "t": "Of 6.45m registered voters 2.35m chose the student list in October, more than one in three.",
+   "t": "Of 6.45m registered voters about 1.79m chose Mr Saičić, a little more than one in four.",
    "src": [
     1,
-    4
+    14
    ]
   }
  ],
@@ -571,7 +553,7 @@
   ],
   "closesAt": "2026-12-27T08:00:00Z",
   "settledBy": "The turnout given by Serbia’s election commission.",
-  "outcome": null
+  "outcome": "No"
  },
  "keywords": [
   "saičić",
@@ -585,6 +567,9 @@
   "karić",
   "novi sad",
   "belgrade",
+  "šoškić",
+  "soskic",
+  "barič",
   "turnout"
  ],
  "sources": [
@@ -653,26 +638,42 @@
    "official": false
   },
   {
-   "n": 11,
-   "outlet": "N1, Serbia",
-   "title": "Serbia’s presidential election turnout at 24.98% by 4 pm, down sharply from previous elections",
-   "url": "https://n1info.rs/english/news/serbia-presidential-election-turnout-4pm-crta",
-   "date": "2026-12-27",
-   "official": false
-  },
-  {
-   "n": 12,
-   "outlet": "Danas, Serbia",
-   "title": "BLOG UŽIVO Srbija bira predsednika",
-   "url": "https://danas.rs/vesti/politika/predsednicki-izbori-2026-karic-dacic-saicic",
-   "date": "2026-12-27",
-   "official": false
-  },
-  {
    "n": 13,
    "outlet": "Direktno, Serbia",
    "title": "Da li predsednički izbori mogu da propadnu zbog male izlaznosti? Šta kaže zakon",
    "url": "https://direktno.rs/politika/762949/predsednicki-izbori-izlaznost-mogu-li-da-propadnu.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 14,
+   "outlet": "Mondo, Serbia",
+   "title": "RIK obradio 98 odsto biračkih mesta: Evo koliko glasova su osvojili Saičić, Dačić i Karić",
+   "url": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 15,
+   "outlet": "IntelliNews, on Yahoo News",
+   "title": "Serbia’s student-backed candidate wins presidential election",
+   "url": "https://www.yahoo.com/news/politics/articles/serbia-student-backed-candidate-wins-225138443.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 16,
+   "outlet": "Direktno, Serbia",
+   "title": "Vučić o pobedi Saičića: “Nadam se da će ujediniti Srbiju”",
+   "url": "https://direktno.rs/politika/763053/aleksandar-vucic-radomir-saicic-pobeda-izbori.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 17,
+   "outlet": "TE2 Media, Serbia",
+   "title": "Saičić proglasio pobedu na predsedničkim izborima",
+   "url": "https://te2.rs/saicic-proglasio-pobedu-na-predsednickim-izborima/",
    "date": "2026-12-27",
    "official": false
   }
@@ -680,7 +681,7 @@
  "v": 2,
  "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
  "publishedAt": "2026-12-26T17:17:00Z",
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "readMinutes": 2,
  "path": "stories/serbia-presidential-election-2026.json"
 }

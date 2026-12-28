@@ -4,7 +4,7 @@
  "status": "active",
  "region": "middle-east",
  "startedAt": "2026-03-02",
- "updatedAt": "2026-12-27T17:22:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
  "summary": "War between America, Israel and Iran has kept shipping through the Strait of Hormuz far below normal since late February. Iran says the strait stays closed until America lifts its naval blockade and pays reparations, and Europe’s gas still costs more than twice what it did a year ago.",
  "places": [
   {
@@ -86,6 +86,14 @@
    }
   },
   {
+   "text": "Iran’s draft budget for the year from March 2027 brings military spending to a record, 12.9% of the public budget, and counts on selling 600,000 barrels of oil a day. Consumer prices were 91% higher in November than a year before.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Reuters, in Business Day",
+    "url": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/"
+   }
+  },
+  {
    "text": "Qatar and the Emirates blame Iran for the strike that damaged the gas carrier Al Shamal on 22 December.",
    "confirmed": false,
    "source": {
@@ -151,6 +159,14 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "Masoud Pezeshkian presents Iran’s budget: more for the army, 40% more basic pay for public employees, and credit from the central bank.",
+   "source": {
+    "outlet": "Reuters, in Business Day",
+    "url": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "Iran’s navy and its Revolutionary Guards each say that two tankers struck mines. The counts may overlap, and nobody independent has confirmed them.",
@@ -382,14 +398,6 @@
     "outlet": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
    }
-  },
-  {
-   "time": "2026-09-10",
-   "text": "Brent reaches about $109 a barrel after renewed attacks on shipping and energy sites, up from about $70 in July.",
-   "source": {
-    "outlet": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
-   }
   }
  ],
  "keyNumbers": [
@@ -488,6 +496,17 @@
     "title": "Rudaw, on data from Kpler, 27 December 2026",
     "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero"
    }
+  },
+  {
+   "label": "Inflation in Iran",
+   "value": 91,
+   "unit": "% over twelve months",
+   "asOf": "2026-11-21",
+   "before": "42% in December 2025",
+   "source": {
+    "title": "House of Saud, on Iran’s statistics office, 27 December 2026",
+    "url": "https://houseofsaud.com/iran-2027-budget-parliament-pay-rise-inflation-december-2026/"
+   }
   }
  ],
  "whoIsWho": [
@@ -510,6 +529,10 @@
   {
    "name": "European Central Bank",
    "role": "Sets interest rates for the euro area"
+  },
+  {
+   "name": "Masoud Pezeshkian",
+   "role": "President of Iran"
   }
  ],
  "sides": [

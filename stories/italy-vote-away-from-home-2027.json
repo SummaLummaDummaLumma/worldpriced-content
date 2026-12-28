@@ -1,0 +1,656 @@
+{
+ "id": "italy-vote-away-from-home-2027",
+ "kicker": "Italy",
+ "altitude": "country",
+ "topic": "politics",
+ "countries": [
+  "IT"
+ ],
+ "room": "italy-votes-2027",
+ "follow": {
+  "topic": "elections"
+ },
+ "place": {
+  "name": "Rome, the Senate",
+  "country": "IT",
+  "lat": 41.899,
+  "lng": 12.474,
+  "tz": "Europe/Rome"
+ },
+ "headline": "Italians far from home have until Thursday to sign up to vote where they live",
+ "dek": "The right to vote away from home is permanent for the first time. It does not cover local elections, so whoever signs up could lose the vote for their mayor if Italy votes for everything on one day.",
+ "certainty": {
+  "level": "clear",
+  "label": "The rules and the deadline are official; the way out is only a plan",
+  "confirmedBy": [
+   "The Comuni of Pescara and Parma",
+   "ANSA",
+   "Il Politico Web"
+  ],
+  "disputedBy": [],
+  "unknown": [
+   "When Italy votes: no date has been set.",
+   "Whether people will be able to withdraw later: the majority asks for it, and no rule says so yet.",
+   "Whether the deadline will move to January, as the Democrats ask."
+  ],
+  "settledBy": "A law or decree in the Gazzetta Ufficiale. Without one the lists close on Thursday."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "We found no fee for signing up; in Florence the Comune says that it is free. What it can save is the fare home on the day of the vote."
+ },
+ "gist": [
+  {
+   "t": "Whoever studies or works in another region can vote there in 2027 without going home, but only after signing up with the Comune where they live now by Thursday, 31 December.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "It holds for both houses of parliament, the European Parliament and referendums, and not for mayors or regions.",
+   "src": [
+    3
+   ]
+  },
+  {
+   "t": "The majority wants a window of seven days to withdraw, in case national and local elections fall on the same day.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "An Italian who studies in Parma and is registered in Palermo has had two choices at every general election: a long journey or no vote.",
+     "src": []
+    },
+    {
+     "t": "Now there is a third.",
+     "src": []
+    },
+    {
+     "t": "Whoever has lived in another region for at least nine months, for study or work, can sign up with the Comune where they are and vote there.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "For treatment, or to look after a relative, three months are enough.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Those who study or work away have until Thursday, 31 December.",
+     "src": [
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The right is not quite new.",
+     "src": []
+    },
+    {
+     "t": "Until now it was granted as a trial, for one election at a time.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Law 180 of 9 October made it permanent for both houses of parliament, for the European Parliament and for referendums.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Mayors and regions are left out.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "One vote, one place"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "That omission is the first catch.",
+     "src": []
+    },
+    {
+     "t": "If Italy elects its parliament and its mayors on the same day, whoever has signed up elsewhere could not vote for the mayor at home.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Fabio Roscani of Brothers of Italy, the prime minister’s party, calls this a bug in the new electoral law.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Two senators of his party want the government to open a window of seven days, once the elections are called, in which people can withdraw.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It would probably come with the decree that sets the rules for the vote.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Until then it is an intention, not a rule.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The second catch is on the ballot paper.",
+     "src": []
+    },
+    {
+     "t": "In the trial of 2024 students voted for the candidates of the place that they came from.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "From now on they choose among those of the place where they live.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Whoever signs up in Parma helps to decide who speaks for Parma, and no longer who speaks for Palermo.",
+     "src": []
+    },
+    {
+     "t": "For regions that lose their young people that is a second loss.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A right that few have used"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "In June 2024, at the European elections, 23,734 people applied, and 17,561 of them voted.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "At the referendums of June 2025 it was 67,305, nearly three times as many.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "Of those 88.7% voted, against about 30% of the whole electorate.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "People who take the trouble to sign up tend to turn up.",
+     "src": []
+    },
+    {
+     "t": "Even so, only 39,372 of them were students.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "t": "That is about one in 15 of those who study away from home.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Italy has to elect a new parliament in 2027, and nobody knows when.",
+     "src": []
+    },
+    {
+     "t": "Antonio Tajani, the foreign minister, speaks of the autumn; 23 May has been named only as a possibility.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "The Democrats asked on 18 December to extend the deadline to the end of January at least, and so far it has not moved.",
+     "src": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "A place on the list is good for a year.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Whoever moves later can still ask within 30 days, and no later than 45 days before the vote.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Until Thursday, then, the choice is only a form; after that it becomes a train ticket.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "deadline",
+   "text": "Voters who study or work in another region of Italy must sign up by {v} to vote there in 2027",
+   "src": [
+    1,
+    2
+   ],
+   "v": "31 December 2026"
+  },
+  {
+   "id": "months",
+   "text": "In Italy whoever studies or works in another region for at least {v} can sign up to vote there",
+   "src": [
+    2
+   ],
+   "v": "nine months"
+  },
+  {
+   "id": "applications",
+   "text": "At Italy’s referendums of June 2025 {v} people applied to vote away from home, against 23,734 at the European elections of 2024",
+   "src": [
+    5
+   ],
+   "v": "67,305"
+  },
+  {
+   "id": "turnout",
+   "text": "Of those who applied to vote away from home at Italy’s referendums of June 2025 {v} voted, against about 30% of the whole electorate",
+   "src": [
+    5
+   ],
+   "v": "88.7%"
+  }
+ ],
+ "ladder": {
+  "world": null,
+  "europe": {
+   "text": "The right also holds for elections to the European Parliament.",
+   "src": [
+    3
+   ]
+  },
+  "country": {
+   "text": "It has been permanent since this autumn, after two trials.",
+   "src": [
+    3,
+    4,
+    5
+   ]
+  },
+  "city": {
+   "text": "In Parma you sign up online or at the DUC, by 31 December.",
+   "src": [
+    7
+   ]
+  },
+  "home": {
+   "text": "Whoever signs up votes for the candidates of the place where they live, not of the place that they come from.",
+   "src": [
+    2
+   ]
+  }
+ },
+ "whoDecides": [
+  {
+   "name": "Voters who live away from home",
+   "role": "Some 590,000 students among them, by an estimate",
+   "wants": "Have to choose one of two places for a year",
+   "date": "2026-12-31",
+   "dateLabel": "Thursday",
+   "src": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Andrea De Priamo",
+   "role": "Chair of the Senate’s constitutional affairs committee, Brothers of Italy",
+   "wants": "A window of seven days to withdraw once the elections are called",
+   "date": null,
+   "dateLabel": "With the election decree",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Chiara Braga",
+   "role": "Democratic Party, in the Chamber",
+   "wants": "The deadline moved to the end of January at least",
+   "date": null,
+   "dateLabel": "No date",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "sides": {
+  "question": "Should Italians who live far from home vote for the place where they live now?",
+  "a": {
+   "title": "Yes, where you live",
+   "text": "That is where you pay the rent and wait for the bus.",
+   "points": [
+    "People know best the place where they spend their days.",
+    "Nobody loses a vote for want of a train ticket.",
+    "Those who sign up do vote: 88.7% of them did in June 2025."
+   ]
+  },
+  "b": {
+   "title": "No, for where you come from",
+   "text": "A year of study is not a move.",
+   "points": [
+    "Regions that lose their young people would lose their votes as well.",
+    "Whoever goes back after a degree has helped to choose somebody else’s member of parliament."
+   ]
+  }
+ },
+ "outlets": [
+  {
+   "outlet": "ANSA",
+   "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l’election day",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Notizie.it",
+   "title": "Voto fuorisede, una finestra per la revoca se ci sarà l’election day",
+   "url": "https://www.notizie.it/voto-fuorisede-una-finestra-per-la-revoca-se-ci-sara-lelection-day/",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Il Politico Web",
+   "title": "Voto fuorisede 2027: domanda entro il 31 dicembre, come fare",
+   "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/",
+   "date": "2026-12-19"
+  },
+  {
+   "outlet": "Money.it",
+   "title": "Voto fuori sede 2027, domanda entro il 31 dicembre. Chi può farla e come",
+   "url": "https://www.money.it/voto-fuori-sede-2027-domanda-entro-il-31-dicembre-chi-puo-farla-e-come",
+   "date": "2026-12-17"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2024-06-08",
+   "text": "At the European elections students may vote away from home for the first time, as a trial",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "date": "2025-06-08",
+   "text": "At the referendums 67,305 people apply, almost three times as many",
+   "src": [
+    5
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "text": "Law 180 makes the right permanent",
+   "src": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "text": "The Democrats ask for more time, at least until the end of January",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "The majority announces a window in which people could withdraw",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "June 2025",
+  "title": "The second trial",
+  "text": [
+   {
+    "t": "The referendums of June 2025 brought 67,305 applications to vote away from home, 39,372 of them from students.",
+    "src": [
+     5
+    ]
+   },
+   {
+    "t": "Of those who applied 88.7% voted.",
+    "src": [
+     5
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "In October 2026 the trial became a permanent right.",
+    "src": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Can I change my mind?",
+   "a": [
+    {
+     "t": "Yes, until the deadline, in the same way in which you signed up.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "After that only if the government opens the window that the majority asks for.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "What do I need?",
+   "a": [
+    {
+     "t": "The form, an identity document, and a proof that you study or work there, or a declaration of your own.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "At least ten days before the vote you get a paper that names your polling station.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": "I am away for treatment. Is Thursday my deadline too?",
+   "a": [
+    {
+     "t": "No: for treatment, or to look after somebody, you have until 45 days before the vote.",
+     "src": [
+      2
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "Many people in Italy study or work far from the town where they are registered.",
+   "src": [
+    4
+   ]
+  },
+  {
+   "t": "From 2027 they can vote in the place where they live now, if they sign up by Thursday.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "Then they choose the politicians of that place, and not those of home.",
+   "src": [
+    2
+   ]
+  }
+ ],
+ "question": "Should someone who lives far from home vote for the place where they live, or for the one that they come from?",
+ "scale": [
+  {
+   "t": "Of about 590,000 students who live away from home 39,372 applied to vote there in 2025.",
+   "src": [
+    4,
+    5
+   ]
+  },
+  {
+   "t": "That is one in 15.",
+   "src": []
+  }
+ ],
+ "money": null,
+ "further": {
+  "action": {
+   "title": "Sign up in Parma",
+   "detail": "Comune di Parma: the online service, the form and the address",
+   "url": "https://www.comune.parma.it/it/servizi/anagrafe-stato-civile-ed-elettorale/iscrizione-elenco-elettori-fuori-sede"
+  },
+  "books": [],
+  "longread": null
+ },
+ "call": {
+  "id": "it-vote-away-deadline-2026-12-31",
+  "question": "Will Italy move the deadline of 31 December 2026 for people who want to vote away from home?",
+  "options": [
+   "Yes",
+   "No"
+  ],
+  "closesAt": "2026-12-31T17:00:00Z",
+  "settledBy": "A law or decree in the Gazzetta Ufficiale by 15 January 2027.",
+  "outcome": null
+ },
+ "keywords": [
+  "voto fuorisede",
+  "fuorisede",
+  "fuori sede",
+  "elettori fuori sede",
+  "election day",
+  "de priamo",
+  "roscani",
+  "braga",
+  "elezioni 2027",
+  "studenti",
+  "referendum",
+  "comune"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "ANSA",
+   "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l’election day",
+   "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "Il Politico Web",
+   "title": "Voto fuorisede 2027: domanda entro il 31 dicembre, come fare",
+   "url": "https://www.ilpoliticoweb.it/voto-fuorisede-2027-domanda-31-dicembre-come-fare/",
+   "date": "2026-12-19",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Comune di Pescara",
+   "title": "Voto fuori sede, dal 2027 diventa permanente: chi può votare a Pescara e come fare domanda",
+   "url": "https://www.comune.pescara.it/novita/voto-fuori-sede-dal-2027-diventa-permanente-chi-puo-votare-a-pescara-e-come-fare-domanda/",
+   "date": "2026-11-04",
+   "official": true
+  },
+  {
+   "n": 4,
+   "outlet": "Money.it",
+   "title": "Voto fuori sede 2027, domanda entro il 31 dicembre. Chi può farla e come",
+   "url": "https://www.money.it/voto-fuori-sede-2027-domanda-entro-il-31-dicembre-chi-puo-farla-e-come",
+   "date": "2026-12-17",
+   "official": false
+  },
+  {
+   "n": 5,
+   "outlet": "l’Universitario",
+   "title": "Voto ‘fuori sede’: opportunità o fallimento?",
+   "url": "https://www.luniversitario.it/2025/06/16/voto-fuori-sede-opportunita-o-fallimento/",
+   "date": "2025-06-16",
+   "official": false
+  },
+  {
+   "n": 7,
+   "outlet": "Comune di Parma",
+   "title": "Iscrizione elenco elettori fuori sede",
+   "url": "https://www.comune.parma.it/it/servizi/anagrafe-stato-civile-ed-elettorale/iscrizione-elenco-elettori-fuori-sede",
+   "date": "2026-12-22",
+   "official": true
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "readMinutes": 2,
+ "path": "stories/italy-vote-away-from-home-2027.json"
+}

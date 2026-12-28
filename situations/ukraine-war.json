@@ -4,7 +4,7 @@
  "status": "active",
  "region": "europe",
  "startedAt": "2022-02-24",
- "summary": "The first of three holiday pauses between Russia and Ukraine ended on 25 December, and about an hour later missiles fell on Kyiv, where more than 3,000 blocks of flats have no heating. Volodymyr Zelensky warns of a massive strike a few days before New Year; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
+ "summary": "Strikes in seven regions of Ukraine killed at least 13 people, the authorities said on 27 December, two days after the first holiday pause ended. Vladimir Putin says that peace should come “the sooner, the better” and names no new terms; the next pause of 48 hours begins on 30 December at 22:01 Rome time.",
  "places": [
   {
    "name": "Kyiv",
@@ -47,6 +47,30 @@
    "source": {
     "outlet": "AFP, in the Kuwait Times",
     "url": "https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/"
+   }
+  },
+  {
+   "text": "Russian attacks killed at least 13 people across Ukraine, by the reports of 27 December: four in the region of Donetsk, four in that of Kharkiv and one in each of five other places.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Al Jazeera, with the Associated Press",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+   }
+  },
+  {
+   "text": "In the week to 27 December Russia sent more than 1,750 attack drones, nearly 1,000 guided bombs and 87 missiles, says Volodymyr Zelensky.",
+   "confirmed": false,
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94048"
+   }
+  },
+  {
+   "text": "Vladimir Putin says that he trusts Donald Trump, that he hopes for peace and that he would restore relations with Europe when the EU is ready. He named no new terms.",
+   "confirmed": true,
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94057"
    }
   },
   {
@@ -155,6 +179,30 @@
   }
  ],
  "timeline": [
+  {
+   "time": "2026-12-27",
+   "text": "In an interview with state television Vladimir Putin says of peace: “The sooner, the better.”",
+   "source": {
+    "outlet": "Kyiv Post",
+    "url": "https://www.kyivpost.com/post/94057"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "At least 13 people are reported killed in seven regions. More than 50,000 customers in Zaporizhzhia are without electricity.",
+   "source": {
+    "outlet": "Al Jazeera and Kyiv Post",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+   }
+  },
+  {
+   "time": "2026-12-27",
+   "text": "A drone crashes in the north of Moldova. Poland says that one which came down in its south east was probably Russian, and pushed off course by Ukraine’s defences.",
+   "source": {
+    "outlet": "Al Jazeera, with the Associated Press",
+    "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+   }
+  },
   {
    "time": "2026-12-27",
    "text": "Kyiv goes back to power cuts with a timetable, after four days of emergency cuts. At the worst moment almost 750,000 households had no electricity.",
@@ -370,30 +418,6 @@
     "outlet": "Kyiv Independent",
     "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
    }
-  },
-  {
-   "time": "2026-12-09",
-   "text": "Mr Putin says Russia will take all of the Donetsk and Zaporizhzhia regions.",
-   "source": {
-    "outlet": "Reuters, in the Cyprus Mail",
-    "url": "https://cyprus-mail.com/2026/12/09/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022"
-   }
-  },
-  {
-   "time": "2026-11-02",
-   "text": "A glide bomb hits a school used for aid in Komyshuvakha and kills 72 people.",
-   "source": {
-    "outlet": "United Nations",
-    "url": "https://news.un.org/en/story/2026/11/1168828"
-   }
-  },
-  {
-   "time": "2026-07-31",
-   "text": "July ends with more civilian casualties than any month since March 2022.",
-   "source": {
-    "outlet": "Kyiv Independent",
-    "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
-   }
   }
  ],
  "keyNumbers": [
@@ -540,5 +564,5 @@
  "versions": [
   "ukraine-christmas-truce-crimea-bridge"
  ],
- "updatedAt": "2026-12-27T17:22:00Z"
+ "updatedAt": "2026-12-28T05:11:00Z"
 }

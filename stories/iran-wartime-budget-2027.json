@@ -1,0 +1,576 @@
+{
+ "id": "iran-wartime-budget-2027",
+ "kicker": "Iran",
+ "altitude": "world",
+ "topic": "global",
+ "countries": [
+  "IR"
+ ],
+ "room": "iran-hormuz-energy",
+ "follow": {
+  "topic": "iran-hormuz"
+ },
+ "place": {
+  "name": "Parliament, Tehran",
+  "country": "IR",
+  "lat": 35.69,
+  "lng": 51.42,
+  "tz": "Asia/Tehran"
+ },
+ "headline": "Iran offers a 60% pay rise, and prices there have risen by 91%",
+ "dek": "The president has given parliament a budget for a second year of war: record spending on the army, more credit from the central bank, and an income from oil that no tanker is bringing in.",
+ "certainty": {
+  "level": "partly",
+  "label": "The plan is public; whether its income exists is doubtful",
+  "confirmedBy": [
+   "Reuters",
+   "Iran’s president, in parliament",
+   "IRNA, the state news agency, as quoted by House of Saud"
+  ],
+  "disputedBy": [
+   {
+    "who": "Iran’s government",
+    "says": "The budget can count on sales of 600,000 barrels of oil a day."
+   },
+   {
+    "who": "Vortexa and Kpler, which track tankers",
+    "says": "Exports by sea stopped in September, or are close to zero."
+   }
+  ],
+  "unknown": [
+   "How much parliament will change.",
+   "How the oil would leave the country while America’s blockade lasts.",
+   "What the war has cost: only the government has published an estimate."
+  ],
+  "settledBy": "The vote in parliament, and then the Guardian Council, before the Iranian year begins in March."
+ },
+ "price": {
+  "impact": null,
+  "on": "no direct cost",
+  "how": "A budget in Tehran changes nothing on a bill in Italy. The oil that Iran cannot sell does: Brent stood at about $91 a barrel this morning, against about $70 in July."
+ },
+ "gist": [
+  {
+   "t": "Iran’s president, Masoud Pezeshkian, has presented a budget that raises the basic pay of public employees and pensioners by 40%, and by 60% on average with allowances, says the state news agency.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "Consumer prices were 91% higher in November than a year before, and those of food, drink and tobacco 114%.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "Military spending would be a record, at 12.9% of the public budget, and the plan counts on oil exports that ship trackers no longer see.",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "body": [
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Iran’s president wants to pay the state’s employees much more, and they would still be poorer.",
+     "src": []
+    },
+    {
+     "t": "Basic pay for public employees and pensioners goes up by 40% in the budget that Masoud Pezeshkian presented to parliament on Sunday.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "With allowances the average is 60%, says the state news agency IRNA, and 80% to 90% for those who earn least.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Consumer prices, however, were 91% higher in November than a year before, and food, drink and tobacco cost 114% more.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Pay that grows by 60% while prices grow by 91% buys 16% less.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The army does better.",
+     "src": []
+    },
+    {
+     "t": "Defence takes 12.9% of the public budget; the country’s five year plan asks for at least 5%.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "On top come 5,343 trillion rials, about $1.8bn, for the armed forces.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Mr Pezeshkian told parliament that “the production of missiles and drones can continue around the clock”.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Money that no ship brings"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "The plan counts on selling 600,000 barrels of oil a day.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Vortexa, a company that follows tankers, says that Iran’s shipments by sea had stopped by the second week of September.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Kpler, another, puts exports of crude close to zero, against 1.7m barrels a day in 2025.",
+     "src": [
+      4
+     ]
+    },
+    {
+     "t": "Oil has usually paid for about a third of the state.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Part of the hole is to be filled by the central bank, which lends the government 9,000 trillion rials, about $3.1bn.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "When a state borrows from the institution that issues its money, the lender is in the end whoever holds that money.",
+     "src": []
+    },
+    {
+     "t": "The people who get the rise would pay for a part of it at the shop.",
+     "src": []
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A year after the shutters came down"
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "On this day a year ago Tehran’s shopkeepers closed their shops, because the rial was falling.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "Inflation was 42% then, and a dollar cost about 1.45m rials.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "t": "In Reuters’ sums a dollar now comes to about 2.9m.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "The protest spread through the country and was crushed under a curfew by the middle of January; the government counts 3,117 dead, the rights group HRANA 7,015.",
+     "src": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "s": [
+    {
+     "t": "Parliament now debates the plan, and the Guardian Council has the last word.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "It takes effect in March, when the Iranian year begins.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "A budget is a forecast with a signature under it.",
+     "src": []
+    },
+    {
+     "t": "This one forecasts oil without ships, and asks the people who are paid in rials to trust it.",
+     "src": []
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "pay",
+   "text": "Iran’s budget for the year from March 2027 would raise public pay by {v} on average, says its state news agency",
+   "src": [
+    2
+   ],
+   "v": "60%"
+  },
+  {
+   "id": "prices",
+   "text": "Consumer prices in Iran were {v} higher in November 2026 than a year before",
+   "src": [
+    1
+   ],
+   "v": "91%"
+  },
+  {
+   "id": "defence",
+   "text": "Iran’s draft budget for the year from March 2027 gives defence {v} of public spending",
+   "src": [
+    1
+   ],
+   "v": "12.9%"
+  },
+  {
+   "id": "oil",
+   "text": "Iran’s draft budget counts on selling {v} of oil a day, while ship trackers see exports close to zero",
+   "src": [
+    1,
+    4
+   ],
+   "v": "600,000 barrels"
+  }
+ ],
+ "ladder": {
+  "world": {
+   "text": "Iran exported 1.7m barrels of crude oil a day in 2025 and now exports almost none, says Kpler.",
+   "src": [
+    4
+   ]
+  },
+  "europe": null,
+  "country": null,
+  "city": null,
+  "home": null
+ },
+ "whoDecides": [
+  {
+   "name": "Masoud Pezeshkian",
+   "role": "President of Iran",
+   "wants": "More for defence and a rise in public pay",
+   "date": null,
+   "dateLabel": "Presented on Sunday",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "Iran’s parliament",
+   "role": "Debates the budget and can change it",
+   "wants": "Has not voted yet",
+   "date": null,
+   "dateLabel": "Before March",
+   "src": [
+    1
+   ]
+  },
+  {
+   "name": "The Guardian Council",
+   "role": "Has to approve what parliament passes",
+   "wants": "Has the last word",
+   "date": null,
+   "dateLabel": "After the vote",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "sides": null,
+ "outlets": [
+  {
+   "outlet": "Reuters, in Business Day",
+   "title": "Defiant Iran plans record military spending in 2027",
+   "url": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "House of Saud",
+   "title": "Iran presents 2027 budget proposing 60% average pay rise after inflation hits 91%",
+   "url": "https://houseofsaud.com/iran-2027-budget-parliament-pay-rise-inflation-december-2026/",
+   "date": "2026-12-27"
+  }
+ ],
+ "roots": [
+  {
+   "date": "2025-12-28",
+   "text": "Tehran’s shopkeepers close their shops as the rial falls; protests spread",
+   "src": [
+    3
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "text": "Inflation over twelve months reaches 91%, says the statistics office",
+   "src": [
+    2
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "text": "The president presents the budget to parliament",
+   "src": [
+    1
+   ]
+  }
+ ],
+ "lastTime": {
+  "when": "December 2025",
+  "title": "The strike of the shopkeepers",
+  "text": [
+   {
+    "t": "On 28 December 2025 shops in Tehran stayed shut because of the fall of the rial, and the protest spread.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "Inflation was 42%, less than half of what it is now.",
+    "src": [
+     1,
+     3
+    ]
+   }
+  ],
+  "howItEnded": [
+   {
+    "t": "It was crushed under a curfew by the middle of January.",
+    "src": [
+     3
+    ]
+   },
+   {
+    "t": "The government counts 3,117 dead and the group HRANA 7,015, and there are claims of more.",
+    "src": [
+     3
+    ]
+   }
+  ]
+ },
+ "asks": [
+  {
+   "q": "Is a rise of 60% not a lot?",
+   "a": [
+    {
+     "t": "Not when prices have risen by 91%.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "What cost 100 rials in November 2025 cost 191 in November 2026.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Why does Iran sell so little oil?",
+   "a": [
+    {
+     "t": "America’s navy blocks its exports by sea.",
+     "src": [
+      1
+     ]
+    },
+    {
+     "t": "Kpler puts them close to zero, against 1.7m barrels a day in 2025.",
+     "src": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": "Is this decided?",
+   "a": [
+    {
+     "t": "No.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "t": "Parliament has to debate it, and the Guardian Council has to approve it.",
+     "src": [
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "simple": [
+  {
+   "t": "In Iran things cost almost twice as much as a year ago.",
+   "src": [
+    1
+   ]
+  },
+  {
+   "t": "The president wants to pay people who work for the state more, but the rise is smaller than that of the prices.",
+   "src": [
+    1,
+    2
+   ]
+  },
+  {
+   "t": "The country is at war and can hardly sell its oil, so there is not enough money for everything.",
+   "src": [
+    1,
+    4
+   ]
+  }
+ ],
+ "question": "How long can a state pay for a war with money that loses almost half its value in a year?",
+ "scale": [
+  {
+   "t": "The smallest wage in the plan is 324m rials a month.",
+   "src": [
+    2
+   ]
+  },
+  {
+   "t": "At the rate in Reuters’ report that is about $112.",
+   "src": []
+  }
+ ],
+ "money": {
+  "gains": [
+   {
+    "who": "Iran’s armed forces",
+    "how": "Get 12.9% of the budget and a further $1.8bn.",
+    "src": [
+     1
+    ]
+   },
+   {
+    "who": "Those who owe rials",
+    "how": "Pay back with money that is worth less.",
+    "src": []
+   }
+  ],
+  "pays": [
+   {
+    "who": "Iranians on a wage or a pension",
+    "how": "Their pay rises more slowly than prices.",
+    "src": [
+     1,
+     2
+    ]
+   },
+   {
+    "who": "Those who save in rials",
+    "how": "Lose almost half of the value in a year.",
+    "src": []
+   }
+  ]
+ },
+ "further": {
+  "action": null,
+  "books": [
+   {
+    "bookId": "iran-modern-history",
+    "why": "How a country with so much oil came to live so often without its income: the century behind this budget."
+   }
+  ],
+  "longread": null
+ },
+ "call": null,
+ "keywords": [
+  "pezeshkian",
+  "iran budget",
+  "rial",
+  "guardian council",
+  "irna",
+  "iranian economy",
+  "tehran",
+  "vortexa",
+  "kpler",
+  "iran",
+  "inflation"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "outlet": "Reuters, in Business Day",
+   "title": "Defiant Iran plans record military spending in 2027",
+   "url": "https://www.businessday.co.za/world/middle-east/2026-12-27-defiant-iran-plans-record-military-spending-in-2027/",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 2,
+   "outlet": "House of Saud",
+   "title": "Iran presents 2027 budget proposing 60% average pay rise after inflation hits 91%",
+   "url": "https://houseofsaud.com/iran-2027-budget-parliament-pay-rise-inflation-december-2026/",
+   "date": "2026-12-27",
+   "official": false
+  },
+  {
+   "n": 3,
+   "outlet": "Wikipedia",
+   "title": "2025–2026 Iranian protests",
+   "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests",
+   "date": "2026-12-28",
+   "official": false
+  },
+  {
+   "n": 4,
+   "outlet": "Rudaw",
+   "title": "Iran says oil tankers hit mines near Hormuz as crude exports approach zero",
+   "url": "https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero",
+   "date": "2026-12-27",
+   "official": false
+  }
+ ],
+ "v": 2,
+ "method": "Written by World Priced with AI from the listed sources, in our own words. Tap any sentence to see who says so. Sentences marked as our own reading are analysis, not reporting. Prices are World Priced calculations for your household and are not financial advice.",
+ "publishedAt": "2026-12-28T05:11:00Z",
+ "updatedAt": "2026-12-28T05:11:00Z",
+ "readMinutes": 2,
+ "path": "stories/iran-wartime-budget-2027.json"
+}
